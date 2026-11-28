@@ -631,6 +631,20 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  for(const id of ['home-title','home-latest','home-cycles','home-conversations','home-angles'])if(!home.includes('id="'+id+'"'))errors.push('UX typographie : titre structurel manquant '+id);
  }
 
+
+ // UX — essai contemporain : conserver la structure des articles et les 8 perspectives.
+ {
+ const home=read('media/index.html');
+ if(!home.includes('family=Space+Grotesk')||!home.includes('--sda-display-font:')||!home.includes('text-transform:lowercase'))errors.push('UX contemporain : identité ou police absente.');
+ const conversationCount=(home.match(/class="sda-v5-conversation-card"/g)||[]).length;
+ const numberCount=(home.match(/class="sda-v5-conversation-number"/g)||[]).length;
+ const perspectiveCount=(home.match(/class="sda-v6-perspective-card"/g)||[]).length;
+ if(conversationCount!==numberCount||conversationCount>6||conversationCount===0)errors.push('UX contemporain : numérotation des conversations incorrecte.');
+ if(perspectiveCount!==8||(home.match(/class="sda-v6-perspective-top"/g)||[]).length!==8||(home.match(/class="sda-v6-perspective-category"/g)||[]).length!==8)errors.push('UX contemporain : huit perspectives attendues.');
+ if(!home.includes('grid-template-columns:repeat(2,minmax(0,1fr));gap:8px')||!home.includes('--sda-structure-weight:500'))errors.push('UX contemporain : niveaux typographiques ou grille mobile absents.');
+ for(const name of ['Tout est sous contrôle','Les comptes sont bons','Dans les clous','Sur le papier, ça marche','La solution cherche son problème','L’humain, bien entendu','On a de la marge','Tout le monde a été consulté'])if(!home.includes(name))errors.push('UX contemporain : libellé de perspective absent '+name);
+ }
+
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('Recette préproduction réussie : '+required.length+' chemins clés et '+articleCount+' articles ; indexation désactivée.');
 
