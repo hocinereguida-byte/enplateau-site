@@ -618,6 +618,19 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  if(!/name="robots"\s+content="noindex,nofollow"/.test(directory))errors.push('Annuaire auteur indexable.');
 }
 
+
+ // UX — distinction typographique structure / articles et navigation mobile.
+ {
+ const home=read('media/index.html');
+ for(const page of ['media/index.html','media/publications/index.html','media/cycles/industrie/index.html','media/lectures/strategie-gouvernance/index.html','media/articles/action-publique/cmd-naf-14/index.html']){
+  const html=read(page);
+  if(!html.includes('--sda-structure-font:')||!html.includes('font-family:var(--sda-structure-font)!important')||!html.includes('.reading header h1')||!html.includes('.article-literary *')||!html.includes('/media/articles/'))errors.push('UX typographie : protection ou règle absente '+page);
+  if(!html.includes('press-wordmark')||!html.includes('font-family:'))errors.push('UX typographie : identité du média absente '+page);
+ }
+ if(!home.includes('flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:9px')||!home.includes('margin-top:0;text-align:left;font-size:13px'))errors.push('UX typographie : liens de sections mobiles non empilés.');
+ for(const id of ['home-title','home-latest','home-cycles','home-conversations','home-angles'])if(!home.includes('id="'+id+'"'))errors.push('UX typographie : titre structurel manquant '+id);
+ }
+
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('Recette préproduction réussie : '+required.length+' chemins clés et '+articleCount+' articles ; indexation désactivée.');
 

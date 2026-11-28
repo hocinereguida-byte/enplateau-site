@@ -169,6 +169,15 @@ const groupedCycles=cycleFamilies.map(f=>({label:publicFamilyLabel(f.id),items:f
 #press-site-header .press-family-title{display:block;min-width:0;flex:1;float:none;text-align:left;font-weight:600}
 #press-site-header .press-family-technical{display:block;font:400 11px/1.5 'IBM Plex Sans',Arial,sans-serif;letter-spacing:0;text-transform:none;color:#b5b0a8;margin:3px 0 0;white-space:normal}
 @media(max-width:760px){#press-site-header .press-family-technical{font-size:12px;line-height:1.35}}
+
+/* SDA UX — identité sans empattements distincte des titres journalistiques. */
+#press-site-header .press-wordmark{font-family:'IBM Plex Sans',Arial,sans-serif!important;font-weight:700!important;letter-spacing:-.035em!important;line-height:1.1!important}
+@media(max-width:760px){
+ #press-site-header .press-mobile-bar{gap:8px}
+ #press-site-header .press-mobile-brand{min-width:0;flex:1 1 auto}
+ #press-site-header .press-wordmark-mobile{font-size:clamp(16px,5.3vw,23px)!important}
+}
+@media(max-width:340px){#press-site-header .press-wordmark-mobile{font-size:16px!important}}
 </style>
 <script is:inline>
 const pressHeader=document.getElementById('press-site-header');
