@@ -681,6 +681,84 @@ content:
   - *id013
   - *id014
 
+- name: articles_energie
+  label: Articles — Énergie (préproduction)
+  type: collection
+  path: content/articles/energie
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: energie
+    options:
+      values:
+      - name: energie
+        label: Énergie
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C5
+        label: C5 — Financement et équilibre économique des infrastructures énergétiques
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C5-E
+        label: C5-E — Préserver l’équilibre économique
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - *id013
+  - *id014
+
 - name: articles_pilote_v1
   label: Archive du pilote V1 (ne pas publier)
   type: collection

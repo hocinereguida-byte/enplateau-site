@@ -645,6 +645,28 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  for(const name of ['Tout est sous contrôle','Les comptes sont bons','Dans les clous','Sur le papier, ça marche','La solution cherche son problème','L’humain, bien entendu','On a de la marge','Tout le monde a été consulté'])if(!home.includes(name))errors.push('UX contemporain : libellé de perspective absent '+name);
  }
 
+
+ // Alain Chossadouille V2.0 : création originale, concordance et taxonomie Énergie.
+ {
+ const slug='energie/ene-c5-e02-alain-chossadouille',href='/media/articles/'+slug+'/',html=read('media/articles/'+slug+'/index.html');
+ const source=fs.readFileSync(path.resolve('../content/articles/'+slug+'.md'),'utf8');
+ const front=source.match(/^---\n([\s\S]*?)\n---\n\n([\s\S]*)$/);
+ const field=k=>JSON.parse(front[1].split('\n').find(l=>l.startsWith(k+': ')).slice(k.length+2));
+ const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
+ const story=html.match(/<article\b[^>]*data-article-id="energie\/ene-c5-e02-alain-chossadouille"[^>]*>([\s\S]*?)<\/article>/i)?.[1]??'';
+ const rendered=[...story.matchAll(/<(p|h2)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>(m[1]==='h2'?'## ':m[0].includes('class="chossadouille-dialogue-line"')?'— ':'')+decode(m[2].replace(/<[^>]*>/g,'')));
+ const expected=front[2].trim().split(/\n\n/);
+ const full=[field('title'),field('summary'),field('signature_auteur'),'Fiction satirique · Les interrogatoires',...expected.map(x=>x.replace(/^## /,'')),field('source_notice')];
+ if(JSON.stringify(rendered)!==JSON.stringify(expected)||full.length!==131||full.join('\n').length!==9915||expected.filter(x=>x.startsWith('## ')).length!==5||(story.match(/class="chossadouille-dialogue-line"/g)||[]).length!==85||expected.at(-1)!=='— Vous me faites un prix si je vous ramène mon immeuble ?')errors.push('Alain Chossadouille : texte ou structure non concordants.');
+ const speakers=[...story.matchAll(/class="interview-speaker">([^<]+)<\/span>/g)].map(m=>decode(m[1]));
+ if(JSON.stringify(speakers)!==JSON.stringify(["Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Emma Santhune","Alain Chossadouille","Alain Chossadouille","Emma Santhune","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Emma Santhune","Alain Chossadouille","Emma Santhune","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Emma Santhune","Alain Chossadouille","Emma Santhune","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune","Alain Chossadouille","Emma Santhune"]))errors.push('Alain Chossadouille : attribution des répliques incorrecte.');
+ const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1]??'',lead=html.match(/<p class="lead">([\s\S]*?)<\/p>/)?.[1]??'';
+ const signature=html.match(/<section\b[^>]*aria-label="Signature de l’auteur"[^>]*>([\s\S]*?)<\/section>/)?.[1]??'';
+ if(decode(h1)!==field('title')||decode(lead)!==field('summary')||!decode(html).includes(field('source_notice'))||!html.includes('Fiction satirique · Les interrogatoires')||!signature.includes('<h2>Emma Santhune</h2>')||!signature.includes('href="/media/auteurs/emma-santhune/"')||field('source_document_version')!=='V2.0'||field('signature_auteur')!=='Emma Santhune'||/<img\b[^>]*class="hero hero-editorial"/.test(html))errors.push('Alain Chossadouille : métadonnées ou visuel incorrects.');
+ for(const page of ['media/publications/index.html','media/cycles/energie/index.html','media/cycles/energie/conversations/C5/index.html','media/cycles/energie/contextes/C5-E/index.html','media/scenes/index.html','media/lectures/strategie-gouvernance/index.html','media/auteurs/emma-santhune/index.html'])if(!read(page).includes(href))errors.push('Alain Chossadouille : navigation incorrecte '+page);
+ if(field('contexte')!=='C5-E'||field('unite_programmation')!=='ENE-C5-E'||field('angle')!=='Adaptation du modèle de rémunération'||field('autorisation_publication')!=='preproduction_uniquement'||! /name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Alain Chossadouille : classification ou indexation incorrecte.');
+ }
+
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('Recette préproduction réussie : '+required.length+' chemins clés et '+articleCount+' articles ; indexation désactivée.');
 

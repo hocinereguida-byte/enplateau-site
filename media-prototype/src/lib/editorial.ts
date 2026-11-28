@@ -296,6 +296,9 @@ export const cycleBriefs: Record<string, { ambition: string; enjeux_et_arbitrage
 };
 
 export const conversations: Record<string, Record<string, string>> = {
+  energie: {
+    C5: "Financement et équilibre économique des infrastructures énergétiques",
+  },
   agriculture: {
     C1: 'Que faut-il encore cultiver ?',
   },
@@ -362,6 +365,9 @@ export const conversations: Record<string, Record<string, string>> = {
 };
 
 export const contexts: Record<string, Record<string, string>> = {
+  energie: {
+    'C5-E': "Préserver l’équilibre économique",
+  },
   ess: {
     'C2-U1': 'Activité socialement utile mais déficitaire',
   },

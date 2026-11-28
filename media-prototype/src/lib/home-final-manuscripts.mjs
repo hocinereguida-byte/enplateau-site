@@ -2,6 +2,14 @@
 // Modifier uniquement à réception d'un figeage et après vérification Drive/Markdown. Pas de comparaison numérique de versions.
 export const finalManuscripts = [
   {
+    "id": "energie/ene-c5-e02-alain-chossadouille",
+    "version": "V2.0",
+    "source": "1gZa-KFuwJMpdALj2LcQLTacfIc-g8OE_nVdBTiloG40",
+    "date": "2026-11-28",
+    "fingerprint": "fb5359f9",
+    "status": "integrated"
+  },
+  {
     "id": "action-publique/cmd-naf-14",
     "version": "V2.0",
     "source": "1YW5LWEYRs1EC4uwocz_xcnfrgTQGkZzsw5C_Hg4lBK0",
