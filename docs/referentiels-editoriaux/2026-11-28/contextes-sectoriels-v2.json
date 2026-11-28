@@ -1,0 +1,1821 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "scope": "reference_editoriale_non_active",
+  "source_spreadsheet": "17v-eEeMTimqUQp4Pw9QCZdLl7HOF_bLFqcHIFStVQi4",
+  "note": "Unités sectorielles V2, statuts sources conservés. Mobilités et Tourisme sont dans le fichier dédié; les quatre cycles historiques dans architectures-historiques-v3.json. Ne pas convertir les codes de travail en identifiants de production sans arbitrage.",
+  "tables": [
+    {
+      "sheet": "Santé — unités auditées V2",
+      "range": "'Santé — unités auditées V2'!A1:G27",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Code unité",
+        "Mode",
+        "Contexte / famille décisionnelle",
+        "Frontière de décision",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Santé",
+          "C1 — Garantir l'accès aux soins",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Zones sous-dotées",
+          "Décision propre à zones sous-dotées ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C1 — Garantir l'accès aux soins",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Délais d'accès aux spécialités",
+          "Décision propre à délais d'accès aux spécialités ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C2 — Dimensionner les capacités et les équipements",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Plateau technique vieillissant",
+          "Décision propre à plateau technique vieillissant ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C2 — Dimensionner les capacités et les équipements",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Afflux saisonnier",
+          "Décision propre à afflux saisonnier ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C3 — Financer les soins et répartir les charges",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Activité déficitaire mais essentielle",
+          "Décision propre à activité déficitaire mais essentielle ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C3 — Financer les soins et répartir les charges",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Investissement à bénéfice différé",
+          "Décision propre à investissement à bénéfice différé ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C4 — Organiser les métiers et les compétences",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Pénurie de soignants",
+          "Décision propre à pénurie de soignants ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C4 — Organiser les métiers et les compétences",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Coopération interprofessionnelle",
+          "Décision propre à coopération interprofessionnelle ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C5 — Coordonner les parcours et les établissements",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Sortie d'hospitalisation",
+          "Décision propre à sortie d'hospitalisation ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C5 — Coordonner les parcours et les établissements",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Maladie chronique",
+          "Décision propre à maladie chronique ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C6 — Prévenir et agir sur les déterminants de santé",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Dépistage ciblé",
+          "Décision propre à dépistage ciblé ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C6 — Prévenir et agir sur les déterminants de santé",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Déterminants territoriaux",
+          "Décision propre à déterminants territoriaux ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C7 — Évaluer et adopter les innovations médicales",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Dispositif prometteur",
+          "Décision propre à dispositif prometteur ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C7 — Évaluer et adopter les innovations médicales",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Algorithme d'aide à la décision",
+          "Décision propre à algorithme d'aide à la décision ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C8 — Gouverner la qualité, les risques et les droits",
+          "C8-U1",
+          "Contexte sectoriel",
+          "Événement indésirable",
+          "Décision propre à événement indésirable ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ],
+        [
+          "Santé",
+          "C8 — Gouverner la qualité, les risques et les droits",
+          "C8-U2",
+          "Contexte sectoriel",
+          "Tension entre autonomie et sécurité",
+          "Décision propre à tension entre autonomie et sécurité ; éviter la confusion avec la conversation voisine",
+          "Proposition approfondie — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "ESS — unités V2",
+      "range": "'ESS — unités V2'!A1:G25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Famille décisionnelle",
+        "Question directrice",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Économie sociale et solidaire",
+          "C1 — Définir la mission et les bénéficiaires",
+          "C1-U1",
+          "Famille décisionnelle spécifique",
+          "Publics aux besoins divergents",
+          "Comment arbitrer dans une situation de « publics aux besoins divergents » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C1 — Définir la mission et les bénéficiaires",
+          "C1-U2",
+          "Famille décisionnelle spécifique",
+          "Mission historique devenue moins pertinente",
+          "Comment arbitrer dans une situation de « mission historique devenue moins pertinente » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C2 — Concilier utilité sociale et viabilité économique",
+          "C2-U1",
+          "Famille décisionnelle spécifique",
+          "Activité socialement utile mais déficitaire",
+          "Comment arbitrer dans une situation de « activité socialement utile mais déficitaire » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C2 — Concilier utilité sociale et viabilité économique",
+          "C2-U2",
+          "Famille décisionnelle spécifique",
+          "Contrat commercial lucratif mais éloigné de la mission",
+          "Comment arbitrer dans une situation de « contrat commercial lucratif mais éloigné de la mission » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C3 — Gouverner collectivement les organisations",
+          "C3-U1",
+          "Famille décisionnelle spécifique",
+          "Décision urgente et gouvernance participative",
+          "Comment arbitrer dans une situation de « décision urgente et gouvernance participative » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C3 — Gouverner collectivement les organisations",
+          "C3-U2",
+          "Famille décisionnelle spécifique",
+          "Désaccord entre salariés, bénévoles et bénéficiaires",
+          "Comment arbitrer dans une situation de « désaccord entre salariés, bénévoles et bénéficiaires » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C4 — Financer l'activité et les investissements",
+          "C4-U1",
+          "Famille décisionnelle spécifique",
+          "Subvention annuelle face à des charges pluriannuelles",
+          "Comment arbitrer dans une situation de « subvention annuelle face à des charges pluriannuelles » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C4 — Financer l'activité et les investissements",
+          "C4-U2",
+          "Famille décisionnelle spécifique",
+          "Investissement immobilier ou matériel",
+          "Comment arbitrer dans une situation de « investissement immobilier ou matériel » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C5 — Organiser le travail et la participation",
+          "C5-U1",
+          "Famille décisionnelle spécifique",
+          "Professionnalisation d'une structure bénévole",
+          "Comment arbitrer dans une situation de « professionnalisation d'une structure bénévole » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C5 — Organiser le travail et la participation",
+          "C5-U2",
+          "Famille décisionnelle spécifique",
+          "Insertion et exigences de production",
+          "Comment arbitrer dans une situation de « insertion et exigences de production » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C6 — Mesurer les effets et rendre compte",
+          "C6-U1",
+          "Famille décisionnelle spécifique",
+          "Financeur exigeant des indicateurs simples",
+          "Comment arbitrer dans une situation de « financeur exigeant des indicateurs simples » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C6 — Mesurer les effets et rendre compte",
+          "C6-U2",
+          "Famille décisionnelle spécifique",
+          "Résultats visibles à long terme",
+          "Comment arbitrer dans une situation de « résultats visibles à long terme » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C7 — Changer d'échelle et coopérer avec les territoires",
+          "C7-U1",
+          "Famille décisionnelle spécifique",
+          "Essaimage vers un nouveau territoire",
+          "Comment arbitrer dans une situation de « essaimage vers un nouveau territoire » ?",
+          "Conception sectorielle V2 — à auditer"
+        ],
+        [
+          "Économie sociale et solidaire",
+          "C7 — Changer d'échelle et coopérer avec les territoires",
+          "C7-U2",
+          "Famille décisionnelle spécifique",
+          "Mutualisation entre structures",
+          "Comment arbitrer dans une situation de « mutualisation entre structures » ?",
+          "Conception sectorielle V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "Commerce — unités V2",
+      "range": "'Commerce — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Famille décisionnelle / contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Commerce & proximité",
+          "C1 — Choisir l'implantation et le format commercial",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Centre-ville à fréquentation déclinante",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C1 — Choisir l'implantation et le format commercial",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Quartier en transformation",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C2 — Composer l'assortiment et les prix",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Inflation des achats",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C2 — Composer l'assortiment et les prix",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Produit d'appel non rentable",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C3 — Organiser les achats et les stocks",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Fournisseur unique en difficulté",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C3 — Organiser les achats et les stocks",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Invendus saisonniers",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C4 — Arbitrer les canaux physiques et numériques",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Lancement de la vente en ligne",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C4 — Arbitrer les canaux physiques et numériques",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Livraison locale",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C5 — Fidéliser et connaître les clients",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Programme de fidélité",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C5 — Fidéliser et connaître les clients",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Clientèle aux attentes contradictoires",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C6 — Gérer les équipes et les horaires",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Ouverture dominicale",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C6 — Gérer les équipes et les horaires",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Polyvalence en petite équipe",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C7 — Préserver la vitalité commerciale des territoires",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Vacance commerciale dans une rue",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Commerce & proximité",
+          "C7 — Préserver la vitalité commerciale des territoires",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Travaux publics devant les commerces",
+          "Proposition V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "Services B2B — unités V2",
+      "range": "'Services B2B — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Services aux entreprises",
+          "C1 — Définir l'offre et la proposition de valeur",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Conseil sur mesure ou prestation standard",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C1 — Définir l'offre et la proposition de valeur",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Client demande une mission hors expertise",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C2 — Acquérir et sélectionner les clients",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Grand compte exigeant et peu rentable",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C2 — Acquérir et sélectionner les clients",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Marché public de petite taille",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C3 — Négocier le périmètre et les engagements",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Dérive du périmètre en cours de mission",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C3 — Négocier le périmètre et les engagements",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Client demande des délais irréalistes",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C4 — Produire les prestations et garantir la qualité",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Multiplication des projets simultanés",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C4 — Produire les prestations et garantir la qualité",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Défaillance d'un sous-traitant",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C5 — Recruter et transmettre les expertises",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Expert clé proche du départ",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C5 — Recruter et transmettre les expertises",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Croissance plus rapide que le recrutement",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C6 — Gérer la croissance, la trésorerie et les risques",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Factures clients réglées tardivement",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C6 — Gérer la croissance, la trésorerie et les risques",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Concentration du chiffre d'affaires",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C7 — Automatiser et organiser les partenariats",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Automatisation des livrables",
+          "Proposition V2 — à auditer"
+        ],
+        [
+          "Services aux entreprises",
+          "C7 — Automatiser et organiser les partenariats",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Alliance entre cabinets complémentaires",
+          "Proposition V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "Banque assurance — unités V2",
+      "range": "'Banque assurance — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Banque, financement, investissement & assurance",
+          "C1 — Collecter et allouer les capitaux",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Afflux d'épargne à faible rendement",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C1 — Collecter et allouer les capitaux",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Financement de PME régionales",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C2 — Accorder et restructurer les crédits",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Entreprise rentable mais en tension de trésorerie",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C2 — Accorder et restructurer les crédits",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Ménage fragilisé par la hausse des charges",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C3 — Mesurer, tarifer et mutualiser les risques",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Risque climatique difficile à assurer",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C3 — Mesurer, tarifer et mutualiser les risques",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Portefeuille de crédits très concentré",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C4 — Concevoir les produits et protéger les clients",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Produit d'épargne complexe",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C4 — Concevoir les produits et protéger les clients",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Assurance distribuée en ligne",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C5 — Financer les transitions et les infrastructures",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Projet de rénovation énergétique incertain",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C5 — Financer les transitions et les infrastructures",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Infrastructure utile mais peu rentable",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C6 — Gérer liquidité, solvabilité et résilience",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Retraits massifs et soudains",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C6 — Gérer liquidité, solvabilité et résilience",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Incident informatique sur les paiements",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C7 — Réguler les pratiques et organiser la confiance",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Détection de fraude et faux positifs",
+          "V2 — à auditer"
+        ],
+        [
+          "Banque, financement, investissement & assurance",
+          "C7 — Réguler les pratiques et organiser la confiance",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Conflit d'intérêts dans la distribution",
+          "V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "International — unités V2",
+      "range": "'International — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Internationalisation & chaînes de valeur",
+          "C1 — Choisir les marchés et les modes d'entrée",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Premier marché export",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C1 — Choisir les marchés et les modes d'entrée",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Marché attractif mais instable",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C2 — Localiser la production et les activités",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Rapatriement d'une fabrication",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C2 — Localiser la production et les activités",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Centre de services partagé à l'étranger",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C3 — Sécuriser les fournisseurs et les flux",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Fournisseur critique dans une seule région",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C3 — Sécuriser les fournisseurs et les flux",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Blocage d'un corridor logistique",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C4 — Gérer les contrats, normes et risques pays",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Nouvelle norme sur un marché clé",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C4 — Gérer les contrats, normes et risques pays",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Partenaire local à la conformité incertaine",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C5 — Adapter les produits et les organisations",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Produit performant mais culturellement inadapté",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C5 — Adapter les produits et les organisations",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Équipes commerciales multi-pays",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C6 — Financer les opérations et couvrir les changes",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Contrat export en devise volatile",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C6 — Financer les opérations et couvrir les changes",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Client étranger demande un long crédit",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C7 — Gouverner les impacts sociaux et environnementaux",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Sous-traitance à risque social",
+          "V2 — à auditer"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "C7 — Gouverner les impacts sociaux et environnementaux",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Empreinte carbone du transport international",
+          "V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "Social médico-social — unités V2",
+      "range": "'Social médico-social — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Social & médico-social",
+          "C1 — Définir les besoins et les droits des personnes",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Personne âgée souhaitant rester à domicile",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C1 — Définir les besoins et les droits des personnes",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Personne handicapée aux besoins évolutifs",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C2 — Dimensionner les places et les services",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Liste d'attente d'un établissement",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C2 — Dimensionner les places et les services",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Territoire rural peu desservi",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C3 — Construire les parcours et l'accompagnement",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Sortie d'hospitalisation complexe",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C3 — Construire les parcours et l'accompagnement",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Jeune adulte quittant une structure",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C4 — Financer les établissements et prestations",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Coûts salariaux en hausse",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C4 — Financer les établissements et prestations",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Bâtiment à rénover",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C5 — Organiser les métiers et la qualité de vie au travail",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Absentéisme chronique",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C5 — Organiser les métiers et la qualité de vie au travail",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Équipe confrontée à des situations difficiles",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C6 — Coordonner les institutions et les aidants",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Aidant familial épuisé",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C6 — Coordonner les institutions et les aidants",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Interventions financées par plusieurs institutions",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C7 — Garantir la qualité et prévenir les ruptures",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Signalement de maltraitance présumée",
+          "V2 — à auditer"
+        ],
+        [
+          "Social & médico-social",
+          "C7 — Garantir la qualité et prévenir les ruptures",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Fermeture imprévue d'un service",
+          "V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "Éducation formation — unités V2",
+      "range": "'Éducation formation — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Éducation & formation",
+          "C1 — Définir les savoirs et compétences prioritaires",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Programme scolaire face à de nouveaux métiers",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C1 — Définir les savoirs et compétences prioritaires",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Formation professionnelle demandée par un secteur",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C2 — Organiser l'accès et réduire les inégalités",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Élèves éloignés d'un établissement",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C2 — Organiser l'accès et réduire les inégalités",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Public adulte empêché de se former",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C3 — Dimensionner les établissements et les moyens",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Hausse rapide des inscriptions",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C3 — Dimensionner les établissements et les moyens",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Équipements pédagogiques obsolètes",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C4 — Recruter et accompagner les professionnels",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Pénurie d'enseignants spécialisés",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C4 — Recruter et accompagner les professionnels",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Nouveaux formateurs issus de l'entreprise",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C5 — Concevoir les pédagogies et les outils",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Déploiement d'un outil d'IA pédagogique",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C5 — Concevoir les pédagogies et les outils",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Formation pratique en atelier",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C6 — Financer les parcours et les organismes",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Baisse des financements publics",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C6 — Financer les parcours et les organismes",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Abandons en cours de formation",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C7 — Évaluer les acquis et les trajectoires",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Taux de réussite élevé mais insertion faible",
+          "V2 — à auditer"
+        ],
+        [
+          "Éducation & formation",
+          "C7 — Évaluer les acquis et les trajectoires",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Évaluation standardisée et profils hétérogènes",
+          "V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "Emploi insertion — unités V2",
+      "range": "'Emploi insertion — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Emploi, compétences & insertion",
+          "C1 — Anticiper les besoins de main-d'œuvre",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Filière industrielle en transformation",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C1 — Anticiper les besoins de main-d'œuvre",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Pénurie dans les métiers essentiels",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C2 — Recruter et intégrer les personnes",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Recrutement sur un bassin très concurrentiel",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C2 — Recruter et intégrer les personnes",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Candidats expérimentés sans diplôme attendu",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C3 — Développer les compétences et reconvertir",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Métier menacé par l'automatisation",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C3 — Développer les compétences et reconvertir",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Salariés peu disponibles pour se former",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C4 — Accompagner les parcours d'insertion",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Personne éloignée durablement de l'emploi",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C4 — Accompagner les parcours d'insertion",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Structure d'insertion confrontée à une commande urgente",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C5 — Organiser les conditions et relations de travail",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Horaires atypiques et difficultés de recrutement",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C5 — Organiser les conditions et relations de travail",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Conflit sur la polyvalence des postes",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C6 — Financer et évaluer les dispositifs",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Programme de retour à l'emploi sous-financé",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C6 — Financer et évaluer les dispositifs",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Résultats d'insertion très variables selon les publics",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C7 — Répartir les opportunités entre territoires et publics",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Zone rurale avec emplois dispersés",
+          "V2 — à auditer"
+        ],
+        [
+          "Emploi, compétences & insertion",
+          "C7 — Répartir les opportunités entre territoires et publics",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Quartier cumulant chômage et emplois vacants à proximité",
+          "V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "Action publique — unités V2",
+      "range": "'Action publique — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Action publique",
+          "C1 — Définir les priorités et les arbitrages collectifs",
+          "C1-U1",
+          "Contexte décisionnel",
+          "Demande de service public supérieure aux moyens",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C1 — Définir les priorités et les arbitrages collectifs",
+          "C1-U2",
+          "Contexte décisionnel",
+          "Crise locale imposant un changement de priorité",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C2 — Lever les recettes et allouer les budgets",
+          "C2-U1",
+          "Contexte décisionnel",
+          "Recettes fiscales inférieures aux prévisions",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C2 — Lever les recettes et allouer les budgets",
+          "C2-U2",
+          "Contexte décisionnel",
+          "Subvention publique à résultats incertains",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C3 — Concevoir et expérimenter les politiques",
+          "C3-U1",
+          "Contexte décisionnel",
+          "Expérimentation d'un service dans trois territoires",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C3 — Concevoir et expérimenter les politiques",
+          "C3-U2",
+          "Contexte décisionnel",
+          "Politique inspirée d'un autre pays",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C4 — Déployer les services et les opérateurs",
+          "C4-U1",
+          "Contexte décisionnel",
+          "Guichet public saturé",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C4 — Déployer les services et les opérateurs",
+          "C4-U2",
+          "Contexte décisionnel",
+          "Externalisation d'une prestation publique",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C5 — Réguler, contrôler et sanctionner",
+          "C5-U1",
+          "Contexte décisionnel",
+          "Contrôles insuffisants dans un secteur à risque",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C5 — Réguler, contrôler et sanctionner",
+          "C5-U2",
+          "Contexte décisionnel",
+          "Nouvelle réglementation difficile à appliquer",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C6 — Coordonner les échelons et les territoires",
+          "C6-U1",
+          "Contexte décisionnel",
+          "Compétences partagées entre État et collectivités",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C6 — Coordonner les échelons et les territoires",
+          "C6-U2",
+          "Contexte décisionnel",
+          "Territoires inégalement dotés",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C7 — Évaluer les résultats et rendre compte",
+          "C7-U1",
+          "Contexte décisionnel",
+          "Programme affichant des indicateurs flatteurs mais peu d'effets",
+          "V2 — à auditer"
+        ],
+        [
+          "Action publique",
+          "C7 — Évaluer les résultats et rendre compte",
+          "C7-U2",
+          "Contexte décisionnel",
+          "Évaluation défavorable d'une politique populaire",
+          "V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "Culture médias sport — unités V2",
+      "range": "'Culture médias sport — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Culture, médias, création & sport",
+          "C1 — Créer et sélectionner les projets",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Programmation d'un théâtre municipal",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C1 — Créer et sélectionner les projets",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Festival pluridisciplinaire émergent",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C2 — Financer les œuvres, événements et équipements",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Musée dépendant de subventions annuelles",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C2 — Financer les œuvres, événements et équipements",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Club sportif amateur avec équipement vieillissant",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C3 — Produire et organiser les métiers",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Tournage audiovisuel à calendrier contraint",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C3 — Produire et organiser les métiers",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Rédaction locale sous pression économique",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C4 — Distribuer les contenus et toucher les publics",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Cinéma indépendant peu visible",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C4 — Distribuer les contenus et toucher les publics",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Média culturel dépendant des plateformes",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C5 — Monétiser les usages et partager la valeur",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Plateforme de musique indépendante",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C5 — Monétiser les usages et partager la valeur",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Événement sportif à billetterie accessible",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C6 — Garantir les droits et l'indépendance",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Enquête journalistique exposée à des pressions",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C6 — Garantir les droits et l'indépendance",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Œuvre utilisant des archives privées",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C7 — Gouverner les équipements et les territoires",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Salle de spectacle dans une ville moyenne",
+          "V2 — à auditer"
+        ],
+        [
+          "Culture, médias, création & sport",
+          "C7 — Gouverner les équipements et les territoires",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Grand événement sportif et nuisances locales",
+          "V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "Numérique télécom — unités V2",
+      "range": "'Numérique télécom — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Numérique, télécoms & données",
+          "C1 — Construire et maintenir les infrastructures",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Réseau fibre dans des zones peu denses",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C1 — Construire et maintenir les infrastructures",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Centre de données proche de la saturation",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C2 — Concevoir et commercialiser les services numériques",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Logiciel métier pour petites entreprises",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C2 — Concevoir et commercialiser les services numériques",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Application gratuite à faible conversion",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C3 — Collecter, partager et gouverner les données",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Partage de données entre partenaires",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C3 — Collecter, partager et gouverner les données",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Données historiques incomplètes",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C4 — Automatiser et déployer l'intelligence artificielle",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Assistant IA dans un service client",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C4 — Automatiser et déployer l'intelligence artificielle",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Modèle prédictif déployé en production",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C5 — Sécuriser les systèmes et assurer la continuité",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Cyberattaque paralysant une PME",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C5 — Sécuriser les systèmes et assurer la continuité",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Dépendance à un fournisseur cloud",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C6 — Réguler les plateformes et les marchés",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Plateforme accusée de favoriser ses propres services",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C6 — Réguler les plateformes et les marchés",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Modération d'un réseau social",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C7 — Organiser les compétences et la dépendance technologique",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Équipe dépendante d'un développeur historique",
+          "V2 — à auditer"
+        ],
+        [
+          "Numérique, télécoms & données",
+          "C7 — Organiser les compétences et la dépendance technologique",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Administration utilisant un logiciel propriétaire critique",
+          "V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "Recherche innovation — unités V2",
+      "range": "'Recherche innovation — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C1 — Définir les priorités de recherche",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Laboratoire sollicité par une urgence industrielle",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C1 — Définir les priorités de recherche",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Programme de recherche sur un risque émergent",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C2 — Financer les projets et les incertitudes",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Prototype prometteur sans marché établi",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C2 — Financer les projets et les incertitudes",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Jeune entreprise entre deux levées de fonds",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C3 — Organiser les équipes et les partenariats",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Consortium public-privé de recherche",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C3 — Organiser les équipes et les partenariats",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Équipe fondatrice aux compétences déséquilibrées",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C4 — Protéger et diffuser les connaissances",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Découverte susceptible d'être brevetée",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C4 — Protéger et diffuser les connaissances",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Jeu de données scientifique demandé en accès ouvert",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C5 — Transformer les résultats en produits",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Preuve de concept réussie mais industrialisation difficile",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C5 — Transformer les résultats en produits",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Innovation médicale issue d'un laboratoire",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C6 — Créer et faire croître les entreprises",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Start-up face à une demande soudaine",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C6 — Créer et faire croître les entreprises",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Entreprise innovante dépendante d'un client pilote",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C7 — Évaluer les impacts et gouverner les risques",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Innovation prometteuse à effets environnementaux inconnus",
+          "V2 — à auditer"
+        ],
+        [
+          "Recherche, innovation & entrepreneuriat",
+          "C7 — Évaluer les impacts et gouverner les risques",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Projet de recherche à effets sociaux controversés",
+          "V2 — à auditer"
+        ]
+      ]
+    },
+    {
+      "sheet": "Eau circularité — unités V2",
+      "range": "'Eau circularité — unités V2'!A1:F25",
+      "header": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Mode",
+        "Contexte",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Eau, ressources, déchets & circularité",
+          "C1 — Partager l'eau entre usages concurrents",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Bassin agricole soumis à des restrictions",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C1 — Partager l'eau entre usages concurrents",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Ville touristique en forte saison",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C2 — Préserver la qualité et les milieux",
+          "C2-U1",
+          "Contexte sectoriel",
+          "Captage affecté par des pollutions diffuses",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C2 — Préserver la qualité et les milieux",
+          "C2-U2",
+          "Contexte sectoriel",
+          "Cours d'eau à restaurer",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C3 — Construire et entretenir les infrastructures",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Réseau d'eau vieillissant",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C3 — Construire et entretenir les infrastructures",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Station d'épuration à saturation",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C4 — Prévenir et réduire les déchets",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Grande distribution face au gaspillage alimentaire",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C4 — Prévenir et réduire les déchets",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Entreprise industrielle produisant trop de rebuts",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C5 — Organiser la collecte et le traitement",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Collecte urbaine en hausse de coûts",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C5 — Organiser la collecte et le traitement",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Territoire rural éloigné des centres de traitement",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C6 — Développer le réemploi et la valorisation",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Matériaux issus de démolition",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C6 — Développer le réemploi et la valorisation",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Atelier de réparation à faible rentabilité",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C7 — Tarifer et gouverner les services",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Service d'eau confronté à une hausse d'investissements",
+          "V2 — à auditer"
+        ],
+        [
+          "Eau, ressources, déchets & circularité",
+          "C7 — Tarifer et gouverner les services",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Collectivité révisant la taxe ou redevance déchets",
+          "V2 — à auditer"
+        ]
+      ]
+    }
+  ]
+}

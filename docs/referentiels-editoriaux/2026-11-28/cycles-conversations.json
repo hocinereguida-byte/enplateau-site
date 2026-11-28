@@ -1,0 +1,1153 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "scope": "reference_editoriale_non_active",
+  "source_inventory": {
+    "spreadsheet_id": "17v-eEeMTimqUQp4Pw9QCZdLl7HOF_bLFqcHIFStVQi4",
+    "tab": "Consolidation — inventaire 20 cycles",
+    "range": "'Consolidation — inventaire 20 cycles'!A1:G31",
+    "header": [
+      "Famille éditoriale",
+      "Cycle",
+      "Source",
+      "État quantitatif",
+      "Référence",
+      "Validation",
+      "Prochaine action"
+    ],
+    "rows": [
+      [
+        "Territoires & ressources",
+        "Immobilier",
+        "Historique",
+        "Audit éditorial 14 sélections visibles",
+        "1yyWOQINgcJFisPxgw63g21-QRun_fjzJhYRq_s8jolw",
+        "Historique — état hétérogène",
+        "Conserver et rapprocher les lignes sources"
+      ],
+      [
+        "Territoires & ressources",
+        "Énergie",
+        "Historique audité",
+        "108 pistes actives; 16 conditionnelles",
+        "15frSrg_ix2UjZuPshjWPY4rUxNNcUheZ",
+        "Historique — état hétérogène",
+        "Conserver et rapprocher les lignes sources"
+      ],
+      [
+        "Territoires & ressources",
+        "Eau, ressources, déchets & circularité",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Territoires & ressources",
+        "Mobilités & logistique",
+        "V3 cible (C2) + V2 conservée (autres conversations)",
+        "85 angles candidats (68 principaux + 17 compléments) ; 17 contextes ; 7 conversations",
+        "https://docs.google.com/spreadsheets/d/17v-eEeMTimqUQp4Pw9QCZdLl7HOF_bLFqcHIFStVQi4/edit#gid=991201",
+        "Découpage C2 retenu ; 25 angles C2 à auditer ; aucun visa documentaire automatique",
+        "Audit unicité et frontières C1/C4/C6/Tourisme ; codes cibles à confirmer. Concordance https://docs.google.com/spreadsheets/d/17v-eEeMTimqUQp4Pw9QCZdLl7HOF_bLFqcHIFStVQi4/edit#gid=991204"
+      ],
+      [
+        "Production & échanges",
+        "Industrie",
+        "Historique",
+        "Matrice 85 lignes de travail à qualifier",
+        "1yTXJsHguunCF9xkXApcUoGI2nI8iDTpJpR5zBi36G_E",
+        "Historique — état hétérogène",
+        "Conserver et rapprocher les lignes sources"
+      ],
+      [
+        "Production & échanges",
+        "Agriculture",
+        "Historique",
+        "Matrice 91 lignes de travail à qualifier",
+        "1sxEpyF-22Gmj7G2HbgTEzl1oo3vfqgfqQaaq2_ypmDg",
+        "Historique — état hétérogène",
+        "Conserver et rapprocher les lignes sources"
+      ],
+      [
+        "Production & échanges",
+        "Commerce & proximité",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Production & échanges",
+        "Tourisme, hôtellerie & restauration",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Économie & entreprises",
+        "Services aux entreprises",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Économie & entreprises",
+        "Banque, financement, investissement & assurance",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Économie & entreprises",
+        "Économie sociale et solidaire",
+        "V2",
+        "75 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Économie & entreprises",
+        "Internationalisation & chaînes de valeur",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Société & services essentiels",
+        "Santé",
+        "V2",
+        "81 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Société & services essentiels",
+        "Social & médico-social",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Société & services essentiels",
+        "Éducation & formation",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Société & services essentiels",
+        "Emploi, compétences & insertion",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Institutions & vie collective",
+        "Action publique",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Institutions & vie collective",
+        "Culture, médias, création & sport",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Technologies & transformations",
+        "Numérique, télécoms & données",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ],
+      [
+        "Technologies & transformations",
+        "Recherche, innovation & entrepreneuriat",
+        "V2",
+        "70 angles candidats",
+        null,
+        "Non documenté — candidats",
+        "Audit des frontières et des preuves"
+      ]
+    ]
+  },
+  "source_conversations": {
+    "spreadsheet_id": "1QaP8JAI2jrEriefhOu8Pga7pm562mb8bIiqhteUZ5fM",
+    "tab": "Prédistribution — conversations",
+    "range": "'Prédistribution — conversations'!A1:S300",
+    "note": "Déduplication des deux emplacements de chaque conversation; libellé source et statut préservés. Les sources sectorielles plus récentes prévalent pour une commande, sans remplacement automatique de la taxonomie active.",
+    "count": 134,
+    "rows": [
+      {
+        "cycle": "Immobilier",
+        "code": "C1",
+        "question_macro": "Faisabilité, engagement et reconversion d'une opération immobilière",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Immobilier C1 V3 seulement ; autres conversations à retrouver"
+      },
+      {
+        "cycle": "Énergie",
+        "code": "C1",
+        "question_macro": "Produire et composer le mix énergétique",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Énergie",
+        "code": "C2",
+        "question_macro": "Adapter les réseaux et les flexibilités",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Énergie",
+        "code": "C3",
+        "question_macro": "Sécuriser les approvisionnements",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Énergie",
+        "code": "C4",
+        "question_macro": "Financer et répartir les risques d'investissement",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Énergie",
+        "code": "C5",
+        "question_macro": "Organiser la demande et la sobriété",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Énergie",
+        "code": "C6",
+        "question_macro": "Fixer les prix et protéger les usagers",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Énergie",
+        "code": "C7",
+        "question_macro": "Gouverner les choix énergétiques et les territoires",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Eau, ressources, déchets & circularité",
+        "code": "C1",
+        "question_macro": "Partager l'eau entre usages concurrents",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Eau, ressources, déchets & circularité",
+        "code": "C2",
+        "question_macro": "Préserver la qualité et les milieux",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Eau, ressources, déchets & circularité",
+        "code": "C3",
+        "question_macro": "Construire et entretenir les infrastructures",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Eau, ressources, déchets & circularité",
+        "code": "C4",
+        "question_macro": "Prévenir et réduire les déchets",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Eau, ressources, déchets & circularité",
+        "code": "C5",
+        "question_macro": "Organiser la collecte et le traitement",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Eau, ressources, déchets & circularité",
+        "code": "C6",
+        "question_macro": "Développer le réemploi et la valorisation",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Eau, ressources, déchets & circularité",
+        "code": "C7",
+        "question_macro": "Tarifer et gouverner les services",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Mobilités & logistique",
+        "code": "C1",
+        "question_macro": "Planifier les réseaux et les infrastructures",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Mobilités & logistique",
+        "code": "C2",
+        "question_macro": "Organiser l'offre de mobilité des voyageurs",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Mobilités & logistique",
+        "code": "C3",
+        "question_macro": "Acheminer les marchandises et le dernier kilomètre",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Mobilités & logistique",
+        "code": "C4",
+        "question_macro": "Financer les services et fixer les tarifs",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Mobilités & logistique",
+        "code": "C5",
+        "question_macro": "Décarboner les flottes et les flux",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Mobilités & logistique",
+        "code": "C6",
+        "question_macro": "Articuler les modes et les territoires",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Mobilités & logistique",
+        "code": "C7",
+        "question_macro": "Gérer les risques, la sûreté et la résilience",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Industrie",
+        "code": "C1",
+        "question_macro": "Arbitrer la trajectoire de production et de capacité",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Industrie — programmation consolidée V3"
+      },
+      {
+        "cycle": "Industrie",
+        "code": "C2",
+        "question_macro": "Sécuriser les interdépendances et les chaînes de valeur",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Industrie — programmation consolidée V3"
+      },
+      {
+        "cycle": "Industrie",
+        "code": "C3",
+        "question_macro": "Transformer les procédés et la performance industrielle",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Industrie — programmation consolidée V3"
+      },
+      {
+        "cycle": "Industrie",
+        "code": "C4",
+        "question_macro": "Réunir les ressources humaines et territoriales de production",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Industrie — programmation consolidée V3"
+      },
+      {
+        "cycle": "Industrie",
+        "code": "C5",
+        "question_macro": "Développer et adapter les produits et les offres",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Industrie — programmation consolidée V3"
+      },
+      {
+        "cycle": "Industrie",
+        "code": "C6",
+        "question_macro": "Choisir les marchés et contractualiser la croissance",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Industrie — programmation consolidée V3"
+      },
+      {
+        "cycle": "Industrie",
+        "code": "C7",
+        "question_macro": "Implanter, redimensionner ou reconvertir les sites",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Industrie — programmation consolidée V3"
+      },
+      {
+        "cycle": "Agriculture",
+        "code": "C1",
+        "question_macro": "Choisir les productions et engagements de l'exploitation",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Agriculture — programmation consolidée V3"
+      },
+      {
+        "cycle": "Agriculture",
+        "code": "C2",
+        "question_macro": "Constituer, renouveler et transmettre l'outil productif",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Agriculture — programmation consolidée V3"
+      },
+      {
+        "cycle": "Agriculture",
+        "code": "C3",
+        "question_macro": "Organiser les interdépendances et la coopération de filière",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Agriculture — programmation consolidée V3"
+      },
+      {
+        "cycle": "Agriculture",
+        "code": "C4",
+        "question_macro": "Construire, négocier et préserver la valeur agricole",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Agriculture — programmation consolidée V3"
+      },
+      {
+        "cycle": "Agriculture",
+        "code": "C5",
+        "question_macro": "Décider et conduire les transformations agricoles",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Agriculture — programmation consolidée V3"
+      },
+      {
+        "cycle": "Agriculture",
+        "code": "C6",
+        "question_macro": "Arbitrer les systèmes d'approvisionnement et d'accès alimentaires",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Agriculture — programmation consolidée V3"
+      },
+      {
+        "cycle": "Commerce & proximité",
+        "code": "C1",
+        "question_macro": "Choisir l'implantation et le format commercial",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Commerce & proximité",
+        "code": "C2",
+        "question_macro": "Composer l'assortiment et les prix",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Commerce & proximité",
+        "code": "C3",
+        "question_macro": "Organiser les achats et les stocks",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Commerce & proximité",
+        "code": "C4",
+        "question_macro": "Arbitrer les canaux physiques et numériques",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Commerce & proximité",
+        "code": "C5",
+        "question_macro": "Fidéliser et connaître les clients",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Commerce & proximité",
+        "code": "C6",
+        "question_macro": "Gérer les équipes et les horaires",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Commerce & proximité",
+        "code": "C7",
+        "question_macro": "Préserver la vitalité commerciale des territoires",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Tourisme, hôtellerie & restauration",
+        "code": "C1",
+        "question_macro": "Concevoir l'offre et l'expérience",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Tourisme, hôtellerie & restauration",
+        "code": "C2",
+        "question_macro": "Dimensionner la capacité et la saisonnalité",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Tourisme, hôtellerie & restauration",
+        "code": "C3",
+        "question_macro": "Fixer les prix et gérer les canaux de réservation",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Tourisme, hôtellerie & restauration",
+        "code": "C4",
+        "question_macro": "Organiser les achats, les services et la qualité",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Tourisme, hôtellerie & restauration",
+        "code": "C5",
+        "question_macro": "Recruter et fidéliser les équipes",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Tourisme, hôtellerie & restauration",
+        "code": "C6",
+        "question_macro": "Investir dans les établissements et les destinations",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Tourisme, hôtellerie & restauration",
+        "code": "C7",
+        "question_macro": "Gérer les impacts sur les territoires et les ressources",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Services aux entreprises",
+        "code": "C1",
+        "question_macro": "Définir l'offre et la proposition de valeur",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Services aux entreprises",
+        "code": "C2",
+        "question_macro": "Acquérir et sélectionner les clients",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Services aux entreprises",
+        "code": "C3",
+        "question_macro": "Négocier le périmètre et les engagements",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Services aux entreprises",
+        "code": "C4",
+        "question_macro": "Produire les prestations et garantir la qualité",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Services aux entreprises",
+        "code": "C5",
+        "question_macro": "Recruter et transmettre les expertises",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Services aux entreprises",
+        "code": "C6",
+        "question_macro": "Gérer la croissance, la trésorerie et les risques",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Services aux entreprises",
+        "code": "C7",
+        "question_macro": "Automatiser et organiser les partenariats",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Banque, financement, investissement & assurance",
+        "code": "C1",
+        "question_macro": "Collecter et allouer les capitaux",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Banque, financement, investissement & assurance",
+        "code": "C2",
+        "question_macro": "Accorder et restructurer les crédits",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Banque, financement, investissement & assurance",
+        "code": "C3",
+        "question_macro": "Mesurer, tarifer et mutualiser les risques",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Banque, financement, investissement & assurance",
+        "code": "C4",
+        "question_macro": "Concevoir les produits et protéger les clients",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Banque, financement, investissement & assurance",
+        "code": "C5",
+        "question_macro": "Financer les transitions et les infrastructures",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Banque, financement, investissement & assurance",
+        "code": "C6",
+        "question_macro": "Gérer liquidité, solvabilité et résilience",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Banque, financement, investissement & assurance",
+        "code": "C7",
+        "question_macro": "Réguler les pratiques et organiser la confiance",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Économie sociale et solidaire",
+        "code": "C1",
+        "question_macro": "Définir la mission et les bénéficiaires",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Économie sociale et solidaire",
+        "code": "C2",
+        "question_macro": "Concilier utilité sociale et viabilité économique",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Économie sociale et solidaire",
+        "code": "C3",
+        "question_macro": "Gouverner collectivement les organisations",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Économie sociale et solidaire",
+        "code": "C4",
+        "question_macro": "Financer l'activité et les investissements",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Économie sociale et solidaire",
+        "code": "C5",
+        "question_macro": "Organiser le travail et la participation",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Économie sociale et solidaire",
+        "code": "C6",
+        "question_macro": "Mesurer les effets et rendre compte",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Économie sociale et solidaire",
+        "code": "C7",
+        "question_macro": "Changer d'échelle et coopérer avec les territoires",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Internationalisation & chaînes de valeur",
+        "code": "C1",
+        "question_macro": "Choisir les marchés et les modes d'entrée",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Internationalisation & chaînes de valeur",
+        "code": "C2",
+        "question_macro": "Localiser la production et les activités",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Internationalisation & chaînes de valeur",
+        "code": "C3",
+        "question_macro": "Sécuriser les fournisseurs et les flux",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Internationalisation & chaînes de valeur",
+        "code": "C4",
+        "question_macro": "Gérer les contrats, normes et risques pays",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Internationalisation & chaînes de valeur",
+        "code": "C5",
+        "question_macro": "Adapter les produits et les organisations",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Internationalisation & chaînes de valeur",
+        "code": "C6",
+        "question_macro": "Financer les opérations et couvrir les changes",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Internationalisation & chaînes de valeur",
+        "code": "C7",
+        "question_macro": "Gouverner les impacts sociaux et environnementaux",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Santé",
+        "code": "C1",
+        "question_macro": "Garantir l'accès aux soins",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Santé",
+        "code": "C2",
+        "question_macro": "Dimensionner les capacités et les équipements",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Santé",
+        "code": "C3",
+        "question_macro": "Financer les soins et répartir les charges",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Santé",
+        "code": "C4",
+        "question_macro": "Organiser les métiers et les compétences",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Santé",
+        "code": "C5",
+        "question_macro": "Coordonner les parcours et les établissements",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Santé",
+        "code": "C6",
+        "question_macro": "Prévenir et agir sur les déterminants de santé",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Santé",
+        "code": "C7",
+        "question_macro": "Évaluer et adopter les innovations médicales",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Santé",
+        "code": "C8",
+        "question_macro": "Gouverner la qualité, les risques et les droits",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Social & médico-social",
+        "code": "C1",
+        "question_macro": "Définir les besoins et les droits des personnes",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Social & médico-social",
+        "code": "C2",
+        "question_macro": "Dimensionner les places et les services",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Social & médico-social",
+        "code": "C3",
+        "question_macro": "Construire les parcours et l'accompagnement",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Social & médico-social",
+        "code": "C4",
+        "question_macro": "Financer les établissements et prestations",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Social & médico-social",
+        "code": "C5",
+        "question_macro": "Organiser les métiers et la qualité de vie au travail",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Social & médico-social",
+        "code": "C6",
+        "question_macro": "Coordonner les institutions et les aidants",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Social & médico-social",
+        "code": "C7",
+        "question_macro": "Garantir la qualité et prévenir les ruptures",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Éducation & formation",
+        "code": "C1",
+        "question_macro": "Définir les savoirs et compétences prioritaires",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Éducation & formation",
+        "code": "C2",
+        "question_macro": "Organiser l'accès et réduire les inégalités",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Éducation & formation",
+        "code": "C3",
+        "question_macro": "Dimensionner les établissements et les moyens",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Éducation & formation",
+        "code": "C4",
+        "question_macro": "Recruter et accompagner les professionnels",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Éducation & formation",
+        "code": "C5",
+        "question_macro": "Concevoir les pédagogies et les outils",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Éducation & formation",
+        "code": "C6",
+        "question_macro": "Financer les parcours et les organismes",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Éducation & formation",
+        "code": "C7",
+        "question_macro": "Évaluer les acquis et les trajectoires",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Emploi, compétences & insertion",
+        "code": "C1",
+        "question_macro": "Anticiper les besoins de main-d'œuvre",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Emploi, compétences & insertion",
+        "code": "C2",
+        "question_macro": "Recruter et intégrer les personnes",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Emploi, compétences & insertion",
+        "code": "C3",
+        "question_macro": "Développer les compétences et reconvertir",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Emploi, compétences & insertion",
+        "code": "C4",
+        "question_macro": "Accompagner les parcours d'insertion",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Emploi, compétences & insertion",
+        "code": "C5",
+        "question_macro": "Organiser les conditions et relations de travail",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Emploi, compétences & insertion",
+        "code": "C6",
+        "question_macro": "Financer et évaluer les dispositifs",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Emploi, compétences & insertion",
+        "code": "C7",
+        "question_macro": "Répartir les opportunités entre territoires et publics",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Action publique",
+        "code": "C1",
+        "question_macro": "Définir les priorités et les arbitrages collectifs",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Action publique",
+        "code": "C2",
+        "question_macro": "Lever les recettes et allouer les budgets",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Action publique",
+        "code": "C3",
+        "question_macro": "Concevoir et expérimenter les politiques",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Action publique",
+        "code": "C4",
+        "question_macro": "Déployer les services et les opérateurs",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Action publique",
+        "code": "C5",
+        "question_macro": "Réguler, contrôler et sanctionner",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Action publique",
+        "code": "C6",
+        "question_macro": "Coordonner les échelons et les territoires",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Action publique",
+        "code": "C7",
+        "question_macro": "Évaluer les résultats et rendre compte",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Culture, médias, création & sport",
+        "code": "C1",
+        "question_macro": "Créer et sélectionner les projets",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Culture, médias, création & sport",
+        "code": "C2",
+        "question_macro": "Financer les œuvres, événements et équipements",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Culture, médias, création & sport",
+        "code": "C3",
+        "question_macro": "Produire et organiser les métiers",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Culture, médias, création & sport",
+        "code": "C4",
+        "question_macro": "Distribuer les contenus et toucher les publics",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Culture, médias, création & sport",
+        "code": "C5",
+        "question_macro": "Monétiser les usages et partager la valeur",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Culture, médias, création & sport",
+        "code": "C6",
+        "question_macro": "Garantir les droits et l'indépendance",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Culture, médias, création & sport",
+        "code": "C7",
+        "question_macro": "Gouverner les équipements et les territoires",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Numérique, télécoms & données",
+        "code": "C1",
+        "question_macro": "Construire et maintenir les infrastructures",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Numérique, télécoms & données",
+        "code": "C2",
+        "question_macro": "Concevoir et commercialiser les services numériques",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Numérique, télécoms & données",
+        "code": "C3",
+        "question_macro": "Collecter, partager et gouverner les données",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Numérique, télécoms & données",
+        "code": "C4",
+        "question_macro": "Automatiser et déployer l'intelligence artificielle",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Numérique, télécoms & données",
+        "code": "C5",
+        "question_macro": "Sécuriser les systèmes et assurer la continuité",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Numérique, télécoms & données",
+        "code": "C6",
+        "question_macro": "Réguler les plateformes et les marchés",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Numérique, télécoms & données",
+        "code": "C7",
+        "question_macro": "Organiser les compétences et la dépendance technologique",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Recherche, innovation & entrepreneuriat",
+        "code": "C1",
+        "question_macro": "Définir les priorités de recherche",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Recherche, innovation & entrepreneuriat",
+        "code": "C2",
+        "question_macro": "Financer les projets et les incertitudes",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Recherche, innovation & entrepreneuriat",
+        "code": "C3",
+        "question_macro": "Organiser les équipes et les partenariats",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Recherche, innovation & entrepreneuriat",
+        "code": "C4",
+        "question_macro": "Protéger et diffuser les connaissances",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Recherche, innovation & entrepreneuriat",
+        "code": "C5",
+        "question_macro": "Transformer les résultats en produits",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Recherche, innovation & entrepreneuriat",
+        "code": "C6",
+        "question_macro": "Créer et faire croître les entreprises",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      },
+      {
+        "cycle": "Recherche, innovation & entrepreneuriat",
+        "code": "C7",
+        "question_macro": "Évaluer les impacts et gouverner les risques",
+        "statut_source": "PROPOSITION PAR DÉFAUT — angle non attribué",
+        "source_editoriale": "Commande rédaction — 20 cycles V1; Macro V2 — à confronter aux matrices natives / versions V3"
+      }
+    ]
+  },
+  "active_astro_at_import": {
+    "commit": "a48067af29f45f1ca37bf2590c308b4ad516107c",
+    "conversations": 30,
+    "contexts": 27
+  }
+}

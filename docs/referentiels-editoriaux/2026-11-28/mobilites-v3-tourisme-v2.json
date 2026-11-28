@@ -1,0 +1,2966 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "scope": "reference_editoriale_non_active",
+  "source_spreadsheet": "17v-eEeMTimqUQp4Pw9QCZdLl7HOF_bLFqcHIFStVQi4",
+  "mobilites": {
+    "version": "V3 cible — découpage C2 retenu; codes et angles à auditer",
+    "conversations": {
+      "sheet": "Mobilités — conversations V3 cible",
+      "range": "'Mobilités — conversations V3 cible'!A1:G12",
+      "headers": [
+        "Cycle",
+        "Conversation",
+        "Intitulé",
+        "Nombre de contextes",
+        "Angles principaux",
+        "Compléments",
+        "Statut / source"
+      ],
+      "rows": [
+        [
+          "Mobilités & logistique",
+          "C1",
+          "Planifier les réseaux et les infrastructures",
+          "2",
+          "8",
+          "2",
+          "V2 conservée"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2",
+          "Organiser l'offre de mobilité des voyageurs",
+          "5",
+          "20",
+          "5",
+          "V3 cible — angles à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3",
+          "Acheminer les marchandises et le dernier kilomètre",
+          "2",
+          "8",
+          "2",
+          "V2 conservée"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4",
+          "Financer les services et fixer les tarifs",
+          "2",
+          "8",
+          "2",
+          "V2 conservée"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5",
+          "Décarboner les flottes et les flux",
+          "2",
+          "8",
+          "2",
+          "V2 conservée"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6",
+          "Articuler les modes et les territoires",
+          "2",
+          "8",
+          "2",
+          "V2 conservée"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7",
+          "Gérer les risques, la sûreté et la résilience",
+          "2",
+          "8",
+          "2",
+          "V2 conservée"
+        ]
+      ]
+    },
+    "contexts": {
+      "sheet": "Mobilités — unités V3 cible",
+      "range": "'Mobilités — unités V3 cible'!A1:G25",
+      "headers": [
+        "Cycle",
+        "Conversation",
+        "Unité cible",
+        "Mode",
+        "Contexte",
+        "Contrainte / frontière",
+        "Version / statut"
+      ],
+      "rows": [
+        [
+          "Mobilités & logistique",
+          "C1 — Planifier les réseaux et les infrastructures",
+          "C1-U1",
+          "Contexte sectoriel",
+          "Ligne ferroviaire régionale saturée",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C1 — Planifier les réseaux et les infrastructures",
+          "C1-U2",
+          "Contexte sectoriel",
+          "Pont routier vieillissant sur un axe logistique",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U1",
+          "Contexte territorial et fonctionnel",
+          "Mobilité urbaine",
+          "Densité, saturation, fréquence, régularité ; déplacements internes à l'agglomération",
+          "V3 cible — découpage retenu ; codes à confirmer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U2",
+          "Contexte territorial et fonctionnel",
+          "Mobilité périurbaine",
+          "Déplacements entre pôles et couronnes ; amplitude, accès aux emplois, correspondances",
+          "V3 cible — découpage retenu ; codes à confirmer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U3",
+          "Contexte territorial et fonctionnel",
+          "Mobilité rurale",
+          "Demande dispersée, faible densité, accès aux services",
+          "V3 cible — découpage retenu ; codes à confirmer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U4",
+          "Contexte territorial et fonctionnel",
+          "Mobilité interurbaine nationale",
+          "Liaisons entre villes et bassins distincts, desserte intermédiaire, vitesse",
+          "V3 cible — découpage retenu ; codes à confirmer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U5",
+          "Contexte territorial et fonctionnel",
+          "Mobilité internationale",
+          "Franchissement de frontière modifiant l'organisation du service ; pendulaire ou longue distance",
+          "V3 cible — découpage retenu ; codes à confirmer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U1",
+          "Contexte sectoriel",
+          "Livraisons de centre-ville soumises à restrictions",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U2",
+          "Contexte sectoriel",
+          "Chaîne du froid agroalimentaire multi-sites",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4 — Financer les services et fixer les tarifs",
+          "C4-U1",
+          "Contexte sectoriel",
+          "Transport urbain face à un déficit d'exploitation",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4 — Financer les services et fixer les tarifs",
+          "C4-U2",
+          "Contexte sectoriel",
+          "Fret ferroviaire concurrencé par la route",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5 — Décarboner les flottes et les flux",
+          "C5-U1",
+          "Contexte sectoriel",
+          "Flotte d'autobus diesel en fin de vie",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5 — Décarboner les flottes et les flux",
+          "C5-U2",
+          "Contexte sectoriel",
+          "Transporteur routier longue distance",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6 — Articuler les modes et les territoires",
+          "C6-U1",
+          "Contexte sectoriel",
+          "Zone d'activités inaccessible sans voiture",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6 — Articuler les modes et les territoires",
+          "C6-U2",
+          "Contexte sectoriel",
+          "Port intérieur connecté au rail et à la route",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7 — Gérer les risques, la sûreté et la résilience",
+          "C7-U1",
+          "Contexte sectoriel",
+          "Inondation interrompant un axe de transport",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7 — Gérer les risques, la sûreté et la résilience",
+          "C7-U2",
+          "Contexte sectoriel",
+          "Vols et incidents sur une plateforme logistique",
+          "Reprise sans modification de la V2",
+          "V2 — à auditer"
+        ]
+      ]
+    },
+    "angles": {
+      "sheet": "Mobilités — angles V3 cible",
+      "range": "'Mobilités — angles V3 cible'!A1:I90",
+      "headers": [
+        "Cycle",
+        "Conversation",
+        "Unité",
+        "Perspective principale",
+        "Arbitrage / angle candidat",
+        "Statut",
+        "Contrôle / frontière",
+        "Code de travail",
+        "Origine"
+      ],
+      "rows": [
+        [
+          "Mobilités & logistique",
+          "C1-U1 — Planifier les réseaux et les infrastructures",
+          "C1-U1 — Ligne ferroviaire régionale saturée",
+          "Stratégie & gouvernance",
+          "Augmenter la fréquence ou allonger les trains",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C1-U1 — Planifier les réseaux et les infrastructures",
+          "C1-U1 — Ligne ferroviaire régionale saturée",
+          "Finance & investissement",
+          "Financer la capacité nouvelle ou moderniser la signalisation",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C1-U1 — Planifier les réseaux et les infrastructures",
+          "C1-U1 — Ligne ferroviaire régionale saturée",
+          "Droit & régulation",
+          "Sécuriser les règles d'accès au réseau et les responsabilités",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C1-U1 — Planifier les réseaux et les infrastructures",
+          "C1-U1 — Ligne ferroviaire régionale saturée",
+          "Opérations & organisation",
+          "Organiser les travaux sans supprimer durablement le service",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C1-U2 — Planifier les réseaux et les infrastructures",
+          "C1-U2 — Pont routier vieillissant sur un axe logistique",
+          "Stratégie & gouvernance",
+          "Rénover sur place ou créer un itinéraire de délestage",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C1-U2 — Planifier les réseaux et les infrastructures",
+          "C1-U2 — Pont routier vieillissant sur un axe logistique",
+          "Finance & investissement",
+          "Financer la maintenance préventive ou un remplacement",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C1-U2 — Planifier les réseaux et les infrastructures",
+          "C1-U2 — Pont routier vieillissant sur un axe logistique",
+          "Droit & régulation",
+          "Définir les restrictions de circulation et responsabilités",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C1-U2 — Planifier les réseaux et les infrastructures",
+          "C1-U2 — Pont routier vieillissant sur un axe logistique",
+          "Opérations & organisation",
+          "Planifier les convois et chantiers avec les transporteurs",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U1 — Mobilité urbaine",
+          "Stratégie & gouvernance",
+          "Privilégier les axes structurants ou un maillage fin des quartiers",
+          "V3 — angle candidat à auditer",
+          "Arbitrer l'accessibilité spatiale à offre donnée ; non choix d'infrastructure C1",
+          "MOB-C2-U1-STR-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U1 — Mobilité urbaine",
+          "Finance & investissement",
+          "Affecter une enveloppe d'exploitation à davantage de passages ou à des véhicules de capacité supérieure",
+          "V3 — angle candidat à auditer",
+          "Dimensionnement de l'offre ; financement global et tarifs C4 exclus",
+          "MOB-C2-U1-FIN-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U1 — Mobilité urbaine",
+          "Droit & régulation",
+          "Définir les exigences d'accessibilité et de régularité des services urbains dans le contrat d'exploitation",
+          "V3 — angle candidat à auditer",
+          "Obligations de service ; non réglementation générale de la voirie",
+          "MOB-C2-U1-DRO-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U1 — Mobilité urbaine",
+          "Opérations & organisation",
+          "Privilégier la ponctualité de chaque véhicule ou la régularité des intervalles sur une ligne fréquente",
+          "V3 — angle candidat à auditer",
+          "Décision de régulation de service, non construction d'infrastructure",
+          "MOB-C2-U1-OPS-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U1 — Mobilité urbaine",
+          "Technologie & innovation",
+          "Utiliser des données de fréquentation pour ajuster les départs en temps réel sans déstabiliser les horaires annoncés",
+          "V3 — complément candidat à auditer",
+          "Outil de régulation opérationnelle ; distinguer de la décision OPS et auditer le risque de doublon",
+          "MOB-C2-U1-TEC-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U2 — Mobilité périurbaine",
+          "Stratégie & gouvernance",
+          "Privilégier les liaisons directes vers les pôles d'emploi ou les lignes de rabattement vers les correspondances",
+          "V3 — angle candidat à auditer",
+          "Architecture des services pendulaires, non aménagement des pôles C6",
+          "MOB-C2-U2-STR-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U2 — Mobilité périurbaine",
+          "Finance & investissement",
+          "Concentrer les véhicules aux heures de pointe ou maintenir une amplitude de service en journée",
+          "V3 — angle candidat à auditer",
+          "Affectation de capacité d'exploitation ; non modèle de financement C4",
+          "MOB-C2-U2-FIN-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U2 — Mobilité périurbaine",
+          "Droit & régulation",
+          "Fixer les engagements de service et d'information lorsque plusieurs réseaux assurent le trajet pendulaire",
+          "V3 — angle candidat à auditer",
+          "Contrat de service et information, non partage institutionnel des compétences C6",
+          "MOB-C2-U2-DRO-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U2 — Mobilité périurbaine",
+          "Opérations & organisation",
+          "Synchroniser les horaires des trains et des services de rabattement sans pénaliser les voyageurs locaux",
+          "V3 — angle candidat à auditer",
+          "Correspondances pendulaires ; ancienne piste gare V2",
+          "MOB-C2-U2-OPS-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U2 — Mobilité périurbaine",
+          "Technologie & innovation",
+          "Partager l'information de correspondance et les horaires actualisés entre réseaux locaux",
+          "V3 — complément candidat à auditer",
+          "Données de trajet de proximité, non tarification ni billetterie",
+          "MOB-C2-U2-TEC-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U3 — Mobilité rurale",
+          "Stratégie & gouvernance",
+          "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+          "V3 — angle candidat à auditer",
+          "Organisation de la desserte, non choix de financement public C4",
+          "MOB-C2-U3-STR-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U3 — Mobilité rurale",
+          "Finance & investissement",
+          "Affecter les moyens à une desserte minimale régulière ou à des services mutualisés selon la demande",
+          "V3 — angle candidat à auditer",
+          "Capacité de service ; distinct du choix tarifaire et du contrat de financement",
+          "MOB-C2-U3-FIN-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U3 — Mobilité rurale",
+          "Droit & régulation",
+          "Définir les conditions d'accès et de réservation d'un service rural pour les personnes isolées ou à mobilité réduite",
+          "V3 — angle candidat à auditer",
+          "Égalité d'accès au service, non politique sociale générale",
+          "MOB-C2-U3-DRO-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U3 — Mobilité rurale",
+          "Opérations & organisation",
+          "Regrouper les réservations de déplacements ou garantir des départs individuels selon les besoins",
+          "V3 — angle candidat à auditer",
+          "Planification des tournées à la demande ; non choix du modèle de service STR",
+          "MOB-C2-U3-OPS-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U3 — Mobilité rurale",
+          "Technologie & innovation",
+          "Déployer la réservation du transport à la demande sans exclure les usagers non connectés",
+          "V3 — complément candidat à auditer",
+          "Canaux accessibles ; reprise adaptée de V2",
+          "MOB-C2-U3-TEC-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U4 — Mobilité interurbaine nationale",
+          "Stratégie & gouvernance",
+          "Privilégier les liaisons interurbaines directes ou les arrêts dans les villes intermédiaires",
+          "V3 — angle candidat à auditer",
+          "Desserte nationale entre bassins distincts, non pendulaire local U2",
+          "MOB-C2-U4-STR-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U4 — Mobilité interurbaine nationale",
+          "Finance & investissement",
+          "Affecter les capacités aux périodes de pointe ou préserver une fréquence interurbaine hors pointe",
+          "V3 — angle candidat à auditer",
+          "Capacité de service longue distance, non prix des billets C4",
+          "MOB-C2-U4-FIN-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U4 — Mobilité interurbaine nationale",
+          "Droit & régulation",
+          "Fixer les engagements de ponctualité et d'information des voyageurs sur des liaisons interurbaines nationales",
+          "V3 — angle candidat à auditer",
+          "Contrat de service ; non droit général des incidents C7",
+          "MOB-C2-U4-DRO-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U4 — Mobilité interurbaine nationale",
+          "Opérations & organisation",
+          "Organiser les correspondances entre liaisons interurbaines et les marges de retournement des véhicules",
+          "V3 — angle candidat à auditer",
+          "Chaîne entre villes ; non rabattement périurbain U2",
+          "MOB-C2-U4-OPS-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U4 — Mobilité interurbaine nationale",
+          "Ressources humaines & compétences",
+          "Former les agents d'information à accompagner les correspondances perturbées sur des liaisons interurbaines",
+          "V3 — complément candidat à auditer",
+          "Organisation des compétences, non gestion de crise systémique C7",
+          "MOB-C2-U4-RH-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U5 — Mobilité internationale",
+          "Stratégie & gouvernance",
+          "Privilégier une liaison transfrontalière directe ou des correspondances entre réseaux nationaux",
+          "V3 — angle candidat à auditer",
+          "Frontière modifiant le service ; non commercialisation d'un forfait de séjour",
+          "MOB-C2-U5-STR-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U5 — Mobilité internationale",
+          "Finance & investissement",
+          "Répartir les capacités d'exploitation entre tronçons nationaux et liaison transfrontalière selon la demande",
+          "V3 — angle candidat à auditer",
+          "Affectation des véhicules et services ; non mécanisme de financement C4",
+          "MOB-C2-U5-FIN-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U5 — Mobilité internationale",
+          "Droit & régulation",
+          "Répartir les engagements de prise en charge des voyageurs entre opérateurs de pays différents",
+          "V3 — angle candidat à auditer",
+          "Régimes applicables à vérifier par mode et pays ; non promesse d'un voyagiste",
+          "MOB-C2-U5-DRO-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U5 — Mobilité internationale",
+          "Opérations & organisation",
+          "Synchroniser les horaires et les correspondances lorsque les réseaux nationaux ont des contraintes différentes",
+          "V3 — angle candidat à auditer",
+          "Contrainte transfrontalière spécifique ; non interurbain national U4",
+          "MOB-C2-U5-OPS-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C2 — Organiser l'offre de mobilité des voyageurs",
+          "C2-U5 — Mobilité internationale",
+          "Technologie & innovation",
+          "Rendre compatibles les systèmes de réservation, titres de transport et information des réseaux nationaux",
+          "V3 — complément candidat à auditer",
+          "Billetterie technique ; non prix C4 ni réservation d'hébergement Tourisme",
+          "MOB-C2-U5-TEC-01",
+          "V3 cible / propositions — 28-11-2026"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3-U1 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U1 — Livraisons de centre-ville soumises à restrictions",
+          "Stratégie & gouvernance",
+          "Mutualiser les flux ou conserver des tournées propres",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3-U1 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U1 — Livraisons de centre-ville soumises à restrictions",
+          "Finance & investissement",
+          "Investir dans un micro-hub ou supporter les kilomètres supplémentaires",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3-U1 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U1 — Livraisons de centre-ville soumises à restrictions",
+          "Droit & régulation",
+          "Respecter les accès réglementés et conditions de livraison",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3-U1 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U1 — Livraisons de centre-ville soumises à restrictions",
+          "Opérations & organisation",
+          "Organiser les créneaux pour éviter les échecs de livraison",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3-U2 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U2 — Chaîne du froid agroalimentaire multi-sites",
+          "Stratégie & gouvernance",
+          "Centraliser les stocks ou rapprocher les entrepôts",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3-U2 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U2 — Chaîne du froid agroalimentaire multi-sites",
+          "Finance & investissement",
+          "Financer la redondance frigorifique ou accepter des ruptures contrôlées",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3-U2 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U2 — Chaîne du froid agroalimentaire multi-sites",
+          "Droit & régulation",
+          "Sécuriser la traçabilité et les obligations sanitaires",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3-U2 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U2 — Chaîne du froid agroalimentaire multi-sites",
+          "Opérations & organisation",
+          "Coordonner chargements et températures entre plateformes",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4-U1 — Financer les services et fixer les tarifs",
+          "C4-U1 — Transport urbain face à un déficit d'exploitation",
+          "Stratégie & gouvernance",
+          "Augmenter les tarifs ou adapter le réseau",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4-U1 — Financer les services et fixer les tarifs",
+          "C4-U1 — Transport urbain face à un déficit d'exploitation",
+          "Finance & investissement",
+          "Répartir la charge entre usagers et financement public",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4-U1 — Financer les services et fixer les tarifs",
+          "C4-U1 — Transport urbain face à un déficit d'exploitation",
+          "Droit & régulation",
+          "Respecter les règles tarifaires et les compensations contractuelles",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4-U1 — Financer les services et fixer les tarifs",
+          "C4-U1 — Transport urbain face à un déficit d'exploitation",
+          "Opérations & organisation",
+          "Réduire les coûts sans détériorer la régularité",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4-U2 — Financer les services et fixer les tarifs",
+          "C4-U2 — Fret ferroviaire concurrencé par la route",
+          "Stratégie & gouvernance",
+          "Soutenir les trains complets ou développer les petits lots",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4-U2 — Financer les services et fixer les tarifs",
+          "C4-U2 — Fret ferroviaire concurrencé par la route",
+          "Finance & investissement",
+          "Financer les terminaux ou subventionner la phase de lancement",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4-U2 — Financer les services et fixer les tarifs",
+          "C4-U2 — Fret ferroviaire concurrencé par la route",
+          "Droit & régulation",
+          "Vérifier les conditions d'aides et d'accès au réseau",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4-U2 — Financer les services et fixer les tarifs",
+          "C4-U2 — Fret ferroviaire concurrencé par la route",
+          "Opérations & organisation",
+          "Mutualiser les chargements de plusieurs chargeurs",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5-U1 — Décarboner les flottes et les flux",
+          "C5-U1 — Flotte d'autobus diesel en fin de vie",
+          "Stratégie & gouvernance",
+          "Passer à l'électrique ou renouveler progressivement les motorisations",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5-U1 — Décarboner les flottes et les flux",
+          "C5-U1 — Flotte d'autobus diesel en fin de vie",
+          "Finance & investissement",
+          "Financer véhicules et recharge plutôt que les seuls véhicules",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5-U1 — Décarboner les flottes et les flux",
+          "C5-U1 — Flotte d'autobus diesel en fin de vie",
+          "Droit & régulation",
+          "Vérifier les contraintes de sécurité et d'homologation",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5-U1 — Décarboner les flottes et les flux",
+          "C5-U1 — Flotte d'autobus diesel en fin de vie",
+          "Opérations & organisation",
+          "Réorganiser les dépôts selon l'autonomie et la recharge",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5-U2 — Décarboner les flottes et les flux",
+          "C5-U2 — Transporteur routier longue distance",
+          "Stratégie & gouvernance",
+          "Réduire les kilomètres à vide ou changer de motorisation",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5-U2 — Décarboner les flottes et les flux",
+          "C5-U2 — Transporteur routier longue distance",
+          "Finance & investissement",
+          "Investir dans des tracteurs bas carbone ou optimiser la flotte existante",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5-U2 — Décarboner les flottes et les flux",
+          "C5-U2 — Transporteur routier longue distance",
+          "Droit & régulation",
+          "Respecter les règles de conduite et les exigences d'émissions",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5-U2 — Décarboner les flottes et les flux",
+          "C5-U2 — Transporteur routier longue distance",
+          "Opérations & organisation",
+          "Planifier les arrêts énergétiques sans retarder les livraisons",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6-U1 — Articuler les modes et les territoires",
+          "C6-U1 — Zone d'activités inaccessible sans voiture",
+          "Stratégie & gouvernance",
+          "Créer une navette ou améliorer les accès cyclables",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6-U1 — Articuler les modes et les territoires",
+          "C6-U1 — Zone d'activités inaccessible sans voiture",
+          "Finance & investissement",
+          "Financer les aménagements avec les employeurs",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6-U1 — Articuler les modes et les territoires",
+          "C6-U1 — Zone d'activités inaccessible sans voiture",
+          "Droit & régulation",
+          "Clarifier les compétences de voirie et de transport",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6-U1 — Articuler les modes et les territoires",
+          "C6-U1 — Zone d'activités inaccessible sans voiture",
+          "Opérations & organisation",
+          "Coordonner horaires des entreprises et dessertes",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6-U2 — Articuler les modes et les territoires",
+          "C6-U2 — Port intérieur connecté au rail et à la route",
+          "Stratégie & gouvernance",
+          "Privilégier les transferts intermodaux ou les trajets directs",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6-U2 — Articuler les modes et les territoires",
+          "C6-U2 — Port intérieur connecté au rail et à la route",
+          "Finance & investissement",
+          "Financer un terminal de transbordement",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6-U2 — Articuler les modes et les territoires",
+          "C6-U2 — Port intérieur connecté au rail et à la route",
+          "Droit & régulation",
+          "Négocier les responsabilités entre opérateurs de transport",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6-U2 — Articuler les modes et les territoires",
+          "C6-U2 — Port intérieur connecté au rail et à la route",
+          "Opérations & organisation",
+          "Synchroniser arrivées des barges, trains et camions",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7-U1 — Gérer les risques, la sûreté et la résilience",
+          "C7-U1 — Inondation interrompant un axe de transport",
+          "Stratégie & gouvernance",
+          "Créer des itinéraires résilients ou renforcer l'ouvrage exposé",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7-U1 — Gérer les risques, la sûreté et la résilience",
+          "C7-U1 — Inondation interrompant un axe de transport",
+          "Finance & investissement",
+          "Financer des réserves de capacité pour les crises",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7-U1 — Gérer les risques, la sûreté et la résilience",
+          "C7-U1 — Inondation interrompant un axe de transport",
+          "Droit & régulation",
+          "Définir les pouvoirs de fermeture et responsabilités d'information",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7-U1 — Gérer les risques, la sûreté et la résilience",
+          "C7-U1 — Inondation interrompant un axe de transport",
+          "Opérations & organisation",
+          "Déployer des plans de continuité avec les opérateurs",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7-U2 — Gérer les risques, la sûreté et la résilience",
+          "C7-U2 — Vols et incidents sur une plateforme logistique",
+          "Stratégie & gouvernance",
+          "Renforcer les contrôles ou fluidifier les accès",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7-U2 — Gérer les risques, la sûreté et la résilience",
+          "C7-U2 — Vols et incidents sur une plateforme logistique",
+          "Finance & investissement",
+          "Financer la sûreté physique ou la traçabilité",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7-U2 — Gérer les risques, la sûreté et la résilience",
+          "C7-U2 — Vols et incidents sur une plateforme logistique",
+          "Droit & régulation",
+          "Respecter les règles de surveillance des personnes",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7-U2 — Gérer les risques, la sûreté et la résilience",
+          "C7-U2 — Vols et incidents sur une plateforme logistique",
+          "Opérations & organisation",
+          "Organiser les accès sans allonger excessivement les attentes",
+          "Candidat non documenté",
+          "Auditer frontières Énergie/Action publique/Commerce",
+          null,
+          "V2 — angle principal conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C1 — Planifier les réseaux et les infrastructures",
+          "C1-U1 — Ligne ferroviaire régionale saturée",
+          "Territoires & politiques publiques",
+          "Coordonner les travaux de capacité ferroviaire avec les projets de desserte des régions voisines",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C1 — Planifier les réseaux et les infrastructures",
+          "C1-U2 — Pont routier vieillissant sur un axe logistique",
+          "Technologie & innovation",
+          "Installer une surveillance structurelle du pont pour déclencher des restrictions fondées sur les mesures",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U1 — Livraisons de centre-ville soumises à restrictions",
+          "Énergie & ressources",
+          "Mesurer la consommation énergétique d'un micro-hub par colis réellement livré",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C3 — Acheminer les marchandises et le dernier kilomètre",
+          "C3-U2 — Chaîne du froid agroalimentaire multi-sites",
+          "Technologie & innovation",
+          "Tracer les écarts de température entre opérateurs sans créer des données incompatibles",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4 — Financer les services et fixer les tarifs",
+          "C4-U1 — Transport urbain face à un déficit d'exploitation",
+          "Territoires & politiques publiques",
+          "Répartir le financement du réseau entre communes selon les usages plutôt que la seule population",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C4 — Financer les services et fixer les tarifs",
+          "C4-U2 — Fret ferroviaire concurrencé par la route",
+          "Technologie & innovation",
+          "Mutualiser les systèmes de réservation des petits chargeurs ferroviaires",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5 — Décarboner les flottes et les flux",
+          "C5-U1 — Flotte d'autobus diesel en fin de vie",
+          "Énergie & ressources",
+          "Dimensionner les bornes et l'électricité des dépôts en fonction des services réellement assurés",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C5 — Décarboner les flottes et les flux",
+          "C5-U2 — Transporteur routier longue distance",
+          "Ressources humaines & compétences",
+          "Former les conducteurs à une nouvelle motorisation sans dégrader les temps de repos",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6 — Articuler les modes et les territoires",
+          "C6-U1 — Zone d'activités inaccessible sans voiture",
+          "Territoires & politiques publiques",
+          "Négocier avec les employeurs un partage des coûts d'une navette de zone d'activités",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C6 — Articuler les modes et les territoires",
+          "C6-U2 — Port intérieur connecté au rail et à la route",
+          "Technologie & innovation",
+          "Partager les données de suivi des conteneurs entre rail, fleuve et route",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7 — Gérer les risques, la sûreté et la résilience",
+          "C7-U1 — Inondation interrompant un axe de transport",
+          "Technologie & innovation",
+          "Déployer des capteurs d'alerte précoce sur les tronçons régulièrement inondés",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ],
+        [
+          "Mobilités & logistique",
+          "C7 — Gérer les risques, la sûreté et la résilience",
+          "C7-U2 — Vols et incidents sur une plateforme logistique",
+          "Ressources humaines & compétences",
+          "Former les équipes de sûreté à distinguer anomalies logistiques et comportements suspects",
+          "Candidat complémentaire — à auditer",
+          "Reprise sans modification du complément V2",
+          null,
+          "V2 — complément conservé"
+        ]
+      ]
+    },
+    "concordance": {
+      "sheet": "Mobilités C2 — concordance V2-V3",
+      "range": "'Mobilités C2 — concordance V2-V3'!A1:E15",
+      "headers": [
+        "Ancienne unité V2",
+        "Perspective V2",
+        "Angle historique exact",
+        "Rattachement V3 proposé",
+        "Traitement / réserve"
+      ],
+      "rows": [
+        [
+          "C2-U1 — Réseau de bus périurbain peu fréquenté",
+          "Stratégie & gouvernance",
+          "Maintenir des lignes fixes ou passer au transport à la demande",
+          "C2-U3 STR",
+          "Transposer si faible densité déterminante ; U2 si pendulaire"
+        ],
+        [
+          "C2-U1 — Réseau de bus périurbain peu fréquenté",
+          "Finance & investissement",
+          "Financer une desserte minimale ou concentrer les fréquences",
+          "C2-U3 FIN",
+          "Reformuler en allocation de capacité ; financement C4"
+        ],
+        [
+          "C2-U1 — Réseau de bus périurbain peu fréquenté",
+          "Droit & régulation",
+          "Définir les obligations de service et d'accessibilité",
+          "C2-U3 DRO",
+          "Préciser accès au service rural"
+        ],
+        [
+          "C2-U1 — Réseau de bus périurbain peu fréquenté",
+          "Opérations & organisation",
+          "Adapter les horaires aux correspondances et emplois",
+          "C2-U2 OPS",
+          "Conserver coordination pendulaire"
+        ],
+        [
+          "C2-U2 — Gare desservant plusieurs bassins d'emploi",
+          "Stratégie & gouvernance",
+          "Privilégier les trains directs ou multiplier les arrêts",
+          "C2-U4 STR",
+          "Préciser échelle nationale"
+        ],
+        [
+          "C2-U2 — Gare desservant plusieurs bassins d'emploi",
+          "Finance & investissement",
+          "Financer les services en heure creuse ou renforcer la pointe",
+          "C2-U4 FIN",
+          "Préciser capacité interurbaine ; financement C4"
+        ],
+        [
+          "C2-U2 — Gare desservant plusieurs bassins d'emploi",
+          "Droit & régulation",
+          "Clarifier les engagements de ponctualité et d'information",
+          "C2-U4 DRO",
+          "Préciser engagements interurbains"
+        ],
+        [
+          "C2-U2 — Gare desservant plusieurs bassins d'emploi",
+          "Opérations & organisation",
+          "Coordonner horaires des trains et rabattements",
+          "C2-U2 OPS",
+          "Fusionner avec adaptation des horaires pendulaires ; pas de doublon"
+        ],
+        [
+          "C2-U1",
+          "Technologie & innovation",
+          "Déployer la réservation du transport à la demande sans exclure les usagers non connectés",
+          "C2-U3 TEC",
+          "Reprise adaptée ; non-exclusion numérique"
+        ],
+        [
+          "C2-U2",
+          "Ressources humaines & compétences",
+          "Former les agents d'information à gérer les correspondances perturbées",
+          "C2-U4 RH",
+          "Recentrer l'information sur correspondances interurbaines"
+        ]
+      ]
+    },
+    "historical_v2": [
+      {
+        "sheet": "Mobilités logistique — unités V2",
+        "range": "'Mobilités logistique — unités V2'!A1:F25",
+        "headers": [
+          "Cycle",
+          "Conversation",
+          "Unité",
+          "Mode",
+          "Contexte",
+          "Statut"
+        ],
+        "rows": [
+          [
+            "Mobilités & logistique",
+            "C1 — Planifier les réseaux et les infrastructures",
+            "C1-U1",
+            "Contexte sectoriel",
+            "Ligne ferroviaire régionale saturée",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C1 — Planifier les réseaux et les infrastructures",
+            "C1-U2",
+            "Contexte sectoriel",
+            "Pont routier vieillissant sur un axe logistique",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2 — Organiser l'offre de mobilité des voyageurs",
+            "C2-U1",
+            "Contexte sectoriel",
+            "Réseau de bus périurbain peu fréquenté",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2 — Organiser l'offre de mobilité des voyageurs",
+            "C2-U2",
+            "Contexte sectoriel",
+            "Gare desservant plusieurs bassins d'emploi",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3 — Acheminer les marchandises et le dernier kilomètre",
+            "C3-U1",
+            "Contexte sectoriel",
+            "Livraisons de centre-ville soumises à restrictions",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3 — Acheminer les marchandises et le dernier kilomètre",
+            "C3-U2",
+            "Contexte sectoriel",
+            "Chaîne du froid agroalimentaire multi-sites",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4 — Financer les services et fixer les tarifs",
+            "C4-U1",
+            "Contexte sectoriel",
+            "Transport urbain face à un déficit d'exploitation",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4 — Financer les services et fixer les tarifs",
+            "C4-U2",
+            "Contexte sectoriel",
+            "Fret ferroviaire concurrencé par la route",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5 — Décarboner les flottes et les flux",
+            "C5-U1",
+            "Contexte sectoriel",
+            "Flotte d'autobus diesel en fin de vie",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5 — Décarboner les flottes et les flux",
+            "C5-U2",
+            "Contexte sectoriel",
+            "Transporteur routier longue distance",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6 — Articuler les modes et les territoires",
+            "C6-U1",
+            "Contexte sectoriel",
+            "Zone d'activités inaccessible sans voiture",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6 — Articuler les modes et les territoires",
+            "C6-U2",
+            "Contexte sectoriel",
+            "Port intérieur connecté au rail et à la route",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7 — Gérer les risques, la sûreté et la résilience",
+            "C7-U1",
+            "Contexte sectoriel",
+            "Inondation interrompant un axe de transport",
+            "V2 — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7 — Gérer les risques, la sûreté et la résilience",
+            "C7-U2",
+            "Contexte sectoriel",
+            "Vols et incidents sur une plateforme logistique",
+            "V2 — à auditer"
+          ]
+        ]
+      },
+      {
+        "sheet": "Mobilités logistique — 56 angles V2",
+        "range": "'Mobilités logistique — 56 angles V2'!A1:G67",
+        "headers": [
+          "Cycle",
+          "Conversation",
+          "Unité",
+          "Perspective principale",
+          "Arbitrage",
+          "Statut",
+          "Contrôle"
+        ],
+        "rows": [
+          [
+            "Mobilités & logistique",
+            "C1-U1 — Planifier les réseaux et les infrastructures",
+            "C1-U1 — Ligne ferroviaire régionale saturée",
+            "Stratégie & gouvernance",
+            "Augmenter la fréquence ou allonger les trains",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C1-U1 — Planifier les réseaux et les infrastructures",
+            "C1-U1 — Ligne ferroviaire régionale saturée",
+            "Finance & investissement",
+            "Financer la capacité nouvelle ou moderniser la signalisation",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C1-U1 — Planifier les réseaux et les infrastructures",
+            "C1-U1 — Ligne ferroviaire régionale saturée",
+            "Droit & régulation",
+            "Sécuriser les règles d'accès au réseau et les responsabilités",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C1-U1 — Planifier les réseaux et les infrastructures",
+            "C1-U1 — Ligne ferroviaire régionale saturée",
+            "Opérations & organisation",
+            "Organiser les travaux sans supprimer durablement le service",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C1-U2 — Planifier les réseaux et les infrastructures",
+            "C1-U2 — Pont routier vieillissant sur un axe logistique",
+            "Stratégie & gouvernance",
+            "Rénover sur place ou créer un itinéraire de délestage",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C1-U2 — Planifier les réseaux et les infrastructures",
+            "C1-U2 — Pont routier vieillissant sur un axe logistique",
+            "Finance & investissement",
+            "Financer la maintenance préventive ou un remplacement",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C1-U2 — Planifier les réseaux et les infrastructures",
+            "C1-U2 — Pont routier vieillissant sur un axe logistique",
+            "Droit & régulation",
+            "Définir les restrictions de circulation et responsabilités",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C1-U2 — Planifier les réseaux et les infrastructures",
+            "C1-U2 — Pont routier vieillissant sur un axe logistique",
+            "Opérations & organisation",
+            "Planifier les convois et chantiers avec les transporteurs",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2-U1 — Organiser l'offre de mobilité des voyageurs",
+            "C2-U1 — Réseau de bus périurbain peu fréquenté",
+            "Stratégie & gouvernance",
+            "Maintenir des lignes fixes ou passer au transport à la demande",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2-U1 — Organiser l'offre de mobilité des voyageurs",
+            "C2-U1 — Réseau de bus périurbain peu fréquenté",
+            "Finance & investissement",
+            "Financer une desserte minimale ou concentrer les fréquences",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2-U1 — Organiser l'offre de mobilité des voyageurs",
+            "C2-U1 — Réseau de bus périurbain peu fréquenté",
+            "Droit & régulation",
+            "Définir les obligations de service et d'accessibilité",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2-U1 — Organiser l'offre de mobilité des voyageurs",
+            "C2-U1 — Réseau de bus périurbain peu fréquenté",
+            "Opérations & organisation",
+            "Adapter les horaires aux correspondances et emplois",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2-U2 — Organiser l'offre de mobilité des voyageurs",
+            "C2-U2 — Gare desservant plusieurs bassins d'emploi",
+            "Stratégie & gouvernance",
+            "Privilégier les trains directs ou multiplier les arrêts",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2-U2 — Organiser l'offre de mobilité des voyageurs",
+            "C2-U2 — Gare desservant plusieurs bassins d'emploi",
+            "Finance & investissement",
+            "Financer les services en heure creuse ou renforcer la pointe",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2-U2 — Organiser l'offre de mobilité des voyageurs",
+            "C2-U2 — Gare desservant plusieurs bassins d'emploi",
+            "Droit & régulation",
+            "Clarifier les engagements de ponctualité et d'information",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2-U2 — Organiser l'offre de mobilité des voyageurs",
+            "C2-U2 — Gare desservant plusieurs bassins d'emploi",
+            "Opérations & organisation",
+            "Coordonner horaires des trains et rabattements",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3-U1 — Acheminer les marchandises et le dernier kilomètre",
+            "C3-U1 — Livraisons de centre-ville soumises à restrictions",
+            "Stratégie & gouvernance",
+            "Mutualiser les flux ou conserver des tournées propres",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3-U1 — Acheminer les marchandises et le dernier kilomètre",
+            "C3-U1 — Livraisons de centre-ville soumises à restrictions",
+            "Finance & investissement",
+            "Investir dans un micro-hub ou supporter les kilomètres supplémentaires",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3-U1 — Acheminer les marchandises et le dernier kilomètre",
+            "C3-U1 — Livraisons de centre-ville soumises à restrictions",
+            "Droit & régulation",
+            "Respecter les accès réglementés et conditions de livraison",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3-U1 — Acheminer les marchandises et le dernier kilomètre",
+            "C3-U1 — Livraisons de centre-ville soumises à restrictions",
+            "Opérations & organisation",
+            "Organiser les créneaux pour éviter les échecs de livraison",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3-U2 — Acheminer les marchandises et le dernier kilomètre",
+            "C3-U2 — Chaîne du froid agroalimentaire multi-sites",
+            "Stratégie & gouvernance",
+            "Centraliser les stocks ou rapprocher les entrepôts",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3-U2 — Acheminer les marchandises et le dernier kilomètre",
+            "C3-U2 — Chaîne du froid agroalimentaire multi-sites",
+            "Finance & investissement",
+            "Financer la redondance frigorifique ou accepter des ruptures contrôlées",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3-U2 — Acheminer les marchandises et le dernier kilomètre",
+            "C3-U2 — Chaîne du froid agroalimentaire multi-sites",
+            "Droit & régulation",
+            "Sécuriser la traçabilité et les obligations sanitaires",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3-U2 — Acheminer les marchandises et le dernier kilomètre",
+            "C3-U2 — Chaîne du froid agroalimentaire multi-sites",
+            "Opérations & organisation",
+            "Coordonner chargements et températures entre plateformes",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4-U1 — Financer les services et fixer les tarifs",
+            "C4-U1 — Transport urbain face à un déficit d'exploitation",
+            "Stratégie & gouvernance",
+            "Augmenter les tarifs ou adapter le réseau",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4-U1 — Financer les services et fixer les tarifs",
+            "C4-U1 — Transport urbain face à un déficit d'exploitation",
+            "Finance & investissement",
+            "Répartir la charge entre usagers et financement public",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4-U1 — Financer les services et fixer les tarifs",
+            "C4-U1 — Transport urbain face à un déficit d'exploitation",
+            "Droit & régulation",
+            "Respecter les règles tarifaires et les compensations contractuelles",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4-U1 — Financer les services et fixer les tarifs",
+            "C4-U1 — Transport urbain face à un déficit d'exploitation",
+            "Opérations & organisation",
+            "Réduire les coûts sans détériorer la régularité",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4-U2 — Financer les services et fixer les tarifs",
+            "C4-U2 — Fret ferroviaire concurrencé par la route",
+            "Stratégie & gouvernance",
+            "Soutenir les trains complets ou développer les petits lots",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4-U2 — Financer les services et fixer les tarifs",
+            "C4-U2 — Fret ferroviaire concurrencé par la route",
+            "Finance & investissement",
+            "Financer les terminaux ou subventionner la phase de lancement",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4-U2 — Financer les services et fixer les tarifs",
+            "C4-U2 — Fret ferroviaire concurrencé par la route",
+            "Droit & régulation",
+            "Vérifier les conditions d'aides et d'accès au réseau",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4-U2 — Financer les services et fixer les tarifs",
+            "C4-U2 — Fret ferroviaire concurrencé par la route",
+            "Opérations & organisation",
+            "Mutualiser les chargements de plusieurs chargeurs",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5-U1 — Décarboner les flottes et les flux",
+            "C5-U1 — Flotte d'autobus diesel en fin de vie",
+            "Stratégie & gouvernance",
+            "Passer à l'électrique ou renouveler progressivement les motorisations",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5-U1 — Décarboner les flottes et les flux",
+            "C5-U1 — Flotte d'autobus diesel en fin de vie",
+            "Finance & investissement",
+            "Financer véhicules et recharge plutôt que les seuls véhicules",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5-U1 — Décarboner les flottes et les flux",
+            "C5-U1 — Flotte d'autobus diesel en fin de vie",
+            "Droit & régulation",
+            "Vérifier les contraintes de sécurité et d'homologation",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5-U1 — Décarboner les flottes et les flux",
+            "C5-U1 — Flotte d'autobus diesel en fin de vie",
+            "Opérations & organisation",
+            "Réorganiser les dépôts selon l'autonomie et la recharge",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5-U2 — Décarboner les flottes et les flux",
+            "C5-U2 — Transporteur routier longue distance",
+            "Stratégie & gouvernance",
+            "Réduire les kilomètres à vide ou changer de motorisation",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5-U2 — Décarboner les flottes et les flux",
+            "C5-U2 — Transporteur routier longue distance",
+            "Finance & investissement",
+            "Investir dans des tracteurs bas carbone ou optimiser la flotte existante",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5-U2 — Décarboner les flottes et les flux",
+            "C5-U2 — Transporteur routier longue distance",
+            "Droit & régulation",
+            "Respecter les règles de conduite et les exigences d'émissions",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5-U2 — Décarboner les flottes et les flux",
+            "C5-U2 — Transporteur routier longue distance",
+            "Opérations & organisation",
+            "Planifier les arrêts énergétiques sans retarder les livraisons",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6-U1 — Articuler les modes et les territoires",
+            "C6-U1 — Zone d'activités inaccessible sans voiture",
+            "Stratégie & gouvernance",
+            "Créer une navette ou améliorer les accès cyclables",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6-U1 — Articuler les modes et les territoires",
+            "C6-U1 — Zone d'activités inaccessible sans voiture",
+            "Finance & investissement",
+            "Financer les aménagements avec les employeurs",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6-U1 — Articuler les modes et les territoires",
+            "C6-U1 — Zone d'activités inaccessible sans voiture",
+            "Droit & régulation",
+            "Clarifier les compétences de voirie et de transport",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6-U1 — Articuler les modes et les territoires",
+            "C6-U1 — Zone d'activités inaccessible sans voiture",
+            "Opérations & organisation",
+            "Coordonner horaires des entreprises et dessertes",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6-U2 — Articuler les modes et les territoires",
+            "C6-U2 — Port intérieur connecté au rail et à la route",
+            "Stratégie & gouvernance",
+            "Privilégier les transferts intermodaux ou les trajets directs",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6-U2 — Articuler les modes et les territoires",
+            "C6-U2 — Port intérieur connecté au rail et à la route",
+            "Finance & investissement",
+            "Financer un terminal de transbordement",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6-U2 — Articuler les modes et les territoires",
+            "C6-U2 — Port intérieur connecté au rail et à la route",
+            "Droit & régulation",
+            "Négocier les responsabilités entre opérateurs de transport",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6-U2 — Articuler les modes et les territoires",
+            "C6-U2 — Port intérieur connecté au rail et à la route",
+            "Opérations & organisation",
+            "Synchroniser arrivées des barges, trains et camions",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7-U1 — Gérer les risques, la sûreté et la résilience",
+            "C7-U1 — Inondation interrompant un axe de transport",
+            "Stratégie & gouvernance",
+            "Créer des itinéraires résilients ou renforcer l'ouvrage exposé",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7-U1 — Gérer les risques, la sûreté et la résilience",
+            "C7-U1 — Inondation interrompant un axe de transport",
+            "Finance & investissement",
+            "Financer des réserves de capacité pour les crises",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7-U1 — Gérer les risques, la sûreté et la résilience",
+            "C7-U1 — Inondation interrompant un axe de transport",
+            "Droit & régulation",
+            "Définir les pouvoirs de fermeture et responsabilités d'information",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7-U1 — Gérer les risques, la sûreté et la résilience",
+            "C7-U1 — Inondation interrompant un axe de transport",
+            "Opérations & organisation",
+            "Déployer des plans de continuité avec les opérateurs",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7-U2 — Gérer les risques, la sûreté et la résilience",
+            "C7-U2 — Vols et incidents sur une plateforme logistique",
+            "Stratégie & gouvernance",
+            "Renforcer les contrôles ou fluidifier les accès",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7-U2 — Gérer les risques, la sûreté et la résilience",
+            "C7-U2 — Vols et incidents sur une plateforme logistique",
+            "Finance & investissement",
+            "Financer la sûreté physique ou la traçabilité",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7-U2 — Gérer les risques, la sûreté et la résilience",
+            "C7-U2 — Vols et incidents sur une plateforme logistique",
+            "Droit & régulation",
+            "Respecter les règles de surveillance des personnes",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7-U2 — Gérer les risques, la sûreté et la résilience",
+            "C7-U2 — Vols et incidents sur une plateforme logistique",
+            "Opérations & organisation",
+            "Organiser les accès sans allonger excessivement les attentes",
+            "Candidat non documenté",
+            "Auditer frontières Énergie/Action publique/Commerce"
+          ]
+        ]
+      },
+      {
+        "sheet": "Mobilités logistique — perspectives 5 à 8",
+        "range": "'Mobilités logistique — perspectives 5 à 8'!A1:F25",
+        "headers": [
+          "Cycle",
+          "Conversation",
+          "Unité",
+          "Perspective complémentaire",
+          "Arbitrage",
+          "Statut"
+        ],
+        "rows": [
+          [
+            "Mobilités & logistique",
+            "C1",
+            "C1-U1",
+            "Territoires & politiques publiques",
+            "Coordonner les travaux de capacité ferroviaire avec les projets de desserte des régions voisines",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C1",
+            "C1-U2",
+            "Technologie & innovation",
+            "Installer une surveillance structurelle du pont pour déclencher des restrictions fondées sur les mesures",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2",
+            "C2-U1",
+            "Technologie & innovation",
+            "Déployer la réservation du transport à la demande sans exclure les usagers non connectés",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C2",
+            "C2-U2",
+            "Ressources humaines & compétences",
+            "Former les agents d'information à gérer les correspondances perturbées",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3",
+            "C3-U1",
+            "Énergie & ressources",
+            "Mesurer la consommation énergétique d'un micro-hub par colis réellement livré",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C3",
+            "C3-U2",
+            "Technologie & innovation",
+            "Tracer les écarts de température entre opérateurs sans créer des données incompatibles",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4",
+            "C4-U1",
+            "Territoires & politiques publiques",
+            "Répartir le financement du réseau entre communes selon les usages plutôt que la seule population",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C4",
+            "C4-U2",
+            "Technologie & innovation",
+            "Mutualiser les systèmes de réservation des petits chargeurs ferroviaires",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5",
+            "C5-U1",
+            "Énergie & ressources",
+            "Dimensionner les bornes et l'électricité des dépôts en fonction des services réellement assurés",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C5",
+            "C5-U2",
+            "Ressources humaines & compétences",
+            "Former les conducteurs à une nouvelle motorisation sans dégrader les temps de repos",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6",
+            "C6-U1",
+            "Territoires & politiques publiques",
+            "Négocier avec les employeurs un partage des coûts d'une navette de zone d'activités",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C6",
+            "C6-U2",
+            "Technologie & innovation",
+            "Partager les données de suivi des conteneurs entre rail, fleuve et route",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7",
+            "C7-U1",
+            "Technologie & innovation",
+            "Déployer des capteurs d'alerte précoce sur les tronçons régulièrement inondés",
+            "Candidat complémentaire — à auditer"
+          ],
+          [
+            "Mobilités & logistique",
+            "C7",
+            "C7-U2",
+            "Ressources humaines & compétences",
+            "Former les équipes de sûreté à distinguer anomalies logistiques et comportements suspects",
+            "Candidat complémentaire — à auditer"
+          ]
+        ]
+      }
+    ],
+    "counts": {
+      "conversations": 7,
+      "contexts": 17,
+      "angles": 85,
+      "principal": 68,
+      "complements": 17,
+      "c2_angles": 25
+    }
+  },
+  "tourisme": {
+    "version": "V2 conservée",
+    "tables": [
+      {
+        "sheet": "Tourisme — unités V2",
+        "range": "'Tourisme — unités V2'!A1:F25",
+        "headers": [
+          "Cycle",
+          "Conversation",
+          "Unité",
+          "Mode",
+          "Contexte",
+          "Statut"
+        ],
+        "rows": [
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1 — Concevoir l'offre et l'expérience",
+            "C1-U1",
+            "Contexte sectoriel",
+            "Clientèle locale et internationale",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1 — Concevoir l'offre et l'expérience",
+            "C1-U2",
+            "Contexte sectoriel",
+            "Positionnement haut de gamme",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2 — Dimensionner la capacité et la saisonnalité",
+            "C2-U1",
+            "Contexte sectoriel",
+            "Saison très courte",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2 — Dimensionner la capacité et la saisonnalité",
+            "C2-U2",
+            "Contexte sectoriel",
+            "Événement exceptionnel",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3 — Fixer les prix et gérer les canaux de réservation",
+            "C3-U1",
+            "Contexte sectoriel",
+            "Dépendance à une plateforme",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3 — Fixer les prix et gérer les canaux de réservation",
+            "C3-U2",
+            "Contexte sectoriel",
+            "Demande imprévisible",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4 — Organiser les achats, les services et la qualité",
+            "C4-U1",
+            "Contexte sectoriel",
+            "Coûts alimentaires en hausse",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4 — Organiser les achats, les services et la qualité",
+            "C4-U2",
+            "Contexte sectoriel",
+            "Sous-traitance du ménage",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5 — Recruter et fidéliser les équipes",
+            "C5-U1",
+            "Contexte sectoriel",
+            "Pénurie saisonnière",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5 — Recruter et fidéliser les équipes",
+            "C5-U2",
+            "Contexte sectoriel",
+            "Horaires fractionnés",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6 — Investir dans les établissements et les destinations",
+            "C6-U1",
+            "Contexte sectoriel",
+            "Bâtiment vieillissant",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6 — Investir dans les établissements et les destinations",
+            "C6-U2",
+            "Contexte sectoriel",
+            "Nouvelle offre touristique",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7 — Gérer les impacts sur les territoires et les ressources",
+            "C7-U1",
+            "Contexte sectoriel",
+            "Destination saturée",
+            "V2 — à auditer"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7 — Gérer les impacts sur les territoires et les ressources",
+            "C7-U2",
+            "Contexte sectoriel",
+            "Consommation d'eau sous tension",
+            "V2 — à auditer"
+          ]
+        ]
+      },
+      {
+        "sheet": "Tourisme — 56 angles V2",
+        "range": "'Tourisme — 56 angles V2'!A1:G67",
+        "headers": [
+          "Cycle",
+          "Conversation",
+          "Unité",
+          "Perspective principale",
+          "Arbitrage",
+          "Statut",
+          "Contrôle"
+        ],
+        "rows": [
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1 — Concevoir l'offre et l'expérience",
+            "C1-U1 — Clientèle locale et internationale",
+            "Stratégie & gouvernance",
+            "Standardiser l'expérience ou adapter l'offre aux publics",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1 — Concevoir l'offre et l'expérience",
+            "C1-U1 — Clientèle locale et internationale",
+            "Finance & investissement",
+            "Financer une offre multilingue dont la demande est incertaine",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1 — Concevoir l'offre et l'expérience",
+            "C1-U1 — Clientèle locale et internationale",
+            "Droit & régulation",
+            "Clarifier les engagements contractuels dans plusieurs langues",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1 — Concevoir l'offre et l'expérience",
+            "C1-U1 — Clientèle locale et internationale",
+            "Opérations & organisation",
+            "Organiser l'accueil sans allonger les délais de service",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1 — Concevoir l'offre et l'expérience",
+            "C1-U2 — Positionnement haut de gamme",
+            "Stratégie & gouvernance",
+            "Monter en gamme ou rester accessible",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1 — Concevoir l'offre et l'expérience",
+            "C1-U2 — Positionnement haut de gamme",
+            "Finance & investissement",
+            "Investir dans la qualité perçue plutôt que dans la capacité",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1 — Concevoir l'offre et l'expérience",
+            "C1-U2 — Positionnement haut de gamme",
+            "Droit & régulation",
+            "Éviter les promesses commerciales impossibles à garantir",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1 — Concevoir l'offre et l'expérience",
+            "C1-U2 — Positionnement haut de gamme",
+            "Opérations & organisation",
+            "Maintenir la constance du service malgré les variations d'équipe",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2 — Dimensionner la capacité et la saisonnalité",
+            "C2-U1 — Saison très courte",
+            "Stratégie & gouvernance",
+            "Prolonger l'ouverture ou concentrer l'activité sur la haute saison",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2 — Dimensionner la capacité et la saisonnalité",
+            "C2-U1 — Saison très courte",
+            "Finance & investissement",
+            "Conserver des chambres disponibles ou les fermer pour réduire les charges",
+            "VISA FINAL ACCORDÉ — préproduction — Jean Toksik / Marianne Delmas — 6 357 caractères",
+            "Grand Entretien ; fiction plausible ; visa documentaire et éditorial validés ; 560 € TTC ; https://docs.google.com/document/d/15zkXSEbHToJNC0EMUj5j-hEETCxtOCz7aKjqiXVdsYg/edit"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2 — Dimensionner la capacité et la saisonnalité",
+            "C2-U1 — Saison très courte",
+            "Droit & régulation",
+            "Respecter les engagements de réservation en cas de fermeture anticipée",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2 — Dimensionner la capacité et la saisonnalité",
+            "C2-U1 — Saison très courte",
+            "Opérations & organisation",
+            "Réorganiser le nettoyage et la maintenance en période creuse",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2 — Dimensionner la capacité et la saisonnalité",
+            "C2-U2 — Événement exceptionnel",
+            "Stratégie & gouvernance",
+            "Accepter des groupes ou préserver la clientèle habituelle",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2 — Dimensionner la capacité et la saisonnalité",
+            "C2-U2 — Événement exceptionnel",
+            "Finance & investissement",
+            "Bloquer des capacités à tarif garanti ou rester flexible",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2 — Dimensionner la capacité et la saisonnalité",
+            "C2-U2 — Événement exceptionnel",
+            "Droit & régulation",
+            "Encadrer les annulations et les conditions de réservation",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2 — Dimensionner la capacité et la saisonnalité",
+            "C2-U2 — Événement exceptionnel",
+            "Opérations & organisation",
+            "Adapter les équipes aux pics sans dégrader la sécurité",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3 — Fixer les prix et gérer les canaux de réservation",
+            "C3-U1 — Dépendance à une plateforme",
+            "Stratégie & gouvernance",
+            "Privilégier la vente directe ou maximiser la visibilité sur plateforme",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3 — Fixer les prix et gérer les canaux de réservation",
+            "C3-U1 — Dépendance à une plateforme",
+            "Finance & investissement",
+            "Accepter une commission élevée ou investir dans l'acquisition directe",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3 — Fixer les prix et gérer les canaux de réservation",
+            "C3-U1 — Dépendance à une plateforme",
+            "Droit & régulation",
+            "Négocier les conditions de parité et de distribution applicables",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3 — Fixer les prix et gérer les canaux de réservation",
+            "C3-U1 — Dépendance à une plateforme",
+            "Opérations & organisation",
+            "Répartir les disponibilités entre canaux sans survente",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3 — Fixer les prix et gérer les canaux de réservation",
+            "C3-U2 — Demande imprévisible",
+            "Stratégie & gouvernance",
+            "Pratiquer une tarification variable ou stabiliser les prix",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3 — Fixer les prix et gérer les canaux de réservation",
+            "C3-U2 — Demande imprévisible",
+            "Finance & investissement",
+            "Baisser les prix en dernière minute ou préserver la valeur",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3 — Fixer les prix et gérer les canaux de réservation",
+            "C3-U2 — Demande imprévisible",
+            "Droit & régulation",
+            "Présenter clairement frais, taxes et conditions d'annulation",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3 — Fixer les prix et gérer les canaux de réservation",
+            "C3-U2 — Demande imprévisible",
+            "Opérations & organisation",
+            "Adapter les règles de réservation à la demande réelle",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4 — Organiser les achats, les services et la qualité",
+            "C4-U1 — Coûts alimentaires en hausse",
+            "Stratégie & gouvernance",
+            "Réduire la carte ou conserver les spécialités",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4 — Organiser les achats, les services et la qualité",
+            "C4-U1 — Coûts alimentaires en hausse",
+            "Finance & investissement",
+            "Acheter local plus cher ou optimiser les volumes",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4 — Organiser les achats, les services et la qualité",
+            "C4-U1 — Coûts alimentaires en hausse",
+            "Droit & régulation",
+            "Réviser l'information sur les ingrédients et allergènes",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4 — Organiser les achats, les services et la qualité",
+            "C4-U1 — Coûts alimentaires en hausse",
+            "Opérations & organisation",
+            "Réorganiser les préparations pour limiter les pertes",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4 — Organiser les achats, les services et la qualité",
+            "C4-U2 — Sous-traitance du ménage",
+            "Stratégie & gouvernance",
+            "Externaliser ou garder une équipe interne",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4 — Organiser les achats, les services et la qualité",
+            "C4-U2 — Sous-traitance du ménage",
+            "Finance & investissement",
+            "Comparer coûts complets et flexibilité des prestataires",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4 — Organiser les achats, les services et la qualité",
+            "C4-U2 — Sous-traitance du ménage",
+            "Droit & régulation",
+            "Définir responsabilités contractuelles et règles de sécurité",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4 — Organiser les achats, les services et la qualité",
+            "C4-U2 — Sous-traitance du ménage",
+            "Opérations & organisation",
+            "Contrôler la qualité sans multiplier les inspections",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5 — Recruter et fidéliser les équipes",
+            "C5-U1 — Pénurie saisonnière",
+            "Stratégie & gouvernance",
+            "Réduire la capacité vendue ou recruter des profils à former",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5 — Recruter et fidéliser les équipes",
+            "C5-U1 — Pénurie saisonnière",
+            "Finance & investissement",
+            "Financer l'hébergement du personnel ou augmenter les salaires",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5 — Recruter et fidéliser les équipes",
+            "C5-U1 — Pénurie saisonnière",
+            "Droit & régulation",
+            "Sécuriser contrats et temps de travail saisonnier",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5 — Recruter et fidéliser les équipes",
+            "C5-U1 — Pénurie saisonnière",
+            "Opérations & organisation",
+            "Former rapidement sans compromettre la qualité",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5 — Recruter et fidéliser les équipes",
+            "C5-U2 — Horaires fractionnés",
+            "Stratégie & gouvernance",
+            "Modifier le service ou maintenir une amplitude étendue",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5 — Recruter et fidéliser les équipes",
+            "C5-U2 — Horaires fractionnés",
+            "Finance & investissement",
+            "Financer des équipes supplémentaires ou réduire les plages",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5 — Recruter et fidéliser les équipes",
+            "C5-U2 — Horaires fractionnés",
+            "Droit & régulation",
+            "Respecter repos, durée du travail et accords applicables",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5 — Recruter et fidéliser les équipes",
+            "C5-U2 — Horaires fractionnés",
+            "Opérations & organisation",
+            "Construire des plannings stables malgré les réservations fluctuantes",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6 — Investir dans les établissements et les destinations",
+            "C6-U1 — Bâtiment vieillissant",
+            "Stratégie & gouvernance",
+            "Rénover par étapes ou fermer temporairement",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6 — Investir dans les établissements et les destinations",
+            "C6-U1 — Bâtiment vieillissant",
+            "Finance & investissement",
+            "Emprunter pour une rénovation lourde ou entretenir l'existant",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6 — Investir dans les établissements et les destinations",
+            "C6-U1 — Bâtiment vieillissant",
+            "Droit & régulation",
+            "Planifier les mises en conformité et autorisations nécessaires",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6 — Investir dans les établissements et les destinations",
+            "C6-U1 — Bâtiment vieillissant",
+            "Opérations & organisation",
+            "Réaliser les travaux sans perturber les clients",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6 — Investir dans les établissements et les destinations",
+            "C6-U2 — Nouvelle offre touristique",
+            "Stratégie & gouvernance",
+            "Créer une attraction ou valoriser l'existant",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6 — Investir dans les établissements et les destinations",
+            "C6-U2 — Nouvelle offre touristique",
+            "Finance & investissement",
+            "Financer un équipement sans preuve de fréquentation",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6 — Investir dans les établissements et les destinations",
+            "C6-U2 — Nouvelle offre touristique",
+            "Droit & régulation",
+            "Sécuriser les autorisations d'exploitation et d'urbanisme",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6 — Investir dans les établissements et les destinations",
+            "C6-U2 — Nouvelle offre touristique",
+            "Opérations & organisation",
+            "Coordonner l'accueil, le transport et les services autour du site",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7 — Gérer les impacts sur les territoires et les ressources",
+            "C7-U1 — Destination saturée",
+            "Stratégie & gouvernance",
+            "Limiter les flux ou continuer à promouvoir la destination",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7 — Gérer les impacts sur les territoires et les ressources",
+            "C7-U1 — Destination saturée",
+            "Finance & investissement",
+            "Financer les équipements collectifs par les visiteurs ou les résidents",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7 — Gérer les impacts sur les territoires et les ressources",
+            "C7-U1 — Destination saturée",
+            "Droit & régulation",
+            "Définir les règles d'occupation et d'usage des espaces",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7 — Gérer les impacts sur les territoires et les ressources",
+            "C7-U1 — Destination saturée",
+            "Opérations & organisation",
+            "Échelonner les arrivées pour éviter les congestions",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7 — Gérer les impacts sur les territoires et les ressources",
+            "C7-U2 — Consommation d'eau sous tension",
+            "Stratégie & gouvernance",
+            "Réduire les prestations consommatrices d'eau ou maintenir la promesse client",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7 — Gérer les impacts sur les territoires et les ressources",
+            "C7-U2 — Consommation d'eau sous tension",
+            "Finance & investissement",
+            "Investir dans la récupération d'eau malgré un retour long",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7 — Gérer les impacts sur les territoires et les ressources",
+            "C7-U2 — Consommation d'eau sous tension",
+            "Droit & régulation",
+            "Adapter l'exploitation aux restrictions locales en vigueur",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7 — Gérer les impacts sur les territoires et les ressources",
+            "C7-U2 — Consommation d'eau sous tension",
+            "Opérations & organisation",
+            "Réduire les consommations sans dégrader l'hygiène",
+            "Candidat non documenté",
+            "Vérifier réalité juridique, économique et unicité"
+          ]
+        ]
+      },
+      {
+        "sheet": "Tourisme — perspectives 5 à 8",
+        "range": "'Tourisme — perspectives 5 à 8'!A1:G25",
+        "headers": [
+          "Cycle",
+          "Conversation",
+          "Unité",
+          "Perspective complémentaire",
+          "Arbitrage spécifique",
+          "Statut",
+          "Contrôle"
+        ],
+        "rows": [
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1",
+            "C1-U1",
+            "Ressources humaines & compétences",
+            "Former l'accueil à plusieurs langues sans fragmenter les procédures de service",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C1",
+            "C1-U2",
+            "Technologie & innovation",
+            "Déployer une conciergerie numérique sans perdre la relation personnalisée",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2",
+            "C2-U1",
+            "Ressources humaines & compétences",
+            "Conserver un noyau de salariés permanents malgré quatre mois de pleine activité",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C2",
+            "C2-U2",
+            "Technologie & innovation",
+            "Prévoir les flux de visiteurs avec des données historiques insuffisantes",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3",
+            "C3-U1",
+            "Technologie & innovation",
+            "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C3",
+            "C3-U2",
+            "Technologie & innovation",
+            "Utiliser un outil de tarification prédictive sans reproduire les erreurs des données passées",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4",
+            "C4-U1",
+            "Énergie & ressources",
+            "Réduire le gaspillage alimentaire sans réduire la variété de la carte",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C4",
+            "C4-U2",
+            "Ressources humaines & compétences",
+            "Former les équipes internes à contrôler les prestations sous-traitées",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5",
+            "C5-U1",
+            "Territoires & politiques publiques",
+            "Monter un dispositif territorial de logement saisonnier avec d'autres employeurs",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C5",
+            "C5-U2",
+            "Technologie & innovation",
+            "Automatiser les plannings tout en permettant les échanges de service",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6",
+            "C6-U1",
+            "Énergie & ressources",
+            "Rénover le chauffage et la ventilation avant les chambres visibles par les clients",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C6",
+            "C6-U2",
+            "Territoires & politiques publiques",
+            "Partager le financement d'une attraction avec les communes bénéficiaires",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7",
+            "C7-U1",
+            "Territoires & politiques publiques",
+            "Répartir les visiteurs entre sites sans déplacer la saturation vers les villages voisins",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ],
+          [
+            "Tourisme, hôtellerie & restauration",
+            "C7",
+            "C7-U2",
+            "Énergie & ressources",
+            "Réutiliser l'eau pour les espaces verts sans compromettre les exigences sanitaires",
+            "Candidat complémentaire",
+            "Vérifier absence de recouvrement et documentation"
+          ]
+        ]
+      }
+    ],
+    "proposed_recadrages": [
+      {
+        "unit": "C6-U2",
+        "perspective": "Opérations & organisation",
+        "historical": "Coordonner l'accueil, le transport et les services autour du site",
+        "proposed": "Organiser les horaires d'accueil et les prestations d'un site touristique en fonction des dessertes disponibles",
+        "status": "proposé_non_appliqué"
+      },
+      {
+        "unit": "C7-U1",
+        "perspective": "Opérations & organisation",
+        "historical": "Échelonner les arrivées pour éviter les congestions",
+        "proposed": "Échelonner les créneaux de visite et les admissions pour maîtriser la saturation du site",
+        "status": "proposé_non_appliqué"
+      }
+    ]
+  },
+  "frontiere": {
+    "source_document_id": "1jYSLpXkTjf3HuqqKiZJdyjoHq2z_vTLtcLvvHYIISLg",
+    "source_title": "Scènes d’Arbitrage — Mobilités et logistique C2 — Architecture des cinq contextes — V3 cible — 28-11-2026",
+    "paragraphs": [
+      "Mobilités et logistique — C2 — Architecture cible des cinq contextes",
+      "28 novembre 2026 — Découpage accepté dans son principe ; angles et codes à auditer avant consolidation",
+      "1. Décision de cadrage",
+      "Conversation C2 — Organiser l'offre de mobilité des voyageurs (intitulé V2). La direction valide le principe d'une architecture territoriale et fonctionnelle, et demande d'inclure la mobilité internationale. Référence historique : https://docs.google.com/spreadsheets/d/17v-eEeMTimqUQp4Pw9QCZdLl7HOF_bLFqcHIFStVQi4/edit#gid=888935 ; angles V2 gid 888936, compléments gid 888937. Ne pas confondre territoire de déplacement, mode de transport (bus, train, tramway, avion, etc.) et situation narrative (gare, ligne peu fréquentée). Les modes sont des solutions ou contraintes mobilisées selon la décision. La V2 reste inchangée ; les identifiants ci-dessous sont des codes cibles, non des remplacements techniques acquis.",
+      "2. Cinq contextes cibles et règles de frontière",
+      "C2-U1 — Mobilité urbaine : desserte interne à un espace urbain dense ; concentration des déplacements, capacité, fréquence, régularité, partage de la voirie.",
+      "C2-U2 — Mobilité périurbaine : déplacements de proximité et domicile-travail reliant notamment pôles d'emploi et couronnes ; dispersion relative, correspondances, amplitude et dépendance automobile.",
+      "C2-U3 — Mobilité rurale : faible densité, dispersion des destinations, accès aux services, demande irrégulière et desserte viable.",
+      "C2-U4 — Mobilité interurbaine nationale : déplacements entre villes ou bassins distincts au sein d'un pays ; arbitrage rapidité, fréquence, desserte intermédiaire, connexions. Pas de seuil kilométrique arbitraire.",
+      "C2-U5 — Mobilité internationale : déplacements dont le franchissement de frontière modifie réellement l'organisation de l'offre ; coordination entre pays, opérateurs, systèmes de réservation et de prise en charge, horaires, continuité du service. Inclut déplacements pendulaires transfrontaliers et longue distance internationale. Un trajet frontalier n'est pas automatiquement U5 si la frontière ne modifie pas la décision : choisir le contexte où se situe la contrainte déterminante, éviter le double classement. U1-U3 reposent sur morphologie et demande locale, U4-U5 sur échelle et frontière ; il ne s'agit pas d'une partition géographique mathématiquement exclusive. Un seul contexte principal par arbitrage.",
+      "3. Pistes d'angles exploratoires (non validées)",
+      "U1 : Stratégie — maillage fin ou axes structurants ; Opérations — respect des horaires ou régularité des intervalles ; Finance — capacité supplémentaire ou fréquence (coût d'exploitation, frontière C1 et C4 à vérifier).",
+      "U2 : Opérations — synchroniser les correspondances pour l'ensemble des voyageurs ; Stratégie — liaisons directes ou correspondances ; Finance — renforcement de la pointe ou maintien de l'amplitude.",
+      "U3 : Stratégie — lignes fixes ou transport à la demande ; Opérations — regrouper les déplacements ou maintenir des départs distincts ; Technologie — réservation accessible aux usagers non connectés.",
+      "U4 : Stratégie — liaisons directes ou desserte intermédiaire ; Opérations — organiser les correspondances et marges de retournement ; Finance — maintenir les services creux ou renforcer les périodes de forte demande. Distinguer ces angles des variantes locales de U2 par l'échelle de la décision et ses conséquences.",
+      "U5 : Stratégie — organiser une liaison directe ou des correspondances entre réseaux nationaux ; Opérations — coordonner horaires et prise en charge des correspondances transfrontalières ; Droit & régulation — organiser les responsabilités de prise en charge en cas de rupture du trajet international ; Technologie & innovation — rendre compatibles les systèmes de réservation et d'information voyageurs. Aucun régime juridique unique présumé pour tous les modes ou pays. Vérifier si un angle est vraiment propre à U5 ; sinon le rattacher à son contexte propriétaire.",
+      "4. Concordance historique (provisoire)",
+      "V2 C2-U1 réseau de bus périurbain peu fréquenté : situation narrative généralement U2, éventuellement U3 si faible densité rurale déterminante. V2 C2-U2 gare desservant plusieurs bassins d'emploi : généralement U2 ou U4 selon échelle ; U5 si contrainte transfrontalière déterminante. Les dix pistes historiques demeurent traçables, aucune suppression ni duplication automatique. Reporter chacune dans un seul contexte après examen de la décision et non d'un mot-clé. Ancien code C2-U1 ne signifie pas U1 urbain dans les documents historiques ; maintenir table de concordance versionnée.",
+      "5. Frontières de conversation",
+      "C1 : infrastructure et capacité physique du réseau ; C2 : organisation de l'offre et trajets des voyageurs ; C3 : marchandises ; C4 : financement et tarification ; C5 : décarbonation ; C6 : articulation structurelle des modes et territoires (pôles d'échange, accès aux zones d'activités, coordination entre autorités et aménagements) ; C7 : sûreté et résilience. Distinguer U5 du cycle Internationalisation, qui porte sur les décisions d'implantation, marchés et opérations internationales des organisations, et des formalités migratoires sans décision d'offre de transport. Une correspondance internationale peut relever de C2, un investissement dans un terminal de C1, une règle de financement de C4. Auditer l'unicité des décisions avant numérotation définitive, ne pas remplir artificiellement toutes les perspectives.",
+      "6. Suite éditoriale",
+      "Commande 25 Emma Santhune : choix de C2 acquis ; aucun contexte ni angle individuel désormais arrêté. La précédente proposition A1 gare / C2-U2 reste une piste, à requalifier selon la nouvelle architecture. Ne pas lancer A2 avant validation du contexte et de l'angle. Aucun changement dans le classeur V2, le CMS, GitHub ou les manuscrits. Nouveau référentiel cible à consolider après examen des perspectives et de la concordance.",
+      "7. Audit de frontière C2 Mobilités / Tourisme — 28 novembre 2026",
+      "Périmètre : classeur maître https://docs.google.com/spreadsheets/d/17v-eEeMTimqUQp4Pw9QCZdLl7HOF_bLFqcHIFStVQi4/edit ; onglets Tourisme — unités V2 (gid 888899), Tourisme — 56 angles V2 (gid 888900), Tourisme — perspectives 5 à 8 (gid 888901), Audit intercycles — 30 frontières V2 (gid 888947), NAF 2025 — 87 divisions (gid 990301). 14 contextes, 56 angles principaux et 14 compléments Tourisme examinés. Registre V2 : frontière « Desserte des destinations touristiques », priorité P2, audit angle par angle à faire ; règle existante Tourisme accueil/saisonnalité, Mobilités fréquence/infrastructure/réseau. Aucun doublon strict entre les cinq contextes cibles C2 et les contextes Tourisme ; recouvrements potentiels au niveau des décisions, à contrôler lors de la reconstruction intégrale des angles.",
+      "Risque fort : Tourisme C6-U2 Opérations « Coordonner l'accueil, le transport et les services autour du site » et C7-U1 Opérations « Échelonner les arrivées pour éviter les congestions ». Recadrages proposés, non appliqués : C6-U2 « Organiser les horaires d'accueil et les prestations d'un site touristique en fonction des dessertes disponibles » ; C7-U1 « Échelonner les créneaux de visite et les admissions pour maîtriser la saturation du site ». Mobilités conserve le dimensionnement et les horaires des services de transport, y compris renforts pour événements et destinations, lignes et correspondances. Tourisme conserve la capacité d'accueil, l'organisation des visites et la gestion de fréquentation. C7-U1 Stratégie « Limiter les flux ou continuer à promouvoir la destination », Droit « Définir les règles d'occupation et d'usage des espaces » et complément « Répartir les visiteurs entre sites sans déplacer la saturation vers les villages voisins » : maintenir le périmètre destination/visiteurs, non offre de transport ni réglementation générale du réseau. C7-U1 Finance équipements collectifs : distinguer équipements liés à l'accueil touristique et financement de l'offre de transport (Mobilités C4).",
+      "Risque modéré : Tourisme C2 capacité/saisonnalité vs renforts de pointe et saisonniers Mobilités ; C3 réservation/plateformes vs réservation et billetterie transport U5 ; C1 clientèle internationale, multilinguisme et accueil vs services internationaux U5. La décision porte respectivement sur capacité d'hébergement/visite, vente du séjour ou adaptation de l'expérience, et non capacité de transport, titre de transport ou compatibilité des réseaux. Règle U5 : frontière nationale doit modifier l'organisation du déplacement ; un client étranger dans un hôtel ne constitue pas un cas U5.",
+      "Cas hybrides : agence/voyagiste composant un forfait transport + hébergement = Tourisme (produit, promesse et distribution) ; opérateur organisant une liaison régulière ou un service de transport = Mobilités ; croisière, train panoramique, excursion, navette d'hôtel : examiner la décision et la finalité du produit, pas uniquement l'acteur, le mode ou la destination. Unicité : une décision propriétaire, acteurs, options, indicateurs de résultat et coût du renoncement distincts. NAF interne : divisions 49–53 Mobilités, 55–56 et 79 Tourisme, rattachements encore théoriques ; agences et voyagistes (79) insuffisamment explicités dans les 70 angles Tourisme V2. Lacune à auditer séparément, ne justifie pas d'exclure U5 ni d'étendre C2 aux forfaits touristiques.",
+      "Conclusion : conserver les cinq contextes. Audit ciblé des frontières avec Tourisme V2, non visa exhaustif des futurs angles encore à reconstruire. Aucun changement du classeur maître ni des angles Tourisme ; les deux reformulations proposées nécessitent un arbitrage avant application."
+    ],
+    "audit_table": {
+      "sheet": "Audit intercycles — 30 frontières V2",
+      "range": "'Audit intercycles — 30 frontières V2'!A1:F41",
+      "headers": [
+        "Cycle A",
+        "Cycle B",
+        "Zone de chevauchement",
+        "Règle de rattachement à tester",
+        "Priorité",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "Commerce & proximité",
+          "Tourisme, hôtellerie & restauration",
+          "Prix et saisonnalité dans les zones touristiques",
+          "Commerce : assortiment et implantation; Tourisme : capacité d'accueil et expérience",
+          "P2",
+          "Frontière supplémentaire — audit angle par angle à faire"
+        ],
+        [
+          "Tourisme, hôtellerie & restauration",
+          "Culture, médias, création & sport",
+          "Festival et fréquentation touristique",
+          "Culture : production et droits; Tourisme : hébergement, capacité et retombées",
+          "P1",
+          "Frontière supplémentaire — audit angle par angle à faire"
+        ],
+        [
+          "Tourisme, hôtellerie & restauration",
+          "Mobilités & logistique",
+          "Desserte des destinations touristiques",
+          "Tourisme : accueil, séjours, visites et saisonnalité ; Mobilités : offre de déplacement, fréquence, capacité de transport, horaires et réseau",
+          "P2",
+          "Audit ciblé C2/Tourisme V2 réalisé ; 2 recadrages Tourisme proposés, pas encore appliqués ; futurs angles à auditer. https://docs.google.com/document/d/1jYSLpXkTjf3HuqqKiZJdyjoHq2z_vTLtcLvvHYIISLg/edit"
+        ],
+        [
+          "Internationalisation & chaînes de valeur",
+          "Mobilités & logistique",
+          "Chaînes logistiques transfrontalières",
+          "International : choix de fournisseurs et pays; Mobilités : acheminement et intermodalité",
+          "P1",
+          "Frontière supplémentaire — audit angle par angle à faire"
+        ],
+        [
+          "Agriculture",
+          "Tourisme, hôtellerie & restauration",
+          "Diversification en agritourisme",
+          "Agriculture : modèle de l'exploitation; Tourisme : expérience et capacité d'accueil",
+          "P2",
+          "Frontière supplémentaire — audit angle par angle à faire"
+        ]
+      ]
+    }
+  }
+}
