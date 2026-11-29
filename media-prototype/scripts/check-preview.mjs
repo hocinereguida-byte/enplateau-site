@@ -756,6 +756,28 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  if(field('contexte')!=='C1-U2'||field('unite_programmation')!=='B2B-C1-U2'||field('angle')!=="Accepter pour apprendre ou refuser pour protéger la réputation"||field('autorisation_publication')!=='preproduction_uniquement'||! /name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Arnaud Lambissieux : classification ou indexation incorrecte.');
  }
 
+
+ // Blanchisserie Oscar V2.0 — remplacement à route historique constante.
+ {
+ const slug='ess/cmd-naf-08-ess-c2-u1-blanchisserie',href='/media/articles/'+slug+'/',html=read('media/articles/'+slug+'/index.html');
+ const source=fs.readFileSync(path.resolve('../content/articles/'+slug+'.md'),'utf8');
+ const front=source.match(/^---\n([\s\S]*?)\n---\n\n([\s\S]*)$/);
+ const field=k=>JSON.parse(front[1].split('\n').find(l=>l.startsWith(k+': ')).slice(k.length+2));
+ const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
+ const story=html.match(/<article\b[^>]*data-article-id="ess\/cmd-naf-08-ess-c2-u1-blanchisserie"[^>]*>([\s\S]*?)<\/article>/i)?.[1]??'';
+ const rendered=[...story.matchAll(/<(p|h2)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>(m[1]==='h2'?'## ':'')+decode(m[2].replace(/<[^>]*>/g,'')));
+ const expected=front[2].trim().split(/\n\n/);
+ const full=[field('title'),field('summary'),'Par '+field('signature_auteur'),'Fiction satirique · Raisons et déraisons',...expected.map(x=>x.replace(/^## /,'')),field('source_notice')];
+ if(JSON.stringify(rendered)!==JSON.stringify(expected)||full.length!==94||full.join('\n').length!==8873||expected.filter(x=>x.startsWith('## ')).length!==5||expected.filter(x=>x.startsWith('— ')).length!==20||(story.match(/class="fiction-dialogue-turn"/g)||[]).length!==20||expected.at(-1)!=="On lui a répondu que cette ambition était intéressante, mais difficile à faire entrer dans un graphique.")errors.push('Blanchisserie V2.0 : texte ou structure non concordants.');
+ const speakers=[...story.matchAll(/class="fiction-dialogue-speaker">([^<]+)<\/span>/g)].map(m=>decode(m[1]));
+ if(JSON.stringify(speakers)!==JSON.stringify(["Myriam Rattrape","Cédric Plidrap","Oscar Sansfroid","Oscar Sansfroid","Élodie Ventile","Oscar Sansfroid","Pascal Coupecourt","Le responsable de la recyclerie","Le responsable du conditionnement","Sylvie Tientbon","Pascal Coupecourt","Sylvie Tientbon","Cédric Plidrap","Sylvie Tientbon","Élodie Ventile","Oscar Sansfroid","Élodie Ventile","Sylvie Tientbon","Oscar Sansfroid","Sylvie Tientbon"]))errors.push('Blanchisserie V2.0 : attribution des répliques incorrecte.');
+ const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1]??'',lead=html.match(/<p class="lead">([\s\S]*?)<\/p>/)?.[1]??'';
+ const signature=html.match(/<section\b[^>]*aria-label="Signature de l’auteur"[^>]*>([\s\S]*?)<\/section>/)?.[1]??'';
+ if(decode(h1)!==field('title')||decode(lead)!==field('summary')||!decode(html).includes(field('source_notice'))||!html.includes('Fiction satirique · Raisons et déraisons')||!signature.includes('<h2>Oscar Sansfroid</h2>')||!signature.includes('href="/media/auteurs/oscar-sansfroid/"')||field('source_document_version')!=='V2.0'||field('signature_auteur')!=='Oscar Sansfroid'||/<img\b[^>]*class="hero hero-editorial"/.test(html))errors.push('Blanchisserie V2.0 : métadonnées ou visuel incorrects.');
+ for(const page of ['media/publications/index.html','media/cycles/ess/index.html','media/cycles/ess/conversations/C2/index.html','media/cycles/ess/contextes/C2-U1/index.html','media/scenes/index.html','media/lectures/strategie-gouvernance/index.html','media/auteurs/oscar-sansfroid/index.html'])if(!read(page).includes(href))errors.push('Blanchisserie V2.0 : navigation incorrecte '+page);
+ if(field('contexte')!=='C2-U1'||field('unite_programmation')!=='ESS-C2-U1'||field('angle')!=="Maintenir le service ou recentrer l'organisation"||field('publication_date')!=='2026-11-09T16:30:00+01:00'||field('autorisation_publication')!=='preproduction_uniquement'||! /name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Blanchisserie V2.0 : classification ou indexation incorrecte.');
+ }
+
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('Recette préproduction réussie : '+required.length+' chemins clés et '+articleCount+' articles ; indexation désactivée.');
 

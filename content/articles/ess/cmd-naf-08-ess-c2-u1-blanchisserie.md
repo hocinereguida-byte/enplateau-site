@@ -1,6 +1,6 @@
 ---
-title: "La blanchisserie perdait de l'argent. La fermer risquait de faire couler le reste."
-summary: "Avec trois métiers, cinquante-deux postes d'insertion et une blanchisserie déficitaire, l'association Les Nouveaux Départs a découvert qu'une activité pouvait être trop coûteuse pour être conservée et trop importante pour être supprimée."
+title: "Une association veut fermer sa blanchisserie pour perdre moins d'argent. Elle risque d'en perdre davantage."
+summary: "La blanchisserie d'une association d'insertion perd 60 000 euros par an. Son trésorier propose de la fermer. Oscar Sansfroid a voulu vérifier combien coûterait une association débarrassée de ses problèmes."
 cycle: "ess"
 conversation: "C2"
 contexte: "C2-U1"
@@ -14,74 +14,196 @@ statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-09T16:30:00+01:00"
 mise_en_avant: "standard"
-source_document_url: "https://docs.google.com/document/d/1rgOoCasw9ZSpjVVjmeNJ4vaEZd3-Z3jqBcji0cU1WXA/edit"
-source_document_version: "V3"
+source_document_url: "https://docs.google.com/document/d/1ENQxUs4Ekox9mhJre_Y2IXeYIoeF31NbQav3jkAH4Ns/edit"
+source_document_version: "V2.0"
 autorisation_publication: "preproduction_uniquement"
-source_notice: "Fiction satirique : association, personnages, territoire, chiffres et arbitrages imaginaires."
-methodology_specific: "V3 visée pour publication selon le dossier documentaire et éditorial. Scénario fictif : activité de blanchisserie déficitaire, maintien des postes d'insertion et viabilité globale. Les taux d'aide au poste et hypothèses du calcul proviennent du dossier de visa ; aucune donnée fictive ne doit être attribuée à une association réelle."
+source_notice: "Fiction satirique. L'association, les personnages, les propos, les situations et les chiffres sont fictifs."
+methodology_specific: "Blanchisserie d'insertion / Oscar Sansfroid V2.0 définitive B7. Passation https://docs.google.com/document/d/1KPH_WGMDtP2nycjOe1ruHgRzdfJ2fbLglfOPSblN6XE/edit ; PV https://docs.google.com/document/d/1uTtnUkd6X8o1198FQxp6SFzM3bosimvrieCjbFFpK-w/edit. 8873 caractères, 94 paragraphes, 20 répliques, 5 intertitres ; visa littéraire interne 95/100, comité simulé ; 114 C, 21 PC, 0 NC, 3 NV, 6 NA. SD01/D06. D1 sous réserves : barème EI 13 785 euros corroboré, date d'effet non confirmée indépendamment ; 248 130 euros annualisés pour 18 ETP et non encaissement réel 2026. D2 sous hypothèses fictives : recettes 1,08 M€, charges 1,14 M€, déficit 60 k€ ; fermeture détériore résultat global de 80 k€ après transition hors frais de sortie ; recentrage vise déficit 15 k€, amélioration 45 k€, seuil recettes récupérées 45 k€. Aucun résultat réalisé présumé. Singularité ciblée, rotation et tests externes incomplets. Réserves et dérogation de longueur acceptées. Dialogues implicites attribués d'après contexte, rôles anonymes sans patronymes inventés. Date, tags, route et mise en avant historiques conservés. Préproduction uniquement ; aucun bon à publier."
 tag_1: "Économie sociale et solidaire"
 tag_2: "Entreprise d'insertion"
 tag_3: "Blanchisserie"
 tag_4: "Viabilité économique"
 tag_5: "Stratégie associative"
+signature_auteur: "Oscar Sansfroid"
+updated_date: "2026-11-29"
+validation_document_url: "https://docs.google.com/document/d/1uTtnUkd6X8o1198FQxp6SFzM3bosimvrieCjbFFpK-w/edit"
+angle: "Maintenir le service ou recentrer l'organisation"
 ---
 
-L'association Les Nouveaux Départs a enfin trouvé le moyen de ne plus perdre 60 000 euros par an dans sa blanchisserie : la fermer. L'idée a fait son chemin jusqu'au conseil d'administration, avant de rencontrer un obstacle inattendu. La blanchisserie n'était pas seulement une ligne déficitaire. Elle employait aussi des gens.
+## La formation aura lieu après les draps
 
-La structure, installée dans une ville moyenne, exerce trois métiers : blanchisserie industrielle, recyclerie et conditionnement. Elle offre au total cinquante-deux postes en insertion, répartis entre des activités marchandes censées financer une partie de leur propre utilité sociale.
+Myriam Rattrape, responsable de l'insertion, avait réservé une salle pour préparer quatre salariés à des entretiens d'embauche. Quand elle est allée les chercher, Cédric Plidrap, responsable de la blanchisserie, lui a demandé de revenir plus tard.
 
-La blanchisserie, elle, ne manque pas de clients. Les hôtels lui confient leurs draps, les restaurants leurs nappes, et les commandes augmentent.
+Un hôtel attendait ses draps jeudi matin.
 
-## Plus de linge, moins de temps
+— Tu m'avais déjà demandé de décaler la semaine dernière, Cédric.
 
-La direction a longtemps cru qu'il suffisait de vendre davantage. Chaque contrat apportait des recettes et, avec elles, la promesse que le contrat suivant serait enfin rentable. Les machines ont donc accéléré. Les encadrants aussi.
+— Je sais. C'était le même hôtel.
 
-Les rendez-vous d'accompagnement ont commencé à être déplacés pour cause de livraison urgente. Les formations ont été repoussées pour permettre aux salariés d'acquérir une compétence jugée prioritaire : finir la commande avant jeudi. La responsable de l'insertion a signalé que l'entreprise devenait excellente pour occuper les personnes qu'elle avait de moins en moins le temps d'accompagner.
+Elle a repris son planning.
 
-Son observation a été ajoutée au tableau de bord.
+Cette entreprise d'insertion proposait cinquante-deux postes dans trois activités : blanchisserie industrielle, recyclerie et conditionnement. L'idée était d'aider des gens à retrouver du boulot en leur apprenant des choses pendant qu'ils bossaient.
 
-Puis la comptable a présenté les chiffres. Dans le scénario annuel retenu par l'association, la blanchisserie génère 780 000 euros de ventes, 248 130 euros d'aides au poste pour dix-huit équivalents temps plein effectivement occupés, et 51 870 euros d'autres produits identifiés dans son budget. Total : 1,08 million d'euros. Les charges, encadrement et quote-part des frais communs compris, atteignent 1,14 million. Il manque 60 000 euros.
+Pour la partie boulot, les hôtels du coin avaient fait preuve d'une belle solidarité.
 
-« On pourrait fermer », a proposé le trésorier.
+Cédric recevait davantage de commandes, avec plus d'heures supplémentaires et de livraisons urgentes.
 
-Le coût de la disparition
+Myriam, elle, trouvait de plus en plus de solutions pour déplacer ses rendez-vous.
 
-La blanchisserie représente vingt-deux postes d'insertion, correspondant dans cette hypothèse à dix-huit équivalents temps plein occupés sur l'année. Les aides ne rémunèrent pas un panneau « insertion » accroché à l'entrée : elles sont liées à des postes conventionnés et effectivement occupés. Une fermeture ne supprimerait pas mécaniquement tous les financements, si des postes pouvaient être redéployés dans les conditions prévues avec l'État. Mais encore faudrait-il que les deux autres activités aient du travail à proposer.
+L'association devenait excellente pour donner du travail à des gens qu'elle avait de moins en moins le temps d'aider à en trouver ailleurs.
 
-La recyclerie ne pouvait pas absorber vingt-deux personnes de plus sans recevoir vingt-deux fois plus de meubles. Le conditionnement, de son côté, n'avait pas reçu de commande lui permettant de conditionner une telle quantité de bonnes intentions.
+— Vous avez essayé le vendredi ? je lui ai demandé.
 
-Restait la question des frais communs. La fermeture ferait disparaître certaines dépenses, mais pas la totalité des locaux administratifs, des logiciels, de la direction et des fonctions d'accompagnement mutualisées. L'association risquait de se retrouver avec moins d'activités pour supporter des charges presque aussi obstinées.
+Elle m'a montré le vendredi.
 
-Un calcul de fermeture fut demandé. Il devait tenir compte des recettes perdues, des coûts réellement évités, des postes éventuellement redéployés, des engagements sociaux et des frais de sortie.
+Il y avait déjà des gens qui devaient venir le mardi.
 
-La taille, nouvelle mission sociale
+J'ai cessé de l'aider.
 
-La présidente ajouta une difficulté. Dans ce territoire fictif, plusieurs financeurs poussaient les acteurs de l'insertion à se rapprocher, à mutualiser leurs fonctions et à atteindre une taille jugée plus solide. Les Nouveaux Départs avaient passé des années à devenir assez grands pour participer à ces discussions sans être uniquement l'objet de la discussion.
+Pascal Coupecourt, le trésorier, avait examiné les comptes. Malgré les commandes, la blanchisserie perdait soixante mille euros par an.
 
-En supprimant la blanchisserie, l'association pourrait perdre une partie de sa capacité d'accueil et de son poids local. Elle assainirait peut-être un compte d'exploitation pour découvrir qu'elle avait affaibli sa position au moment de négocier l'avenir des autres activités.
+Il avait proposé de fermer.
 
-« Nous sommes donc trop déficitaires pour rester grands, mais trop petits pour nous permettre de rétrécir ? » demanda un administrateur.
+J'ai trouvé la proposition assez économique. Elle ne nécessitait même plus de commander de lessive.
 
-La présidente répondit que la situation était plus complexe.
+## Il reste les factures
 
-Un rapprochement avec une structure plus importante fut évoqué. Pour ne pas inquiéter les équipes, la proposition prit aussitôt le nom de « réflexion sur les complémentarités territoriales ».
+Élodie Ventile, la comptable, avait étalé les comptes des trois activités. Je me suis installé à côté de Pascal. Nous étions deux à vouloir économiser de l'argent. Lui connaissait les comptes.
 
-Choisir ce que l'on accepte de perdre
+La blanchisserie faisait 780 000 euros de chiffre d'affaires. Dans le budget étudié, elle recevait aussi 248 130 euros d'aides aux postes occupés et 51 870 euros d'autres produits.
 
-Trois voies restaient ouvertes. Maintenir l'activité en l'état préservait les postes et la présence territoriale, mais risquait d'épuiser les réserves communes. Fermer pouvait arrêter une partie des pertes, sans garantir ni les économies annoncées ni le maintien des parcours. Recentrer la blanchisserie sur des marchés moins nombreux et mieux rémunérés réduirait peut-être son déficit, au risque de faire partir des clients et de laisser des machines disponibles sans travail suffisant pour tous.
+Au total, un million quatre-vingt mille euros de recettes. En face, un million cent quarante mille euros de charges.
 
-Aucune option ne permettait de sauver à la fois le chiffre d'affaires, les postes, la trésorerie, les capacités d'accompagnement et le poids politique de l'association.
+J'ai emprunté un crayon à Élodie et barré la colonne de la blanchisserie.
 
-Il choisit un recentrage sous conditions : renégocier les contrats les moins rémunérateurs, préserver des heures d'accompagnement, vérifier trimestre après trimestre le résultat de l'activité et l'occupation des postes, et discuter des conséquences possibles avec les services de l'État. Une fermeture partielle ou totale resterait envisageable si les pertes continuaient à menacer les autres métiers.
+— Voilà. Soixante mille euros de déficit en moins.
 
-Une baisse présentée comme un progrès
+Elle m'a demandé de lui rendre son crayon.
 
-Il fallut enfin prévenir les partenaires. La direction proposa d'annoncer une réduction volontaire de certains volumes pour mieux protéger les parcours d'insertion et la viabilité de l'ensemble. La chargée de communication préféra « une nouvelle phase de croissance qualitative ».
+Sur les charges de la blanchisserie, 140 000 euros correspondaient à des frais communs : bureaux, administration, logiciel. Des dépenses qu'il faudrait continuer à payer même sans laver de linge.
 
-Le communiqué annonça donc que Les Nouveaux Départs allaient se développer en faisant moins de chiffre d'affaires.
+Élodie m'a montré le bureau voisin. Une salariée y préparait les factures de la blanchisserie et de la recyclerie.
 
-Un financeur demanda aussitôt si cette évolution préserverait la taille critique de l'association. Un autre réclama des indicateurs de croissance. La présidente expliqua qu'elle espérait surtout préserver suffisamment d'emplois et de moyens pour que l'association puisse encore accomplir sa mission.
+— Et son salaire, vous le supprimez aussi ?
 
-On lui répondit que cette ambition était intéressante, mais difficile à faire entrer dans un graphique.
+J'ai regardé la salariée. Elle m'a dit bonjour.
 
-Fiction satirique : association, personnages, territoire, chiffres et arbitrages imaginaires.
+— Non, non. Continuez.
+
+Selon Élodie, après la période de fermeture, un million d'euros de dépenses pourraient disparaître. Mais en perdant toutes les recettes et sans redéployer de poste, l'association aggraverait son résultat annuel de quatre-vingt mille euros.
+
+Élodie avait réparti les 140 000 euros restants sur les deux autres activités.
+
+J'avais réussi à fermer la blanchisserie. Elle n'avait pas réussi à fermer les factures.
+
+Pascal lui a demandé quelles dépenses communes on pouvait économiser. Il faudrait en supprimer au moins quatre-vingt mille euros par an pour ne pas aggraver les comptes. Et les frais de fermeture n'étaient pas encore chiffrés.
+
+Pascal a demandé une nouvelle étude. Il tenait à fermer des dépenses, pas nécessairement des portes.
+
+## Vingt-deux personnes à déplacer
+
+Vingt-deux personnes travaillaient en insertion à la blanchisserie, soit dix-huit équivalents temps plein occupés en moyenne sur l'année.
+
+Pascal a demandé aux autres ateliers combien de personnes ils pouvaient accueillir. À la recyclerie, on lui a répondu qu'on pouvait faire de la place.
+
+— Et leur donner du travail ?
+
+— Ah.
+
+Il a regardé ce qu'il avait à réparer.
+
+Le responsable du conditionnement a demandé à Pascal s'il avait trouvé de nouveaux clients. Pascal lui a répondu qu'il avait trouvé vingt-deux salariés.
+
+— Il me manque les clients.
+
+Même avec du travail, le redéploiement des postes conventionnés devait être examiné avec les services de l'État. Les aides ne changeaient pas d'atelier sur un coup de fil.
+
+Sylvie Tientbon, présidente bénévole, avait une autre inquiétude. Dans leur territoire, des financeurs encourageaient les rapprochements entre structures. Elle venait enfin d'obtenir une place à la table des négociations.
+
+— Si on ferme la blanchisserie, on risque de perdre une partie de notre poids dans les négociations, a-t-elle expliqué.
+
+Pascal a essayé de résumer.
+
+— On est trop déficitaires pour rester grands, mais trop petits pour se permettre de rétrécir ?
+
+Sylvie lui a dit que c'était plus compliqué.
+
+Il a demandé dans quel sens.
+
+La direction envisageait un rapprochement avec une autre structure. Pour rassurer les équipes, le dossier s'appelait « Réflexion sur les complémentarités territoriales ».
+
+Cédric a demandé si ça voulait dire qu'ils risquaient d'être repris.
+
+— C'est une réflexion, a répondu Sylvie.
+
+— Oui, mais vous réfléchissez à quoi ?
+
+Sylvie a refermé le dossier.
+
+## La commande qu'on ne reprendra pas
+
+Élodie et Cédric ont repris les contrats. Certains hôtels payaient correctement et acceptaient des délais raisonnables. D'autres payaient peu et appelaient la veille pour le lendemain.
+
+Un contrat arrivait à échéance. Cédric avait chiffré le coût des trajets, de la lessive et des heures supplémentaires.
+
+Il a reconnu que le client était très satisfait.
+
+Pascal lui a demandé s'il avait essayé de l'être aussi.
+
+Ils envisageaient de laisser partir 120 000 euros de marchés et d'en récupérer 90 000 en négociant les prix et en choisissant mieux les commandes. Le chiffre d'affaires passerait de 780 000 à 750 000 euros.
+
+Élodie prévoyait 75 000 euros d'économies nettes sur les consommations, les transports et les coûts de surcharge.
+
+— On vend moins et on perd moins ? a demandé Sylvie.
+
+— Si on arrive à renégocier, oui.
+
+Si les aides et les autres financements se maintenaient, le déficit pourrait descendre à quinze mille euros. Sans les nouveaux tarifs, il monterait au contraire à cent cinq mille.
+
+— Et si les clients refusent vos nouveaux tarifs ?
+
+— À économies et financements constants, il faut qu'on récupère au moins quarante-cinq mille euros pour pas faire pire qu'aujourd'hui.
+
+Pascal a demandé à Cédric de commencer par téléphoner aux clients avant de leur envoyer les lettres de non-renouvellement.
+
+Myriam voulait prévoir les heures d'accompagnement avant les heures supplémentaires. Encore fallait-il conserver assez de travail pour les salariés.
+
+Le conseil d'administration a voté un recentrage par étapes : contrôler les marges, les postes occupés, les financements et la trésorerie chaque trimestre. Une fermeture restait possible si les pertes menaçaient les autres métiers.
+
+Cédric avait obtenu un meilleur prix sur un autre marché et vérifié qu'il resterait du travail. Il a proposé à son client de revoir le tarif et les délais. Le client a refusé.
+
+L'association n'a pas renouvelé le contrat à son échéance.
+
+Cédric avait perdu un client. Pascal l'a félicité. Ça faisait des années qu'ils lui demandaient d'en trouver.
+
+## La croissance a baissé
+
+Quelques semaines plus tard, je suis revenu. Myriam avait réservé la salle pour les entretiens d'embauche. Cédric a passé la tête par la porte. Un hôtel voulait une livraison supplémentaire le lendemain.
+
+Myriam a attendu qu'il lui demande de déplacer la séance.
+
+Il a dit qu'il venait d'annoncer au client qu'il faudrait attendre.
+
+Puis il est retourné dans son atelier.
+
+Un salarié s'est entraîné à répondre aux questions d'un recruteur. Il avait l'habitude de respecter les délais. Myriam lui a demandé un exemple. Il en avait plusieurs.
+
+Les résultats financiers restaient inconnus. La chargée de communication, elle, avait déjà trouvé comment présenter la stratégie.
+
+Elle avait intitulé son document « Une nouvelle phase de croissance qualitative ».
+
+J'ai demandé à Sylvie si ça voulait dire qu'ils allaient grandir.
+
+— Pas en chiffre d'affaires.
+
+— En nombre de salariés ?
+
+— On espère surtout pouvoir garder les postes.
+
+Sylvie voulait garder les moyens d'accompagner les salariés sans mettre en péril les autres ateliers.
+
+Un financeur lui a demandé quels seraient les indicateurs de croissance.
+
+Elle lui a répondu qu'elle espérait surtout pouvoir continuer à faire son boulot.
+
+On lui a répondu que cette ambition était intéressante, mais difficile à faire entrer dans un graphique.

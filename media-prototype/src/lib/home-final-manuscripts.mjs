@@ -2,6 +2,14 @@
 // Modifier uniquement à réception d'un figeage et après vérification Drive/Markdown. Pas de comparaison numérique de versions.
 export const finalManuscripts = [
   {
+    "id": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+    "version": "V2.0",
+    "source": "1ENQxUs4Ekox9mhJre_Y2IXeYIoeF31NbQav3jkAH4Ns",
+    "date": "2026-11-29",
+    "fingerprint": "ba11e373",
+    "status": "integrated"
+  },
+  {
     "id": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux",
     "version": "V2.0",
     "source": "1UNIExmDb9t8e_lU0xwYFKVbU2Xadgcbfn1XjP_-Yuf8",
