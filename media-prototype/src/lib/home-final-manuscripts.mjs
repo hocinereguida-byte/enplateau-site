@@ -2,6 +2,14 @@
 // Modifier uniquement à réception d'un figeage et après vérification Drive/Markdown. Pas de comparaison numérique de versions.
 export const finalManuscripts = [
   {
+    "id": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+    "version": "V2.1",
+    "source": "18xXyFZHY2AH712LMegS4QSTBeV3D6QT9fe7WXljiIAw",
+    "date": "2026-11-29",
+    "fingerprint": "39b8f436",
+    "status": "integrated"
+  },
+  {
     "id": "energie/ene-c5-e02-alain-chossadouille",
     "version": "V2.0",
     "source": "1gZa-KFuwJMpdALj2LcQLTacfIc-g8OE_nVdBTiloG40",

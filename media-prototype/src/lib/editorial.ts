@@ -296,6 +296,9 @@ export const cycleBriefs: Record<string, { ambition: string; enjeux_et_arbitrage
 };
 
 export const conversations: Record<string, Record<string, string>> = {
+  mobilites: {
+    C2: "Organiser l'offre de mobilité des voyageurs",
+  },
   energie: {
     C5: "Financement et équilibre économique des infrastructures énergétiques",
   },
@@ -365,6 +368,13 @@ export const conversations: Record<string, Record<string, string>> = {
 };
 
 export const contexts: Record<string, Record<string, string>> = {
+  mobilites: {
+    'C2-U1': "Mobilité urbaine",
+    'C2-U2': "Mobilité périurbaine",
+    'C2-U3': "Mobilité rurale",
+    'C2-U4': "Mobilité interurbaine nationale",
+    'C2-U5': "Mobilité internationale",
+  },
   energie: {
     'C5-E': "Préserver l’équilibre économique",
   },

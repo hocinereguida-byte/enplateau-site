@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../content/articles');
 const records = [
+  "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio.md|MOB-C2-U3-STR-01|mobilites|V2.1|strategie-gouvernance|MOB-C2-U3||C2-U3|entretien|grand-entretien|18xXyFZHY2AH712LMegS4QSTBeV3D6QT9fe7WXljiIAw",
   "energie/ene-c5-e02-alain-chossadouille.md|ENE-C5-E02|energie|V2.0|strategie-gouvernance|ENE-C5-E||C5-E|entretien|grand-entretien|1gZa-KFuwJMpdALj2LcQLTacfIc-g8OE_nVdBTiloG40",
   "recherche-innovation/cmd-naf-17.md|CMD-NAF-17|recherche-innovation|V1.1|strategie-gouvernance|REC-C2-U1||C2-U1|entretien|grand-entretien|1V4oP-WmjZF5DhhGP9j_9y0mn9g6tmZn4NmayAKjDgKc",
   "numerique-telecom/cmd-naf-16.md|CMD-NAF-16|numerique-telecom|V2.0|operations-organisation|NUM-C4-U1||C4-U1|chronique|chronique|15pWJlH0lKrJkEscSQS-aMVye2h3CiNFW6uL_UyYJ2jo",
@@ -63,9 +64,10 @@ for (const r of records) {
   try { source = readFileSync(join(root,r.path),'utf8'); } catch { errors.push('Fichier manquant : '+r.path); continue; }
   const d = parse(source);
   if (!d) { errors.push('Frontmatter absent : '+r.path); continue; }
-  const tests = {code_editorial:r.code,cycle:r.cycle,conversation:r.code==='ENE-C5-E02'?'C5':r.code==='CMD-NAF-09'?'C3':r.code==='CMD-NAF-10'?'C5':r.code==='CMD-NAF-11'?'C2':r.code==='CMD-NAF-12'?'C5':r.code==='CMD-NAF-13'?'C4':r.code==='CMD-NAF-14'?'C7':r.code==='CMD-NAF-15'?'C5':r.code==='CMD-NAF-16'?'C4':r.code==='CMD-NAF-17'?'C2':['tourisme','banque-financement','ess'].includes(r.cycle)?'C2':r.cycle==='commerce'?'C3':'C1',source_document_version:r.version,unite_programmation:r.unit,contexte:r.context,format:r.format,statut_editorial:'prepublication'};
+  const tests = {code_editorial:r.code,cycle:r.cycle,conversation:r.code==='MOB-C2-U3-STR-01'?'C2':r.code==='ENE-C5-E02'?'C5':r.code==='CMD-NAF-09'?'C3':r.code==='CMD-NAF-10'?'C5':r.code==='CMD-NAF-11'?'C2':r.code==='CMD-NAF-12'?'C5':r.code==='CMD-NAF-13'?'C4':r.code==='CMD-NAF-14'?'C7':r.code==='CMD-NAF-15'?'C5':r.code==='CMD-NAF-16'?'C4':r.code==='CMD-NAF-17'?'C2':['tourisme','banque-financement','ess'].includes(r.cycle)?'C2':r.cycle==='commerce'?'C3':'C1',source_document_version:r.version,unite_programmation:r.unit,contexte:r.context,format:r.format,statut_editorial:'prepublication'};
   if (r.perspective) { tests.perspective_principale=r.perspective; tests.genre_narratif=r.genre; }
   if (r.family) tests.famille_decisionnelle=r.family;
+  if (r.code==='MOB-C2-U3-STR-01') { tests.angle="Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='ENE-C5-E02') { tests.angle='Adaptation du modèle de rémunération'; tests.autorisation_publication='preproduction_uniquement'; }
   for (const [key,value] of Object.entries(tests)) if (d[key] !== value) errors.push(r.code+' : '+key+' attendu '+JSON.stringify(value)+', trouvé '+JSON.stringify(d[key]));
   if (r.code === 'IMM-C1-RC-04' && d.title !== "Un promoteur veut acheter des murs. Il aurait préféré qu'ils soient vides.") errors.push('Titre Édouard V1.2 bis différent du titre validé');
