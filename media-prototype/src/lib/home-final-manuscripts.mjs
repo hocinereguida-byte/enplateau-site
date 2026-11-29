@@ -2,6 +2,14 @@
 // Modifier uniquement à réception d'un figeage et après vérification Drive/Markdown. Pas de comparaison numérique de versions.
 export const finalManuscripts = [
   {
+    "id": "emploi-travail/cmd-naf-13",
+    "version": "V2.1",
+    "source": "18xOchoD1Pm-_1hqXlHG2iviVP4qVRuyA2fzopKSB4YE",
+    "date": "2026-11-29",
+    "fingerprint": "abb45fed",
+    "status": "integrated"
+  },
+  {
     "id": "banque-financement/ban-c2-u1-fin-01-etienne-valbrun",
     "version": "V2.1",
     "source": "18dogE-MrqUDgm_IFNqD_m-5Zd7qCpVVlNcw3ue-OL3U",

@@ -12,7 +12,7 @@ const records = [
   "numerique-telecom/cmd-naf-16.md|CMD-NAF-16|numerique-telecom|V2.0|operations-organisation|NUM-C4-U1||C4-U1|chronique|chronique|15pWJlH0lKrJkEscSQS-aMVye2h3CiNFW6uL_UyYJ2jo",
   "culture-medias/cmd-naf-15.md|CMD-NAF-15|culture-medias|V1.0|finance-investissement|CUL-C5-U1||C5-U1|entretien|grand-entretien|1v2s-obgiGP70_l44QP6w4gEXXGVdWd20kGIeik6nBV4",
   "action-publique/cmd-naf-14.md|CMD-NAF-14|action-publique|V2.0|droit-regulation|ACT-C7-U1||C7-U1|chronique|chronique|1YW5LWEYRs1EC4uwocz_xcnfrgTQGkZzsw5C_Hg4lBK0",
-  "emploi-travail/cmd-naf-13.md|CMD-NAF-13|emploi-travail|V3|finance-investissement|EMP-C4-U1||C4-U1|entretien|grand-entretien|1iQP_5UgcqYPgvJGRqm1Fv3g_8qjPDp7P3acXx9NLMBk",
+  "emploi-travail/cmd-naf-13.md|CMD-NAF-13|emploi-travail|V2.1|finance-investissement|EMP-C4-U1||C4-U1|entretien|grand-entretien|18xOchoD1Pm-_1hqXlHG2iviVP4qVRuyA2fzopKSB4YE",
   "education-formation/cmd-naf-12.md|CMD-NAF-12|education-formation|V2.1|strategie-gouvernance|EDU-C5-U1||C5-U1|chronique|chronique|1WCeKO93VF3PmCLOofcxyL322Ls9yQV1YOK9sWYpUuxE",
   "social-medicosocial/cmd-naf-11.md|CMD-NAF-11|social-medicosocial|V2.0|strategie-gouvernance|SOC-C2-U1||C2-U1|entretien|grand-entretien|1XjkBU8Znsj_wR8BQAPxvSwiOvc3TiK-7HXX9eizDJkw",
   "sante/cmd-naf-10.md|CMD-NAF-10|sante|V3|operations-organisation|SAN-C5-U1||C5-U1|chronique|chronique|1eQATanyDutSrlncbRZSRyCpdZ-vVdE3yEXgWl1RS1J4",
@@ -67,6 +67,7 @@ for (const r of records) {
   const tests = {code_editorial:r.code,cycle:r.cycle,conversation:r.code==='MOB-C2-U3-STR-01'?'C2':r.code==='ENE-C5-E02'?'C5':r.code==='CMD-NAF-09'?'C3':r.code==='CMD-NAF-10'?'C5':r.code==='CMD-NAF-11'?'C2':r.code==='CMD-NAF-12'?'C5':r.code==='CMD-NAF-13'?'C4':r.code==='CMD-NAF-14'?'C7':r.code==='CMD-NAF-15'?'C5':r.code==='CMD-NAF-16'?'C4':r.code==='CMD-NAF-17'?'C2':['tourisme','banque-financement','ess'].includes(r.cycle)?'C2':r.cycle==='commerce'?'C3':'C1',source_document_version:r.version,unite_programmation:r.unit,contexte:r.context,format:r.format,statut_editorial:'prepublication'};
   if (r.perspective) { tests.perspective_principale=r.perspective; tests.genre_narratif=r.genre; }
   if (r.family) tests.famille_decisionnelle=r.family;
+  if (r.code==='CMD-NAF-13') { tests.angle="Financer un accompagnement intensif malgré des sorties différées"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='BAN-C2-U1-FIN-01') { tests.angle="Allonger l'échéance ou demander des garanties supplémentaires"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='MOB-C2-U3-STR-01') { tests.angle="Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='ENE-C5-E02') { tests.angle='Adaptation du modèle de rémunération'; tests.autorisation_publication='preproduction_uniquement'; }
