@@ -2,6 +2,14 @@
 // Modifier uniquement à réception d'un figeage et après vérification Drive/Markdown. Pas de comparaison numérique de versions.
 export const finalManuscripts = [
   {
+    "id": "banque-financement/ban-c2-u1-fin-01-etienne-valbrun",
+    "version": "V2.1",
+    "source": "18dogE-MrqUDgm_IFNqD_m-5Zd7qCpVVlNcw3ue-OL3U",
+    "date": "2026-11-29",
+    "fingerprint": "9bcbdd10",
+    "status": "integrated"
+  },
+  {
     "id": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
     "version": "V2.1",
     "source": "18xXyFZHY2AH712LMegS4QSTBeV3D6QT9fe7WXljiIAw",

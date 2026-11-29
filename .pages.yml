@@ -759,6 +759,84 @@ content:
   - *id013
   - *id014
 
+- name: articles_banque_financement
+  label: Articles — Banque, financement, investissement et assurance (préproduction)
+  type: collection
+  path: content/articles/banque-financement
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: banque-financement
+    options:
+      values:
+      - name: banque-financement
+        label: Banque, financement, investissement et assurance
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C2
+        label: C2 — Accorder et restructurer les crédits
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C2-U1
+        label: C2-U1 — Entreprise rentable mais en tension de trésorerie
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - *id013
+  - *id014
+
 - name: articles_mobilites
   label: Articles — Mobilités et logistique (préproduction)
   type: collection
