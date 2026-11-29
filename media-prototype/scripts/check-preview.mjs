@@ -734,6 +734,28 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  if(field('contexte')!=='C4-U1'||field('unite_programmation')!=='EMP-C4-U1'||field('angle')!=="Financer un accompagnement intensif malgré des sorties différées"||field('publication_date')!=='2026-11-10T01:00:00+01:00'||field('autorisation_publication')!=='preproduction_uniquement'||! /name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Gérard Dembauche : classification ou indexation incorrecte.');
  }
 
+
+ // Arnaud Lambissieux V2.0 — création originale Services aux entreprises.
+ {
+ const slug='services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux',href='/media/articles/'+slug+'/',html=read('media/articles/'+slug+'/index.html');
+ const source=fs.readFileSync(path.resolve('../content/articles/'+slug+'.md'),'utf8');
+ const front=source.match(/^---\n([\s\S]*?)\n---\n\n([\s\S]*)$/);
+ const field=k=>JSON.parse(front[1].split('\n').find(l=>l.startsWith(k+': ')).slice(k.length+2));
+ const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
+ const story=html.match(/<article\b[^>]*data-article-id="services-entreprises\/b2b-c1-u2-str-01-arnaud-lambissieux"[^>]*>([\s\S]*?)<\/article>/i)?.[1]??'';
+ const rendered=[...story.matchAll(/<(p|h2)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>(m[1]==='h2'?'## ':m[0].includes('class="lambissieux-dialogue-line"')?'— ':'')+decode(m[2].replace(/<[^>]*>/g,'')));
+ const expected=front[2].trim().split(/\n\n/);
+ const full=[field('title'),field('summary'),field('signature_auteur'),'Fiction satirique · Les interrogatoires',...expected.map(x=>x.replace(/^## /,'')),field('source_notice')];
+ if(JSON.stringify(rendered)!==JSON.stringify(expected)||full.length!==121||full.join('\n').length!==11274||expected.filter(x=>x.startsWith('## ')).length!==5||(story.match(/class="lambissieux-dialogue-line"/g)||[]).length!==71||expected.at(-1)!=="— Douze mille euros l'astérisque. Vous avez intérêt à le mettre en gros.")errors.push('Arnaud Lambissieux : texte ou structure non concordants.');
+ const speakers=[...story.matchAll(/class="interview-speaker">([^<]+)<\/span>/g)].map(m=>decode(m[1]));
+ if(JSON.stringify(speakers)!==JSON.stringify(["Jean Toksik","Arnaud Lambissieux","Jean Toksik","Jean Toksik","Arnaud Lambissieux","Jean Toksik","Arnaud Lambissieux","Jean Toksik","Arnaud Lambissieux","Jean Toksik","Jean Toksik","Julien Campagnol","Jean Toksik","Julien Campagnol","Jean Toksik","Julien Campagnol","Julien Campagnol","Jean Toksik","Julien Campagnol","Jean Toksik","Julien Campagnol","Matthieu Chouyastress","Jean Toksik","Matthieu Chouyastress","Jean Toksik","Claire Chaudevant","Jean Toksik","Claire Chaudevant","Lin Xiaoyu","Claire Chaudevant","Lin Xiaoyu","Jean Toksik","Claire Chaudevant","Lin Xiaoyu","Lin Xiaoyu","Jean Toksik","Jean Toksik","Matthieu Chouyastress","Jean Toksik","Matthieu Chouyastress","Jean Toksik","Matthieu Chouyastress","Jean Toksik","Matthieu Chouyastress","Jean Toksik","Matthieu Chouyastress","Jean Toksik","Arnaud Lambissieux","Jean Toksik","Jean Toksik","Arnaud Lambissieux","Jean Toksik","Arnaud Lambissieux","Jean Toksik","Arnaud Lambissieux","Jean Toksik","Arnaud Lambissieux","Jean Toksik","Arnaud Lambissieux","Jean Toksik","Arnaud Lambissieux","Jean Toksik","Arnaud Lambissieux","Lin Xiaoyu","Jean Toksik","Matthieu Chouyastress","Jean Toksik","Arnaud Lambissieux","Jean Toksik","Arnaud Lambissieux","Jean Toksik"]))errors.push('Arnaud Lambissieux : attribution des répliques incorrecte.');
+ const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1]??'',lead=html.match(/<p class="lead">([\s\S]*?)<\/p>/)?.[1]??'';
+ const signature=html.match(/<section\b[^>]*aria-label="Signature de l’auteur"[^>]*>([\s\S]*?)<\/section>/)?.[1]??'';
+ if(decode(h1)!==field('title')||decode(lead)!==field('summary')||!decode(html).includes(field('source_notice'))||!html.includes('Fiction satirique · Les interrogatoires')||!signature.includes('<h2>Jean Toksik</h2>')||!signature.includes('href="/media/auteurs/jean-toksik/"')||field('source_document_version')!=='V2.0'||field('signature_auteur')!=='Jean Toksik'||/<img\b[^>]*class="hero hero-editorial"/.test(html))errors.push('Arnaud Lambissieux : métadonnées ou visuel incorrects.');
+ for(const page of ['media/publications/index.html','media/cycles/services-entreprises/index.html','media/cycles/services-entreprises/conversations/C1/index.html','media/cycles/services-entreprises/contextes/C1-U2/index.html','media/scenes/index.html','media/lectures/strategie-gouvernance/index.html','media/auteurs/jean-toksik/index.html'])if(!read(page).includes(href))errors.push('Arnaud Lambissieux : navigation incorrecte '+page);
+ if(field('contexte')!=='C1-U2'||field('unite_programmation')!=='B2B-C1-U2'||field('angle')!=="Accepter pour apprendre ou refuser pour protéger la réputation"||field('autorisation_publication')!=='preproduction_uniquement'||! /name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Arnaud Lambissieux : classification ou indexation incorrecte.');
+ }
+
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('Recette préproduction réussie : '+required.length+' chemins clés et '+articleCount+' articles ; indexation désactivée.');
 

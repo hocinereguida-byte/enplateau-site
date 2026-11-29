@@ -2,6 +2,14 @@
 // Modifier uniquement à réception d'un figeage et après vérification Drive/Markdown. Pas de comparaison numérique de versions.
 export const finalManuscripts = [
   {
+    "id": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux",
+    "version": "V2.0",
+    "source": "1UNIExmDb9t8e_lU0xwYFKVbU2Xadgcbfn1XjP_-Yuf8",
+    "date": "2026-11-29",
+    "fingerprint": "6606f7d1",
+    "status": "integrated"
+  },
+  {
     "id": "emploi-travail/cmd-naf-13",
     "version": "V2.1",
     "source": "18xOchoD1Pm-_1hqXlHG2iviVP4qVRuyA2fzopKSB4YE",

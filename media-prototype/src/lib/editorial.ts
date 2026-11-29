@@ -296,6 +296,9 @@ export const cycleBriefs: Record<string, { ambition: string; enjeux_et_arbitrage
 };
 
 export const conversations: Record<string, Record<string, string>> = {
+  'services-entreprises': {
+    C1: "Définir l'offre et la proposition de valeur",
+  },
   mobilites: {
     C2: "Organiser l'offre de mobilité des voyageurs",
   },
@@ -368,6 +371,9 @@ export const conversations: Record<string, Record<string, string>> = {
 };
 
 export const contexts: Record<string, Record<string, string>> = {
+  'services-entreprises': {
+    'C1-U2': "Client demande une mission hors expertise",
+  },
   mobilites: {
     'C2-U1': "Mobilité urbaine",
     'C2-U2': "Mobilité périurbaine",

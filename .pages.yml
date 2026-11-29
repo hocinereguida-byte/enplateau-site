@@ -928,6 +928,97 @@ content:
   - *id013
   - *id014
 
+- name: articles_services_entreprises
+  label: Articles — Services aux entreprises (préproduction)
+  type: collection
+  path: content/articles/services-entreprises
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: services-entreprises
+    options:
+      values:
+      - name: services-entreprises
+        label: Services aux entreprises
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C1
+        label: C1 — Définir l'offre et la proposition de valeur
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C1-U2
+        label: C1-U2 — Client demande une mission hors expertise
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
+  - name: tag_1
+    label: Tag 1
+    type: string
+  - name: tag_2
+    label: Tag 2
+    type: string
+  - name: tag_3
+    label: Tag 3
+    type: string
+  - *id009
+  - *id013
+  - *id014
+
 - name: articles_mobilites
   label: Articles — Mobilités et logistique (préproduction)
   type: collection

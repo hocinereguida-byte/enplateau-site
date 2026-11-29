@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../content/articles');
 const records = [
+  "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux.md|B2B-C1-U2-STR-01|services-entreprises|V2.0|strategie-gouvernance|B2B-C1-U2||C1-U2|entretien|grand-entretien|1UNIExmDb9t8e_lU0xwYFKVbU2Xadgcbfn1XjP_-Yuf8",
   "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio.md|MOB-C2-U3-STR-01|mobilites|V2.1|strategie-gouvernance|MOB-C2-U3||C2-U3|entretien|grand-entretien|18xXyFZHY2AH712LMegS4QSTBeV3D6QT9fe7WXljiIAw",
   "energie/ene-c5-e02-alain-chossadouille.md|ENE-C5-E02|energie|V2.0|strategie-gouvernance|ENE-C5-E||C5-E|entretien|grand-entretien|1gZa-KFuwJMpdALj2LcQLTacfIc-g8OE_nVdBTiloG40",
   "recherche-innovation/cmd-naf-17.md|CMD-NAF-17|recherche-innovation|V1.1|strategie-gouvernance|REC-C2-U1||C2-U1|entretien|grand-entretien|1V4oP-WmjZF5DhhGP9j_9y0mn9g6tmZn4NmayAKjDgKc",
@@ -67,6 +68,7 @@ for (const r of records) {
   const tests = {code_editorial:r.code,cycle:r.cycle,conversation:r.code==='MOB-C2-U3-STR-01'?'C2':r.code==='ENE-C5-E02'?'C5':r.code==='CMD-NAF-09'?'C3':r.code==='CMD-NAF-10'?'C5':r.code==='CMD-NAF-11'?'C2':r.code==='CMD-NAF-12'?'C5':r.code==='CMD-NAF-13'?'C4':r.code==='CMD-NAF-14'?'C7':r.code==='CMD-NAF-15'?'C5':r.code==='CMD-NAF-16'?'C4':r.code==='CMD-NAF-17'?'C2':['tourisme','banque-financement','ess'].includes(r.cycle)?'C2':r.cycle==='commerce'?'C3':'C1',source_document_version:r.version,unite_programmation:r.unit,contexte:r.context,format:r.format,statut_editorial:'prepublication'};
   if (r.perspective) { tests.perspective_principale=r.perspective; tests.genre_narratif=r.genre; }
   if (r.family) tests.famille_decisionnelle=r.family;
+  if (r.code==='B2B-C1-U2-STR-01') { tests.angle="Accepter pour apprendre ou refuser pour protéger la réputation"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='CMD-NAF-13') { tests.angle="Financer un accompagnement intensif malgré des sorties différées"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='BAN-C2-U1-FIN-01') { tests.angle="Allonger l'échéance ou demander des garanties supplémentaires"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='MOB-C2-U3-STR-01') { tests.angle="Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité"; tests.autorisation_publication='preproduction_uniquement'; }
