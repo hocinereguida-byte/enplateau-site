@@ -99,10 +99,10 @@ export const finalManuscripts = [
   },
   {
     "id": "industrie/ind-c1-cst-05-brouillon",
-    "version": "V1.9",
-    "source": "1r5ydPbdkyUOf4iT58_T-ZtMRlE5fznqWrEETuEKzR50",
-    "date": "2026-11-27",
-    "fingerprint": "2b3a4da8",
+    "version": "V2.0",
+    "source": "1_L0aJaSLkw_qGP1wEF3Q4wM2ymZi4W4mEjZDzfAW-RA",
+    "date": "2026-11-30",
+    "fingerprint": "691d86ff",
     "status": "integrated"
   },
   {

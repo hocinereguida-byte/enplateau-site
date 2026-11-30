@@ -11,7 +11,7 @@ lecture_principale: "finance-investissement"
 statut_editorial: "prepublication"
 published: true
 publication_date: "2026-10-27T15:00:00+01:00"
-updated_date: "2026-11-27"
+updated_date: "2026-11-30"
 mise_en_avant: "standard"
 affichage_accueil: "automatique"
 affichage_rubrique: "automatique"
@@ -21,18 +21,18 @@ tag_3: "Financement industriel"
 tag_4: "Contrats commerciaux"
 tag_5: "Croissance industrielle"
 source_notice: "Personnages, entreprise, localisation générale, dialogues et chiffres du scénario inventés."
-methodology_specific: "Laurent Dafdaf / Winnie Bouba V1.9 définitive. Source https://docs.google.com/document/d/1r5ydPbdkyUOf4iT58_T-ZtMRlE5fznqWrEETuEKzR50/edit ; PV https://docs.google.com/document/d/1924RbWe3y4qQos4xYybwCdTek5qhbxPs4oRqeFD5vGY/edit ; passation https://docs.google.com/document/d/1N71q94wSCHaM8NUTVI53affvow05Y7MDJM0YA8Csngc/edit. Matrice 144 : 111 C, 7 PC, 0 NC, 5 NV, 21 NA. Une seule réplique modifiée, contrats des jeunes artistes ; D1 favorable avec réserve historique sur ancienneté, D2 favorable sous limites, singularité sur périmètre comparé. Corps/intertitres 18 257 caractères hors signature et séparateurs ; dérogation +9 257. 335 répliques (dont préfixes explicites), 50 didascalies, 6 intertitres ; visuel historique conservé. 19072 caractères, 395 paragraphes du document Drive (sauts simples). GO technique groupé pour préproduction uniquement ; aucun bon à publier. Réserves du PV et recette visuelle restent applicables."
-source_document_url: "https://docs.google.com/document/d/1r5ydPbdkyUOf4iT58_T-ZtMRlE5fznqWrEETuEKzR50/edit"
-source_document_version: "V1.9"
-validation_narrative: "laurent_winnie_v19_visa_litteraire_favorable"
-validation_documentaire: "laurent_winnie_v19_d1_reserve_mineure_d2_sous_limites_pv_26_11_2026"
+methodology_specific: "Winnie Bouba V2.0, Grand Entretien définitif figé sous réserves le 30 novembre 2026. Visa littéraire interne (comité simulé) 95/100 ; D1 favorable avec réserve mineure sur l'ancienneté dans la fonction ; D2 favorable sous hypothèses et réserves ; singularité favorable ciblée. Audit différentiel 144 critères : 111 C, 7 PC, 0 NC, 5 NV, 21 NA ; 70 constats actualisés et 74 reconduits. 13 412 caractères du corps/intertitres hors LF, 270 paragraphes document, 232 prises de parole, 28 didascalies, 6 H2 ; dérogation +4 412 acceptée. Réserves : tests lecteurs externes, lecture humaine orale, comparaison exhaustive, contrats, trésorerie et conditions de travail réels non certifiés ; deux URL historiques/directes non accessibles, alternatives documentées au PV. GO technique préproduction uniquement ; aucun bon à publier public."
+source_document_url: "https://docs.google.com/document/d/1_L0aJaSLkw_qGP1wEF3Q4wM2ymZi4W4mEjZDzfAW-RA/edit"
+source_document_version: "V2.0"
+validation_narrative: "laurent_winnie_v20_visa_litteraire_95_100"
+validation_documentaire: "laurent_winnie_v20_d1_reserve_mineure_d2_sous_hypotheses_reserves_pv_30_11_2026"
 autorisation_publication: "preproduction_uniquement"
 genre_narratif: "grand-entretien"
 signature_auteur: "Winnie Bouba"
 code_editorial: "IND-C1-CST-05"
 unite_programmation: "IND-C1-CST"
 perspective_principale: "finance-investissement"
-validation_document_url: "https://docs.google.com/document/d/1924RbWe3y4qQos4xYybwCdTek5qhbxPs4oRqeFD5vGY/edit"
+validation_document_url: "https://docs.google.com/document/d/1dwupnfA3ttFSiz11YYBM3Oankvm3N-1mfXNinuWsvwM/edit"
 seo:
   image_alt: "Une clé industrielle démesurée, une petite tirelire et une coupe de champagne symbolisent le contraste entre l’ambition commerciale et les moyens financiers."
 ---
@@ -49,19 +49,13 @@ Par Winnie Bouba
 
 — Vous en avez pourtant installé beaucoup.
 
-— Ah ! Il commence déjà !
-
 (Winnie se tourne vers Dylan Raccord, son cameraman.)
 
 — Dylan, cadre un peu plus large. On voit pas ma montre.
 
 (Dylan recule légèrement.)
 
-— Voilà. Bon, Laurent. Directeur financier d'une boîte de deux cents personnes. Ça gagne combien, ça ?
-
-— Vous voulez connaître mon salaire ?
-
-— Bah ouais ! On est entre nous !
+— Bon, Laurent. Directeur financier d'une boîte de deux cents personnes. Ça gagne combien, ça ?
 
 — Je préfère ne pas vous le dire.
 
@@ -69,17 +63,9 @@ Par Winnie Bouba
 
 — C'est possible.
 
-— Comment ça, « c'est possible » ?
-
-— Je ne connais pas vos revenus.
-
 — Mais tu sais qui je suis, quand même ?
 
 — Oui. Votre assistante m'a envoyé votre biographie.
-
-— Ah ! Tu l'as lue ?
-
-— Oui.
 
 — Et alors ?
 
@@ -106,10 +92,6 @@ Par Winnie Bouba
 — Et toi ?
 
 — J'ai demandé combien il fallait dépenser avant que le client commence à nous payer.
-
-— Oh nan ! Laurent ! Mais t'es un enfer, toi !
-
-— Pourquoi ?
 
 — Imagine, je fais un concert à l'Olympia. Salle pleine, tout le monde crie mon nom, et toi tu débarques : « Excusez-moi, monsieur Bouba, mais qui rembourse les éclairages ? »
 
@@ -143,33 +125,13 @@ Par Winnie Bouba
 
 — Nous en avions. Pas assez pour payer toutes les dépenses au moment où elles arrivaient.
 
-(Winnie se gratte la tête.)
-
-— Ah ouais... Mais là, je vois très bien. Moi, quand je tourne un clip, je paie le réal, les figurants, les locations, les voitures... Après, le clip sort, ça fait des vues, et je récupère mon argent.
-
-— Vous le récupérez systématiquement ?
-
-— Bon, Laurent, commence pas.
-
-— Je vous pose la question.
-
-— Ça dépend des clips ! Des fois ça explose, des fois... Bon. C'est le métier.
+— Ah ouais... Mais là, je vois très bien. Moi, quand je tourne un clip, je paie le réal, les figurants, les locations...
 
 — Et comment financez-vous le tournage ?
 
 — Avec mes cachets, les avances, les partenariats...
 
 — Donc vous devez aussi disposer de l'argent avant de connaître les recettes.
-
-(Winnie s'interrompt.)
-
-— Ouais. Mais moi, c'est de la musique. Vous, c'est du métal.
-
-— La difficulté de trésorerie peut être comparable.
-
-— Eh ben voilà ! Tu vois qu'on se comprend !
-
-(Winnie se redresse.)
 
 — Moi, une fois, j'avais un partenariat avec une marque de boissons. Un showcase privé. J'avais déjà réservé un rooftop, fait venir un DJ, commandé une énorme pancarte avec mon blaze.
 
@@ -189,41 +151,17 @@ Par Winnie Bouba
 
 (Silence.)
 
-— Bon. On va revenir à ton usine, Laurent.
-
-— Très bien.
-
-— Qui a merdé avec les chiffres ?
+— Bon. On va revenir à ton usine, Laurent. Qui a merdé avec les chiffres ?
 
 — Pendant la négociation, les premières livraisons ont été avancées. Nous n'avons pas correctement recalculé le besoin de trésorerie.
-
-— Mais tu savais que les dates avaient bougé ?
-
-— Oui.
-
-— Et t'as pas refait les calculs ?
-
-— Pas correctement.
-
-— Mais attends ! C'est pas ton boulot, les calculs ?
-
-— Entre autres.
 
 — Et vous aviez pas une procédure pour éviter ça ?
 
 — Si. J'avais d'ailleurs participé à sa mise en place.
 
-— Mais nan !
-
-— Si.
-
 — Oh le délire ! Le mec, il fait une procédure pour empêcher les problèmes. Après, le problème arrive, et...
 
 — Je reconnais que nous avons mal appliqué cette procédure.
-
-— Laurent ! Attends, je suis en train de raconter !
-
-— Pardon.
 
 — Donc là, tu rejettes la faute sur qui ? Les commerciaux ? Le directeur ?
 
@@ -247,25 +185,13 @@ Par Winnie Bouba
 
 — Pour l'ensemble du contrat.
 
-— Wouah ! Vous construisez quoi avec ça, un pays ?
-
-— Des pièces industrielles.
-
 — Ouais, j'avais compris ! Et le fournisseur, il pouvait pas attendre un peu pour être payé ?
 
 — Il acceptait de réserver le métal, mais seulement jusqu'au lendemain midi.
 
-— Comment ça ? Il te laisse même pas deux jours ?
-
-— Pour confirmer l'achat, non.
-
 — Et toi ?
 
 — Je voulais suspendre certains achats pendant quarante-huit heures, pour vérifier ce que nous pouvions financer.
-
-— Mais ça tombe pas du tout bien, ton truc !
-
-— Non.
 
 — Et la banque ?
 
@@ -279,23 +205,9 @@ Par Winnie Bouba
 
 — Un contrat n'est pas de l'argent disponible.
 
-(Winnie grimace.)
-
 — Vous les financiers, c'est quand même particulier. T'as gagné le contrat, mais t'as pas gagné l'argent.
 
 — Exactement.
-
-— Ça, chez nous, ça arrive aussi avec les maisons de disques. On t'annonce un gros projet, on te promet une avance, tout le monde te félicite... Et après, t'appelles ton producteur pour savoir quand l'argent tombe.
-
-— Et que vous répond-il ?
-
-— « On finalise. »
-
-— Je vois.
-
-— Ah, tu vois ! Donc pourquoi ton fournisseur, il pouvait pas finaliser, lui aussi ?
-
-— Parce qu'il devait payer ses propres fournisseurs.
 
 — Et ton client, frère ? Il pouvait pas te lâcher un peu de thunes avant ?
 
@@ -304,10 +216,6 @@ Par Winnie Bouba
 — Et ?
 
 — Il n'avait pas encore accepté.
-
-— Aïe aïe aïe... Mais tout le monde veut son pognon dans ton histoire !
-
-— Nous aussi.
 
 Dylan — Winnie, en parlant de ça...
 
@@ -337,16 +245,6 @@ Winnie — Et ça fait deux jours que je te dis que ça arrive !
 
 — Cela ne change pas sa dépense.
 
-(Winnie fixe Laurent.)
-
-— Toi, faut vraiment pas t'emmener en studio. Tu vas demander au beatmaker un plan de trésorerie avant qu'il lance l'instru.
-
-— Ce ne serait pas forcément inutile.
-
-— Mais nan, Laurent ! C'était une vanne !
-
-(Laurent boit une gorgée d'eau.)
-
 — Bon. Si tu prends pas ton métal, il se passe quoi ?
 
 — Nous risquons de perdre la réservation et de manquer les premières livraisons.
@@ -363,12 +261,6 @@ Winnie — Et ça fait deux jours que je te dis que ça arrive !
 
 — Parce que nous pouvions aussi acheter seulement une partie.
 
-(Winnie s'interrompt.)
-
-— Ah !
-
-(Il regarde Laurent.)
-
 — Attends... C'est pas con !
 
 — Nous avons commandé uniquement le métal nécessaire au premier lot de fabrication.
@@ -380,22 +272,6 @@ Winnie — Et ça fait deux jours que je te dis que ça arrive !
 — Et t'as payé comment ?
 
 — Avec notre trésorerie. Nous avions de quoi financer ce premier lot.
-
-— Attends, attends... T'avais de l'argent, en fait ?
-
-— Pour le premier lot.
-
-— Mais frère ! Depuis tout à l'heure, tu me racontes que t'as pas de thunes !
-
-— Pas suffisamment pour financer l'ensemble du contrat.
-
-— Bah fallait le dire !
-
-— C'est ce que je vous explique depuis le début.
-
-(Winnie regarde la caméra.)
-
-— Il me fatigue.
 
 ## Tu peux payer un clip. Pas forcément cinquante.
 
@@ -429,17 +305,9 @@ Laurent — Vous avez déjà financé un clip avec votre propre argent ?
 
 — Vous m'avez dit que vous connaissiez le principe.
 
-— Laurent. Tu veux qu'on se dispute ?
-
-— Pas du tout.
-
 — Bon. Et les quarante-huit heures, là ?
 
-— Elles concernaient les autres achats. Pour le premier lot, nous avons décidé avant l'expiration de la réservation.
-
-— Mais t'avais toujours pas l'argent pour tout le reste !
-
-— Non. Les discussions continuaient avec la banque et le client.
+— Elles concernaient les autres achats. Pour le premier lot, nous avons décidé avant l'expiration de la réservation. Les discussions continuaient avec la banque et le client.
 
 — Ah ouais, quand même ! Donc t'as commencé à fabriquer sans savoir exactement comment t'allais financer toute la suite ?
 
@@ -449,17 +317,7 @@ Laurent — Vous avez déjà financé un clip avec votre propre argent ?
 
 — Non. C'est d'aider l'entreprise à prendre des risques qu'elle peut supporter.
 
-(Winnie le regarde.)
-
-— Wouah.
-
-— Quoi ?
-
-— C'est beau, ce que tu viens de dire.
-
-— Merci.
-
-— Tu peux le refaire face caméra ?
+— C'est beau, ce que tu viens de dire. Tu peux le refaire face caméra ?
 
 — Pourquoi ?
 
@@ -468,10 +326,6 @@ Laurent — Vous avez déjà financé un clip avec votre propre argent ?
 — Je ne suis pas le grand patron.
 
 — Mais c'est ça qui est fort ! L'humilité !
-
-— Nous pouvons poursuivre ?
-
-— Ouais, ouais. Garde ta phrase, hein. Elle est lourde.
 
 ## Trois caisses. Laurent arrive avec son tableau.
 
@@ -495,19 +349,9 @@ Laurent — Vous avez déjà financé un clip avec votre propre argent ?
 
 — Pas suffisamment.
 
-(Winnie se redresse.)
-
-— Ah non. Là, Laurent, c'est pas bon.
-
-— Je sais.
-
 — Les gens, c'est la base. Moi, tu vois, mon équipe, c'est sacré. Les musiciens, les techniciens, les mecs qui sont avec moi depuis mes premiers showcases... Personne touche à ces gens-là.
 
 — C'est une conviction importante.
-
-— Exactement. Tu peux me prendre mes voitures, ma montre, mon studio... Mais mon équipe, jamais !
-
-(Laurent acquiesce.)
 
 — Et vous avez fait quoi pour les ouvriers ?
 
@@ -571,37 +415,9 @@ Laurent — Vous avez déjà financé un clip avec votre propre argent ?
 
 — Elle avait surtout raison.
 
-— Mais toi, sur ton tableau, tu voyais quoi ? Le prix de la machine ?
-
-— Le coût de l'équipement et notre trésorerie.
-
-— Bah elle, elle voyait trois putains de caisses !
-
-— Oui.
-
-(Winnie regarde les gobelets.)
-
 — Et elle l'a eue, sa machine ?
 
 — Pas encore. Nous avons réorganisé les contrôles pour limiter certaines manipulations. Mais il reste du travail supplémentaire.
-
-— Donc c'est toujours pas réglé.
-
-— Pas complètement.
-
-— Ah ouais...
-
-(Silence.)
-
-— Tu sais quoi ? Moi, à ta place, je lui aurais fait un truc. Une réunion avec toute l'équipe, tu reconnais ton erreur. Un geste, quoi. Avec un petit buffet, de la musique, des cadeaux...
-
-— Cela aurait aussi représenté une dépense.
-
-— Oh Laurent ! Même des petits fours, on peut pas acheter avec toi !
-
-— Je n'ai pas dit cela.
-
-— Nan mais t'as compris !
 
 (Dylan regarde sa montre.)
 
@@ -645,18 +461,6 @@ Dylan — Ça fait vingt minutes que tu dis « deux minutes ».
 
 — Le contrat a démarré. Il reste à le terminer, à financer la suite et à percevoir les règlements prévus.
 
-— Mais avec toi, y a jamais moyen de fêter un truc !
-
-— Nous pouvons être satisfaits d'avoir trouvé une solution.
-
-— Ah ! Merci !
-
-— Sans considérer que tous les problèmes sont réglés.
-
-— Laurent... T'es vraiment incapable de laisser quelqu'un être heureux, hein.
-
-(Laurent sourit.)
-
 — Et la marge ? Vous allez gagner combien ?
 
 — Nous prévoyons toujours un résultat positif, mais inférieur à la prévision initiale.
@@ -669,11 +473,7 @@ Dylan — Ça fait vingt minutes que tu dis « deux minutes ».
 
 — Parfois, oui.
 
-— C'est vraiment un métier de malade.
-
-(Winnie se redresse.)
-
-— Mais tu sais quoi ? Moi, c'est pareil. Tu crois que je touche mon cachet et que tout va dans ma poche ? Faut payer le studio, les musiciens, le mix, le manager, les déplacements... T'as fait un beau concert, tu rentres chez toi, tu fais les comptes...
+— Moi aussi, hein ! Sur mes cachets, faut payer le studio, les musiciens, le manager, les déplacements...
 
 — Vous faites vos comptes vous-même ?
 
@@ -685,21 +485,9 @@ Dylan — Ça fait vingt minutes que tu dis « deux minutes ».
 
 — Comme pour votre showcase sur le rooftop ?
 
-(Winnie lève un doigt.)
-
 — Alors. Le rooftop, c'était particulier.
 
 — Vous aviez engagé les dépenses avant d'avoir un contrat signé.
-
-— Oui, mais c'était quasiment sûr !
-
-— Vous aviez donc engagé des dépenses en comptant sur de l'argent qui n'était pas encore disponible.
-
-(Winnie s'interrompt.)
-
-— Ah ouais...
-
-(Silence.)
 
 — Mais Laurent ! C'est pas pareil ! Moi, j'avais même pas signé !
 
@@ -717,11 +505,7 @@ Dylan — Ça fait vingt minutes que tu dis « deux minutes ».
 
 ## Winnie veut lancer un business. Laurent veut lire le contrat.
 
-(Dylan consulte son téléphone.)
-
 Dylan — Winnie, le remboursement du matériel n'est toujours pas arrivé.
-
-Winnie — Oh putain...
 
 (Winnie sort son téléphone.)
 
@@ -737,21 +521,9 @@ Winnie — Tu vois, Laurent ? Chez moi, les gens sont payés.
 
 — Après plusieurs rappels.
 
-— Eh ! Tu peux pas t'empêcher de rajouter un truc, toi !
-
-— Je constate simplement.
-
-— Ouais, ben constate dans ta tête !
-
-(Winnie range son téléphone.)
-
 — Bon, franchement, Laurent, je vais te dire un truc. Au début, je te trouvais chiant.
 
 — Je l'avais compris.
-
-— Non, mais vraiment chiant. Tu peux pas raconter une bonne nouvelle sans que le mec te sorte une facture.
-
-— C'est parfois mon travail.
 
 — Ouais, mais maintenant, j'ai compris. T'es un vrai. Tu connais ton boulot, tu reconnais quand tu t'es planté, tu te défiles pas...
 
@@ -761,43 +533,21 @@ Winnie — Tu vois, Laurent ? Chez moi, les gens sont payés.
 
 — Quel genre de chose ?
 
-— Du lourd ! Une série de vidéos. Le rap, l'argent, les contrats, les maisons de disques, les arnaques... Tu sais combien de petits jeunes viennent me montrer leurs contrats parce qu'ils ont peur de se faire niquer ? Des fois, je comprends pas plus qu'eux !
-
-— Je suppose que cela arrive.
-
-— Mais grave ! Y en a, ils touchent une avance, ils pensent qu'ils sont millionnaires. Ils louent des grosses caisses, ils font péter le champagne, ils partent à Dubaï...
-
-— Bon. Tu vois le projet ? Toi, tu expliques les contrats. Moi, je rends ça vivant. On fait des millions de vues !
+— Du lourd ! Une série de vidéos. Le rap, l'argent, les contrats, les maisons de disques, les arnaques... Tu sais combien de petits jeunes viennent me montrer leurs contrats parce qu'ils ont peur de se faire niquer ? Des fois, je comprends pas plus qu'eux ! Bon. Tu vois le projet ? Toi, tu expliques les contrats. Moi, je rends ça vivant. On fait des millions de vues !
 
 — Vous avez déjà prévu un budget ?
 
 — Mais Laurent ! On n'a même pas commencé !
 
-— Il serait utile de savoir ce que nous voulons faire.
-
-— On va le construire ensemble !
-
 (Winnie se tourne vers Dylan.)
 
 Winnie — Eh ! Viens, on tourne une petite annonce. Laurent et Winnie, bientôt ensemble. Les secrets du business. Trente secondes, ça va être énorme !
-
-(Dylan reste derrière la caméra.)
-
-Winnie — Dylan ?
-
-Dylan — Oui ?
-
-Winnie — Bah vas-y !
 
 Dylan — On avait prévu de filmer seulement l'entretien.
 
 Winnie — Et alors ?
 
 Dylan — Cette vidéo, c'est une prestation supplémentaire.
-
-Winnie — Mais c'est trente secondes !
-
-Dylan — On avait convenu d'un tarif pour l'interview.
 
 (Winnie écarte les bras.)
 
