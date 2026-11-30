@@ -14,10 +14,10 @@ publication_date: "2026-11-25"
 mise_en_avant: "standard"
 signature_auteur: "Emma Santhune"
 source_notice: "Fiction satirique : personnages, propos, opération et chiffres fictifs."
-methodology_specific: "Alain Ristourne / Emma Santhune V4.4 finale figée, source exclusive https://docs.google.com/document/d/1kzj6pqe8jXXBTK-Iu1lb9wXreJ5IhuPdmccPNNry_IY/edit ; PV 144 critères https://docs.google.com/document/d/1wDXnZyNen_F7WyOcldTJ2mt3XeabwGxCuekbOfTqqWg/edit (avenant §8), 123 C / 10 PC / 0 NC / 5 NV / 6 NA. 205 paragraphes, 158 répliques, 5 intertitres, 11 679 caractères du corps/intertitres hors titre, chapô, signature, signalétique, notice et sauts. Dérogation spécifique de 2 679 caractères accordée. Visas littéraire et singularité favorables sur corpus comparé, D1 sous hypothèses, D2 sous réserves historiques, sans nouvelle consultation externe. Convention CH transposée historique, harmonisation méthodologique ouverte. Versions antérieures et archive Isabelle préservées. GO utilisateur préproduction uniquement, tests humains et rendu restent ouverts. Aucun bon à publier."
-source_document_version: "V4.4"
-source_document_url: "https://docs.google.com/document/d/1kzj6pqe8jXXBTK-Iu1lb9wXreJ5IhuPdmccPNNry_IY/edit"
-validation_document_url: "https://docs.google.com/document/d/1wDXnZyNen_F7WyOcldTJ2mt3XeabwGxCuekbOfTqqWg/edit"
+methodology_specific: "Alain Ristourne / Emma Santhune V4.6 finale figée le 26/11/2026, GO technique d'alignement du 30/11/2026. Source exclusive https://docs.google.com/document/d/1TcGDzTYTcYP7CrGUh-eT933Bcpy5366TgP61BYb-BnQ/edit ; PV différentiel https://docs.google.com/document/d/1Pn3ttjgW2YRp35NcHhjyctXRTKB-fFYKkAylNCSpANM/edit ; passation https://docs.google.com/document/d/1xdUrWNJ5oHd8M1eHyU_HXeqa4C_e0m6lH7_cEUqK6tM/edit. 123 C / 10 PC / 0 NC / 5 NV / 6 NA. 207 paragraphes, 160 prises de parole, 5 intertitres, 11 714 caractères du corps/intertitres hors titre, chapô, signature, signalétique, notice et sauts (12 410 caractères document complet joints par LF). Longueur maintenue dans le cadre de la finalisation, sans dérogation générale. Visa littéraire favorable sans nouvelle note /100 confirmée, D1 favorable sous hypothèses, D2 favorable sous limites historiques, singularité favorable par différentiel sur les deux C1. Convention CH transposée, harmonisation ouverte ; tests humains, densité, oralité, exhaustivité et rendu restent ouverts. V4.4 intégrée antérieure conservée dans Git et Drive ; différentiel exact : un paragraphe divisé en trois avec la réplique tickets-resto d'Emma ; autres paragraphes et chiffres intacts. Route, date, tags, classification et archive Isabelle conservés ; aucun nouveau visuel. Préproduction uniquement, aucun bon à publier."
+source_document_version: "V4.6"
+source_document_url: "https://docs.google.com/document/d/1TcGDzTYTcYP7CrGUh-eT933Bcpy5366TgP61BYb-BnQ/edit"
+validation_document_url: "https://docs.google.com/document/d/1Pn3ttjgW2YRp35NcHhjyctXRTKB-fFYKkAylNCSpANM/edit"
 code_editorial: "IMM-C1-RC-06"
 unite_programmation: "IMM-C1-RC"
 autorisation_publication: "preproduction_uniquement"
@@ -26,7 +26,7 @@ tag_2: "Reconversion"
 tag_3: "Hôtellerie"
 tag_4: "Aide à l'investissement"
 tag_5: "Rentabilité"
-updated_date: "2026-11-26"
+updated_date: "2026-11-30"
 ---
 
 Par Emma Santhune
@@ -63,7 +63,11 @@ Alain me demande si je suis propriétaire.
 
 — Vingt-neuf ans. Avec mon copain, on aimerait bien acheter à Paris. Vous pensez qu'il faut gagner combien ?
 
-— Vous gagnez combien actuellement ? Vous savez, Emma, je ne porte aucun jugement. J'ai beaucoup de respect pour les gens qui n'ont pas réussi.
+— Vous gagnez combien actuellement ?
+
+— Avec ou sans les tickets-resto ?
+
+— Vous savez, Emma, je ne porte aucun jugement. J'ai beaucoup de respect pour les gens qui n'ont pas réussi.
 
 C'est gentil. Ça fait cinq minutes que je suis là et il me prend déjà pour une ratée.
 

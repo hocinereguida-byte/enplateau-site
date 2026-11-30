@@ -179,10 +179,10 @@ export const finalManuscripts = [
   },
   {
     "id": "immobilier/imm-c1-rc-06-alain",
-    "version": "V4.4",
-    "source": "1kzj6pqe8jXXBTK-Iu1lb9wXreJ5IhuPdmccPNNry_IY",
-    "date": "2026-11-26",
-    "fingerprint": "bbd1e04f",
+    "version": "V4.6",
+    "source": "1TcGDzTYTcYP7CrGUh-eT933Bcpy5366TgP61BYb-BnQ",
+    "date": "2026-11-30",
+    "fingerprint": "a1d58489",
     "status": "integrated"
   },
   {
