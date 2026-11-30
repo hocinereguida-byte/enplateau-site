@@ -3,14 +3,12 @@ on:
   push:
     branches: [prototype-pages-cms]
     paths:
+      - '.pages.yml'
       - 'content/articles/**'
       - 'media-prototype/**'
       - '.github/workflows/astro-quality.yml'
   pull_request:
-    paths:
-      - 'content/articles/**'
-      - 'media-prototype/**'
-      - '.github/workflows/astro-quality.yml'
+    branches: [prototype-pages-cms]
   workflow_dispatch:
 permissions:
   contents: read
