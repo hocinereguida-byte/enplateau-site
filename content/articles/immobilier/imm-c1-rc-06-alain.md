@@ -14,9 +14,9 @@ publication_date: "2026-11-25"
 mise_en_avant: "standard"
 signature_auteur: "Emma Santhune"
 source_notice: "Fiction satirique : personnages, propos, opération et chiffres fictifs."
-methodology_specific: "Alain Ristourne / Emma Santhune V4.6 finale figée le 26/11/2026, GO technique d'alignement du 30/11/2026. Source exclusive https://docs.google.com/document/d/1TcGDzTYTcYP7CrGUh-eT933Bcpy5366TgP61BYb-BnQ/edit ; PV différentiel https://docs.google.com/document/d/1Pn3ttjgW2YRp35NcHhjyctXRTKB-fFYKkAylNCSpANM/edit ; passation https://docs.google.com/document/d/1xdUrWNJ5oHd8M1eHyU_HXeqa4C_e0m6lH7_cEUqK6tM/edit. 123 C / 10 PC / 0 NC / 5 NV / 6 NA. 207 paragraphes, 160 prises de parole, 5 intertitres, 11 714 caractères du corps/intertitres hors titre, chapô, signature, signalétique, notice et sauts (12 410 caractères document complet joints par LF). Longueur maintenue dans le cadre de la finalisation, sans dérogation générale. Visa littéraire favorable sans nouvelle note /100 confirmée, D1 favorable sous hypothèses, D2 favorable sous limites historiques, singularité favorable par différentiel sur les deux C1. Convention CH transposée, harmonisation ouverte ; tests humains, densité, oralité, exhaustivité et rendu restent ouverts. V4.4 intégrée antérieure conservée dans Git et Drive ; différentiel exact : un paragraphe divisé en trois avec la réplique tickets-resto d'Emma ; autres paragraphes et chiffres intacts. Route, date, tags, classification et archive Isabelle conservés ; aucun nouveau visuel. Préproduction uniquement, aucun bon à publier."
-source_document_version: "V4.6"
-source_document_url: "https://docs.google.com/document/d/1TcGDzTYTcYP7CrGUh-eT933Bcpy5366TgP61BYb-BnQ/edit"
+methodology_specific: "Alain Ristourne / Emma Santhune V4.6 finale figée le 26/11/2026, GO technique d'alignement du 30/11/2026. Source historique https://docs.google.com/document/d/1TcGDzTYTcYP7CrGUh-eT933Bcpy5366TgP61BYb-BnQ/edit ; PV différentiel https://docs.google.com/document/d/1Pn3ttjgW2YRp35NcHhjyctXRTKB-fFYKkAylNCSpANM/edit ; passation https://docs.google.com/document/d/1xdUrWNJ5oHd8M1eHyU_HXeqa4C_e0m6lH7_cEUqK6tM/edit. 123 C / 10 PC / 0 NC / 5 NV / 6 NA. 207 paragraphes, 160 prises de parole, 5 intertitres, 11 714 caractères du corps/intertitres hors titre, chapô, signature, signalétique, notice et sauts (12 410 caractères document complet joints par LF). Longueur maintenue dans le cadre de la finalisation, sans dérogation générale. Visa littéraire favorable sans nouvelle note /100 confirmée, D1 favorable sous hypothèses, D2 favorable sous limites historiques, singularité favorable par différentiel sur les deux C1. Convention CH transposée, harmonisation ouverte ; tests humains, densité, oralité, exhaustivité et rendu restent ouverts. V4.4 intégrée antérieure conservée dans Git et Drive ; différentiel exact : un paragraphe divisé en trois avec la réplique tickets-resto d'Emma ; autres paragraphes et chiffres intacts. Route, date, tags, classification et archive Isabelle conservés ; aucun nouveau visuel. Préproduction uniquement, aucun bon à publier. Avenant 19 du 30 novembre 2026 et clôture avenant 20 : version active V4.7, 1 paragraphe(s) modifié(s), 11715 caractères du corps hors LF ; visa littéraire favorable sans nouvelle note confirmée, autres visas, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1pz8eR8tpFGw5Zw6tjow7QQ4Qq9jCOXulxWBS4zEMucU/edit."
+source_document_version: "V4.7"
+source_document_url: "https://docs.google.com/document/d/1pz8eR8tpFGw5Zw6tjow7QQ4Qq9jCOXulxWBS4zEMucU/edit"
 validation_document_url: "https://docs.google.com/document/d/1Pn3ttjgW2YRp35NcHhjyctXRTKB-fFYKkAylNCSpANM/edit"
 code_editorial: "IMM-C1-RC-06"
 unite_programmation: "IMM-C1-RC"
@@ -385,7 +385,7 @@ Je repose ma tartine.
 
 Pour le coup, je comprends Alain.
 
-J'avais réussi à convaincre Benoît Time, mon rédacteur en chef, d'acheter deux imprimantes parce que la deuxième était à moitié prix.
+J'avais réussi à convaincre Redha Kcheff, mon rédacteur en chef, d'acheter deux imprimantes parce que la deuxième était à moitié prix.
 
 On n'avait pas besoin de la première.
 

@@ -16,11 +16,11 @@ signature_auteur: "Jean Toksik"
 statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-10T01:00:00+01:00"
-source_document_url: "https://docs.google.com/document/d/18xOchoD1Pm-_1hqXlHG2iviVP4qVRuyA2fzopKSB4YE/edit"
-source_document_version: "V2.1"
+source_document_url: "https://docs.google.com/document/d/1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo/edit"
+source_document_version: "V2.2"
 autorisation_publication: "preproduction_uniquement"
 source_notice: "Fiction satirique. Les personnages, les propos et les situations décrites sont imaginaires."
-methodology_specific: "Gérard Dembauche / Jean Toksik V2.1 définitive B7. Passation https://docs.google.com/document/d/1o8E8yvDV3kdxFJ8r5KfYBJoTe7T4Pz2fj0LSNgiaqsA/edit ; PV https://docs.google.com/document/d/1lCPFjBAE_dUyXSv3U7Ps2U8nnufvMJPo2ABX-bBlQrg/edit. 10358 caractères, 137 paragraphes, 5 intertitres ; visa littéraire simulé 95/100 ; dérogation +358 acceptée. D1 favorable sous réserves, D2 favorable sous hypothèses, singularité ciblée ; 104 C, 25 PC, 0 NC, 5 NV, 10 NA. SD14/D07 internes. Réserves : conventions, délégations, devis, enveloppe, cumul et conditions des financements, ressources propres, trésorerie, productivité, sécurité, justificatifs et rotation non certifiés. Deux répliques successives de Gérard conservées et attribuées explicitement au rendu ; aucun changement rédactionnel. Issue financière partielle, embauche Patrick non acquise. Route, visuel, alt, date et tags conservés. Préproduction uniquement, aucun bon à publier."
+methodology_specific: "Gérard Dembauche / Jean Toksik V2.1 définitive B7. Passation https://docs.google.com/document/d/1o8E8yvDV3kdxFJ8r5KfYBJoTe7T4Pz2fj0LSNgiaqsA/edit ; PV https://docs.google.com/document/d/1lCPFjBAE_dUyXSv3U7Ps2U8nnufvMJPo2ABX-bBlQrg/edit. 10358 caractères, 137 paragraphes, 5 intertitres ; visa littéraire simulé 95/100 ; dérogation +358 acceptée. D1 favorable sous réserves, D2 favorable sous hypothèses, singularité ciblée ; 104 C, 25 PC, 0 NC, 5 NV, 10 NA. SD14/D07 internes. Réserves : conventions, délégations, devis, enveloppe, cumul et conditions des financements, ressources propres, trésorerie, productivité, sécurité, justificatifs et rotation non certifiés. Deux répliques successives de Gérard conservées et attribuées explicitement au rendu ; aucun changement rédactionnel. Issue financière partielle, embauche Patrick non acquise. Route, visuel, alt, date et tags conservés. Préproduction uniquement, aucun bon à publier. Avenant 18 (Jean Toksik) du 30 novembre 2026 et clôture avenant 20 : version active V2.2, 2 paragraphe(s) modifié(s), 9692 caractères du corps hors LF ; visa littéraire 95/100, autres visas, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo/edit."
 tag_1: "Emploi et insertion"
 tag_2: "Accompagnement intensif"
 tag_3: "Financement"
@@ -47,7 +47,7 @@ J'ai demandé à rencontrer quelqu'un qui avait retrouvé du travail grâce à l
 
 — Vous attendez que vos articles aient été lus pour demander à être payé ?
 
-— Ça n'a absolument rien à voir.
+— Ah non. Ça n'a rien à voir.
 
 ## Le candidat idéal n'avait besoin de rien
 
@@ -183,7 +183,7 @@ Gérard m'a reparlé du salarié de l'atelier. Lui et d'autres devaient suivre d
 
 — On a obtenu une prise en charge du cours.
 
-— Alors où est le problème ?
+— Ben alors, il est où, le problème ?
 
 — Pendant les cours, ils sont pas à l'atelier. Et nous, on continue à organiser le boulot.
 

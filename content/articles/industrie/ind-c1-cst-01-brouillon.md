@@ -21,9 +21,9 @@ tag_3: "Capacité de production"
 tag_4: "Arbitrage commercial"
 tag_5: "Rentabilité"
 source_notice: "Les personnages, l’entreprise, les dialogues, les situations et les données chiffrées sont fictifs."
-methodology_specific: "Jean Toksik V7.0, Grand Entretien définitif figé sous réserves le 30 novembre 2026. Visa littéraire interne (comité simulé) 96/100 ; D1 favorable ; D2 favorable sous hypothèses et réserves ; singularité favorable ciblée. Audit différentiel 144 critères : 119 C, 10 PC, 0 NC, 7 NV, 8 NA ; 98 constats actualisés et 46 reconduits, A05-C4 PC vers C. 12 136 caractères corps/intertitres hors LF, 224 paragraphes corps/intertitres, 190 répliques dont 158 identiques à un paragraphe historique, 6 H2 ; dérogations +3 136 au plafond général et +136 à la cible acceptées. Nouvelle double accroche, visuel historique conservé sous réserve d'adéquation. Réserves : tests lecteurs externes, lecture humaine orale, dossier préparatoire et corpus exhaustif, pièces RH, contrats et comptes réels non certifiés ; jurisprudences historiques non rouvertes. GO préproduction uniquement ; aucun bon à publier public."
-source_document_url: "https://docs.google.com/document/d/1kIez-TcHc8PqRSfhXATeDvkVL9CXKpLmOZ03obqnjP0/edit"
-source_document_version: "V7.0"
+methodology_specific: "Jean Toksik V7.0, Grand Entretien définitif figé sous réserves le 30 novembre 2026. Visa littéraire interne (comité simulé) 96/100 ; D1 favorable ; D2 favorable sous hypothèses et réserves ; singularité favorable ciblée. Audit différentiel 144 critères : 119 C, 10 PC, 0 NC, 7 NV, 8 NA ; 98 constats actualisés et 46 reconduits, A05-C4 PC vers C. 12 136 caractères corps/intertitres hors LF, 224 paragraphes corps/intertitres, 190 répliques dont 158 identiques à un paragraphe historique, 6 H2 ; dérogations +3 136 au plafond général et +136 à la cible acceptées. Nouvelle double accroche, visuel historique conservé sous réserve d'adéquation. Réserves : tests lecteurs externes, lecture humaine orale, dossier préparatoire et corpus exhaustif, pièces RH, contrats et comptes réels non certifiés ; jurisprudences historiques non rouvertes. GO préproduction uniquement ; aucun bon à publier public. Avenant 18 (Jean Toksik) du 30 novembre 2026 et clôture avenant 20 : version active V7.1, 1 paragraphe(s) modifié(s), 12149 caractères du corps hors LF ; visa littéraire 96/100, autres visas, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1J7l_G223uKkqx6C5tBlAFP__CsAeMsZMsP1BgZtZZmQ/edit."
+source_document_url: "https://docs.google.com/document/d/1J7l_G223uKkqx6C5tBlAFP__CsAeMsZMsP1BgZtZZmQ/edit"
+source_document_version: "V7.1"
 validation_narrative: "Visa littéraire interne (comité simulé) 96/100 — 30-11-2026"
 validation_documentaire: "D1 favorable ; D2 favorable sous hypothèses et réserves — https://docs.google.com/document/d/1orXQ55UNTOswZcMv92uNUDp1HjF5q0MR8rUwDWJkIFA/edit"
 autorisation_publication: "preproduction_uniquement"
@@ -125,7 +125,7 @@ Marc a repris son café.
 
 — Pourquoi ?
 
-— Faites comme si c'était moi. Winnie Bouba nous casse les couilles avec son trophée. J'aimerais bien voir ce que ça fait.
+— Faites comme si c'était moi. Mon collègue Winnie Bouba nous casse les couilles avec son trophée. J'aimerais bien voir ce que ça fait.
 
 Marc s'est levé, m'a serré vigoureusement la main et m'a donné deux grandes tapes sur l'épaule.
 
