@@ -3,10 +3,14 @@ import { getCollection } from 'astro:content';
 import { isPublic, validClassification, urlOf, conversations, publicationInstant, cycleCatalogue, cycleFamilies, publicFamilyLabel, publicConversationContextLabels, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicCycleLabel } from '../../lib/editorial';
 import { articleStyle } from '../../lib/article-style';
 import { selectHomeArticles, homeRevision } from '../../lib/home-selection.mjs';
+import { siteSettings } from '../../lib/site-settings';
 import MediaFooter from '../../components/MediaFooter.astro';
 import MediaHeader from '../../components/MediaHeader.astro';
 const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)).sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
 const {featured,latest}=selectHomeArticles(articles);
+// Les Regards croisés en attente de visa restent hors du registre des fictions définitives.
+const previewAnalyses=siteSettings.environment==='preview'&&!siteSettings.indexable
+ ? articles.filter(a=>a.data.format==='regard-croise'&&a.data.statut_editorial==='prepublication'&&a.data.autorisation_publication==='preproduction_uniquement') : [];
 const groups=Object.entries(conversations).flatMap(([cycle,entries])=>Object.entries(entries).map(([code,title])=>{
  const matching=articles.filter(a=>a.data.cycle===cycle&&a.data.conversation===code);
  return {cycle,code,title,count:matching.length,contextLabels:publicConversationContextLabels(cycle,matching),updated:matching.length ? (publicationInstant(matching[0].data.publication_date)?.getTime()??0) : 0,url:'/media/cycles/'+cycle+'/conversations/'+code+'/'};
@@ -62,6 +66,14 @@ const perspectiveCategories: Record<string,string> = {'strategie-gouvernance':'S
 <div class="sda-v5-card-footer"><span>{perspectiveLabel(a)||cycleLabel(a.data.cycle)}</span><a href={urlOf(a.id)}>Lire ↗</a></div>
 </article>)}</div> : <p>Les premières publications apparaîtront ici dès leur mise en ligne.</p>}
 </section>
+{previewAnalyses.length>0&&<section class="sda-v5-section" aria-labelledby="home-analyses">
+<div class="sda-v5-section-head"><div><p class="sda-v5-label">ANALYSES DE SITUATIONS RÉELLES</p><h2 id="home-analyses">Le fond du problème</h2></div><a class="sda-v5-link" href="/media/regards-croises/">Toutes les analyses <span aria-hidden="true">↗</span></a></div>
+<div class="sda-v5-articles sda-v5-analysis-grid">{previewAnalyses.map(a=><article class="sda-v5-article-card">
+<p class="sda-v5-label">{cycleLabel(a.data.cycle)}</p><h3><a data-home-analysis="preview" href={urlOf(a.id)}>{a.data.title}</a></h3>
+{a.data.summary&&<p>{a.data.summary}</p>}
+<div class="sda-v5-card-footer"><span>Regard croisé</span><a href={urlOf(a.id)}>Lire ↗</a></div>
+</article>)}</div>
+</section>}
 <section class="sda-v5-explore" aria-labelledby="home-cycles">
 <div class="sda-v5-section-head"><div><p class="sda-v5-label">SIX GRANDS UNIVERS · VINGT TERRAINS D’ARBITRAGE</p><h2 id="home-cycles">Explorer l’économie, terrain par terrain</h2></div><a class="sda-v5-link" style="color:#eee!important" href="/media/cycles/">Voir les vingt terrains ↗</a></div>
 <div class="sda-v5-families">{cycleFamilies.map(family=><section class="sda-v5-family" aria-label={publicFamilyLabel(family.id)}>
@@ -91,3 +103,6 @@ const perspectiveCategories: Record<string,string> = {'strategie-gouvernance':'S
 </section>
 <aside class="sda-v5-bottom"><div><h2>Un média qui s’enrichit chaque semaine.</h2><p>Retrouvez les nouvelles publications et parcourez les terrains d’arbitrage sans changer vos repères.</p></div><a class="sda-v5-link" href="/media/publications/">Explorer le catalogue ↗</a></aside>
 </main><MediaFooter/></body></html>
+<style is:global>
+@media(min-width:761px){html body .sda-v5-analysis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
