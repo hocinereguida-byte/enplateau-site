@@ -637,7 +637,25 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  // UX — essai contemporain : conserver la structure des articles et les 8 perspectives.
  {
  const home=read('media/index.html');
- if(!home.includes('family=Space+Grotesk')||!home.includes('--sda-display-font:')||!home.includes('text-transform:lowercase'))errors.push('UX contemporain : identité ou police absente.');
+ // Astro peut extraire le CSS global du bandeau dans une feuille liée.
+ // Contrôler les styles réellement chargés par cette page, pas uniquement le HTML.
+ const styles=[...home.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/gi)].map(m=>m[1]);
+ for(const match of home.matchAll(/<link\b[^>]*>/gi)){
+  const tag=match[0];
+  if(!/\brel\s*=\s*["']stylesheet["']/i.test(tag))continue;
+  const href=tag.match(/\bhref\s*=\s*["']([^"']+)["']/i)?.[1];
+  if(!href||/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href))continue;
+  const pathname=new URL(href,'https://preview.invalid/media/').pathname;
+  const local=path.resolve(root,'.'+decodeURIComponent(pathname));
+  if(!local.startsWith(root+path.sep))continue;
+  styles.push(read(path.relative(root,local)));
+ }
+ const css=styles.join('\n');
+ const wordmarkRules=[...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)]
+  .filter(m=>m[1].includes('.press-wordmark')).map(m=>m[2]);
+ if(!/family=Space(?:\+|%20)Grotesk/i.test(css))errors.push('UX contemporain : import Space Grotesk absent.');
+ if(!/--sda-display-font\s*:\s*['"]?Space Grotesk\b/i.test(css))errors.push('UX contemporain : variable de police d’affichage absente.');
+ if(!wordmarkRules.some(rule=>/text-transform\s*:\s*lowercase\b/i.test(rule)&&/font-family\s*:\s*['"]?Space Grotesk\b/i.test(rule)))errors.push('UX contemporain : logotype Space Grotesk en minuscules absent.');
  const conversationCount=(home.match(/class="sda-v5-conversation-card"/g)||[]).length;
  const numberCount=(home.match(/class="sda-v5-conversation-number"/g)||[]).length;
  const perspectiveCount=(home.match(/class="sda-v6-perspective-card"/g)||[]).length;
