@@ -770,11 +770,11 @@ const specs:Record<string,Spec>={
     }
   },
   "industrie/ind-c1-cst-04-brouillon": {
-    "fingerprint": "09257994",
+    "fingerprint": "de797c58",
     "interview": false,
-    "turns": 105,
+    "turns": 59,
     "headings": 5,
-    "separators": 5,
+    "separators": 0,
     "groups": {
       "14": [
         "Kevin Sauveur"
@@ -782,193 +782,117 @@ const specs:Record<string,Spec>={
       "16": [
         "Kevin Sauveur"
       ],
-      "19": [
-        "Kevin Sauveur"
-      ],
-      "21": [
-        "Kevin Sauveur"
-      ],
-      "23": [
-        "Kevin Sauveur"
-      ],
-      "29": [
-        "Claire Bordelle",
+      "18": [
         "Kevin Sauveur",
-        "Claire Bordelle"
-      ],
-      "40": [
-        "Claire Bordelle"
-      ],
-      "43": [
         "Kevin Sauveur"
       ],
-      "45": [
+      "24": [
+        "Claire Bordelle"
+      ],
+      "28": [
+        "Kevin Sauveur"
+      ],
+      "30": [
         "Claire Bordelle",
         "Kevin Sauveur"
       ],
-      "49": [
-        "Claire Bordelle",
+      "33": [
         "Kevin Sauveur"
       ],
-      "52": [
-        "Claire Bordelle",
-        "Kevin Sauveur",
-        "Claire Bordelle",
-        "Kevin Sauveur"
-      ],
-      "57": [
+      "35": [
         "Claire Bordelle"
       ],
-      "65": [
-        "Kevin Sauveur",
-        "Claire Bordelle"
-      ],
-      "84": [
+      "50": [
         "Le directeur",
         "Kevin Sauveur"
       ],
-      "88": [
+      "53": [
         "Le directeur"
       ],
-      "91": [
+      "55": [
         "Le directeur",
         "La première recrue"
       ],
-      "94": [
+      "58": [
         "Claire Bordelle",
         "La première recrue"
       ],
-      "97": [
+      "61": [
         "Kevin Sauveur",
         "La seconde recrue"
       ],
-      "100": [
-        "Le directeur",
-        "Une recrue",
-        "Le directeur",
-        "Une recrue",
+      "65": [
         "Le directeur",
         "Une recrue"
       ],
-      "107": [
+      "68": [
         "Kevin Sauveur"
       ],
-      "110": [
+      "70": [
         "Le directeur"
       ],
-      "112": [
+      "72": [
         "La première recrue",
         "La seconde recrue"
       ],
-      "115": [
+      "75": [
+        "Kevin Sauveur"
+      ],
+      "81": [
+        "Kevin Sauveur",
+        "Claire Bordelle"
+      ],
+      "85": [
+        "Kevin Sauveur",
+        "Claire Bordelle"
+      ],
+      "89": [
+        "Le chef d'atelier"
+      ],
+      "91": [
+        "Kevin Sauveur",
+        "Claire Bordelle"
+      ],
+      "94": [
+        "Le chef d'atelier"
+      ],
+      "98": [
+        "Kevin Sauveur",
+        "Claire Bordelle",
+        "Kevin Sauveur",
+        "Claire Bordelle"
+      ],
+      "107": [
+        "Le responsable de production",
+        "Le directeur",
+        "Le responsable de production"
+      ],
+      "112": [
+        "Le directeur"
+      ],
+      "123": [
+        "Claire Bordelle"
+      ],
+      "135": [
+        "Kevin Sauveur"
+      ],
+      "142": [
         "Kevin Sauveur",
         "Une recrue",
         "Kevin Sauveur",
-        "Une recrue"
-      ],
-      "120": [
-        "Le directeur"
-      ],
-      "122": [
+        "Une recrue",
         "Kevin Sauveur"
       ],
-      "125": [
-        "Le directeur",
-        "Claire Bordelle"
-      ],
-      "136": [
+      "150": [
         "Kevin Sauveur",
-        "Claire Bordelle"
+        "Un collègue",
+        "Kevin Sauveur",
+        "Un collègue"
       ],
-      "141": [
+      "157": [
         "Kevin Sauveur"
-      ],
-      "143": [
-        "Claire Bordelle"
-      ],
-      "149": [
-        "Le chef d'atelier"
-      ],
-      "151": [
-        "Claire Bordelle",
-        "Le chef d'atelier"
-      ],
-      "155": [
-        "Kevin Sauveur",
-        "Claire Bordelle"
       ],
       "159": [
-        "Le chef d'atelier"
-      ],
-      "163": [
-        "Le directeur",
-        "Claire Bordelle",
-        "Le directeur",
-        "Le responsable de production",
-        "Le directeur",
-        "Le responsable de production",
-        "Le directeur"
-      ],
-      "171": [
-        "Le responsable de production"
-      ],
-      "173": [
-        "Kevin Sauveur"
-      ],
-      "175": [
-        "Claire Bordelle",
-        "Kevin Sauveur",
-        "Claire Bordelle"
-      ],
-      "184": [
-        "Le directeur",
-        "Le responsable de production",
-        "Le directeur",
-        "Le responsable de production",
-        "Le directeur",
-        "Le responsable de production",
-        "Le directeur",
-        "Le responsable de production"
-      ],
-      "195": [
-        "Le directeur"
-      ],
-      "212": [
-        "Le directeur",
-        "Claire Bordelle",
-        "Le directeur"
-      ],
-      "216": [
-        "Claire Bordelle"
-      ],
-      "231": [
-        "Kevin Sauveur"
-      ],
-      "240": [
-        "Kevin Sauveur",
-        "Une recrue",
-        "Kevin Sauveur",
-        "Une recrue",
-        "Kevin Sauveur"
-      ],
-      "248": [
-        "Kevin Sauveur",
-        "Un collègue",
-        "Kevin Sauveur",
-        "Un collègue",
-        "Kevin Sauveur",
-        "Un collègue"
-      ],
-      "256": [
-        "Kevin Sauveur",
-        "Un collègue",
-        "Kevin Sauveur",
-        "Un collègue"
-      ],
-      "264": [
-        "Kevin Sauveur"
-      ],
-      "266": [
         "Une recrue",
         "Kevin Sauveur",
         "Une recrue",

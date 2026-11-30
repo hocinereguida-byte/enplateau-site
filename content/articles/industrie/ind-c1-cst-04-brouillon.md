@@ -20,19 +20,19 @@ tag_3: "Compétences industrielles"
 tag_4: "Montée en cadence"
 tag_5: "Transmission des savoir-faire"
 source_notice: "Les personnages, les propos, les événements et les chiffres sont fictifs."
-methodology_specific: "V8.2 — manuscrit figé et GO utilisateur pour préproduction uniquement. Source https://docs.google.com/document/d/1QsesnXTveqmM5EzFTlHhpVTitNf8A8czLalWJyOx73o/edit ; PV https://docs.google.com/document/d/1fPhOXEeT4M0if7BqsC5LkYNyKblSqqNsC8dqJ6FC-kc/edit ; avenant de figeage. Matrice 144 critères : 117 C / 11 PC / 0 NC / 6 NV / 10 NA. 105 prises de parole, 5 intertitres, 5 séparateurs. 13269 caractères du corps hors séparateurs et signature. Dérogation de longueur spécifique accordée, réserves de densité maintenues. Visas littéraire, D1 et singularité sur périmètre comparé favorables ; D2 favorable sous hypothèses et limites. Tests externes, intercycles exhaustifs et rendu visuel à contrôler. Aucun bon à publier ; historique préservé."
-source_document_url: "https://docs.google.com/document/d/1QsesnXTveqmM5EzFTlHhpVTitNf8A8czLalWJyOx73o/edit"
-source_document_version: "V8.2"
-validation_narrative: "Visa littéraire interne favorable — 26-11-2026"
-validation_documentaire: "D1 favorable ; D2 favorable sous hypothèses et limites — https://docs.google.com/document/d/1fPhOXEeT4M0if7BqsC5LkYNyKblSqqNsC8dqJ6FC-kc/edit"
+methodology_specific: "Oscar Sansfroid V9.0, manuscrit définitif figé sous réserves le 30 novembre 2026 après deux microcorrections autorisées. Visa littéraire interne (comité simulé) 95/100 ; D1 favorable ; D2 favorable sous hypothèses et réserves ; singularité favorable ciblée. Audit différentiel 144 critères : 118 C, 10 PC, 0 NC, 6 NV, 10 NA ; 76 constats actualisés et 68 reconduits. 10 532 caractères hors séparateurs et signalétique, 163 paragraphes corps et intertitres, 5 intertitres, 59 répliques historiques ; dérogations acceptées de 1 532 caractères au plafond général, 32 à la cible spécifique et 3 paragraphes à la cible indicative. Réserves : tests lecteurs externes, lecture humaine à voix haute, dossier préparatoire non exhaustivement réaudité, revue intercycles non exhaustive, atelier et sécurité réelle non certifiés ; L6321-1 non retrouvé directement lors de la recherche. GO technique préproduction uniquement ; aucun bon à publier public."
+source_document_url: "https://docs.google.com/document/d/1Y0aEvccNIfSeRzuQa2KLbAuMAQ23eWoJdEZ8uLcbzcg/edit"
+source_document_version: "V9.0"
+validation_narrative: "Visa littéraire interne (comité simulé) 95/100 — 30-11-2026"
+validation_documentaire: "D1 favorable ; D2 favorable sous hypothèses et réserves — https://docs.google.com/document/d/1cXuQrbWcQuA9D4W6CU38J4-o6yeBijpH-BT7-y7JAvg/edit"
 autorisation_publication: "preproduction_uniquement"
 genre_narratif: "chronique"
 code_editorial: "IND-C1-CST-04"
 unite_programmation: "IND-C1-CST"
 perspective_principale: "ressources-humaines-competences"
-updated_date: "2026-11-26"
+updated_date: "2026-11-30"
 signature_auteur: "Oscar Sansfroid"
-validation_document_url: "https://docs.google.com/document/d/1fPhOXEeT4M0if7BqsC5LkYNyKblSqqNsC8dqJ6FC-kc/edit"
+validation_document_url: "https://docs.google.com/document/d/1cXuQrbWcQuA9D4W6CU38J4-o6yeBijpH-BT7-y7JAvg/edit"
 seo:
   image_alt: "Kevin, vu de dos, possède deux têtes orientées en sens opposés ; quatre ouvriers prennent des notes autour d’un poste de travail industriel."
 ---
@@ -63,89 +63,45 @@ Quand tout le monde était d'accord, elle mettait les cases en vert.
 
 Son tableau était magnifique.
 
-Le lundi matin, Kevin a accueilli deux nouvelles ouvrières.
-
-— Bon, les filles. Aujourd'hui, je vais vous apprendre à reconnaître une bonne pièce.
-
-Il a posé deux pièces métalliques sur l'établi.
+Lundi, Kevin a posé deux pièces sur l'établi, devant les deux nouvelles.
 
 — Celle-là est bonne. L'autre a un défaut. Vous voyez la différence ?
 
-Les deux femmes se sont penchées.
-
-Le téléphone de Kevin a sonné.
+La première a rapproché les pièces pour les comparer. La seconde a sorti son carnet. Le téléphone de Kevin a sonné.
 
 — Ouais ?... Quoi ?... Encore ?... Putain, bouge pas, j'arrive.
 
-Il s'est tourné vers les deux nouvelles.
+Il s'est tourné vers elles.
 
 — Je reviens dans cinq minutes.
-
-Puis il s'est ravisé.
 
 — Vous savez quoi ? Venez avec moi, ça va vous intéresser.
 
 Les deux femmes l'ont suivi et ont assisté au dépannage, à bonne distance de la machine.
 
-Cinquante minutes plus tard, Kevin était de retour devant son établi.
-
-Il avait réparé la machine, rassuré son chef et expliqué à trois collègues ce qui se serait passé s'il n'était pas intervenu.
+Cinquante minutes plus tard, Kevin était de retour devant son établi. Machine réparée. Il avait expliqué à trois collègues ce qui se serait passé sans lui.
 
 Les deux nouvelles, elles, attendaient toujours de savoir laquelle des deux pièces était pourrie.
 
-Claire est passée dans l'atelier.
-
-— Alors, cette première matinée ?
-
-— Super ! Elles ont assisté à un vrai dépannage.
+Claire est passée dans l'atelier. Kevin lui a raconté le dépannage.
 
 — Ah, excellent. Une mise en situation professionnelle.
 
-Kevin a trouvé l'expression formidable.
-
-Dans l'après-midi, il l'a utilisée devant son chef pour lui expliquer pourquoi il avait quitté la formation.
-
----
+Kevin a adoré l'expression. Il l'a ressortie l'après-midi devant son chef.
 
 ## Une réunion pour expliquer qu'on n'a pas le temps de bosser
 
-Le mardi après-midi, Claire a appris que les formations avaient encore été interrompues.
-
-Elle a décidé de réunir les cinq salariés chargés de former les nouveaux pour trouver comment leur foutre la paix.
-
-Kevin est arrivé en retard.
-
-Il venait de dépanner une machine.
-
-— C'est exactement pour ça que je vous ai réunis, lui a expliqué Claire.
-
-Elle lui a demandé de raconter ce qui l'empêchait de former correctement ses deux nouvelles.
-
-Kevin n'attendait que ça.
+Mardi, Claire a réuni les cinq formateurs pour trouver comment leur foutre la paix. Kevin est arrivé en retard : il venait de dépanner une machine.
 
 — Le problème, c'est qu'au moindre truc, on m'appelle. Un réglage, on m'appelle. Une pièce qui déconne, on m'appelle. Même quand je suis aux chiottes, on m'appelle.
 
-Claire prenait des notes.
-
-— Et vous êtes obligé d'intervenir à chaque fois ?
-
-— Ben oui. Sinon, je sais pas dans quel état je vais retrouver les machines.
-
-Il a également raconté deux problèmes qu'il avait réglés sans qu'on l'appelle.
-
-Il passait devant les machines, avait entendu un bruit bizarre et s'était arrêté.
+Il avait même réglé deux problèmes sans qu'on l'appelle, après avoir entendu un bruit bizarre.
 
 — Mais les collègues vous avaient demandé quelque chose ? a demandé Claire.
 
 — Non, mais bon. Je vais pas attendre qu'ils pètent tout.
 
-Claire a ajouté une ligne dans son tableau.
-
-— Il faut absolument qu'on vous laisse tranquilles pendant les formations.
-
-— C'est ce que je dis depuis lundi !
-
-— On va fixer des règles.
+Claire a ajouté une ligne à son tableau : il fallait protéger les formations.
 
 — Très bien. Parce que mes deux nouvelles m'attendent, justement.
 
@@ -153,31 +109,15 @@ Kevin a commencé à se lever.
 
 — Vous pouvez rester encore un peu ? Ce que vous nous racontez est vraiment intéressant.
 
-Kevin s'est rassis.
-
-Il a repris depuis le début.
-
-Il a même raconté un dépannage qui remontait au mois de février.
-
-Claire a demandé si ce genre de problème arrivait souvent.
-
-Kevin avait justement une autre anecdote.
-
-Pour une fois qu'on lui demandait de raconter tout ce qu'il faisait pour cette putain d'usine, il n'allait quand même pas partir.
+Kevin s'est rassis. Il a même raconté un dépannage qui remontait au mois de février.
 
 Une heure et demie plus tard, Claire avait trouvé onze solutions pour éviter que les formations soient interrompues.
 
-— Bon, je peux retourner voir mes nouvelles ? a demandé Kevin.
+Claire a remercié Kevin.
 
-— Bien sûr ! Merci, Kevin. Franchement, on a bien avancé grâce à vous.
+Kevin est reparti content. Les deux nouvelles avaient terminé leur journée.
 
-Kevin est reparti content.
-
-Les deux nouvelles avaient terminé leur journée.
-
-Quand Claire l'a appris, elle a repris son compte rendu et ajouté une douzième mesure :
-
-« Éviter d'organiser les réunions pendant les heures de formation. »
+Quand Claire l'a appris, elle a repris son compte rendu et ajouté une douzième mesure : « Éviter d'organiser les réunions pendant les heures de formation. »
 
 Elle l'a surlignée en vert.
 
@@ -189,21 +129,13 @@ Elle avait duré deux heures.
 
 C'était mon idée.
 
----
-
 ## Les nouvelles ont appris à appeler Kevin
 
-Le jeudi, Claire a présenté les premiers résultats au directeur.
+Jeudi, premier bilan.
 
-Depuis lundi, Kevin avait vingt-quatre heures de formation prévues.
+Depuis lundi, Kevin avait vingt-quatre heures de formation prévues. Dans le même temps, il avait réglé onze problèmes de machines.
 
-Dans le même temps, il avait réglé onze problèmes de machines.
-
-Kevin avait même apporté son carnet de dépannages.
-
-Il l'a ouvert devant le directeur, à la bonne page.
-
-Puis il a attendu.
+Kevin a ouvert son carnet de dépannages à la bonne page.
 
 — Onze interventions ? a demandé le directeur.
 
@@ -211,13 +143,9 @@ Puis il a attendu.
 
 Kevin a souri.
 
-Le directeur s'est tourné vers Claire.
-
 — Et les deux nouvelles, elles ont appris quoi ?
 
-Claire avait justement prévu de les faire venir.
-
-Les deux femmes sont entrées dans le bureau.
+Claire a fait venir les deux femmes.
 
 — Alors, qu'est-ce que vous savez faire maintenant ? a demandé le directeur.
 
@@ -229,21 +157,15 @@ Claire a souri.
 
 — En général, Kevin arrive en courant.
 
-Kevin a éclaté de rire.
+Kevin a rigolé.
 
 — Elles exagèrent.
 
 — Pas toujours, a ajouté la seconde. Des fois, il est déjà énervé quand il arrive.
 
-Le directeur a poursuivi.
+Le directeur ne regardait plus le carnet. Kevin l'a rapproché de lui.
 
-— Et si une pièce sort avec un défaut ?
-
-— On arrête la machine et on appelle Kevin.
-
-— D'accord. Et s'il n'est pas là ?
-
-— On lui téléphone.
+Elles savaient qu'en cas de pièce défectueuse, il fallait arrêter la machine et appeler Kevin. S'il n'était pas là, elles lui téléphoneraient.
 
 — Et s'il ne répond pas ?
 
@@ -255,59 +177,27 @@ Kevin a approuvé.
 
 Et sur ce point, Kevin avait parfaitement raison.
 
-Le directeur a posé une autre question.
-
 — Mais vous savez reconnaître les défauts toutes seules ?
 
-Les deux femmes ont regardé Kevin.
+La première a regardé Kevin. La seconde a rouvert son carnet à la page du lundi.
 
 — Il devait nous montrer, a répondu la première.
 
 — Lundi, a ajouté la seconde.
 
-Kevin s'est tourné vers elles.
-
-— Vous avez quand même vu plusieurs dépannages !
-
-— Oui.
-
-— Vous avez vu comment je faisais ?
-
-— Oui.
-
-Le directeur est intervenu.
-
-— Elles sauraient les refaire ?
-
-Kevin a réfléchi.
+Kevin a rappelé les dépannages. Le directeur a demandé si elles sauraient les refaire.
 
 — Non. Elles savent que je sais.
 
-Le directeur a regardé Claire.
+Le directeur a regardé Claire. Claire a regardé son tableau.
 
-Claire a regardé son tableau.
-
-— Vous avez passé combien d'heures avec elles, réellement ?
-
-— Attendez, je vais vous dire ça.
-
-Claire a repris le planning du lundi.
-
-Il fallait enlever les dépannages.
+Claire a déduit les dépannages du planning du lundi.
 
 Elle a retrouvé une heure et vingt minutes de formation, réparties en plusieurs petits bouts.
 
-Elle est passée au mardi.
+Le mardi, il fallait aussi enlever la réunion organisée pour éviter les dépannages. Le mercredi n'était pas beaucoup mieux.
 
-Il fallait enlever les dépannages.
-
-Puis la réunion organisée pour éviter les dépannages.
-
-Le mercredi n'était pas beaucoup mieux.
-
-Plus Claire avançait dans ses calculs, plus les vingt-quatre heures disparaissaient.
-
-Kevin, lui, avait toujours ses onze interventions.
+Plus Claire avançait dans ses calculs, plus les vingt-quatre heures disparaissaient. Kevin, lui, avait toujours ses onze interventions.
 
 — On garde quand même les dépannages dans le bilan ? a demandé Kevin.
 
@@ -315,37 +205,19 @@ Kevin, lui, avait toujours ses onze interventions.
 
 Il a refermé son carnet, rassuré.
 
-Le directeur a demandé à Claire comment l'usine allait faire lorsque les autres recrues arriveraient.
-
-Kevin a levé la main.
+Le directeur a demandé ce qu'ils feraient à l'arrivée des autres recrues.
 
 — Je peux organiser une petite réunion avec les autres formateurs pour leur expliquer les problèmes que j'ai rencontrés.
 
-Claire a refermé son dossier.
-
 — Non, Kevin.
-
----
 
 ## Il va falloir trouver quelqu'un d'autre que Kevin
 
-Le vendredi, une commande devait absolument être terminée avant le soir.
-
-Une machine avait besoin d'un réglage.
-
-Le chef d'atelier est venu chercher Kevin.
+Vendredi, une machine avait besoin d'un réglage pour terminer une commande avant le soir. Le chef d'atelier est venu chercher Kevin.
 
 — J'ai besoin de toi. Deux heures, maximum.
 
-Claire était présente.
-
-— Kevin doit former les deux nouvelles.
-
-— Je vous le rends après.
-
-Kevin était déjà debout.
-
-Claire lui a demandé de se rasseoir.
+Claire a rappelé que Kevin était en formation avec les nouvelles. Le chef le lui rendrait après. Kevin était déjà debout.
 
 — Mais je sais ce qu'elle a, sa machine !
 
@@ -353,39 +225,15 @@ Claire lui a demandé de se rasseoir.
 
 Il s'est rassis.
 
-Le chef d'atelier commençait à s'impatienter.
-
 — On fait comment pour la commande de ce soir ?
-
-Bonne question.
 
 Les deux nouvelles ne savaient toujours pas régler cette machine. Il était hors de question de les envoyer le faire à la place de Kevin.
 
-Le directeur a fait venir le responsable de production, le supérieur du chef d'atelier.
+Le directeur a fait venir le responsable de production. Les quatre autres formateurs étaient avec leurs recrues. On pouvait réaffecter un ouvrier compétent, quitte à repousser son travail.
 
-— Et les quatre autres formateurs ? a-t-il demandé.
-
-— Ils sont déjà avec leurs recrues, a répondu Claire.
-
-— Si Kevin reste avec ses recrues, qui termine la commande de ce soir ?
-
-— On peut mettre un autre ouvrier dessus.
-
-— Et le boulot de cet ouvrier ?
-
-— Il faudra le repousser.
-
-— Et les commandes sur lesquelles il travaille ?
-
-Le responsable a consulté son planning.
-
-— On va avoir du retard.
-
-Kevin s'est levé de nouveau.
+Kevin s'est relevé.
 
 — Franchement, je peux vous régler ça en deux heures.
-
-Claire l'a regardé.
 
 — Et tes deux nouvelles ?
 
@@ -395,17 +243,13 @@ Claire l'a regardé.
 
 Kevin s'est rassis.
 
-Jusque-là, je trouvais que tous ces gens s'organisaient comme des manches.
+Jusque-là, je trouvais que tous ces gens s'organisaient comme des manches. J'ai essayé de refaire leur planning. Au bout de dix minutes, j'avais moi aussi mis Kevin à deux endroits en même temps.
 
-J'ai essayé de refaire leur planning. Au bout de dix minutes, j'avais moi aussi mis Kevin à deux endroits en même temps.
-
-Si Kevin allait régler la machine, la commande serait probablement terminée à temps. Mais les deux nouvelles continueraient à dépendre de lui.
+Avec Kevin, la commande serait probablement prête à temps. Mais les deux nouvelles dépendraient toujours de lui.
 
 Et la semaine suivante, il faudrait encore appeler Kevin.
 
-Le directeur a repris.
-
-— On peut faire fabriquer certaines pièces ailleurs ?
+Le directeur a demandé s'ils pouvaient faire fabriquer des pièces ailleurs.
 
 — Les plus simples, oui. On connaît une entreprise qui sait les faire. Il faut voir si elle peut nous les sortir à temps et faire les contrôles nécessaires.
 
@@ -413,33 +257,17 @@ Le directeur a repris.
 
 — Oui.
 
-— Donc on gagnera moins de pognon sur ces commandes.
+Ils gagneraient moins sur ces commandes. Et ils ne pourraient pas accepter toutes les nouvelles.
 
-— Oui.
-
-— Et les nouvelles commandes que le client veut nous passer ?
-
-— On pourra pas tout prendre dans les délais qu'il demande.
-
-Le directeur a regardé le chef d'atelier.
-
-Puis Claire.
-
-Puis Kevin, qui n'attendait qu'une chose : qu'on lui dise de se lever.
+Kevin attendait qu'on lui dise de se lever.
 
 — Bon. Kevin reste avec les deux nouvelles.
 
-Personne n'a protesté.
-
 Un autre ouvrier, qui connaissait lui aussi cette machine, a été chargé de terminer la commande du vendredi. Son propre travail a été repoussé.
 
-Pour les livraisons suivantes, l'entreprise à laquelle l'usine faisait déjà appel a confirmé qu'elle pouvait fabriquer certaines pièces simples dans les délais et effectuer les contrôles demandés.
+Pour les livraisons suivantes, leur sous-traitant a confirmé pouvoir produire et contrôler certaines pièces simples dans les délais. On lui a confié une partie du boulot.
 
-On lui a confié une partie du boulot.
-
-Quant aux commandes supplémentaires qui n'étaient pas encore signées, l'usine a dû expliquer au client qu'elle ne pourrait pas tout prendre.
-
-Le client est allé voir un concurrent pour une partie des pièces.
+L'usine n'a pas accepté toutes les commandes supplémentaires non signées. Le client est allé voir un concurrent pour une partie des pièces.
 
 Ça faisait un moment que l'usine cherchait à embaucher du monde pour prendre davantage de commandes.
 
@@ -447,27 +275,13 @@ Ce vendredi-là, elle venait d'en laisser passer une partie pour avoir le temps 
 
 Personne n'avait envie de déboucher le champagne.
 
----
-
 ## Claire présente enfin des résultats pourris
 
-Claire est retournée dans son bureau.
+Claire a repris son tableau.
 
-Elle a repris son tableau.
+Désormais, elle noterait d'un côté les heures de formation prévues et de l'autre celles qui avaient vraiment eu lieu. Et elle n'écrirait plus qu'une recrue avait appris quelque chose avant de lui avoir demandé de montrer qu'elle savait le faire.
 
-Désormais, elle noterait d'un côté les heures de formation prévues et de l'autre celles qui avaient vraiment eu lieu.
-
-Et elle n'écrirait plus qu'une recrue avait appris quelque chose avant de lui avoir demandé de montrer qu'elle savait le faire.
-
-Elle a présenté les nouveaux chiffres au directeur.
-
-— Vous êtes sûre que c'est bon ?
-
-— Oui.
-
-— Pourtant, c'est beaucoup moins bon qu'hier.
-
-Claire lui a montré l'ancien tableau.
+Le directeur a trouvé les chiffres moins bons. Claire lui a montré l'ancien tableau.
 
 — Hier, on comptait ce qu'on devait faire. Là, on compte ce qu'on a fait.
 
@@ -477,17 +291,11 @@ Il a gardé le deuxième.
 
 Il était beaucoup moins joli.
 
-Kevin, lui, a enfin obtenu ce qu'il réclamait depuis lundi.
+Pendant les formations, le chef d'atelier devrait se débrouiller autrement.
 
-Pendant ses heures de formation, le chef d'atelier devrait se débrouiller autrement au moindre pépin.
-
-Kevin allait enfin pouvoir bosser tranquillement.
-
-Il était ravi.
+Kevin allait enfin pouvoir bosser tranquillement. Il était ravi.
 
 Enfin, au début.
-
----
 
 ## Personne n'appelle Kevin
 
@@ -507,15 +315,11 @@ C'était toujours bien.
 
 Le chef d'atelier avait trouvé un autre ouvrier pour s'occuper des problèmes de machines pendant les formations.
 
-Le lundi, le téléphone de Kevin n'a pas sonné.
+Le lundi, le téléphone de Kevin n'a pas sonné. Le mardi non plus.
 
-Le mardi non plus.
+Kevin a vérifié qu'il n'était pas en mode silencieux. Tout marchait.
 
-Kevin a vérifié qu'il n'était pas en mode silencieux.
-
-Tout marchait.
-
-Le mercredi, il a posé sa clé sur l'établi.
+Le mercredi, Kevin a posé sa clé sur l'établi.
 
 — Je vais faire un tour.
 
@@ -529,25 +333,9 @@ Le mercredi, il a posé sa clé sur l'établi.
 
 Il leur a demandé de continuer à examiner les pièces sans toucher aux réglages.
 
-Puis il a traversé l'atelier.
+À la machine du fond, un collègue venait de terminer une intervention. Kevin lui a demandé s'il avait vérifié le serrage et l'axe. Oui.
 
-À la machine du fond, un collègue venait de terminer une intervention.
-
-— Ça va ?
-
-— Oui.
-
-— T'as vérifié le serrage ?
-
-— Oui, Kevin.
-
-— Et l'axe ?
-
-— Aussi.
-
-Kevin a regardé la machine.
-
-Elle tournait très bien.
+La machine tournait très bien.
 
 — Tu sais que tu peux m'appeler si t'as un doute ?
 
@@ -557,9 +345,7 @@ Elle tournait très bien.
 
 — Je sais, Kevin.
 
-Son collègue est retourné travailler.
-
-Kevin est resté un moment.
+Son collègue est retourné travailler. Kevin est resté un moment.
 
 Puis son téléphone a sonné.
 
