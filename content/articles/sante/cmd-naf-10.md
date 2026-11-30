@@ -2,263 +2,254 @@
 title: "L'hôpital avait trouvé comment faire sortir ses patients. Il ne lui restait plus qu'à trouver où les envoyer."
 hero_image: "/images/san-c5-cmd-naf-10-visuel-v2.webp"
 image_alt: "Fauteuil roulant préparé pour les vacances, avec valise, chapeau et bouée."
-
-summary: "Dans un centre hospitalier, une nouvelle cellule de coordination devait permettre de libérer plus rapidement les lits. Son directeur adjoint a mobilisé les équipes, créé des indicateurs et obtenu des résultats encourageants. Les patients, eux, sont toujours là. Mais ils sont désormais beaucoup mieux répertoriés."
-
+summary: "Dans un centre hospitalier, une nouvelle cellule doit libérer des lits plus rapidement. Pour qu'un monsieur de 81 ans rentre chez lui, il faut trois rendez-vous. Oscar Sansfroid est allé voir ce qui coinçait. Il avait apporté son agenda."
 cycle: "sante"
-
 conversation: "C5"
-
 contexte: "C5-U1"
-
 unite_programmation: "SAN-C5-U1"
-
 code_editorial: "CMD-NAF-10"
-
 lecture_principale: "operations-organisation"
-
 perspective_principale: "operations-organisation"
-
 format: "chronique"
-
 genre_narratif: "chronique"
-
 statut_editorial: "prepublication"
-
 published: true
-
 publication_date: "2026-11-09T22:00:00+01:00"
-
-source_document_url: "https://docs.google.com/document/d/1eQATanyDutSrlncbRZSRyCpdZ-vVdE3yEXgWl1RS1J4/edit"
-
-source_document_version: "V3"
-
+source_document_url: "https://docs.google.com/document/d/1UCAEnvl4hTOeKlw42nS8LSyGU42hPdBhuTvlA1SpCnk/edit"
+source_document_version: "V2.0"
 autorisation_publication: "preproduction_uniquement"
-
 source_notice: "Fiction satirique. Les personnages, l'établissement et les situations décrites sont imaginaires."
-
-methodology_specific: "CMD-NAF-10 — V3 visée pour préproduction, dérogation validée au plafond de 7 000 caractères."
-
+methodology_specific: "Sortie Plus / Oscar Sansfroid V2.0 définitive B7. Passation https://docs.google.com/document/d/1bd4rh3ahZad-l5JIUPqlO4oXqOUJofTWw8MoNOPKKb8/edit ; PV https://docs.google.com/document/d/1m-nPmM-_VCCzBIK1IWDzB6_hzOFJ-wKmPX5ceqdgFcE/edit. 8695 caractères, 118 paragraphes, 5 H2 ; visa littéraire 96/100 communiqué, comité simulé ; 103 C, 27 PC, 0 NC, 5 NV, 9 NA. SD08/D12, SD06 secondaire, AR non recodé. D1 favorable sous hypothèses, D2 favorable sous réserves, singularité ciblée. 17 patients recensés première semaine et 64 situations en un mois, pas sorties effectives ; transport prescrit adapté, soins et aide à domicile, retour mardi sous conditions. Créneau protégé, aucune capacité externe créée ; améliorations rapportées non chiffrées, aucun gain financier ni lits libérés inventés. Formalités/délégation non certifiées, inventaire C5, rotation et tests externes incomplets. Attribution des répliques implicites inférée du contexte, ponctuation intacte. Ancienne dérogation V3 remplacée ; route, date, trois tags, visuel et alt historiques conservés. Aucun angle ajouté sans validation de la matrice. Préproduction uniquement ; aucun bon à publier."
 tag_1: "Santé"
-
 tag_2: "Sortie d'hospitalisation"
-
 tag_3: "Coordination des parcours"
+signature_auteur: "Oscar Sansfroid"
+updated_date: "2026-11-30"
+validation_document_url: "https://docs.google.com/document/d/1m-nPmM-_VCCzBIK1IWDzB6_hzOFJ-wKmPX5ceqdgFcE/edit"
 ---
 
+Aux urgences, on attendait que des lits se libèrent. Dans les étages, on attendait que des gens puissent rentrer chez eux. Il y avait du monde qui attendait partout, sauf devant le bureau de Mathieu Losteau, où j'étais arrivé avec dix minutes d'avance.
 
+Le directeur adjoint, chargé de la transformation, m'avait invité à découvrir Sortie Plus, un dispositif destiné à faciliter les sorties d'hospitalisation.
 
-À l'hôpital de Montfleury, on manquait de lits. Aux urgences, des patients attendaient une place. Dans les services, d'autres n'avaient plus besoin de soins hospitaliers aigus, mais ne pouvaient pas encore rentrer chez eux dans de bonnes conditions.
+Au départ, le personnel avait proposé « Sortie ».
 
-La direction confia le problème à Philippe Delorme, directeur adjoint chargé de la transformation, un homme capable, selon ses collègues, de transformer une panne d'ascenseur en opportunité de mobilité interne.
-
-Delorme avait une conviction : aucun problème ne résiste longtemps à une bonne organisation.
-
-Il convoqua un comité de pilotage.
-
-« Notre objectif est simple : faire sortir les patients qui peuvent sortir. »
-
-Une infirmière demanda si l'on comptait aussi trouver les aides nécessaires à leur retour.
-
-« Naturellement. Mais commençons par structurer l'ambition. »
-
-Trois réunions plus tard, le dispositif fut baptisé « Sortie Plus ».
-
-Le personnel avait proposé « Sortie ». Delorme jugeait le nom insuffisamment mobilisateur.
+Mathieu trouvait qu'il manquait quelque chose.
 
 « Le Plus, c'est notre valeur ajoutée. »
 
-Personne ne demanda ce que le dispositif ajoutait exactement.
+L'idée n'était pas mauvaise. On peut ne plus avoir besoin de soins hospitaliers aigus sans être capable de se débrouiller seul chez soi.
 
-Le premier succès : identifier les patients qui ne partent pas
+Pendant ce temps, un malade attend aux urgences le lit qu'on occupe.
 
-La cellule reçut deux ordinateurs, un bureau et un tableau de bord.
+Mathieu avait réuni dans un bureau, avec deux ordinateurs, des gens qui passaient jusque-là leur journée à essayer de se joindre.
 
-Dès la première semaine, dix-sept patients furent identifiés comme ne nécessitant plus de soins hospitaliers aigus, mais attendant une solution adaptée pour la suite.
+J'étais assez séduit. En classant mes papiers chez moi, j'avais retrouvé trois factures que j'aurais préféré ne jamais retrouver.
 
-« Dix-sept sorties potentielles ! » annonça Delorme.
+## Dix-sept patients, dix-sept cases
 
-Une cadre de santé précisa qu'aucun de ces patients n'était encore sorti.
+La première semaine, la cellule avait repéré dix-sept patients qui attendaient une solution pour la suite.
 
-« Justement. Nous avons identifié un potentiel considérable. »
+« Dix-sept sorties potentielles ! » avait annoncé Mathieu en réunion.
 
-Le lendemain, les dix-sept patients étaient toujours là.
+Inès Failtaf, infirmière dans un service de médecine, avait précisé qu'aucun de ces dix-sept patients n'était encore sorti.
 
-Delorme refusa de parler de stagnation.
+Mathieu lui avait expliqué qu'avant, l'hôpital n'y voyait pas aussi clair.
 
-« Hier, nous avions dix-sept patients sans visibilité. Aujourd'hui, nous avons dix-sept patients avec visibilité. C'est un progrès. »
+Le lendemain, ils étaient toujours là.
 
-Une infirmière observa qu'ils occupaient toujours dix-sept lits.
+Inès avait observé qu'ils occupaient toujours dix-sept lits.
 
 « Oui, mais nous savons lesquels. »
 
-Le tableau de bord fut enrichi d'une colonne « Sortie envisagée », puis d'une colonne « Sortie envisageable ».
+Nadia Ralbol, cadre de santé et responsable de la cellule, savait désormais qui attendait une place ailleurs, du matériel ou une aide à domicile. Avant, il fallait appeler chaque service.
 
-La différence entre les deux nécessita une réunion.
+L'ennui, c'est que Mathieu avait pris goût aux colonnes.
 
-Monsieur Bernard et les trois rendez-vous impossibles
+Il distinguait les sorties envisagées des sorties envisageables. Nadia avait demandé la différence. Il avait prévu une réunion.
 
-Le dossier de monsieur Bernard, 81 ans, devint rapidement emblématique.
+Au bout d'un mois, la cellule avait recensé 64 situations nécessitant une coordination.
 
-Hospitalisé après une chute, il allait mieux. Un retour à domicile était envisageable, avec son accord, à condition d'organiser les soins et l'aide nécessaires.
+J'ai demandé à Mathieu combien de personnes étaient parties plus tôt grâce à Sortie Plus.
 
-Il fallait confirmer le passage d'une infirmière, mobiliser une aide à domicile et prévoir un transport adapté, prescrit compte tenu de ses difficultés à se déplacer.
+« Il est prématuré de réduire notre action à ses résultats. »
 
-Le transporteur proposa jeudi matin.
+Je lui ai dit que j'allais laisser un blanc dans mon article, en attendant.
 
-L'infirmière pouvait passer jeudi après-midi.
+Il m'a demandé de ne pas laisser un blanc trop grand.
 
-L'aide à domicile n'avait personne avant vendredi.
+## Trois rendez-vous, aucun départ
 
-La cellule décida donc d'organiser la sortie vendredi.
+Nadia m'a présenté Bernard, 81 ans, hospitalisé après une chute. Il avait accepté de me parler.
+
+Son médecin estimait qu'il pouvait rentrer chez lui si les soins et l'aide nécessaires étaient organisés. Bernard en avait très envie.
+
+Il fallait une infirmière libérale, une aide à domicile et le transport adapté prescrit par son médecin.
+
+J'avais apporté un agenda. Nadia en avait apporté trois. Je trouvais qu'elle compliquait les choses.
+
+Le transporteur avait proposé jeudi matin. L'infirmière pouvait passer jeudi après-midi. L'aide à domicile n'avait personne avant vendredi.
+
+Bernard avait besoin d'aide le jeudi soir. Nadia avait donc tenté d'organiser sa sortie vendredi.
 
 Le transporteur n'était plus disponible.
 
-« C'est un problème de synchronisation », diagnostiqua Delorme.
+Je lui ai demandé pourquoi elle ne décalait pas tout d'une journée.
 
-Il proposa une réunion avec les trois partenaires.
+Sur mon agenda, j'ai reproduit les horaires. J'ai tracé une flèche du jeudi matin au vendredi.
 
-Le transporteur ne pouvait pas y assister : il transportait des patients. L'infirmière effectuait sa tournée. Le service d'aide à domicile cherchait quelqu'un pour remplacer une salariée absente.
+C'était très propre. Le transporteur, lui, n'était plus libre.
 
-« Nous avons un problème de mobilisation », conclut Delorme.
+Mathieu avait proposé une réunion. Le transporteur transportait des patients, l'infirmière était en tournée et le service d'aide à domicile cherchait à remplacer une salariée absente. Aucun ne pouvait y assister.
 
-Monsieur Bernard, qui avait demandé à rentrer chez lui, souhaitait surtout savoir si quelqu'un pourrait l'aider à préparer son dîner.
+« Nous avons un problème de mobilisation », avait conclu Mathieu.
 
-On lui expliqua que son dossier progressait.
+Je les trouvais tous très mobilisés. C'était d'ailleurs ce qui nous empêchait de les avoir.
+
+Bernard a regardé mon agenda sur la tablette de son lit. Il m'a demandé si j'avais trouvé quand il rentrait.
+
+« Pas encore.
+
+— Alors pourquoi vous avez écrit vendredi ? »
+
+J'ai effacé vendredi.
+
+Bernard voulait savoir si quelqu'un pourrait l'aider à préparer son dîner. On lui a expliqué que son dossier progressait.
 
 « C'est bien. Mais est-ce que je progresse avec ? »
 
 La question fut ajoutée au compte rendu.
 
-L'excellence administrative ne se mesure pas en lits vides
+## Le manteau attend sa validation
 
-Au bout d'un mois, Sortie Plus avait identifié 64 situations nécessitant une coordination.
+Bernard avait préparé ses affaires. Son manteau était accroché derrière la porte.
 
-Delorme convoqua la presse locale.
+Mathieu lui a annoncé que sa sortie était « en préparation avancée ».
 
-« Nous avons considérablement amélioré la visibilité sur les sorties. »
+« Donc je rentre demain ?
 
-Un journaliste demanda combien de patients avaient pu rentrer plus tôt grâce au dispositif.
+— Pas nécessairement.
 
-« Il est prématuré de réduire notre action à ses résultats. »
+— Et qu'est-ce qui est avancé ?
 
-La formule impressionna suffisamment le directeur général pour être reprise dans le rapport d'activité.
+— La préparation. »
 
-Un médecin demanda combien de lits avaient réellement été libérés plus rapidement.
-
-Delorme expliqua que l'indicateur n'était pas stabilisé. Il fallait distinguer les sorties prévues, possibles, préparées, confirmées, reportées et réalisées.
-
-Un consultant proposa une septième catégorie : « sortie sécurisée mais différée ».
-
-« Cela signifie quoi ? » demanda une infirmière.
-
-« Que tout est prêt, sauf ce qui manque. »
-
-La formule fut adoptée.
-
-Le tableau de bord était désormais si complet qu'il fallut agrandir l'écran pour l'afficher.
-
-Les lits restaient occupés, mais leur indisponibilité disposait enfin d'une représentation graphique.
-
-Une amélioration continue qui fatigue les patients
-
-Delorme décida de renforcer l'information des usagers.
-
-Monsieur Bernard apprit que sa sortie était désormais « en préparation avancée ».
-
-« Donc je rentre demain ? »
-
-« Pas nécessairement. »
-
-« Et qu'est-ce qui est avancé ? »
-
-« La préparation. »
-
-Il demanda s'il pouvait au moins récupérer son manteau.
-
-On lui répondit qu'il valait mieux attendre la confirmation du transport.
+Bernard a demandé son manteau. On lui a dit qu'il n'avait pas besoin de s'habiller tout de suite.
 
 « Très bien. Prévenez-moi quand mon manteau sera en préparation avancée. »
 
-Delorme vit dans cette remarque une preuve de l'appropriation du dispositif par les usagers.
+Inès l'a décroché et l'a posé sur sa chaise, à portée de main.
 
-La découverte du monde extérieur
+Inès est retournée dans son service. Elle avait un pansement à refaire.
 
-La sixième réunion du comité de pilotage marqua un tournant.
+J'ai demandé à Nadia combien de temps lui prenaient ses coups de fil.
 
-La responsable de la cellule expliqua que l'hôpital ne pouvait ni créer des heures d'aide à domicile, ni imposer des créneaux aux professionnels libéraux, ni attribuer des places dans les structures d'accueil.
+Elle m'a montré les appels de la matinée sur son téléphone. Certains numéros revenaient trois fois. Entre deux appels, elle mettait à jour son tableau.
 
-Delorme resta pensif.
+Je lui ai demandé si elle pouvait réserver des créneaux à l'avance.
 
-« Vous voulez dire que nos partenaires ne sont pas tenus de respecter notre planning ? »
+« Bien sûr. Encore faut-il savoir à peu près quand les gens pourront sortir. »
 
-« Ils ont le leur. »
+Je lui ai parlé de mes petites cases au crayon.
 
-« Et qui le valide ? »
+Nadia a regardé mon agenda.
 
-« Eux. »
+« Vous êtes journaliste, c'est ça ? »
 
-Cette réponse provoqua un silence.
+J'ai confirmé.
 
-Delorme convoqua les partenaires. Les aides à domicile manquaient de personnel, les professionnels libéraux avaient des tournées chargées et les structures d'accueil n'avaient pas toujours de places.
+« Restez au crayon. »
 
-Le transporteur confirma qu'un véhicule ne pouvait pas effectuer deux trajets simultanément.
+## Le planning des autres
 
-Delorme demanda si cette difficulté pouvait faire l'objet d'un plan d'amélioration.
+À la réunion suivante, Nadia a rappelé qu'un service d'aide à domicile ne pouvait pas envoyer quelqu'un s'il manquait déjà du monde chez ses bénéficiaires.
 
-Le transporteur répondit que, sauf découverte scientifique majeure, il continuerait à conduire un véhicule à la fois.
+Une infirmière libérale avait aussi des patients à voir.
 
-Le directeur adjoint nota que certains partenaires manifestaient des résistances au changement.
+Les structures d'accueil n'avaient pas toujours de place.
 
-La solution était connue. C'était son principal défaut.
+« Vous voulez dire que nos partenaires ne sont pas tenus de respecter notre planning ?
 
-La véritable avancée vint d'une infirmière.
+— Ils ont le leur.
 
-Elle suggéra d'appliquer plus systématiquement une recommandation professionnelle connue depuis des années : préparer les sorties dès que les besoins pouvaient être anticipés.
+— Et qui le valide ?
 
-« Vous proposez donc d'organiser les sorties avant qu'elles deviennent urgentes ? » demanda Delorme.
+— Eux. »
+
+J'ai regardé mon agenda. J'avais, moi aussi, prévu des choses pour des gens qui ne m'avaient rien demandé.
+
+Nadia voulait conserver le recensement, mais commencer plus tôt à préparer les sorties.
+
+L'équipe pouvait prendre les premiers contacts avant la confirmation médicale du départ, quitte à revoir la date si l'état du patient évoluait.
+
+Inès essayait déjà de le faire entre deux soins.
+
+« Vous proposez donc d'organiser les sorties avant qu'elles deviennent urgentes ? » a demandé Mathieu.
 
 « Oui. »
 
-« C'est audacieux. »
+Il a trouvé ça audacieux. Inès lui a dit que c'était recommandé depuis longtemps.
 
-« C'est recommandé depuis longtemps. »
+Mathieu avait l'air contrarié. Il avait déjà un nom pour la méthode.
 
-Delorme parut déçu. Il aurait préféré une innovation.
+Restait à trouver du temps. Mathieu pouvait continuer comme avant, demander du personnel supplémentaire ou revoir la répartition du travail de la cellule.
 
-La cellule commença néanmoins à contacter les partenaires en amont et à préparer avec les patients les conditions réelles de leur retour.
+Nadia avait une réunion le lendemain et plusieurs personnes à rappeler.
 
-Certaines sorties furent accélérées. D'autres restèrent impossibles faute de professionnels ou de places disponibles.
+À l'ordre du jour figurait la création d'une nouvelle catégorie dans le tableau.
 
-Delorme dut admettre qu'une réunion ne créait pas une infirmière, qu'un indicateur ne conduisait pas une ambulance et qu'un comité de pilotage ne pouvait pas fabriquer une place d'accueil.
+Il l'a rayé.
 
-Il qualifia cette découverte de « changement de paradigme ».
+Mathieu a demandé à Nadia de réserver chaque matin un créneau pour préparer les prochaines sorties.
 
-Monsieur Bernard finit par rentrer chez lui un mardi, avec son transport, ses soins et son aide à domicile organisés.
+« Et les tableaux ? a-t-elle demandé.
 
-Le comité de pilotage célébra cette réussite.
+— Vous les mettrez à jour après. »
 
-Delorme proposa de rebaptiser le dispositif « Sortie Plus 2.0 ».
+Nadia lui a demandé de lui envoyer ça par écrit.
 
-« Pourquoi ? » demanda la cadre de santé.
+Appeler un service d'aide à domicile le lundi plutôt que le jeudi ne lui faisait pas embaucher une salariée entre-temps.
 
-« Pour marquer notre transformation. »
+Mais quand une solution existait, on avait plus de chances de la trouver à temps.
 
-« Mais maintenant, ça fonctionne. »
+## Le service des sorties a enfin une sortie
 
-« Justement. Il faut capitaliser. »
+Bernard est finalement rentré chez lui un mardi.
 
-Le directeur général suggéra de reporter la décision.
+Le transport, les soins et l'aide à domicile étaient confirmés. L'équipe médicale avait donné son accord. Bernard aussi.
 
-Delorme proposa aussitôt de créer un groupe de travail sur le nom.
+Je suis passé le voir avant son départ. Il portait son manteau.
 
-La cadre de santé demanda si ce groupe pouvait se réunir sans elle.
+« Vous êtes venu en voiture ? »
 
-« Pourquoi ? »
+J'ai dit oui.
 
-« J'ai des patients à faire sortir. »
+« Vous repartez quand vous voulez, vous ? Vous avez de la chance. »
 
-Delorme nota que la mobilisation des équipes restait perfectible.
+Je me plaignais depuis trois semaines de devoir poser mes congés à l'avance.
 
-Fiction satirique. Les personnages, l'établissement et les situations décrites sont imaginaires.
+D'après Nadia, certains patients avaient pu rentrer plus tôt. Elle n'avait pas encore de bilan chiffré. Pour d'autres, la cellule attendait toujours une place ou des intervenants disponibles.
 
+Mathieu avait de quoi être content.
+
+Il a proposé de rebaptiser le dispositif « Sortie Plus 2.0 ».
+
+« Pourquoi ? » a demandé Nadia.
+
+« Pour marquer notre transformation.
+
+— Mais maintenant, ça fonctionne.
+
+— Justement. Il faut capitaliser. »
+
+Le directeur général a suggéré de reporter la décision.
+
+Mathieu a aussitôt proposé de créer un groupe de travail sur le nom.
+
+Nadia a demandé si ce groupe pouvait se réunir sans elle.
+
+« Pourquoi ?
+
+— J'ai des patients à faire sortir. »
+
+Mathieu a noté que la mobilisation des équipes restait perfectible.

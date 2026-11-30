@@ -16,7 +16,7 @@ const records = [
   "emploi-travail/cmd-naf-13.md|CMD-NAF-13|emploi-travail|V2.1|finance-investissement|EMP-C4-U1||C4-U1|entretien|grand-entretien|18xOchoD1Pm-_1hqXlHG2iviVP4qVRuyA2fzopKSB4YE",
   "education-formation/cmd-naf-12.md|CMD-NAF-12|education-formation|V2.1|strategie-gouvernance|EDU-C5-U1||C5-U1|chronique|chronique|1WCeKO93VF3PmCLOofcxyL322Ls9yQV1YOK9sWYpUuxE",
   "social-medicosocial/cmd-naf-11.md|CMD-NAF-11|social-medicosocial|V2.0|strategie-gouvernance|SOC-C2-U1||C2-U1|entretien|grand-entretien|1XjkBU8Znsj_wR8BQAPxvSwiOvc3TiK-7HXX9eizDJkw",
-  "sante/cmd-naf-10.md|CMD-NAF-10|sante|V3|operations-organisation|SAN-C5-U1||C5-U1|chronique|chronique|1eQATanyDutSrlncbRZSRyCpdZ-vVdE3yEXgWl1RS1J4",
+  "sante/cmd-naf-10.md|CMD-NAF-10|sante|V2.0|operations-organisation|SAN-C5-U1||C5-U1|chronique|chronique|1UCAEnvl4hTOeKlw42nS8LSyGU42hPdBhuTvlA1SpCnk",
   "internationalisation/cmd-naf-09.md|CMD-NAF-09|internationalisation|V2.0|operations-organisation|INT-C3-U1||C3-U1|entretien|grand-entretien|1UOuBFVy2ZJWKcyWmuTAlJ3gEcX0_FBIHXOgQeGTeBtc",
   "ess/cmd-naf-08-ess-c2-u1-blanchisserie.md|CMD-NAF-08|ess|V2.0|strategie-gouvernance|ESS-C2-U1||C2-U1|chronique|chronique|1ENQxUs4Ekox9mhJre_Y2IXeYIoeF31NbQav3jkAH4Ns",
   "banque-financement/ban-c2-u1-fin-01-etienne-valbrun.md|BAN-C2-U1-FIN-01|banque-financement|V2.1|finance-investissement|BAN-C2-U1||C2-U1|entretien|grand-entretien|18dogE-MrqUDgm_IFNqD_m-5Zd7qCpVVlNcw3ue-OL3U",
@@ -68,6 +68,7 @@ for (const r of records) {
   const tests = {code_editorial:r.code,cycle:r.cycle,conversation:r.code==='MOB-C2-U3-STR-01'?'C2':r.code==='ENE-C5-E02'?'C5':r.code==='CMD-NAF-09'?'C3':r.code==='CMD-NAF-10'?'C5':r.code==='CMD-NAF-11'?'C2':r.code==='CMD-NAF-12'?'C5':r.code==='CMD-NAF-13'?'C4':r.code==='CMD-NAF-14'?'C7':r.code==='CMD-NAF-15'?'C5':r.code==='CMD-NAF-16'?'C4':r.code==='CMD-NAF-17'?'C2':['tourisme','banque-financement','ess'].includes(r.cycle)?'C2':r.cycle==='commerce'?'C3':'C1',source_document_version:r.version,unite_programmation:r.unit,contexte:r.context,format:r.format,statut_editorial:'prepublication'};
   if (r.perspective) { tests.perspective_principale=r.perspective; tests.genre_narratif=r.genre; }
   if (r.family) tests.famille_decisionnelle=r.family;
+  if (r.code==='CMD-NAF-10') { tests.autorisation_publication='preproduction_uniquement'; tests.signature_auteur='Oscar Sansfroid'; }
   if (r.code==='CMD-NAF-08') { tests.angle="Maintenir le service ou recentrer l'organisation"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='B2B-C1-U2-STR-01') { tests.angle="Accepter pour apprendre ou refuser pour protéger la réputation"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='CMD-NAF-13') { tests.angle="Financer un accompagnement intensif malgré des sorties différées"; tests.autorisation_publication='preproduction_uniquement'; }

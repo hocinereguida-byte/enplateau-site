@@ -2,6 +2,14 @@
 // Modifier uniquement à réception d'un figeage et après vérification Drive/Markdown. Pas de comparaison numérique de versions.
 export const finalManuscripts = [
   {
+    "id": "sante/cmd-naf-10",
+    "version": "V2.0",
+    "source": "1UCAEnvl4hTOeKlw42nS8LSyGU42hPdBhuTvlA1SpCnk",
+    "date": "2026-11-30",
+    "fingerprint": "c641b002",
+    "status": "integrated"
+  },
+  {
     "id": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
     "version": "V2.0",
     "source": "1ENQxUs4Ekox9mhJre_Y2IXeYIoeF31NbQav3jkAH4Ns",
