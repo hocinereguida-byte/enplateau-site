@@ -672,6 +672,10 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  for(const family of ['space-grotesk','ibm-plex-sans','ibm-plex-mono','playfair-display','literata'])if(!read('fonts/'+family+'-LICENSE.txt').includes('SIL OPEN FONT LICENSE'))errors.push('Licence OFL manquante : '+family);
  const inspectFontRequests=dir=>{for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const file=path.join(dir,entry.name);if(entry.isDirectory())inspectFontRequests(file);else if(entry.name.endsWith('.html')&&/fonts\.(googleapis|gstatic)\.com/.test(fs.readFileSync(file,'utf8')))errors.push('Police distante résiduelle : '+path.relative(root,file));}};
  inspectFontRequests(root);
+
+ // E04.6 : la police littéraire doit gagner face à la règle Georgia globale.
+ if(!/html body \.article\.article-literary\s*\{\s*font-family:\s*['"]Literata['"]\s*,\s*Georgia,\s*serif\s*!important/.test(css))errors.push('UX : la cascade n’assure pas Literata pour le corps des fictions.');
+
  if(!/--sda-display-font\s*:\s*['"]?Space Grotesk\b/i.test(css))errors.push('UX contemporain : variable de police d’affichage absente.');
  if(!wordmarkRules.some(rule=>/text-transform\s*:\s*lowercase\b/i.test(rule)&&/font-family\s*:\s*['"]?Space Grotesk\b/i.test(rule)))errors.push('UX contemporain : logotype Space Grotesk en minuscules absent.');
  const conversationCount=(home.match(/class="sda-v5-conversation-card"/g)||[]).length;
