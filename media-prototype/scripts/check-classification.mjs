@@ -27,7 +27,7 @@ const records = [
   "industrie/ind-c1-cst-02-brouillon.md|IND-C1-CST-02|industrie|V10.0|operations-organisation|IND-C1-CST||CST|chronique|chronique|1dlXuJoIMA7mOc1UYIX-Tb-jicWK_M5tlAqI4WLbwSPs",
   "industrie/ind-c1-cst-03-brouillon.md|IND-C1-CST-03|industrie|V5.0|technologie-innovation|IND-C1-CST||CST|chronique|chronique|1rdYBNp8gDOcRXztGRrIZoudpedXIiJThwq13sSW8XVA",
   "industrie/ind-c1-cst-04-brouillon.md|IND-C1-CST-04|industrie|V9.0|ressources-humaines-competences|IND-C1-CST||CST|chronique|chronique|1Y0aEvccNIfSeRzuQa2KLbAuMAQ23eWoJdEZ8uLcbzcg",
-  "industrie/ind-c1-cst-05-brouillon.md|IND-C1-CST-05|industrie|V1.9|finance-investissement|IND-C1-CST||CST|entretien|grand-entretien|1r5ydPbdkyUOf4iT58_T-ZtMRlE5fznqWrEETuEKzR50",
+  "industrie/ind-c1-cst-05-brouillon.md|IND-C1-CST-05|industrie|V2.0|finance-investissement|IND-C1-CST||CST|entretien|grand-entretien|1_L0aJaSLkw_qGP1wEF3Q4wM2ymZi4W4mEjZDzfAW-RA",
   "industrie/ind-c1-cst-regard-croise-01-brouillon.md|IND-C1-CST-RC-01|industrie|V3.3||IND-C1-CST||CST|regard-croise||1nMOfIMJ0TwS3GkDXIGOr8QR2UbrUFcqatwMmMr2xO_0",
   "immobilier/imm-c1-rc-06-alain.md|IMM-C1-RC-06|immobilier|V4.6|finance-investissement|IMM-C1-RC||territoire-reconversion|entretien|grand-entretien|1TcGDzTYTcYP7CrGUh-eT933Bcpy5366TgP61BYb-BnQ",
   "immobilier/imm-c1-rc-02-thomas.md|IMM-C1-RC-02|immobilier|V1.7|operations-organisation|IMM-C1-RC||territoire-reconversion|chronique|chronique|1nfw5jh7_47jsEcyuS2vCQ3kdK9e7WOeY6t65V07DdPY",
