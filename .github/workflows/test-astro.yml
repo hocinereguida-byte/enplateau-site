@@ -5,6 +5,7 @@ on:
     branches:
       - prototype-pages-cms
     paths:
+      - '.pages.yml'
       - 'media-prototype/**'
       - 'content/articles/**'
       - '.github/workflows/test-astro.yml'

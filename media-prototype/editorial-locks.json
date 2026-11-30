@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "baseline_commit": "9dcf5e9aca45b1b1175a749ed02d5c8659115d34",
+  "articles": {
+    "action-publique/cmd-naf-14.md": {
+      "body": "3353e7f5cd8fd93a6ffcf30bedbb601b288ec4738d56886773e43d9dbb7f64a4",
+      "metadata": "2b66e3f13d54d38f944a87715dd9ab9b3ece97bfdb4102654b9efa28e043b9d0"
+    },
+    "agriculture/agr-c1-a02-chronique-vergers.md": {
+      "body": "e39a89bfb62b30ccd642e4fc8635a2628bb4f86d16f0fc6e5e20d75efddfb04e",
+      "metadata": "af15350b512566ca41066a65f6fcfc12ef32a8c2fa243443abe1e6424cae8078"
+    },
+    "agriculture/agr-c1-b01-maraichage.md": {
+      "body": "238de52dbf06fffc26f28ab8aff2c7e40404cc998efd17f6b9fd41ae048f233c",
+      "metadata": "fc04c426ec308ef86dbdeea3ddbfa9ad601c1f13aa2affbcfa3579ce5bd91118"
+    },
+    "agriculture/agr-c1-b04-cereales.md": {
+      "body": "e9b08b1673d7c367525a4f5a39665623a4369edad24e40a8d938d82d345acb20",
+      "metadata": "9fbf5833b1574fd5f9e5107ad90a58ae405d07c9450db2d562c67bd0025cb6f2"
+    },
+    "banque-financement/ban-c2-u1-fin-01-etienne-valbrun.md": {
+      "body": "548b423c66c60cb3e5498cf3088d76012dd72c447cc227b1fbc0c24e27d257f7",
+      "metadata": "542a7815bf156c88c387e38f18dacd1003712a012477473581e5297d8ad09aac"
+    },
+    "commerce/com-c3-u2-fin-01-chronique.md": {
+      "body": "81ebb5dc85a9171e25a2e731b9d7f90022ff31fda7cdd0b97ab79d68bb33022d",
+      "metadata": "46e2ba11ba008740238dbbaf5d368bbfd6bd41a0abafb6f3e29f5ca3a018386c"
+    },
+    "culture-medias/cmd-naf-15.md": {
+      "body": "ee3d8503a748e0a910624bd09d06f853c7142df94adce2d42b8f2808d3b38547",
+      "metadata": "48cc2cc4b8d8f62d744b86a0997bee874ff721e914045ee20fadbd00a0535af7"
+    },
+    "eau-ressources/eau-c1-u1-str-01-chronique.md": {
+      "body": "df9bccdb3d443ee6f77c8fe35d8861e807aa603ee4be7ee18d92684237305024",
+      "metadata": "f5aaa139c43da523a861c2a85439c95558a5ad5dea58f5c93b5a444013afde03"
+    },
+    "education-formation/cmd-naf-12.md": {
+      "body": "ca9898221f394ffb3b754b83c167fb84890448740bf7f32e9b4351c658f1f3d5",
+      "metadata": "404bee669b481b72099bad27f652d569adba27d49f816092377773c5cc38d595"
+    },
+    "emploi-travail/cmd-naf-13.md": {
+      "body": "13c142a1449eb7fb4ef83b885d57b83f8f80f080bd2d60b739ffc27472778de9",
+      "metadata": "64460a47229a37c092d6633eeddd860abe71cf0e4591902aae27ce544fa65052"
+    },
+    "energie/ene-c5-e02-alain-chossadouille.md": {
+      "body": "b4be6e679932175d8ac17395a5d6b437704ccfa430be9748ed4d9811d45b52c9",
+      "metadata": "55ea608ccc909f1ddbb9ef3db8ca1a86cb6236a5a15080c5ebc54c0746306f5a"
+    },
+    "ess/cmd-naf-08-ess-c2-u1-blanchisserie.md": {
+      "body": "1949d882a442913f10a74ee432f654763eca7c44f9ecbe75779907c6fa94d423",
+      "metadata": "fd89b560720d4ea1f4fc6dd632e73830cf9db0e67d91eb04e63325820d7dfe7a"
+    },
+    "immobilier/imm-c1-rc-02-thomas.md": {
+      "body": "2c5d6b4e8b201dc88bbf596f4bfa5072bd65a87cf2bf99063ecb571a490c3171",
+      "metadata": "8e3f0935a58e189d00d6cbd46958c504e2070facd8c62654bf4677b3975e76ea"
+    },
+    "immobilier/imm-c1-rc-04-karim.md": {
+      "body": "e71f4b2ed07ac911aa0d82957d6c335151d98af50df75974764ec198a01846e6",
+      "metadata": "c2bb70d7fbef2de828f1f95b008304f94f4cf93fe22b0bc2e8ef7b51ae2f60ee"
+    },
+    "immobilier/imm-c1-rc-05-caserne.md": {
+      "body": "900fe34529b8e27a3b0f24af7a508ee7bc57f044b6d7b0917d7cb8583bac9357",
+      "metadata": "4096808e2e9d3615e1292fe0f7208696c34d9053ff3743cdeec5438be0f390c2"
+    },
+    "immobilier/imm-c1-rc-06-alain.md": {
+      "body": "1ff7c8797aa5445f9a37b0fc081965a250c4001f4b6d7fbdb49171e142eb4638",
+      "metadata": "8da403181f0aa96ce745acd36e6e9f69138289bf7129bdf4c87faf11b1753eeb"
+    },
+    "immobilier/imm-c1-rc-07-patrick.md": {
+      "body": "246f4f5e9b5d623ed9350efb6135829f4552844e6c479d13836887f08e17f1cd",
+      "metadata": "86b028c49556aa07ed22df95f6a8de142360b9a205b5dd2f6c29dda4603dd615"
+    },
+    "immobilier/imm-c1-rc-regard-01.md": {
+      "body": "3e3bf8e798e60a30c01eee572c8a39b633005a4cde53bca9df234a90fabfcd22",
+      "metadata": "1acd323ae3bde0bf0c539ca59dc7ce4e77354a120e8b7b51e53e4c63eed6d1cb"
+    },
+    "industrie/ind-c1-cst-01-brouillon.md": {
+      "body": "96879f4dc321add4e534cc646319d7bbfc574963d3c3499b227bb40e6676a6cd",
+      "metadata": "303a3134e057f0d6a18752c296118dd3529a8a89fc7d3fca4c7e0293a4d3bc38"
+    },
+    "industrie/ind-c1-cst-02-brouillon.md": {
+      "body": "66703c4a809a7ccedce4f549d64f55e7ea6d318ca8e7d0fcac16ea399b73024b",
+      "metadata": "d6655df360a85dd8e3c91e34736150066bb9e5497d673adf43720a25f9b2c7cb"
+    },
+    "industrie/ind-c1-cst-03-brouillon.md": {
+      "body": "a73b3b9695105f92da31a4456352560e001fe1abad7f835bca04d021e7d5983a",
+      "metadata": "5d40b60331e0e09e01255a094241fc2c96f4d5c381123cc86e0efe4b5b3964b5"
+    },
+    "industrie/ind-c1-cst-04-brouillon.md": {
+      "body": "4a1a146ee9768e596de0c10314dd1793c911bfe87428dd05c0e549a7e48b580f",
+      "metadata": "c959fbc907ae7e343832d774f8d2fd32deb2675e6af97f7d7da05ebe4bf9d5c7"
+    },
+    "industrie/ind-c1-cst-05-brouillon.md": {
+      "body": "b022a04a85274768a8e9679802b60af762098763d05b5832f1519bb5363a5422",
+      "metadata": "eda815c9f93f679e3f8da6c9e4c7492728ef362af89684ed96bc98366483a001"
+    },
+    "industrie/ind-c1-cst-regard-croise-01-brouillon.md": {
+      "body": "e21a9ef80cf1e4be30a17964274b9f6a1dd5e8152aad2bc75cc3ecdbee1bb392",
+      "metadata": "03ee2831868fa4990360cc1039e54088cb6cbe29c42f991e720a4762610429e2"
+    },
+    "internationalisation/cmd-naf-09.md": {
+      "body": "d441d8cad1c327f27405440f59c0aafd2f762b84642b3c0bcb42e11e8e26aefc",
+      "metadata": "c2b076b6d4ad5965ba7bc377465bf459a358a4ee1c3a2714aa8ea4edb800e257"
+    },
+    "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio.md": {
+      "body": "62d2dd9bea73a116e52414c1b5df61cdf182fcf74ff227e7e715472d621a60bb",
+      "metadata": "6ff2e07f788590c9364e1756e786868e4f7e0e6ca54726350e88aa8baad766f2"
+    },
+    "numerique-telecom/cmd-naf-16.md": {
+      "body": "7f3f89fc8357d78301f2c0e0194620819d5cced54c399a467abe8bc38fb409b0",
+      "metadata": "259ec701eb5eb1ba4e2bd0991f26f9abcdb9ef81d120ec3cf342c6864f45a3a5"
+    },
+    "recherche-innovation/cmd-naf-17.md": {
+      "body": "dbbbbd27a6535e1af749cdc78b42d3f36a4fb9ae73c2d393d6d129f67ee0898c",
+      "metadata": "92b524694a5919c0691efabf6cf877fe10b99ba85bc5a65e87880c1f9bb5e4e2"
+    },
+    "sante/cmd-naf-10.md": {
+      "body": "0dcfadaec34c1d7e14eb1a2e3146d663ffc7aefc362c0f1a4c0b0f9e87741199",
+      "metadata": "1adf38fbdcf9e64c820fdd10b9a802b8f808921d8e6c27d9dc801ca3260d1d52"
+    },
+    "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux.md": {
+      "body": "611c639ca4ef932d8ed806eb0b4fa7247feef6bc56ff87d087c0423178e8b1d2",
+      "metadata": "f4064cd4af40d1163757b2f5c38fcc4b902741823c67314b9e0e630d020a5e97"
+    },
+    "social-medicosocial/cmd-naf-11.md": {
+      "body": "f351bf96b5cb67aeda5b3653b4d160ca73286e308b44c84696f2e35c7d0383ab",
+      "metadata": "c61f1f01170442a9e02f7c334d0d1ed084a981efde7bf7b620544c42698b6081"
+    },
+    "tourisme/tou-c2-u1-fin-01-marianne-delmas.md": {
+      "body": "649e8c9b276cbd54b0faec5b380a161686dcfc21ca73778ed1520a6244b35749",
+      "metadata": "a9241e89e1e9cc23c26c0b450f1b7898f43bb5af1bf93d6c661efa0c9d8facad"
+    }
+  }
+}
