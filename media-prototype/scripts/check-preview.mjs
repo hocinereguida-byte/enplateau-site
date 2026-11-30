@@ -61,7 +61,7 @@ if(trial){
  }
 }
 
-// Nathalie Solo / Lola Genzed V4.2 : comparaison intégrale du texte rendu.
+// Nathalie Solo / Lola Genzed V5.0 : comparaison intégrale du texte rendu.
 {
  const slug='ind-c1-cst-03-brouillon',href='/media/articles/industrie/'+slug+'/';
  const html=read('media/articles/industrie/'+slug+'/index.html');
@@ -73,13 +73,16 @@ if(trial){
  const rendered=[...story.matchAll(/<(p|h2)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>(m[1]==='h2'?'## ':'')+decode(m[2].replace(/<[^>]*>/g,'')));
  const expected=front[2].trim().split(/\n\n/);
  const count=expected.filter(s=>s!=='Par Lola Genzed').map(s=>s.replace(/^## /,'')).join('').length;
- if(JSON.stringify(rendered)!==JSON.stringify(expected)||count!==10435||expected.filter(s=>s.startsWith('## ')).length!==5||expected.at(-1)!=='Nathalie lui demande laquelle elle doit signer.'||(story.match(/class="fiction-dialogue-turn"/g)||[]).length!==18)errors.push('Nathalie Lola V4.2 : texte, longueur, intertitres ou répliques non concordants.');
+ if(JSON.stringify(rendered)!==JSON.stringify(expected)||count!==9404||expected.length!==106||expected.filter(s=>s.startsWith('## ')).length!==5||expected.at(-1)!=='Nathalie lui demande laquelle elle doit signer.'||(story.match(/class="fiction-dialogue-turn"/g)||[]).length!==19)errors.push('Nathalie Lola V5.0 : texte, longueur, intertitres ou répliques non concordants.');
  const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1]??'';
  const lead=html.match(/<p class="lead">([\s\S]*?)<\/p>/)?.[1]??'';
- if(decode(h1)!==field('title')||decode(lead)!==field('summary')||!decode(html).includes(field('source_notice'))||!html.includes('Fiction satirique · Raisons et déraisons')||!html.includes('/media/lectures/technologie-innovation/')||!html.includes('/media/cycles/industrie/conversations/C1/')||!html.includes('/media/cycles/industrie/contextes/CST/')||!html.includes(field('hero_image'))||!decode(html).includes(field('image_alt'))||!story.includes('href="/media/auteurs/lola-genzed/"')||html.includes('aria-label="Signature de l’auteur"')||(story.match(/Par Lola Genzed/g)||[]).length!==1||!story.includes('Par Lola Genzed'))errors.push('Nathalie Lola V4.2 : titre, chapô, signature, fiction, illustration ou classement non conforme.');
- for(const name of ['Nathalie Solo','Sonia Praude','Vincent Tracker','Karim Samarche','Benoît Time','Hugo Matricks','Mina Mano','Samuel Killer','Laurent Champion','Bruno Toudou'])if(!decode(html).includes(name))errors.push('Nathalie Lola V4.2 : identité manquante '+name);
- for(const page of ['media/publications/index.html','media/cycles/industrie/index.html','media/cycles/industrie/conversations/C1/index.html','media/scenes/index.html','media/lectures/technologie-innovation/index.html','media/auteurs/lola-genzed/index.html'])if(!read(page).includes(href))errors.push('Nathalie Lola V4.2 : navigation incorrecte '+page);
- if(!/name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Nathalie Lola V4.2 : article indexable en préproduction.');
+ if(decode(h1)!==field('title')||decode(lead)!==field('summary')||!decode(html).includes(field('source_notice'))||!html.includes('Fiction satirique · Raisons et déraisons')||!html.includes('/media/lectures/technologie-innovation/')||!html.includes('/media/cycles/industrie/conversations/C1/')||!html.includes('/media/cycles/industrie/contextes/CST/')||!html.includes(field('hero_image'))||!decode(html).includes(field('image_alt'))||!story.includes('href="/media/auteurs/lola-genzed/"')||html.includes('aria-label="Signature de l’auteur"')||(story.match(/Par Lola Genzed/g)||[]).length!==1||!story.includes('Par Lola Genzed'))errors.push('Nathalie Lola V5.0 : titre, chapô, signature, fiction, illustration ou classement non conforme.');
+ for(const name of ['Nathalie Solo','Sonia Praude','Vincent Tracker','Karim Samarche','Benoît Time','Hugo Matricks','Mina Mano','Samuel Killer','Laurent Champion','Bruno Toudou'])if(!decode(html).includes(name))errors.push('Nathalie Lola V5.0 : identité manquante '+name);
+ for(const page of ['media/publications/index.html','media/cycles/industrie/index.html','media/cycles/industrie/conversations/C1/index.html','media/scenes/index.html','media/lectures/technologie-innovation/index.html','media/auteurs/lola-genzed/index.html'])if(!read(page).includes(href))errors.push('Nathalie Lola V5.0 : navigation incorrecte '+page);
+ const speakers=[...story.matchAll(/class="fiction-dialogue-speaker">([^<]+)<\/span>/g)].map(m=>decode(m[1]));
+ if(JSON.stringify(speakers)!=="[\"Nathalie\",\"Vincent Tracker\",\"Nathalie\",\"Vincent Tracker\",\"Vincent Tracker\",\"Nathalie\",\"Vincent Tracker\",\"Mina Mano\",\"Mina Mano\",\"Mina Mano\",\"Nathalie\",\"Nathalie\",\"Vincent Tracker\",\"Nathalie\",\"Vincent Tracker\",\"Mina Mano\",\"Samuel Killer\",\"Mina Mano\",\"Mina Mano\"]")errors.push('Nathalie Lola V5.0 : attribution des répliques incorrecte.');
+ if(field('source_document_version')!=='V5.0'||field('validation_document_url')!=='https://docs.google.com/document/d/1u64NGrIDJKnWohvejXGNSnQQjPKbmLPSFNdM4Q8ZP90/edit'||field('autorisation_publication')!=='preproduction_uniquement'||field('statut_editorial')!=='prepublication'||!story.includes('Masterclass.')||!decode(story).includes('— Pour mon boulot, peut-être. Pour mon dos, on verra.')||/\bJPP\b/.test(story))errors.push('Nathalie Lola V5.0 : version, visas ou invariants incorrects.');
+ if(!/name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Nathalie Lola V5.0 : article indexable en préproduction.');
 }
 
 // Laurent Dafdaf / Winnie Bouba V1.9 : contrôle intégral de la version figée.

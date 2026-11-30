@@ -25,7 +25,7 @@ const records = [
   "eau-ressources/eau-c1-u1-str-01-chronique.md|EAU-C1-U1-STR-01|eau-ressources|V2.0|strategie-gouvernance|EAU-C1-U1|partage-eau-agriculture-potable|C1-U1|chronique|chronique|1Nbp0-kbA5oPlXvWh28LrMdtNCiHslo3FHjfskMUzYIc",
   "industrie/ind-c1-cst-01-brouillon.md|IND-C1-CST-01|industrie|Variante populaire harmonisée finale|strategie-gouvernance|IND-C1-CST||CST|entretien|grand-entretien|15vOdDh067Uiv-vooxH-WnKLQNEqc9dDD-tcliHxxDMg",
   "industrie/ind-c1-cst-02-brouillon.md|IND-C1-CST-02|industrie|V9.2|operations-organisation|IND-C1-CST||CST|chronique|chronique|1-ekpGzW9BFNRFKCE6XUzc_LZRwGQ6o99BLVYsn1k4zs",
-  "industrie/ind-c1-cst-03-brouillon.md|IND-C1-CST-03|industrie|V4.2|technologie-innovation|IND-C1-CST||CST|chronique|chronique|1IdRy7bjsqSVxCbvz7G67H6GwAeMEQff6v7rCjN2ngcs",
+  "industrie/ind-c1-cst-03-brouillon.md|IND-C1-CST-03|industrie|V5.0|technologie-innovation|IND-C1-CST||CST|chronique|chronique|1rdYBNp8gDOcRXztGRrIZoudpedXIiJThwq13sSW8XVA",
   "industrie/ind-c1-cst-04-brouillon.md|IND-C1-CST-04|industrie|V8.2|ressources-humaines-competences|IND-C1-CST||CST|chronique|chronique|1QsesnXTveqmM5EzFTlHhpVTitNf8A8czLalWJyOx73o",
   "industrie/ind-c1-cst-05-brouillon.md|IND-C1-CST-05|industrie|V1.9|finance-investissement|IND-C1-CST||CST|entretien|grand-entretien|1r5ydPbdkyUOf4iT58_T-ZtMRlE5fznqWrEETuEKzR50",
   "industrie/ind-c1-cst-regard-croise-01-brouillon.md|IND-C1-CST-RC-01|industrie|V3.3||IND-C1-CST||CST|regard-croise||1nMOfIMJ0TwS3GkDXIGOr8QR2UbrUFcqatwMmMr2xO_0",
