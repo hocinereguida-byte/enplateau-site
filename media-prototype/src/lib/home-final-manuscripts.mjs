@@ -59,10 +59,10 @@ export const finalManuscripts = [
   },
   {
     "id": "action-publique/cmd-naf-14",
-    "version": "V2.0",
-    "source": "1YW5LWEYRs1EC4uwocz_xcnfrgTQGkZzsw5C_Hg4lBK0",
+    "version": "V2.1",
+    "source": "1iGKTju5Ed3ilUIs4Ryjegl7tGgx69DvSAxoUxoqTAWQ",
     "date": "2026-11-28",
-    "fingerprint": "74d973c1",
+    "fingerprint": "25d77c8f",
     "status": "integrated"
   },
   {
@@ -163,18 +163,18 @@ export const finalManuscripts = [
   },
   {
     "id": "eau-ressources/eau-c1-u1-str-01-chronique",
-    "version": "V2.0",
-    "source": "1Nbp0-kbA5oPlXvWh28LrMdtNCiHslo3FHjfskMUzYIc",
+    "version": "V2.1",
+    "source": "1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y",
     "date": "2026-11-27",
-    "fingerprint": "7d21c6fd",
+    "fingerprint": "6634a586",
     "status": "integrated"
   },
   {
     "id": "agriculture/agr-c1-a02-chronique-vergers",
-    "version": "V2.3",
-    "source": "1Nw62IijZs-rUCqlCqCpcXCz-4AbbKL7LSzwBcQ943yE",
+    "version": "V2.4",
+    "source": "1yIBM_R7K865X2UJ7R3JfiHYpkPZrnryo5O1q27bnki8",
     "date": "2026-11-27",
-    "fingerprint": "cc843e56",
+    "fingerprint": "f98592a2",
     "status": "integrated"
   },
   {
@@ -219,10 +219,10 @@ export const finalManuscripts = [
   },
   {
     "id": "industrie/ind-c1-cst-04-brouillon",
-    "version": "V9.0",
-    "source": "1Y0aEvccNIfSeRzuQa2KLbAuMAQ23eWoJdEZ8uLcbzcg",
+    "version": "V9.1",
+    "source": "1GuXNHeOk68FVREqmqOSh627MQcdEfZJ0oi8-dckB7aM",
     "date": "2026-11-30",
-    "fingerprint": "733ba5e1",
+    "fingerprint": "c9a40c00",
     "status": "integrated"
   },
   {
@@ -235,10 +235,10 @@ export const finalManuscripts = [
   },
   {
     "id": "immobilier/imm-c1-rc-05-caserne",
-    "version": "V6.5",
-    "source": "1Q_o_ugtXNoL--Z9zTFKdyNi6G03eylvh8DVZSMTYgLI",
+    "version": "V6.6",
+    "source": "1ATDiWeBE1l1PrfGfjYA-sP3qHGRYJCL-jYnSHLjulaI",
     "date": "2026-11-26",
-    "fingerprint": "6794d25a",
+    "fingerprint": "24fe9181",
     "status": "integrated"
   }
 ];

@@ -20,9 +20,9 @@ tag_3: "Compétences industrielles"
 tag_4: "Montée en cadence"
 tag_5: "Transmission des savoir-faire"
 source_notice: "Les personnages, les propos, les événements et les chiffres sont fictifs."
-methodology_specific: "Oscar Sansfroid V9.0, manuscrit définitif figé sous réserves le 30 novembre 2026 après deux microcorrections autorisées. Visa littéraire interne (comité simulé) 95/100 ; D1 favorable ; D2 favorable sous hypothèses et réserves ; singularité favorable ciblée. Audit différentiel 144 critères : 118 C, 10 PC, 0 NC, 6 NV, 10 NA ; 76 constats actualisés et 68 reconduits. 10 532 caractères hors séparateurs et signalétique, 163 paragraphes corps et intertitres, 5 intertitres, 59 répliques historiques ; dérogations acceptées de 1 532 caractères au plafond général, 32 à la cible spécifique et 3 paragraphes à la cible indicative. Réserves : tests lecteurs externes, lecture humaine à voix haute, dossier préparatoire non exhaustivement réaudité, revue intercycles non exhaustive, atelier et sécurité réelle non certifiés ; L6321-1 non retrouvé directement lors de la recherche. GO technique préproduction uniquement ; aucun bon à publier public."
-source_document_url: "https://docs.google.com/document/d/1Y0aEvccNIfSeRzuQa2KLbAuMAQ23eWoJdEZ8uLcbzcg/edit"
-source_document_version: "V9.0"
+methodology_specific: "Oscar Sansfroid V9.0, manuscrit définitif figé sous réserves le 30 novembre 2026 après deux microcorrections autorisées. Visa littéraire interne (comité simulé) 95/100 ; D1 favorable ; D2 favorable sous hypothèses et réserves ; singularité favorable ciblée. Audit différentiel 144 critères : 118 C, 10 PC, 0 NC, 6 NV, 10 NA ; 76 constats actualisés et 68 reconduits. 10 532 caractères hors séparateurs et signalétique, 163 paragraphes corps et intertitres, 5 intertitres, 59 répliques historiques ; dérogations acceptées de 1 532 caractères au plafond général, 32 à la cible spécifique et 3 paragraphes à la cible indicative. Réserves : tests lecteurs externes, lecture humaine à voix haute, dossier préparatoire non exhaustivement réaudité, revue intercycles non exhaustive, atelier et sécurité réelle non certifiés ; L6321-1 non retrouvé directement lors de la recherche. GO technique préproduction uniquement ; aucun bon à publier public. Avenant 17 du 30 novembre 2026 : version active V9.1, 2 paragraphe(s) modifié(s), 10530 caractères du corps hors LF ; visas, note 95/100, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1GuXNHeOk68FVREqmqOSh627MQcdEfZJ0oi8-dckB7aM/edit."
+source_document_url: "https://docs.google.com/document/d/1GuXNHeOk68FVREqmqOSh627MQcdEfZJ0oi8-dckB7aM/edit"
+source_document_version: "V9.1"
 validation_narrative: "Visa littéraire interne (comité simulé) 95/100 — 30-11-2026"
 validation_documentaire: "D1 favorable ; D2 favorable sous hypothèses et réserves — https://docs.google.com/document/d/1cXuQrbWcQuA9D4W6CU38J4-o6yeBijpH-BT7-y7JAvg/edit"
 autorisation_publication: "preproduction_uniquement"
@@ -121,9 +121,9 @@ Quand Claire l'a appris, elle a repris son compte rendu et ajouté une douzième
 
 Elle l'a surlignée en vert.
 
-J'aurais bien aimé me foutre de sa gueule.
+J'aurais bien aimé trouver ça ridicule.
 
-Lundi dernier, Benoît Time, mon rédacteur en chef, avait organisé une réunion pour trouver comment réduire le nombre de réunions.
+Lundi dernier, Redha Kcheff, mon rédacteur en chef, avait organisé une réunion pour trouver comment réduire le nombre de réunions.
 
 Elle avait duré deux heures.
 
