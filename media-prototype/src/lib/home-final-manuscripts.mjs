@@ -187,10 +187,10 @@ export const finalManuscripts = [
   },
   {
     "id": "immobilier/imm-c1-rc-07-patrick",
-    "version": "V9.2",
-    "source": "1Vfen50QhVHC-1wEZniKACQEIMrv4ugN7wsAYUv_Lp3M",
-    "date": "2026-11-26",
-    "fingerprint": "c58f29a2",
+    "version": "V10.0",
+    "source": "1toSe9V4y2dygTKCILFs3K7DZWdmQ1os7-xmxZt73qNU",
+    "date": "2026-11-30",
+    "fingerprint": "8aeb196b",
     "status": "integrated"
   },
   {

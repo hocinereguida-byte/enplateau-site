@@ -31,7 +31,7 @@ const records = [
   "industrie/ind-c1-cst-regard-croise-01-brouillon.md|IND-C1-CST-RC-01|industrie|V3.3||IND-C1-CST||CST|regard-croise||1nMOfIMJ0TwS3GkDXIGOr8QR2UbrUFcqatwMmMr2xO_0",
   "immobilier/imm-c1-rc-06-alain.md|IMM-C1-RC-06|immobilier|V4.6|finance-investissement|IMM-C1-RC||territoire-reconversion|entretien|grand-entretien|1TcGDzTYTcYP7CrGUh-eT933Bcpy5366TgP61BYb-BnQ",
   "immobilier/imm-c1-rc-02-thomas.md|IMM-C1-RC-02|immobilier|V1.7|operations-organisation|IMM-C1-RC||territoire-reconversion|chronique|chronique|1nfw5jh7_47jsEcyuS2vCQ3kdK9e7WOeY6t65V07DdPY",
-  "immobilier/imm-c1-rc-07-patrick.md|IMM-C1-RC-07|immobilier|V9.2|strategie-gouvernance|IMM-C1-RC||territoire-reconversion|chronique|chronique|1Vfen50QhVHC-1wEZniKACQEIMrv4ugN7wsAYUv_Lp3M",
+  "immobilier/imm-c1-rc-07-patrick.md|IMM-C1-RC-07|immobilier|V10.0|strategie-gouvernance|IMM-C1-RC||territoire-reconversion|chronique|chronique|1toSe9V4y2dygTKCILFs3K7DZWdmQ1os7-xmxZt73qNU",
   "immobilier/imm-c1-rc-04-karim.md|IMM-C1-RC-04|immobilier|V1.3|droit-regulation|IMM-C1-RC||territoire-reconversion|entretien|grand-entretien|1cqzdHlJtcaKzj7SiSgbsuDhKEmPGLr8iBdNOIcSdbiE",
   "immobilier/imm-c1-rc-05-caserne.md|IMM-C1-RC-05|immobilier|V6.5|territoires-politiques-publiques|IMM-C1-RC||territoire-reconversion|chronique|chronique|1Q_o_ugtXNoL--Z9zTFKdyNi6G03eylvh8DVZSMTYgLI",
   "immobilier/imm-c1-rc-regard-01.md|IMM-C1-RC-REGARD-01|immobilier|V2.5||IMM-C1-RC||territoire-reconversion|regard-croise||1ItF2l_2TeCC0A4r48MNMjimYpEbdhLBs0wW8gtZ-z7s",
