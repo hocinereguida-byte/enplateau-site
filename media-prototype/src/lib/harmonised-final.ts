@@ -2,13 +2,13 @@
 type Spec={fingerprint:string;interview:boolean;turns:number;headings:number;separators:number;groups:Record<number,string[]>};
 const specs:Record<string,Spec>={
   "industrie/ind-c1-cst-01-brouillon": {
-    "fingerprint": "93c2f8bc",
+    "fingerprint": "a2d51ff4",
     "interview": true,
-    "turns": 281,
-    "headings": 0,
-    "separators": 8,
+    "turns": 190,
+    "headings": 6,
+    "separators": 0,
     "groups": {
-      "2": [
+      "1": [
         "Jean Toksik",
         "Marc Voitou",
         "Marc Voitou",
@@ -17,30 +17,19 @@ const specs:Record<string,Spec>={
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
-        "Marc Voitou",
+        "Marc Voitou"
+      ],
+      "11": [
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
-        "Jean Toksik"
+        "Jean Toksik",
+        "Marc Voitou"
       ],
       "20": [
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou"
-      ],
-      "31": [
-        "Marc Voitou",
-        "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
@@ -57,13 +46,7 @@ const specs:Record<string,Spec>={
         "Jean Toksik",
         "Marc Voitou"
       ],
-      "49": [
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
+      "36": [
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
@@ -74,11 +57,19 @@ const specs:Record<string,Spec>={
         "Marc Voitou",
         "Jean Toksik"
       ],
-      "65": [
+      "46": [
         "Marc Voitou",
         "Jean Toksik"
       ],
-      "69": [
+      "50": [
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou"
+      ],
+      "57": [
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
@@ -90,9 +81,22 @@ const specs:Record<string,Spec>={
         "Jean Toksik",
         "Marc Voitou"
       ],
-      "80": [
+      "68": [
         "Jean Toksik",
         "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik"
+      ],
+      "74": [
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou"
+      ],
+      "82": [
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
@@ -106,42 +110,6 @@ const specs:Record<string,Spec>={
       ],
       "93": [
         "Jean Toksik",
-        "Marc Voitou"
-      ],
-      "97": [
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou"
-      ],
-      "102": [
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik"
-      ],
-      "109": [
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou"
-      ],
-      "120": [
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
@@ -154,13 +122,24 @@ const specs:Record<string,Spec>={
         "Jean Toksik",
         "Marc Voitou"
       ],
-      "141": [
+      "106": [
         "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou"
+      ],
+      "111": [
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou"
+      ],
+      "122": [
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
@@ -178,7 +157,31 @@ const specs:Record<string,Spec>={
         "Jean Toksik",
         "Marc Voitou"
       ],
-      "164": [
+      "140": [
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou"
+      ],
+      "145": [
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou"
+      ],
+      "159": [
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou",
+        "Jean Toksik",
+        "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
@@ -189,104 +192,16 @@ const specs:Record<string,Spec>={
       "171": [
         "Marc Voitou",
         "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
+        "Marc Voitou"
+      ],
+      "176": [
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou"
       ],
-      "185": [
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou"
-      ],
-      "213": [
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou"
-      ],
-      "218": [
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou"
-      ],
-      "238": [
-        "Marc Voitou",
-        "Jean Toksik"
-      ],
-      "241": [
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou"
-      ],
-      "256": [
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou"
-      ],
-      "261": [
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou"
-      ],
-      "268": [
-        "Jean Toksik",
-        "Marc Voitou",
+      "182": [
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
@@ -305,15 +220,14 @@ const specs:Record<string,Spec>={
         "Marc Voitou",
         "Jean Toksik"
       ],
-      "288": [
+      "200": [
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
+        "Jean Toksik"
+      ],
+      "206": [
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
@@ -324,25 +238,14 @@ const specs:Record<string,Spec>={
         "Marc Voitou",
         "Jean Toksik"
       ],
-      "306": [
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
-        "Marc Voitou",
-        "Jean Toksik",
+      "216": [
         "Marc Voitou",
         "Jean Toksik"
       ],
-      "316": [
-        "Marc Voitou",
+      "219": [
         "Jean Toksik"
       ],
-      "319": [
-        "Jean Toksik"
-      ],
-      "324": [
+      "224": [
         "Marc Voitou"
       ]
     }
