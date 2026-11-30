@@ -27,10 +27,10 @@ export const finalManuscripts = [
   },
   {
     "id": "emploi-travail/cmd-naf-13",
-    "version": "V2.1",
-    "source": "18xOchoD1Pm-_1hqXlHG2iviVP4qVRuyA2fzopKSB4YE",
+    "version": "V2.2",
+    "source": "1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo",
     "date": "2026-11-29",
-    "fingerprint": "abb45fed",
+    "fingerprint": "cb62e7fb",
     "status": "integrated"
   },
   {
@@ -115,10 +115,10 @@ export const finalManuscripts = [
   },
   {
     "id": "internationalisation/cmd-naf-09",
-    "version": "V2.0",
-    "source": "1UOuBFVy2ZJWKcyWmuTAlJ3gEcX0_FBIHXOgQeGTeBtc",
+    "version": "V2.1",
+    "source": "1YN5LSd1obZ-UOTyhIn5EKG3qbKHDvi5jIH9jXUNW-Po",
     "date": "2026-11-27",
-    "fingerprint": "e8be7bbc",
+    "fingerprint": "6d4c56b0",
     "status": "integrated"
   },
   {
@@ -179,10 +179,10 @@ export const finalManuscripts = [
   },
   {
     "id": "immobilier/imm-c1-rc-06-alain",
-    "version": "V4.6",
-    "source": "1TcGDzTYTcYP7CrGUh-eT933Bcpy5366TgP61BYb-BnQ",
+    "version": "V4.7",
+    "source": "1pz8eR8tpFGw5Zw6tjow7QQ4Qq9jCOXulxWBS4zEMucU",
     "date": "2026-11-30",
-    "fingerprint": "a1d58489",
+    "fingerprint": "8a8a86a7",
     "status": "integrated"
   },
   {
@@ -203,10 +203,10 @@ export const finalManuscripts = [
   },
   {
     "id": "industrie/ind-c1-cst-01-brouillon",
-    "version": "V7.0",
-    "source": "1kIez-TcHc8PqRSfhXATeDvkVL9CXKpLmOZ03obqnjP0",
+    "version": "V7.1",
+    "source": "1J7l_G223uKkqx6C5tBlAFP__CsAeMsZMsP1BgZtZZmQ",
     "date": "2026-11-30",
-    "fingerprint": "7e6a549e",
+    "fingerprint": "c7016f29",
     "status": "integrated"
   },
   {

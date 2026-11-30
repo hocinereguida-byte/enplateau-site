@@ -14,12 +14,12 @@ statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-09T19:00:00+01:00"
 mise_en_avant: "standard"
-source_document_url: "https://docs.google.com/document/d/1UOuBFVy2ZJWKcyWmuTAlJ3gEcX0_FBIHXOgQeGTeBtc/edit"
-source_document_version: "V2.0"
+source_document_url: "https://docs.google.com/document/d/1YN5LSd1obZ-UOTyhIn5EKG3qbKHDvi5jIH9jXUNW-Po/edit"
+source_document_version: "V2.1"
 autorisation_publication: "preproduction_uniquement"
 signature_auteur: "Winnie Bouba"
 source_notice: "Les personnages, les entreprises, les dialogues et les données chiffrées sont fictifs."
-methodology_specific: "David Monogane / Winnie Bouba V2.0 définitive figée le 27 novembre 2026. Source exclusive https://docs.google.com/document/d/1UOuBFVy2ZJWKcyWmuTAlJ3gEcX0_FBIHXOgQeGTeBtc/edit ; PV https://docs.google.com/document/d/1jJe5tj9Yf2qA3nAwzapOsVVKt44JwYi9zaiOOBVxEQs/edit ; passation https://docs.google.com/document/d/18q0xPftHIFnvbjw-NhcST50GCvvQj0lS2jjTwpDmIbo/edit. Création A ; AR04 / SD16 / D12 internes. Avis littéraire simulé 94/100, D1 favorable sous réserves, D2 favorable sous hypothèses, singularité favorable sur périmètre ciblé. Matrice 144 : 103 C, 12 PC, 0 NC, 5 NV, 24 NA. 9 901 caractères (147 paragraphes complets joints par un saut simple), 5 intertitres, 115 répliques. Objectif conditionnel 25 % après essais ; qualification 18 000 euros, surcoût annuel 12 000 euros, stock additionnel 19 200 euros immobilisés. Rupture de huit semaines : pertes brutes de marge 115 200 / 48 000 / 38 400 euros sous hypothèses, pas optimisation universelle. Entreprises et fournisseurs non nommés. Visuel mécanique historique inspecté et jugé inadapté, référence retirée sur GO utilisateur ; fichier image conservé, nouvelle illustration non générée. GO technique utilisateur pour préproduction exclusivement ; aucun bon à publier. Réserves documentaires, lecture externe et recette visuelle restent ouvertes."
+methodology_specific: "David Monogane / Winnie Bouba V2.0 définitive figée le 27 novembre 2026. Source historique https://docs.google.com/document/d/1UOuBFVy2ZJWKcyWmuTAlJ3gEcX0_FBIHXOgQeGTeBtc/edit ; PV https://docs.google.com/document/d/1jJe5tj9Yf2qA3nAwzapOsVVKt44JwYi9zaiOOBVxEQs/edit ; passation https://docs.google.com/document/d/18q0xPftHIFnvbjw-NhcST50GCvvQj0lS2jjTwpDmIbo/edit. Création A ; AR04 / SD16 / D12 internes. Avis littéraire simulé 94/100, D1 favorable sous réserves, D2 favorable sous hypothèses, singularité favorable sur périmètre ciblé. Matrice 144 : 103 C, 12 PC, 0 NC, 5 NV, 24 NA. 9 901 caractères (147 paragraphes complets joints par un saut simple), 5 intertitres, 115 répliques. Objectif conditionnel 25 % après essais ; qualification 18 000 euros, surcoût annuel 12 000 euros, stock additionnel 19 200 euros immobilisés. Rupture de huit semaines : pertes brutes de marge 115 200 / 48 000 / 38 400 euros sous hypothèses, pas optimisation universelle. Entreprises et fournisseurs non nommés. Visuel mécanique historique inspecté et jugé inadapté, référence retirée sur GO utilisateur ; fichier image conservé, nouvelle illustration non générée. GO technique utilisateur pour préproduction exclusivement ; aucun bon à publier. Réserves documentaires, lecture externe et recette visuelle restent ouvertes. Avenant 20 du 30 novembre 2026 et clôture avenant 20 : version active V2.1, 3 paragraphe(s) modifié(s), 9214 caractères du corps hors LF ; visa littéraire 94/100, autres visas, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1YN5LSd1obZ-UOTyhIn5EKG3qbKHDvi5jIH9jXUNW-Po/edit."
 tag_1: "Internationalisation"
 tag_2: "Approvisionnements"
 tag_3: "Fournisseur critique"
@@ -259,9 +259,9 @@ David me demande si un autre journaliste peut conduire un entretien quand je ne 
 
 — Je dis juste que c'est une sécurité pour votre rédacteur en chef.
 
-Il parle de Benoît Time, notre rédacteur en chef.
+Il parle de Redha Kcheff, notre rédacteur en chef.
 
-— Benoît, il a pas besoin d'être sécurisé contre moi, David.
+— Redha, il a pas besoin d'être sécurisé contre moi, David.
 
 J'ai remis la feuille de Philippe au milieu du bureau.
 
@@ -311,4 +311,4 @@ David plie sa feuille.
 
 — Pourquoi pas ?
 
-— Benoît lit mes articles, frère.
+— Redha lit mes articles, frère.
