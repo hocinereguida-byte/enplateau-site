@@ -32,7 +32,7 @@ import { renderSandrineChillV21 } from '../../../lib/sandrine-chill-v21';
 import { renderSophieTouclicV20 } from '../../../lib/sophie-touclic-v20';
 import { renderEdouardJeanV12bis } from '../../../lib/edouard-jean-v12bis';
 import { renderSophieV91aDialogue, renderClaireKevinV81Dialogue } from '../../../lib/chronicle-dialogue';
-import { renderNathalieLolaV42 } from '../../../lib/nathalie-lola-v42';
+import { renderNathalieLolaV50 } from '../../../lib/nathalie-lola-v50';
 import MediaFooter from '../../../components/MediaFooter.astro'
 import MediaHeader from '../../../components/MediaHeader.astro';;
 import { absolutePageUrl, robotsDirective } from '../../../lib/seo';
@@ -49,7 +49,7 @@ const verifiedDialogueHtml=article.id==='sante/cmd-naf-10' ? renderSortiePlusV20
  ? renderMarcNov25Interview(article.body)
  : article.id==='industrie/ind-c1-cst-02-brouillon'
  ? renderSophieV91aDialogue(article.body)
- : article.id==='industrie/ind-c1-cst-03-brouillon' ? renderNathalieLolaV42(article.body)
+ : article.id==='industrie/ind-c1-cst-03-brouillon' ? renderNathalieLolaV50(article.body)
  : article.id==='industrie/ind-c1-cst-04-brouillon' ? renderClaireKevinV81Dialogue(article.body)
  : article.id==='industrie/ind-c1-cst-05-brouillon' ? renderLaurentWinnieV19(article.body) : article.id==='immobilier/imm-c1-rc-06-alain' ? renderAlainV46Interview(article.body) : article.id==='immobilier/imm-c1-rc-07-patrick' ? renderPatrickLolaV92(article.body) : article.id==='immobilier/imm-c1-rc-05-caserne' ? renderCaserneOscarV64(article.body) : article.id==='immobilier/imm-c1-rc-02-thomas' ? renderBernardThierryV17(article.body) : article.id==='immobilier/imm-c1-rc-04-karim' ? renderEdouardJeanV12bis(article.body) : null;
 const classification=conversations[d.cycle]?.[d.conversation] ?? d.conversation;
