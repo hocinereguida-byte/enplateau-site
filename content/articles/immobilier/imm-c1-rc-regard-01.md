@@ -10,10 +10,10 @@ published: true
 publication_date: "2026-10-28T14:00:00+01:00"
 mise_en_avant: "standard"
 hero_image: "/images/articles/scenes_darbitrage_article_batiment_pouvait_encore_etre_sauve_mais_a_quel_prix.webp"
-source_notice: "Regard croisé sur des situations réelles. Vérification des sources et visa documentaire requis avant publication publique."
-methodology_specific: "Texte Drive V2.4 pour consultation uniquement. Visa D2 et validation publique à confirmer."
-source_document_url: "https://docs.google.com/document/d/1R1L4TWX5XasFxNfIh0yLAHuNKchMEy5Sh39_g0EDOjo/edit"
-source_document_version: "V2.4"
+source_notice: "Regard croisé sur des situations réelles. Version éditoriale figée sous réserves documentaires, consultable en préproduction uniquement. Autorisation de publication publique non délivrée."
+methodology_specific: "Manuscrit V2.5 figé le 30 novembre 2026. D1 favorable ; D2 favorable sous réserves documentaires et de fabrication. Références et réserves consignées dans le procès-verbal définitif. Aucun bon à publier public."
+source_document_url: "https://docs.google.com/document/d/1ItF2l_2TeCC0A4r48MNMjimYpEbdhLBs0wW8gtZ-z7s/edit"
+source_document_version: "V2.5"
 tag_1: "Reconversion immobilière"
 tag_2: "Friche industrielle"
 tag_3: "Viabilité économique"
@@ -22,13 +22,15 @@ tag_5: "Coûts irrécupérables"
 code_editorial: "IMM-C1-RC-REGARD-01"
 unite_programmation: "IMM-C1-RC"
 autorisation_publication: "preproduction_uniquement"
+validation_document_url: "https://docs.google.com/document/d/1Wkko7-YA5Q-8ZO561_nMXygeiqncTU-lYJndw-FMtSs/edit"
+validation_narrative: "figeage_definitif_sous_reserves"
+validation_documentaire: "d1_d2_favorable_sous_reserves_fabrication"
+image_alt: "Illustration éditoriale de la reconversion immobilière"
 ---
-
-**Version de consultation en préproduction — vérification documentaire et visa de publication en attente.**
 
 Une ancienne cave coopérative privée de son futur commerce, un quartier grassois plusieurs fois reprogrammé, une usine de Vierzon dont la réhabilitation mobilise des financements publics : les reconversions immobilières se heurtent à une même question. À partir de quand la transformation d'un bâtiment cesse-t-elle de justifier les ressources qu'elle exige ?
 
-1. Un bâtiment disponible ne constitue pas encore un marché
+## 1. Un bâtiment disponible ne constitue pas encore un marché
 
 À Volx, dans les Alpes-de-Haute-Provence, l'ancienne cave coopérative devait retrouver une fonction au sein d'un programme immobilier mixte. Mais en septembre 2022, une enseigne commerciale pressentie se retire. Les recettes attendues deviennent moins certaines, alors même que les coûts de construction et d'aménagement se tendent.
 
@@ -36,7 +38,7 @@ Une ancienne cave coopérative privée de son futur commerce, un quartier grasso
 
 Ces deux opérations révèlent une difficulté commune : un bâtiment disponible ne constitue pas nécessairement une offre immobilière adaptée à une demande solvable.
 
-Au 1er juillet 2026, le Cerema recense plus de 20 000 friches représentant environ 61 000 hectares. Son estimation du stock national atteint entre 115 000 et 155 000 hectares. Ces chiffres témoignent d'un important potentiel foncier, mais ne renseignent pas directement sur la faisabilité économique de chaque transformation.
+[Au 1er juillet 2026, le Cerema](<https://www.cerema.fr/index.php/fr/presse/dossier/inventaire-national-friches-bilan-annuel-au-1er-juillet-2026>) recense plus de 20 000 friches représentant environ 61 000 hectares. Son estimation du stock national atteint entre 115 000 et 155 000 hectares. Ces chiffres témoignent d'un important potentiel foncier, mais ne renseignent pas directement sur la faisabilité économique de chaque transformation.
 
 La géographie est déterminante. Une opération située dans un marché attractif peut bénéficier de prix de sortie élevés, mais supporter des coûts techniques considérables. Dans une ville moyenne où les valeurs immobilières sont plus faibles, des travaux relativement ordinaires peuvent suffire à rendre le bilan déficitaire.
 
@@ -50,7 +52,7 @@ Si le marché demande des surfaces plus petites, il peut être pertinent de revo
 
 La vacance révèle un décalage entre un patrimoine existant et ses usages possibles. Elle ne démontre pas, à elle seule, que sa transformation sera économiquement justifiée.
 
-2. Le paradoxe économique : transformer peut détruire la valeur espérée
+## 2. Le paradoxe économique : transformer peut détruire la valeur espérée
 
 Réutiliser l'existant peut limiter l'artificialisation, préserver des matériaux et redonner une fonction à un site déjà urbanisé.
 
@@ -60,13 +62,13 @@ Structure, pollution, réseaux, accessibilité, sécurité, performance énergé
 
 L'équilibre économique repose alors sur une relation fragile entre trois grandeurs : le coût total de transformation, la valeur de sortie et le risque associé au temps nécessaire pour réaliser cette valeur.
 
-Volx : lorsqu'un occupant pressenti se retire
+### Volx : lorsqu'un occupant pressenti se retire
 
 L'ancienne cave coopérative de Volx offre un exemple concret de cette fragilité.
 
 L'opération, portée par Méditerranée Aménagement Promotion, prévoyait une reconversion mixte. Le retrait d'une enseigne commerciale en septembre 2022 a modifié une partie des perspectives de recettes.
 
-Selon le retour d'expérience du Cerema établi en 2023, cette évolution s'ajoutait à la hausse du coût des matériaux et à la sous-estimation de certaines dépenses d'infrastructure.
+[Selon le retour d'expérience du Cerema établi en 2023](<https://www.cerema.fr/fr/actualites/recyclage-friches-quels-enseignements-centaines-projets>), cette évolution s'ajoutait à la hausse du coût des matériaux et à la sous-estimation de certaines dépenses d'infrastructure.
 
 Plusieurs adaptations ont alors été étudiées, notamment une réduction des surfaces commerciales au profit de logements sociaux et une réorganisation du stationnement.
 
@@ -78,21 +80,21 @@ Le retrait d'un occupant pressenti ne signifie donc pas nécessairement l'abando
 
 Une reconversion ne se sauve pas simplement en remplaçant un locataire par un autre sur un plan.
 
-Grasse : un marché attractif ne supprime pas les difficultés
+### Grasse : un marché attractif ne supprime pas les difficultés
 
 Le quartier Martelly, à Grasse, offre un contrepoint.
 
 Le projet a été confronté à des contraintes de programmation et de faisabilité économique, dans un contexte de réorientations successives.
 
-Selon une enquête de La Tribune, une étape antérieure du projet envisageait 145 logements. La programmation présentée plus récemment est ramenée à environ 70 logements ; cette évolution doit être lue à la lumière des différentes phases du projet, sans lui attribuer une cause unique.
+[Selon une enquête de La Tribune](<https://www.latribune.fr/article/economie/68002948383141/a-grasse-la-friche-urbaine-martelly-entre-enfin-en-phase-de-requalification>), une étape antérieure du projet envisageait 145 logements. La programmation présentée plus récemment est ramenée à environ 70 logements ; cette évolution doit être lue à la lumière des différentes phases du projet, sans lui attribuer une cause unique.
 
 Les chiffres correspondent à des étapes distinctes, et non à des logements effectivement réalisés.
 
-Après une nouvelle phase de consultation et de réorientation, les documents de la Ville de Grasse et de son aménageur font état d'environ 70 logements, associés à des commerces, un cinéma, un hôtel, des bureaux et des équipements de mobilité.
+Après une nouvelle phase de consultation et de réorientation, [les documents de la Ville de Grasse](<https://www.ville-grasse.fr/zac-martelly/>) et de son aménageur font état d'environ 70 logements, associés à des commerces, un cinéma, un hôtel, des bureaux et des équipements de mobilité.
 
-En décembre 2025, la SPL Pays de Grasse Développement confirme cette programmation lors du lancement des travaux de la future surface commerciale Monoprix.
+[En décembre 2025, la SPL Pays de Grasse Développement](<https://paysdegrassedeveloppement.fr/la-1e-pierre-du-projet-martelly-a-ete-posee-le-08-dec-2025/>) confirme cette programmation lors du lancement des travaux de la future surface commerciale Monoprix.
 
-Une enquête de La Tribune rapporte également les oppositions locales, les recours et les changements de contexte économique ayant accompagné la réorientation du projet. Leur poids respectif dans les décisions de programmation ne peut toutefois pas être établi à partir de ces seuls éléments.
+[L'aménageur indique](<https://paysdegrassedeveloppement.fr/martelly/>) que la réorientation a suivi le retrait des demandes de permis du précédent opérateur et qu'elle a pris en compte l'évolution des besoins locaux. Le poids respectif de ces facteurs dans les décisions de programmation ne peut toutefois pas être établi à partir de ces seuls éléments.
 
 Grasse montre ainsi qu'une opération peut être repensée plusieurs fois sans que chaque modification représente un progrès linéaire vers une solution définitive.
 
@@ -100,7 +102,7 @@ La densification peut améliorer les recettes. Elle peut aussi rencontrer des li
 
 La faisabilité d'une reconversion ne dépend pas uniquement de ce que le bâtiment permet. Elle dépend de ce que le territoire est prêt à accueillir et de ce que les acteurs peuvent financer.
 
-3. Le moment où continuer devient une décision à part entière
+## 3. Le moment où continuer devient une décision à part entière
 
 Une opération immobilière n'est pas décidée une seule fois.
 
@@ -120,9 +122,9 @@ L'arbitrage ne consiste donc pas à effacer les pertes passées.
 
 Il consiste à choisir la meilleure option restante.
 
-Attendre peut avoir une valeur économique
+### Attendre peut avoir une valeur économique
 
-Les travaux économiques sur l'investissement irréversible montrent que la possibilité de différer une décision peut avoir une valeur lorsque les coûts et les recettes futurs demeurent incertains.
+[Les travaux économiques sur l'investissement irréversible](<https://academic.oup.com/qje/article-abstract/101/4/707/1840173>) montrent que la [possibilité de différer une décision](<https://www.nber.org/papers/w3307>) peut avoir une valeur lorsque les coûts et les recettes futurs demeurent incertains.
 
 Dans l'immobilier, attendre un diagnostic structurel, une autorisation ou un engagement locatif peut éviter de mobiliser des capitaux dans un programme inadapté.
 
@@ -132,7 +134,7 @@ Il n'existe donc pas de règle générale selon laquelle attendre serait toujour
 
 La décision dépend de l'information que l'on espère obtenir, du temps nécessaire pour l'obtenir et des conséquences de cette attente.
 
-Une étude utile doit pouvoir changer la décision
+### Une étude utile doit pouvoir changer la décision
 
 C'est ici que les trajectoires de Volx et de Grasse prennent toute leur signification.
 
@@ -156,7 +158,7 @@ Cela ne garantit pas une bonne décision.
 
 Cela réduit le risque de poursuivre uniquement parce qu'il est devenu difficile de reconnaître que le projet initial ne fonctionne plus.
 
-4. Pourquoi aucun acteur ne peut sécuriser seul une reconversion
+## 4. Pourquoi aucun acteur ne peut sécuriser seul une reconversion
 
 Une reconversion réunit des acteurs dont les objectifs se complètent sans toujours coïncider.
 
@@ -170,23 +172,23 @@ Un diagnostic technique favorable ne démontre pas la rentabilité. Une demande 
 
 La coordination devient particulièrement importante lorsque l'opération dépasse la seule transformation d'un immeuble.
 
-Fives Cail : la reconversion comme projet de ville
+### Fives Cail : la reconversion comme projet de ville
 
 À Lille, l'ancienne usine Fives Cail constitue un exemple de cette complexité.
 
-La Métropole européenne de Lille a confié à Soreli, en 2011, une concession d'aménagement portant sur un périmètre global de 25 hectares. L'objectif est de transformer un ancien ensemble industriel en quartier associant logements, équipements, activités et espaces publics. La plateforme ÉcoQuartier décrit pour sa part une friche industrielle initiale d'environ 17 hectares : les deux surfaces correspondent à des périmètres distincts et ne doivent pas être confondues.
+La Métropole européenne de Lille [a confié à Soreli](<https://www.soreli.fr/operation/fives-cail>), en 2011, une concession d'aménagement portant sur un périmètre global de 25 hectares. L'objectif est de transformer un ancien ensemble industriel en quartier associant logements, équipements, activités et espaces publics. [La plateforme ÉcoQuartier](<https://www.ecoquartiers.logement.gouv.fr/operation/1325/>) décrit pour sa part une friche industrielle initiale d'environ 17 hectares : les deux surfaces correspondent à des périmètres distincts et ne doivent pas être confondues.
 
 Il ne s'agit donc pas de trouver un nouvel occupant pour un bâtiment isolé.
 
 L'opération suppose de traiter simultanément la réhabilitation des halles, les infrastructures, les espaces publics, la construction de logements et l'installation de nouveaux usages.
 
-Certains résultats sont déjà observables. La Ville de Lille présente notamment le lieu consacré à l'alimentation Chaud Bouillon et le tiers-lieu La Loco, tandis que d'autres équipements restent en chantier.
+Certains résultats sont déjà observables. [La Ville de Lille présente](<https://www.lille.fr/Nos-equipements/Fives-Cail>) notamment le lieu consacré à l'alimentation Chaud Bouillon et le tiers-lieu La Loco, tandis que d'autres équipements restent en chantier.
 
 L'existence de ces réalisations ne démontre pas l'équilibre financier définitif de l'ensemble.
 
 Elle permet néanmoins de constater que la transformation produit déjà des usages, au-delà des seules intentions programmatiques.
 
-Soreli annonce par ailleurs des opérations importantes de réemploi des matériaux, notamment à partir des anciennes halles industrielles.
+[Soreli annonce par ailleurs](<https://www.soreli.fr/operation/parc-de-fives-cail>) des opérations importantes de réemploi des matériaux, notamment à partir des anciennes halles industrielles.
 
 Les montants d'investissement publiés pour Fives Cail doivent être lus avec prudence. Le chiffre de 162 millions d'euros HT présenté pour la concession ne peut pas être additionné à d'autres estimations d'investissements publics sans établir leurs périmètres respectifs.
 
@@ -196,7 +198,7 @@ Un équipement public peut ne pas générer de recettes immobilières directes t
 
 La question devient alors celle de la répartition des coûts, des responsabilités et des bénéfices.
 
-5. Qui doit supporter le coût d'un bâtiment que le marché ne veut plus ?
+## 5. Qui doit supporter le coût d'un bâtiment que le marché ne veut plus ?
 
 À Vierzon, l'ancienne usine de la Société Française pose cette question sous une autre forme.
 
@@ -204,11 +206,11 @@ La réhabilitation du bâtiment B3 doit contribuer à accueillir de nouvelles fo
 
 Mais la transformation de ce patrimoine industriel implique des dépenses importantes, qui ne sont pas intégralement couvertes par les recettes attendues.
 
-Une décision de la communauté de communes datée du 12 février 2024 présente un coût prévisionnel de 5 062 142 euros HT et une participation de 2 365 216 euros de la communauté de communes, qualifiée de déficit de l'opération dans cette décision, sous les hypothèses financières alors retenues. Un coût prévisionnel actualisé de 5 330 941,04 euros HT est ensuite publié par la communauté de communes. Ces montants relèvent de dates et de périmètres de présentation distincts ; ni la participation annoncée en 2024 ni le coût prévisionnel actualisé ne constituent un bilan économique définitif.
+[Une décision de la communauté de communes datée du 12 février 2024](<https://www.cc-vierzon.fr/wp-content/uploads/2025/10/Decisions-de-president_fevrier-2024-1.pdf>) présente un coût prévisionnel de 5 062 142 euros HT et une participation de 2 365 216 euros de la communauté de communes, qualifiée de déficit de l'opération dans cette décision, sous les hypothèses financières alors retenues. [Un coût prévisionnel actualisé](<https://www.cc-vierzon.fr/grands-projets/rehabilitation-du-b3-a-vierzon/>) de 5 330 941,04 euros HT est ensuite publié par la communauté de communes. Ces montants relèvent de dates et de périmètres de présentation distincts ; ni la participation annoncée en 2024 ni le coût prévisionnel actualisé ne constituent un bilan économique définitif.
 
 Le document mentionne une demande de 1 163 393 euros auprès de l'État.
 
-Le bilan régional du Fonds vert 2024 fait ensuite apparaître ce même montant pour la reconversion du bâtiment B3. Il permet d'établir qu'une aide de cette ampleur figure dans le bilan public, sans pour autant renseigner sur le montant effectivement décaissé à une date donnée.
+[La liste officielle des lauréats du Fonds vert 2024](<https://www.centre-val-de-loire.developpement-durable.gouv.fr/IMG/pdf/laureats_fv_2024_site_dreal.pdf>) publiée par la DREAL indique ensuite une subvention attribuée de 1 163 393 euros pour le bâtiment B3. La communauté de communes mentionne également ce montant parmi les subventions accordées. Ces documents ne renseignent pas sur le montant effectivement décaissé à une date donnée.
 
 Cette distinction est importante.
 
@@ -222,7 +224,7 @@ La question n'est plus seulement de savoir si le propriétaire peut équilibrer 
 
 Elle devient : les bénéfices attendus pour le territoire justifient-ils que la collectivité et l'État en financent une partie ?
 
-Le déficit immobilier n'est pas nécessairement un déficit collectif
+### Le déficit immobilier n'est pas nécessairement un déficit collectif
 
 Un bâtiment réhabilité peut contribuer à préserver un patrimoine, à accueillir des formations, à limiter la consommation de nouveaux terrains ou à améliorer le cadre urbain.
 
@@ -252,7 +254,7 @@ Or la bonne question n'est pas de savoir si la reconversion est souhaitable en p
 
 Elle est de déterminer si cette reconversion, avec ses coûts, ses usages et ses effets attendus, constitue une meilleure allocation des ressources que les autres possibilités.
 
-Conclusion — La décision la plus difficile n'est pas toujours de transformer
+## Conclusion — La décision la plus difficile n'est pas toujours de transformer
 
 La France dispose d'un patrimoine immobilier et foncier dont une partie ne correspond plus aux usages économiques qui l'ont fait naître.
 
@@ -270,4 +272,34 @@ Un bâtiment peut encore être transformable sans que le projet conçu pour lui 
 
 C'est dans cet écart entre possibilité technique, valeur économique et intérêt territorial que se joue une part essentielle des décisions de reconversion.
 
-FIN DU TEXTE PUBLIC — NE PAS PUBLIER SANS VISA D1/D2.
+## Sources et références
+
+[Cerema — Inventaire national des friches, bilan au 1er juillet 2026](<https://www.cerema.fr/index.php/fr/presse/dossier/inventaire-national-friches-bilan-annuel-au-1er-juillet-2026>)
+
+[Cerema — Recyclage des friches : retour d'expérience Volx, 4 décembre 2023](<https://www.cerema.fr/fr/actualites/recyclage-friches-quels-enseignements-centaines-projets>)
+
+[La Tribune — A Grasse, la friche urbaine Martelly entre enfin en phase de requalification (accès abonnés)](<https://www.latribune.fr/article/economie/68002948383141/a-grasse-la-friche-urbaine-martelly-entre-enfin-en-phase-de-requalification>)
+
+[Ville de Grasse — ZAC Martelly](<https://www.ville-grasse.fr/zac-martelly/>)
+
+[SPL Pays de Grasse Développement — Martelly, programmation et réorientation](<https://paysdegrassedeveloppement.fr/martelly/>)
+
+[SPL Pays de Grasse Développement — pose de la première pierre, 8 décembre 2025](<https://paysdegrassedeveloppement.fr/la-1e-pierre-du-projet-martelly-a-ete-posee-le-08-dec-2025/>)
+
+[McDonald et Siegel — The Value of Waiting to Invest, QJE 101(4), 1986, p. 707–727](<https://academic.oup.com/qje/article-abstract/101/4/707/1840173>)
+
+[Pindyck — Irreversibility, Uncertainty, and Investment, version de travail NBER, 1990 (article JEL 1991)](<https://www.nber.org/papers/w3307>)
+
+[Soreli — Fives Cail, périmètre et investissements](<https://www.soreli.fr/operation/fives-cail>)
+
+[Plateforme ÉcoQuartier — Fives Cail, site de 17 hectares et concession](<https://www.ecoquartiers.logement.gouv.fr/operation/1325/>)
+
+[Ville de Lille — Fives Cail, équipements et usages](<https://www.lille.fr/Nos-equipements/Fives-Cail>)
+
+[Soreli — Parc de Fives Cail, réemploi des matériaux](<https://www.soreli.fr/operation/parc-de-fives-cail>)
+
+[Communauté de communes Vierzon-Sologne-Berry — décisions du président, février 2024 (PDF numérisé)](<https://www.cc-vierzon.fr/wp-content/uploads/2025/10/Decisions-de-president_fevrier-2024-1.pdf>)
+
+[Communauté de communes Vierzon-Sologne-Berry — Réhabilitation du B3](<https://www.cc-vierzon.fr/grands-projets/rehabilitation-du-b3-a-vierzon/>)
+
+[DREAL Centre-Val de Loire — Fonds vert, recyclage foncier, lauréats 2024](<https://www.centre-val-de-loire.developpement-durable.gouv.fr/IMG/pdf/laureats_fv_2024_site_dreal.pdf>)

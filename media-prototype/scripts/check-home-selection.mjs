@@ -34,14 +34,14 @@ const expected=selected.map((a,i)=>({type:i===0?'featured':'latest',id:a.id}));
 assert.deepEqual(rendered,expected,'Accueil : sélection différente du registre ou ancien manuscrit');
 assert(selected.length<=7);
 
-// Les analyses encore sous visa restent distinctes des manuscrits figés.
+// Les analyses figées sous réserves restent distinctes du registre des fictions.
 // Ce contrôle s'applique également à la page d'accueil servie par Cloudflare.
 const expectedAnalyses=[
  'immobilier/imm-c1-rc-regard-01',
  'industrie/ind-c1-cst-regard-croise-01-brouillon'
 ];
 for(const id of expectedAnalyses){
- assert(!ids.has(id),'Regard croisé prématurément inscrit au registre définitif : '+id);
+ assert(!ids.has(id),'Regard croisé inscrit au registre des fictions : '+id);
  const source=fs.readFileSync(path.resolve('../content/articles/'+id+'.md'),'utf8').replace(/\r\n/g,'\n');
  const front=source.match(/^---\n([\s\S]*?)\n---\n/);
  assert(front,'Frontmatter analyse absent : '+id);
@@ -56,7 +56,7 @@ assert(analysesSection.includes('id="home-analyses">Le fond du problème</h2>'),
 assert(analysesSection.includes('href="/media/regards-croises/"'),'Lien vers le catalogue des analyses absent');
 const renderedAnalyses=[...analysesSection.matchAll(/<a\b[^>]*data-home-analysis="preview"[^>]*href="\/media\/articles\/([^"]+)\/"[^>]*>/g)].map(m=>m[1]);
 assert.deepEqual(renderedAnalyses,expectedAnalyses,'Regards croisés manquants, dupliqués ou inattendus');
-assert(!selected.some(a=>expectedAnalyses.includes(a.id)),'Analyse en attente de visa dans la sélection des fictions');
+assert(!selected.some(a=>expectedAnalyses.includes(a.id)),'Analyse dans la sélection des fictions');
 console.log('Regards croisés : 2 analyses distinctes, consultation préproduction uniquement.');
 const authors=new Map(),cycles=new Map();
 for(const a of selected){

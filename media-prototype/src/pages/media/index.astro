@@ -8,7 +8,7 @@ import MediaFooter from '../../components/MediaFooter.astro';
 import MediaHeader from '../../components/MediaHeader.astro';
 const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)).sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
 const {featured,latest}=selectHomeArticles(articles);
-// Les Regards croisés en attente de visa restent hors du registre des fictions définitives.
+// Les Regards croisés figés sous réserves restent distincts du registre des fictions définitives.
 const previewAnalyses=siteSettings.environment==='preview'&&!siteSettings.indexable
  ? articles.filter(a=>a.data.format==='regard-croise'&&a.data.statut_editorial==='prepublication'&&a.data.autorisation_publication==='preproduction_uniquement') : [];
 const groups=Object.entries(conversations).flatMap(([cycle,entries])=>Object.entries(entries).map(([code,title])=>{

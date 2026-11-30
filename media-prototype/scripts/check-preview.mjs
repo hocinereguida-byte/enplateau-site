@@ -821,6 +821,32 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  if(field('contexte')!=='C5-U1'||field('unite_programmation')!=='SAN-C5-U1'||field('publication_date')!=='2026-11-09T22:00:00+01:00'||field('autorisation_publication')!=='preproduction_uniquement'||! /name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Sortie Plus V2.0 : classification ou indexation incorrecte.');
  }
 
+
+ // E02 / E04.4 — concordance Drive, Markdown et HTML des Regards croisés figés.
+ {
+ const expected=[{"slug":"industrie/ind-c1-cst-regard-croise-01-brouillon","version":"V3.3","pv":"170fD3IfWFc975LpUuJUcHpHIb347fShozJFJsueVKLk","title":"Pour produire davantage, il faut parfois commencer par faire moins.","summary":"Airbus, Safran et Boeing illustrent les ressources qu’une entreprise doit réaffecter pour accélérer sa production.","bodyCount":55,"chars":15775,"refCount":13,"plainHash":"9ab9aba7","linkHash":"6c9c958d","linkCount":26,"sourceHash":"cf64fa9d","hero":null},{"slug":"immobilier/imm-c1-rc-regard-01","version":"V2.5","pv":"1Wkko7-YA5Q-8ZO561_nMXygeiqncTU-lYJndw-FMtSs","title":"Le site avait encore un avenir. Le projet, beaucoup moins.","summary":"À travers Volx, Grasse, Fives Cail et Vierzon, une analyse des reconversions immobilières et des arbitrages économiques, techniques, juridiques et territoriaux qui conditionnent leur poursuite.","bodyCount":122,"chars":19128,"refCount":15,"plainHash":"6cb55a41","linkHash":"6e380bec","linkCount":30,"sourceHash":"6b39cfa9","hero":"/images/articles/scenes_darbitrage_article_batiment_pouvait_encore_etre_sauve_mais_a_quel_prix.webp"}];
+ const fingerprint=s=>{let h=2166136261>>>0;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;return h.toString(16).padStart(8,'0')};
+ const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
+ const visible=s=>decode(s.replace(/<[^>]*>/g,'')).trim();
+ for(const e of expected){
+  const href='/media/articles/'+e.slug+'/',html=read('media/articles/'+e.slug+'/index.html');
+  const source=fs.readFileSync(path.resolve('../content/articles/'+e.slug+'.md'),'utf8');
+  const front=source.match(/^---\n([\s\S]*?)\n---\n\n([\s\S]*)$/);
+  const field=k=>{const line=front?.[1].split('\n').find(l=>l.startsWith(k+': '));return line?JSON.parse(line.slice(k.length+2)):undefined};
+  const story=html.match(/<article\b[^>]*data-article-id="[^"]+"[^>]*>([\s\S]*?)<\/article>/i)?.[1]??'';
+  const paragraphs=[...story.matchAll(/<(p|h2|h3)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>[m[1],visible(m[2])]);
+  const links=[...story.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map(m=>[visible(m[2]),decode(m[1])]);
+  const biblio=paragraphs.findIndex(p=>p[0]==='h2'&&p[1]==='Sources et références');
+  if(fingerprint(front?.[2].trim()??'')!==e.sourceHash||fingerprint(JSON.stringify(paragraphs))!==e.plainHash||fingerprint(JSON.stringify(links))!==e.linkHash||links.length!==e.linkCount||biblio!==e.bodyCount||paragraphs.length-biblio-1!==e.refCount||paragraphs.slice(0,biblio).map(p=>p[1]).join('\n').length!==e.chars)errors.push('Regard croisé '+e.version+' : texte, intertitres ou liens non concordants.');
+  if(visible(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1]??'')!==e.title||visible(html.match(/<p class="lead">([\s\S]*?)<\/p>/)?.[1]??'')!==e.summary||!decode(html).includes('Analyse journalistique · Le fond du problème')||story.includes('FIN DU TEXTE PUBLIC')||story.includes('Analyse journalistique · Le fond du problème')||/<section\b[^>]*aria-label="Signature de l’auteur"/.test(html))errors.push('Regard croisé '+e.version+' : signalétique ou titre incorrect.');
+  if(field('source_document_version')!==e.version||!field('validation_document_url')?.includes('/d/'+e.pv+'/')||field('validation_narrative')!=='figeage_definitif_sous_reserves'||field('validation_documentaire')!=='d1_d2_favorable_sous_reserves_fabrication'||field('autorisation_publication')!=='preproduction_uniquement'||field('statut_editorial')!=='prepublication'||! /name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Regard croisé '+e.version+' : statut ou non-indexation incorrect.');
+  const hero=html.match(/<img\b[^>]*class="hero hero-editorial"[^>]*>/)?.[0];
+  if(e.hero?(!hero||!hero.includes('src="'+e.hero+'"')||! /alt="[^"]+"/.test(hero)):!!hero)errors.push('Regard croisé '+e.version+' : visuel incorrect.');
+  for(const page of ['media/index.html','media/publications/index.html','media/regards-croises/index.html','media/cycles/'+e.slug.split('/')[0]+'/index.html','media/cycles/'+e.slug.split('/')[0]+'/conversations/C1/index.html'])if(!read(page).includes(href))errors.push('Regard croisé '+e.version+' : navigation incorrecte '+page);
+ }
+ if(!errors.length)console.log('Regards croisés E02 : 177 paragraphes, 28 références, 56 hyperliens et statuts vérifiés.');
+ }
+
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('Recette préproduction réussie : '+required.length+' chemins clés et '+articleCount+' articles ; indexation désactivée.');
 
