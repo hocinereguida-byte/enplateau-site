@@ -20,7 +20,7 @@ import { renderCabrioV21Interview } from '../../../lib/cabrio-emma-v21';
 import { renderChossadouilleV20Interview } from '../../../lib/chossadouille-emma-v20';
 import { renderChiconV21Interview } from '../../../lib/chicon-winnie-v21';
 import { renderDoudouV10Interview } from '../../../lib/doudou-winnie-v10';
-import { renderPatrickLolaV92 } from '../../../lib/patrick-lola-v92';
+import { renderPatrickLolaV100 } from '../../../lib/patrick-lola-v100';
 import { renderCaserneOscarV64 } from '../../../lib/caserne-oscar-v64';
 import { renderBernardThierryV17 } from '../../../lib/bernard-thierry-v17';
 import { renderDuventV20 } from '../../../lib/duvent-thierry-v20';
@@ -51,7 +51,7 @@ const verifiedDialogueHtml=article.id==='sante/cmd-naf-10' ? renderSortiePlusV20
  ? renderSophieV91aDialogue(article.body)
  : article.id==='industrie/ind-c1-cst-03-brouillon' ? renderNathalieLolaV50(article.body)
  : article.id==='industrie/ind-c1-cst-04-brouillon' ? renderClaireKevinV81Dialogue(article.body)
- : article.id==='industrie/ind-c1-cst-05-brouillon' ? renderLaurentWinnieV19(article.body) : article.id==='immobilier/imm-c1-rc-06-alain' ? renderAlainV46Interview(article.body) : article.id==='immobilier/imm-c1-rc-07-patrick' ? renderPatrickLolaV92(article.body) : article.id==='immobilier/imm-c1-rc-05-caserne' ? renderCaserneOscarV64(article.body) : article.id==='immobilier/imm-c1-rc-02-thomas' ? renderBernardThierryV17(article.body) : article.id==='immobilier/imm-c1-rc-04-karim' ? renderEdouardJeanV12bis(article.body) : null;
+ : article.id==='industrie/ind-c1-cst-05-brouillon' ? renderLaurentWinnieV19(article.body) : article.id==='immobilier/imm-c1-rc-06-alain' ? renderAlainV46Interview(article.body) : article.id==='immobilier/imm-c1-rc-07-patrick' ? renderPatrickLolaV100(article.body) : article.id==='immobilier/imm-c1-rc-05-caserne' ? renderCaserneOscarV64(article.body) : article.id==='immobilier/imm-c1-rc-02-thomas' ? renderBernardThierryV17(article.body) : article.id==='immobilier/imm-c1-rc-04-karim' ? renderEdouardJeanV12bis(article.body) : null;
 const classification=conversations[d.cycle]?.[d.conversation] ?? d.conversation;
 const context=publicContextLabel(d.cycle,d.contexte);
 const perspectiveCode=perspectiveOf(d);

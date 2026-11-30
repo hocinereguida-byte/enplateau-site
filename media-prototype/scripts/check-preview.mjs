@@ -216,7 +216,7 @@ for(const [route,title] of industrieTitres){
  if(fs.existsSync(path.join(root,'media/articles/immobilier/imm-c1-rc-01-isabelle/index.html')))errors.push('Isabelle : ancienne route encore générée.');
 }
 
-// Patrick Lola V9.2 : concordance intégrale et retrait de l'ancien article de stratégie.
+// Patrick Lola V10.0 : concordance intégrale et retrait de l'ancien article de stratégie.
 {
  const slug='imm-c1-rc-07-patrick',href='/media/articles/immobilier/'+slug+'/',oldHref='/media/articles/immobilier/imm-c1-rc-03-nathalie/';
  const html=read('media/articles/immobilier/'+slug+'/index.html');
@@ -227,14 +227,17 @@ for(const [route,title] of industrieTitres){
  const story=html.match(/<article\b[^>]*data-article-id="immobilier\/imm-c1-rc-07-patrick"[^>]*>([\s\S]*?)<\/article>/i)?.[1]??'';
  const rendered=[...story.matchAll(/<(p|h2)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>(m[1]==='h2'?'## ':'')+decode(m[2].replace(/<[^>]*>/g,'')));
  const expected=front[2].trim().split(/\n\n/);
- if(JSON.stringify(rendered)!==JSON.stringify(expected)||expected.filter(s=>s.startsWith('## ')).length!==4||(story.match(/class="fiction-dialogue-turn"/g)||[]).length!==12||expected.filter(s=>s!=='Par Lola Genzed').map(s=>s.replace(/^## /,'')).join('').length!==11238||expected.at(-1)!=='— Eh ben, Patrick. Vous avez réussi à les faire travailler ensemble.'||!story.includes('Par Lola Genzed')||!story.includes('href="/media/auteurs/lola-genzed/"')||html.includes('aria-label="Signature de l’auteur"')||(story.match(/Par Lola Genzed/g)||[]).length!==1)errors.push('Patrick Lola V9.2 : texte intégral ou dialogues non concordants.');
+ if(JSON.stringify(rendered)!==JSON.stringify(expected)||expected.filter(s=>s.startsWith('## ')).length!==4||(story.match(/class="fiction-dialogue-turn"/g)||[]).length!==12||expected.filter(s=>s!=='Par Lola Genzed').map(s=>s.replace(/^## /,'')).join('').length!==10048||expected.length!==95||expected.at(-1)!=='— Eh ben, Patrick. Vous avez réussi à les faire travailler ensemble.'||!story.includes('Par Lola Genzed')||!story.includes('href="/media/auteurs/lola-genzed/"')||html.includes('aria-label="Signature de l’auteur"')||(story.match(/Par Lola Genzed/g)||[]).length!==1)errors.push('Patrick Lola V10.0 : texte intégral ou dialogues non concordants.');
  const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1]??'';
  const lead=html.match(/<p class="lead">([\s\S]*?)<\/p>/)?.[1]??'';
- if(decode(h1)!==field('title')||decode(lead)!==field('summary')||!decode(html).includes(field('source_notice'))||!html.includes('Fiction satirique · Raisons et déraisons')||!html.includes('/media/lectures/strategie-gouvernance/')||!html.includes('/media/cycles/immobilier/conversations/C1/')||!html.includes('/media/cycles/immobilier/contextes/territoire-reconversion/'))errors.push('Patrick Lola V9.2 : titre, chapô, fiction ou classement non conforme.');
- for(const name of ["Patrick Delaplace","Céline Lafrite","François Chouze","Sandrine Belmèche","Rachid El Snoub","Émilie Carré"])if(!decode(html).includes(name))errors.push('Patrick Lola V9.2 : personnage manquant '+name);
+ if(decode(h1)!==field('title')||decode(lead)!==field('summary')||!decode(html).includes(field('source_notice'))||!html.includes('Fiction satirique · Raisons et déraisons')||!html.includes('/media/lectures/strategie-gouvernance/')||!html.includes('/media/cycles/immobilier/conversations/C1/')||!html.includes('/media/cycles/immobilier/contextes/territoire-reconversion/'))errors.push('Patrick Lola V10.0 : titre, chapô, fiction ou classement non conforme.');
+ for(const name of ["Patrick Delaplace","Céline Lafrite","François Chouze","Sandrine Belmèche","Rachid El Snoub","Émilie Carré"])if(!decode(html).includes(name))errors.push('Patrick Lola V10.0 : personnage manquant '+name);
  for(const page of ['media/publications/index.html','media/cycles/immobilier/index.html','media/cycles/immobilier/conversations/C1/index.html','media/scenes/index.html','media/lectures/strategie-gouvernance/index.html','media/auteurs/lola-genzed/index.html']){
   const pageHtml=read(page);if(!pageHtml.includes(href)||pageHtml.includes(oldHref))errors.push('Patrick/Audrey : navigation incorrecte : '+page);
  }
+ const speakers=[...story.matchAll(/class="fiction-dialogue-speaker">([^<]+)<\/span>/g)].map(m=>decode(m[1]));
+ if(JSON.stringify(speakers)!=="[\"Patrick\",\"Céline\",\"Céline\",\"François\",\"François\",\"Sandrine\",\"Sandrine\",\"Céline\",\"Patrick\",\"Émilie\",\"Céline\",\"Émilie\"]")errors.push('Patrick Lola V10.0 : attribution des répliques incorrecte.');
+ if(field('source_document_version')!=='V10.0'||field('validation_document_url')!=='https://docs.google.com/document/d/17S2CSB2TYIutKF2z40GpwAmqXqgpgaP5kbo2cBsTSpc/edit'||field('autorisation_publication')!=='preproduction_uniquement'||field('statut_editorial')!=='prepublication'||!decode(story).includes('toujours avant la banque et les impôts')||/<img\b[^>]*class="hero hero-editorial"/.test(html))errors.push('Patrick Lola V10.0 : version, visas, illustration ou invariants incorrects.');
  if(fs.existsSync(path.join(root,'media/articles/immobilier/imm-c1-rc-03-nathalie/index.html')))errors.push('Audrey : ancienne route encore générée.');
 }
 
