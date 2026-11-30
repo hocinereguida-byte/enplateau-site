@@ -186,6 +186,26 @@ content:
     name: source_document_url
     label: Lien du manuscrit Drive de cette version
     type: string
+  - &rcvalidationurl
+    name: validation_document_url
+    label: Lien du procès-verbal définitif
+    type: string
+  - &rcvalidationnarrative
+    name: validation_narrative
+    label: Statut de validation éditoriale
+    type: string
+  - &rcvalidationdocumentaire
+    name: validation_documentaire
+    label: Statut de validation documentaire
+    type: string
+  - &rcautorisation
+    name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
   - &v6reserve
     name: classification_reserve
     label: Réserves de classement (internes)
@@ -474,6 +494,13 @@ content:
   - *v6famille
   - *v6version
   - *v6url
+  - *rcvalidationurl
+  - *rcvalidationnarrative
+  - *rcvalidationdocumentaire
+  - *rcautorisation
+  - name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
   - *v6reserve
   - name: tag_1
     label: Tag 1 — libre
