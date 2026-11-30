@@ -17,3 +17,9 @@ Le verrou E06 historique reste en vigueur dans cette étape. Avant l'admission d
 ## Passation des quinze commandes
 
 Pour chaque commande : code angle canonique, question éditoriale exacte, cycle, conversation, contexte, unité, perspective, choix reportage ou Petit Entretien, identifiant du traitement local s'il existe, auteur retenu. L'échelle du Grand Entretien et ses références seront documentées. Un Grand Entretien peut être le premier traitement disponible de son angle. Une fois les deux textes autorisés, le lien réciproque est calculé par le référentiel.
+
+## CMS et présentation publique
+
+49 champs homogènes sur les 20 collections sectorielles : les deux champs supplémentaires (traitement éditorial explicite et références documentaires) sont en lecture seule. La fiche du référentiel des angles est également en lecture seule. Les 6 champs de présentation historiques restent les seuls éditables dans les fiches des articles. Les anciens manuscrits n'ont pas à être resauvegardés dans le CMS. La recette authentifiée reste requise.
+
+Les libellés, cartes, filtres et signalétiques publiques utilisent le résolveur de format E07. Les anciennes ancres #chronique et #grand-entretien ainsi que les valeurs de filtrage historiques continuent de conduire aux reportages et Petits Entretiens respectivement. Le nouveau format dispose d'un identifiant distinct. Les pages des six auteurs ne sont plus assignées à un format exclusif. Un Grand Entretien peut utiliser le gabarit d'article avec sommaire, références documentaires et carte du traitement complémentaire si celui-ci est disponible. La recette d'un véritable manuscrit long et des attributions de ses dialogues est à effectuer lors de sa première admission.
