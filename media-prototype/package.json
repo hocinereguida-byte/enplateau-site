@@ -3,12 +3,17 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
-    "build": "npm run check:classification && node scripts/write-deployment-manifest.mjs && astro build && node scripts/check-home-selection.mjs",
+    "dev": "node scripts/prepare-fonts.mjs && astro dev",
+    "build": "npm run check:classification && node scripts/write-deployment-manifest.mjs && node scripts/prepare-fonts.mjs && astro build && node scripts/check-home-selection.mjs",
     "preview": "astro preview",
     "check:classification": "node scripts/check-classification.mjs"
   },
   "dependencies": {
-    "astro": "^5.0.0"
+    "astro": "^5.0.0",
+    "@fontsource/space-grotesk": "5.3.0",
+    "@fontsource/ibm-plex-sans": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/playfair-display": "5.3.0",
+    "@fontsource-variable/literata": "5.3.0"
   }
 }
