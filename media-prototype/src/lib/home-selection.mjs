@@ -1,3 +1,4 @@
+import {formatOf} from './editorial-formats.mjs';
 import { finalManuscripts } from './home-final-manuscripts.mjs';
 
 export const homeRevision='stock-final-v1-20261127';
@@ -14,7 +15,7 @@ export function matchesFinal(article,entry){
  const source=String(d.source_document_url??'').match(/\/(?:d|file\/d)\/([^/]+)/)?.[1];
  return d.source_document_version===entry.version&&source===entry.source&&manuscriptFingerprint(article)===entry.fingerprint;
 }
-const genre=a=>a.data.format==='regard-croise'?'regard-croise':a.data.genre_narratif||(a.data.format==='entretien'?'grand-entretien':a.data.format);
+const genre=a=>formatOf(a.data);
 const author=a=>String(a.data.signature_auteur??'').trim().replace(/^Jean Toksic$/i,'Jean Toksik');
 const priority=a=>({une:0,secondaire:1,standard:2}[a.data.mise_en_avant??'standard']??2);
 export function selectHomeArticles(articles){
@@ -31,7 +32,7 @@ export function selectHomeArticles(articles){
  }
  if(featured)add(featured);
  // Réserver une place à chaque genre éligible, puis compléter par priorité et récence.
- for(const g of ['chronique','grand-entretien','regard-croise']){
+ for(const g of ['sur-le-terrain','petit-entretien','grand-entretien-approfondi','regard-croise']){
   if(genres.has(g))continue;
   const a=ordered.find(a=>!chosen.includes(a)&&genre(a)===g&&fits(a));
   if(a&&chosen.length<7)add(a);

@@ -3,7 +3,7 @@ import path from 'node:path';
 import { parse } from 'yaml';
 const root=path.resolve('..');
 const config=parse(fs.readFileSync(path.join(root,'.pages.yml'),'utf8'),{maxAliasCount:10000});
-const expected=["title","summary","body","format","cycle","conversation","contexte","lecture_principale","perspective_principale","perspectives_secondaires","genre_narratif","code_editorial","unite_programmation","famille_decisionnelle","angle","reference_angle","signature_auteur","signature_biographie","signature_tonalite","signature_portrait","source_document_version","source_document_url","validation_document_url","validation_narrative","validation_documentaire","autorisation_publication","classification_reserve","tag_1","tag_2","tag_3","tag_4","tag_5","statut_editorial","interview_date","publication_date","updated_date","published","hero_image","image_alt","taille_image_liste","mise_en_avant","affichage_accueil","affichage_rubrique","source_profile","source_notice","methodology_specific","seo"],editable=new Set(["image_alt","taille_image_liste","mise_en_avant","affichage_accueil","affichage_rubrique","seo"]);
+const expected=["title","summary","body","format","traitement_editorial","references_documentaires","cycle","conversation","contexte","lecture_principale","perspective_principale","perspectives_secondaires","genre_narratif","code_editorial","unite_programmation","famille_decisionnelle","angle","reference_angle","signature_auteur","signature_biographie","signature_tonalite","signature_portrait","source_document_version","source_document_url","validation_document_url","validation_narrative","validation_documentaire","autorisation_publication","classification_reserve","tag_1","tag_2","tag_3","tag_4","tag_5","statut_editorial","interview_date","publication_date","updated_date","published","hero_image","image_alt","taille_image_liste","mise_en_avant","affichage_accueil","affichage_rubrique","source_profile","source_notice","methodology_specific","seo"],editable=new Set(["image_alt","taille_image_liste","mise_en_avant","affichage_accueil","affichage_rubrique","seo"]);
 const collections=config.content.filter(c=>c.type==='collection'&&/^articles_/.test(c.name)&&c.name!=='articles_pilote_v1');
 const errors=[];
 const assert=(ok,msg)=>{if(!ok)errors.push(msg)};
@@ -24,7 +24,7 @@ for(const c of collections){
   assert(!!front,name+' : frontmatter absent');if(!front)continue;
   const d=parse(front[1]);count++;
   for(const key of Object.keys(d))assert(fields.has(key),name+' : champ non décrit '+key);
-  for(const k of ['cycle','conversation','contexte','format','genre_narratif','lecture_principale','perspective_principale','statut_editorial','autorisation_publication'])if(d[k]!=null&&d[k]!==''){
+  for(const k of ['cycle','conversation','contexte','format','traitement_editorial','genre_narratif','lecture_principale','perspective_principale','statut_editorial','autorisation_publication'])if(d[k]!=null&&d[k]!==''){
    const allowed=fields.get(k)?.options?.values?.map(v=>typeof v==='string'?v:v.name)??[];
    assert(allowed.includes(d[k]),name+' : valeur hors options '+k+'='+d[k]);
   }
@@ -34,5 +34,8 @@ for(const c of collections){
 assert(count===32,'32 articles attendus : '+count);
 const archive=config.content.find(c=>c.name==='articles_pilote_v1');
 assert(archive?.operations===false&&archive?.subfolders===false&&archive.fields.every(f=>f.readonly===true),'Archive V1 non protégée');
+const angleFile=config.content.find(c=>c.name==='referentiel_angles_e07');
+const allReadonly=fields=>fields.every(f=>f.readonly===true&&(!f.fields||allReadonly(f.fields)));
+assert(angleFile?.path==='content/programmation/angles.json'&&allReadonly(angleFile.fields),'Référentiel des angles non protégé');
 if(errors.length){console.error(errors.join('\n'));process.exit(1)}
 console.log('E05 CMS : '+collections.length+' collections, '+expected.length+' champs communs, '+count+' articles, métadonnées et manuscrits protégés dans les formulaires.');

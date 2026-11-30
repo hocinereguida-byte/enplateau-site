@@ -61,23 +61,52 @@ content:
     description: Consultation uniquement. Toute nouvelle version exige un visa et une intégration contrôlée.
   - &e05_format
     name: format
-    label: Format journalistique
+    label: Format journalistique historique (compatibilité)
     type: select
     readonly: true
     options:
       values:
       - name: entretien
-        label: Grand entretien
+        label: Entretien individuel — Les Petits Entretiens
       - name: recit
-        label: Récit / comédie
+        label: Récit — Sur le terrain
       - name: chronique
-        label: Chronique satirique
+        label: Reportage — Sur le terrain
       - name: regard-croise
-        label: Regard croisé
+        label: Le fond du problème
       - name: analyse-sectorielle
         label: Analyse sectorielle
       - name: decouverte
         label: Article de découverte
+  - &e07_traitement_editorial
+    name: traitement_editorial
+    label: Traitement éditorial explicite (nouveaux manuscrits)
+    type: select
+    readonly: true
+    description: Les valeurs historiques restent intactes. Le nouveau Grand Entretien doit être explicitement identifié.
+    options:
+      values:
+      - name: sur-le-terrain
+        label: Sur le terrain
+      - name: petit-entretien
+        label: Les Petits Entretiens
+      - name: grand-entretien-approfondi
+        label: Les Grands Entretiens
+  - &e07_references_documentaires
+    name: references_documentaires
+    label: Références documentaires (Grand Entretien)
+    type: object
+    list: true
+    readonly: true
+    fields:
+    - name: title
+      label: Titre de la référence
+      type: string
+      readonly: true
+    - name: url
+      label: URL vérifiable
+      type: string
+      readonly: true
   - name: cycle
     label: Cycle
     type: select
@@ -146,7 +175,7 @@ content:
     label: Perspective principale V6 — obligatoire pour une Scène
     type: select
     readonly: true
-    description: "Une seule Scène par perspective dans une même unité de programmation. Regard croisé : laisser vide."
+    description: "Deux traitements fictionnels complémentaires par angle ; rattachement contrôlé dans le référentiel autonome. Le fond du problème : laisser vide."
     options:
       values:
       - name: strategie-gouvernance
@@ -173,18 +202,18 @@ content:
     list: true
   - &e05_genre_narratif
     name: genre_narratif
-    label: Genre de la Scène V6
+    label: Genre narratif historique (compatibilité)
     type: select
     readonly: true
     description: Laisser vide pour un Regard croisé ; la satire est un ton, pas un genre.
     options:
       values:
       - name: grand-entretien
-        label: Grand Entretien
+        label: Entretien individuel historique
       - name: recit
-        label: Récit / comédie
+        label: Récit — Sur le terrain
       - name: chronique
-        label: Chronique
+        label: Reportage historique
   - &e05_code_editorial
     name: code_editorial
     label: Identifiant éditorial stable (ne pas changer)
@@ -517,6 +546,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -624,6 +655,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -719,6 +752,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -812,6 +847,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -903,6 +940,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -994,6 +1033,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -1085,6 +1126,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -1176,6 +1219,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -1267,6 +1312,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -1358,6 +1405,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -1457,6 +1506,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -1548,6 +1599,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -1639,6 +1692,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -1730,6 +1785,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -1821,6 +1878,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -1912,6 +1971,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -2003,6 +2064,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -2094,6 +2157,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -2185,6 +2250,8 @@ content:
   - *e05_summary
   - *e05_body
   - *e05_format
+  - *e07_traitement_editorial
+  - *e07_references_documentaires
   - name: cycle
     label: Cycle
     type: select
@@ -2286,19 +2353,19 @@ content:
     readonly: true
     required: true
   - name: format
-    label: Format journalistique
+    label: Format journalistique historique (compatibilité)
     type: select
     readonly: true
     options:
       values:
       - name: entretien
-        label: Grand entretien
+        label: Entretien individuel — Les Petits Entretiens
       - name: recit
-        label: Récit / comédie
+        label: Récit — Sur le terrain
       - name: chronique
-        label: Chronique satirique
+        label: Reportage — Sur le terrain
       - name: regard-croise
-        label: Regard croisé
+        label: Le fond du problème
       - name: analyse-sectorielle
         label: Analyse sectorielle
       - name: decouverte
@@ -2832,3 +2899,127 @@ content:
       - name: mots_cles
         label: Mots-clés séparés par virgules
         type: text
+
+- name: referentiel_angles_e07
+  label: Angles éditoriaux — référentiel contrôlé
+  type: file
+  path: content/programmation/angles.json
+  format: json
+  fields:
+  - name: schema
+    label: Version du schéma
+    type: number
+    readonly: true
+  - name: baseline_commit
+    label: Référence du corpus
+    type: string
+    readonly: true
+  - name: angles
+    label: Angles validés
+    type: object
+    list: true
+    readonly: true
+    fields:
+    - name: id
+      label: Identifiant angle
+      type: string
+      readonly: true
+    - name: statut
+      label: Statut de validation
+      type: string
+      readonly: true
+    - name: question_editoriale
+      label: Question éditoriale
+      type: string
+      readonly: true
+    - name: cycle
+      label: Terrain
+      type: string
+      readonly: true
+    - name: conversation
+      label: Sujet
+      type: string
+      readonly: true
+    - name: contexte
+      label: Cas de figure
+      type: string
+      readonly: true
+    - name: unite_programmation
+      label: Unité
+      type: string
+      readonly: true
+    - name: perspective_principale
+      label: Perspective
+      type: string
+      readonly: true
+    - name: traitement_local
+      label: Traitement de terrain
+      type: string
+      readonly: true
+    - name: reference_validation
+      label: Référence du visa de rattachement
+      type: string
+      readonly: true
+    - name: articles
+      label: Deux traitements associés
+      type: object
+      readonly: true
+      fields:
+      - name: terrain
+        label: Article de terrain
+        type: string
+        readonly: true
+      - name: approfondissement
+        label: Grand Entretien
+        type: string
+        readonly: true
+  - name: rattachements_a_valider
+    label: Rattachements historiques à confirmer
+    type: object
+    list: true
+    readonly: true
+    fields:
+    - name: article_id
+      label: Article
+      type: string
+      readonly: true
+    - name: code_editorial
+      label: Code éditorial
+      type: string
+      readonly: true
+    - name: cycle
+      label: Terrain
+      type: string
+      readonly: true
+    - name: conversation
+      label: Sujet
+      type: string
+      readonly: true
+    - name: contexte
+      label: Cas de figure
+      type: string
+      readonly: true
+    - name: unite_programmation
+      label: Unité
+      type: string
+      readonly: true
+    - name: perspective_principale
+      label: Perspective
+      type: string
+      readonly: true
+    - name: traitement_local
+      label: Traitement local
+      type: string
+      readonly: true
+    - name: reference_angle_historique
+      label: Référence historique
+      type: string
+      readonly: true
+    - name: question_historique
+      label: Question historique
+      type: string
+      readonly: true
+    - name: statut
+      label: Statut
+      type: string
+      readonly: true

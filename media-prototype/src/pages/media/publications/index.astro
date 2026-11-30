@@ -1,4 +1,5 @@
 ---
+import {formatOf,formatLabels} from '../../../lib/editorial-formats.mjs';
 import { getCollection } from 'astro:content';
 import { isPublic, validClassification, urlOf, readings, publicPerspectiveLabel, publicGenreLabel, publicPerspectives, conversations, contexts, publicContextLabel, publicContexts, publicationInstant, perspectiveOf, genreOf, narrativeGenres, cycleCatalogue, canonicalCycleCode, publicCycleLabel, publicCycleTechnicalLabel, publicCycleScope } from '../../../lib/editorial';
 import { articleStyle } from '../../../lib/article-style';
@@ -19,7 +20,7 @@ const entries=articles.map(a=>({
   conversation:a.data.conversation,
   contexte:a.data.contexte,
   lecture:perspectiveOf(a.data),
-  genre:genreOf(a.data)==='recit' ? 'chronique' : (genreOf(a.data) || (a.data.format==='regard-croise'?'regard-croise':'')),
+  genre:formatOf(a.data)??'',
   tags:[a.data.tag_1,a.data.tag_2,a.data.tag_3,a.data.tag_4,a.data.tag_5].filter(Boolean).join(' '),
   url:urlOf(a.id),
   conversationLabel:conversations[a.data.cycle]?.[a.data.conversation]??a.data.conversation,
@@ -48,7 +49,7 @@ const entries=articles.map(a=>({
 <div><label for="cycle">Là où ça se joue</label><select id="cycle" name="cycle"><option value="">Tous les terrains</option>{cycleCatalogue.map(item=><option value={item.code}>{publicCycleLabel(item.code)} — {publicCycleScope(item.code)}</option>)}</select></div>
 <div><label for="conversation">Les sujets qui fâchent</label><select id="conversation" name="conversation"><option value="">Tous les sujets</option></select></div>
 <div><label for="contexte">Les cas de figure</label><select id="contexte" name="contexte"><option value="">Tous les cas de figure</option></select></div>
-<div><label for="genre">Les formats</label><select id="genre" name="genre"><option value="">Tous les formats</option><option value="grand-entretien">Les interrogatoires</option><option value="chronique">Raisons et déraisons</option><option value="regard-croise">Le fond du problème</option></select></div>
+<div><label for="genre">Les formats</label><select id="genre" name="genre"><option value="">Tous les formats</option>{Object.entries(formatLabels).map(([key,label])=><option value={key}>{label}</option>)}</select></div>
 <div><label for="lecture">Les angles morts</label><select id="lecture" name="lecture"><option value="">Tous les angles morts</option>{Object.entries(publicPerspectives).map(([key,value])=><option value={key}>{value.label}</option>)}</select></div>
 </div><div class="filter-actions"><button type="reset">Effacer les filtres</button><p id="result-count" aria-live="polite">{entries.length} publication(s)</p></div>
 </form>
@@ -100,7 +101,7 @@ if(initial.get('cycle'))cycle.value=initial.get('cycle');
 const startingCycle=cycle.value;
 fill(conversation,startingCycle?(conversationOptions[startingCycle]??{}):Object.assign({},...Object.values(conversationOptions).map(x=>x)),'Tous les sujets');
 fill(contexte,startingCycle?(contextOptions[startingCycle]??{}):Object.fromEntries(Object.entries(contextOptions).flatMap(([key,values])=>Object.entries(values).map(([id,label])=>[key+':'+id,label+' ('+key+')']))),'Tous les cas de figure');
-for(const el of [search,conversation,contexte,lecture,genre])if(initial.has(el.name))el.value=initial.get(el.name);
+for(const el of [search,conversation,contexte,lecture,genre])if(initial.has(el.name)){const value=initial.get(el.name);el.value=el===genre?({'chronique':'sur-le-terrain','recit':'sur-le-terrain','grand-entretien':'petit-entretien','entretien':'petit-entretien'}[value]??value):value;}
 form.addEventListener('input',redraw);
 form.addEventListener('change',redraw);
 form.addEventListener('reset',()=>{requestAnimationFrame(redraw)});
