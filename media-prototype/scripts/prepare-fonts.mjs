@@ -14,6 +14,7 @@ function appendFaces(pkg,css,pattern,rename){
  const faces=[...source.matchAll(/@font-face\s*\{[^}]+\}/g)].map(m=>m[0]).filter(face=>pattern.test(face));
  if(!faces.length)throw Error('Polices absentes : '+pkg+'/'+css);
  for(let face of faces){
+  if(!/unicode-range\s*:/.test(face))throw Error('Plage Unicode absente : '+pkg+'/'+css);
   if(rename)face=face.replaceAll('Literata Variable','Literata');
   const assets=[...face.matchAll(/url\((?:['"])?\.\/files\/([^)'"]+)(?:['"])?\)/g)];
   if(!assets.length||!assets.some(m=>m[1].endsWith('.woff2')))throw Error('WOFF2 absent : '+pkg+'/'+css);
@@ -27,7 +28,8 @@ function appendFaces(pkg,css,pattern,rename){
 }
 for(const [family,weights] of families){
  const pkg='@fontsource/'+family;
- for(const weight of weights)for(const subset of ['latin','latin-ext'])appendFaces(pkg,subset+'-'+weight+'.css',/\.woff2/,false);
+ // Les feuilles par graisse conservent les unicode-range ; éviter de charger le latin étendu inutilement.
+ for(const weight of weights)appendFaces(pkg,weight+'.css',new RegExp('/'+family+'-latin(?:-ext)?-'+weight+'-normal\\.woff2'),false);
  fs.copyFileSync(path.join(root,'node_modules',pkg,'LICENSE'),path.join(out,family+'-LICENSE.txt'));
 }
 const lit='@fontsource-variable/literata';
