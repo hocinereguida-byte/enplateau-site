@@ -1317,6 +1317,987 @@ content:
   - *id013
   - *id014
 
+- name: articles_commerce
+  label: "Articles — Commerce, distribution et économie de proximité (préproduction)"
+  type: collection
+  path: content/articles/commerce
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: commerce
+    options:
+      values:
+      - name: commerce
+        label: "Commerce, distribution et économie de proximité"
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C3
+        label: "C3 — Organiser les approvisionnements"
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C3-U2
+        label: "C3-U2 — Boutique de vêtements — stocks invendus et financement de la nouvelle collection"
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - *v6famille
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - *image_layout
+  - name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
+  - name: tag_1
+    label: Tag 1
+    type: string
+  - name: tag_2
+    label: Tag 2
+    type: string
+  - name: tag_3
+    label: Tag 3
+    type: string
+  - name: tag_4
+    label: Tag 4
+    type: string
+  - name: tag_5
+    label: Tag 5
+    type: string
+  - name: mise_en_avant
+    label: Mise en avant
+    type: select
+    default: standard
+    options:
+      values:
+      - une
+      - secondaire
+      - standard
+  - *id009
+  - *id013
+  - *id014
+  - *id015
+
+- name: articles_tourisme
+  label: "Articles — Tourisme, hôtellerie et restauration (préproduction)"
+  type: collection
+  path: content/articles/tourisme
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: tourisme
+    options:
+      values:
+      - name: tourisme
+        label: "Tourisme, hôtellerie et restauration"
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C2
+        label: "C2 — Dimensionner la capacité et la saisonnalité"
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C2-U1
+        label: "C2-U1 — Saison très courte — hôtel indépendant"
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - *v6famille
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - *image_layout
+  - name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
+  - name: tag_1
+    label: Tag 1
+    type: string
+  - name: tag_2
+    label: Tag 2
+    type: string
+  - name: tag_3
+    label: Tag 3
+    type: string
+  - name: tag_4
+    label: Tag 4
+    type: string
+  - name: tag_5
+    label: Tag 5
+    type: string
+  - name: mise_en_avant
+    label: Mise en avant
+    type: select
+    default: standard
+    options:
+      values:
+      - une
+      - secondaire
+      - standard
+  - *id009
+  - *id013
+  - *id014
+  - *id015
+
+- name: articles_internationalisation
+  label: "Articles — Internationalisation et chaînes de valeur mondiales (préproduction)"
+  type: collection
+  path: content/articles/internationalisation
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: internationalisation
+    options:
+      values:
+      - name: internationalisation
+        label: "Internationalisation et chaînes de valeur mondiales"
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C3
+        label: "C3 — Sécuriser les fournisseurs et les flux"
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C3-U1
+        label: "C3-U1 — Fournisseur critique dans une seule région"
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - *v6famille
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - *image_layout
+  - name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
+  - name: tag_1
+    label: Tag 1
+    type: string
+  - name: tag_2
+    label: Tag 2
+    type: string
+  - name: tag_3
+    label: Tag 3
+    type: string
+  - name: tag_4
+    label: Tag 4
+    type: string
+  - name: tag_5
+    label: Tag 5
+    type: string
+  - name: mise_en_avant
+    label: Mise en avant
+    type: select
+    default: standard
+    options:
+      values:
+      - une
+      - secondaire
+      - standard
+  - *id009
+  - *id013
+  - *id014
+  - *id015
+
+- name: articles_social_medicosocial
+  label: "Articles — Social, médico-social et solidarités (préproduction)"
+  type: collection
+  path: content/articles/social-medicosocial
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: social-medicosocial
+    options:
+      values:
+      - name: social-medicosocial
+        label: "Social, médico-social et solidarités"
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C2
+        label: "C2 — Dimensionner les places et les services"
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C2-U1
+        label: "C2-U1 — Liste d’attente d’un établissement"
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - *v6famille
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - *image_layout
+  - name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
+  - name: tag_1
+    label: Tag 1
+    type: string
+  - name: tag_2
+    label: Tag 2
+    type: string
+  - name: tag_3
+    label: Tag 3
+    type: string
+  - name: tag_4
+    label: Tag 4
+    type: string
+  - name: tag_5
+    label: Tag 5
+    type: string
+  - name: mise_en_avant
+    label: Mise en avant
+    type: select
+    default: standard
+    options:
+      values:
+      - une
+      - secondaire
+      - standard
+  - *id009
+  - *id013
+  - *id014
+  - *id015
+
+- name: articles_education_formation
+  label: "Articles — Éducation, enseignement et formation (préproduction)"
+  type: collection
+  path: content/articles/education-formation
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: education-formation
+    options:
+      values:
+      - name: education-formation
+        label: "Éducation, enseignement et formation"
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C5
+        label: "C5 — Concevoir les pédagogies et les outils"
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C5-U1
+        label: "C5-U1 — Déploiement d’un outil d’IA pédagogique"
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - *v6famille
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - *image_layout
+  - name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
+  - name: tag_1
+    label: Tag 1
+    type: string
+  - name: tag_2
+    label: Tag 2
+    type: string
+  - name: tag_3
+    label: Tag 3
+    type: string
+  - name: tag_4
+    label: Tag 4
+    type: string
+  - name: tag_5
+    label: Tag 5
+    type: string
+  - name: mise_en_avant
+    label: Mise en avant
+    type: select
+    default: standard
+    options:
+      values:
+      - une
+      - secondaire
+      - standard
+  - *id009
+  - *id013
+  - *id014
+  - *id015
+
+- name: articles_action_publique
+  label: "Articles — Action publique, collectivités et services publics (préproduction)"
+  type: collection
+  path: content/articles/action-publique
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: action-publique
+    options:
+      values:
+      - name: action-publique
+        label: "Action publique, collectivités et services publics"
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C7
+        label: "C7 — Évaluer les résultats et rendre compte"
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C7-U1
+        label: "C7-U1 — Programme affichant des indicateurs flatteurs mais peu d’effets"
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - *v6famille
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - *image_layout
+  - name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
+  - name: tag_1
+    label: Tag 1
+    type: string
+  - name: tag_2
+    label: Tag 2
+    type: string
+  - name: tag_3
+    label: Tag 3
+    type: string
+  - name: tag_4
+    label: Tag 4
+    type: string
+  - name: tag_5
+    label: Tag 5
+    type: string
+  - name: mise_en_avant
+    label: Mise en avant
+    type: select
+    default: standard
+    options:
+      values:
+      - une
+      - secondaire
+      - standard
+  - *id009
+  - *id013
+  - *id014
+  - *id015
+
+- name: articles_culture_medias
+  label: "Articles — Culture, médias, création et sport (préproduction)"
+  type: collection
+  path: content/articles/culture-medias
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: culture-medias
+    options:
+      values:
+      - name: culture-medias
+        label: "Culture, médias, création et sport"
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C5
+        label: "C5 — Monétiser les usages et partager la valeur"
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C5-U1
+        label: "C5-U1 — Plateforme de musique indépendante"
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - *v6famille
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - *image_layout
+  - name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
+  - name: tag_1
+    label: Tag 1
+    type: string
+  - name: tag_2
+    label: Tag 2
+    type: string
+  - name: tag_3
+    label: Tag 3
+    type: string
+  - name: tag_4
+    label: Tag 4
+    type: string
+  - name: tag_5
+    label: Tag 5
+    type: string
+  - name: mise_en_avant
+    label: Mise en avant
+    type: select
+    default: standard
+    options:
+      values:
+      - une
+      - secondaire
+      - standard
+  - *id009
+  - *id013
+  - *id014
+  - *id015
+
+- name: articles_numerique_telecom
+  label: "Articles — Numérique, télécommunications et données (préproduction)"
+  type: collection
+  path: content/articles/numerique-telecom
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: numerique-telecom
+    options:
+      values:
+      - name: numerique-telecom
+        label: "Numérique, télécommunications et données"
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C4
+        label: "C4 — Automatiser et déployer l’intelligence artificielle"
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C4-U1
+        label: "C4-U1 — Assistant IA dans un service client"
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - *v6famille
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - *image_layout
+  - name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
+  - name: tag_1
+    label: Tag 1
+    type: string
+  - name: tag_2
+    label: Tag 2
+    type: string
+  - name: tag_3
+    label: Tag 3
+    type: string
+  - name: tag_4
+    label: Tag 4
+    type: string
+  - name: tag_5
+    label: Tag 5
+    type: string
+  - name: mise_en_avant
+    label: Mise en avant
+    type: select
+    default: standard
+    options:
+      values:
+      - une
+      - secondaire
+      - standard
+  - *id009
+  - *id013
+  - *id014
+  - *id015
+
+- name: articles_recherche_innovation
+  label: "Articles — Recherche, innovation et entrepreneuriat (préproduction)"
+  type: collection
+  path: content/articles/recherche-innovation
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - conversation
+    - contexte
+    - perspective_principale
+    - genre_narratif
+    - source_document_version
+    - statut_editorial
+    primary: title
+    search:
+    - title
+    - summary
+  fields:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - name: cycle
+    label: Cycle
+    type: select
+    default: recherche-innovation
+    options:
+      values:
+      - name: recherche-innovation
+        label: "Recherche, innovation et entrepreneuriat"
+  - name: conversation
+    label: Conversation
+    type: select
+    options:
+      values:
+      - name: C2
+        label: "C2 — Financer les projets et les incertitudes"
+  - name: contexte
+    label: Contexte
+    type: select
+    options:
+      values:
+      - name: C2-U1
+        label: "C2-U1 — Prototype prometteur sans marché établi"
+  - *id005
+  - *v6perspective
+  - *v6genre
+  - *v6code
+  - *v6unite
+  - *v6famille
+  - name: angle
+    label: Angle de programmation
+    type: string
+  - name: signature_auteur
+    label: Signature de l’auteur
+    type: string
+  - name: autorisation_publication
+    label: Autorisation de publication
+    type: select
+    default: preproduction_uniquement
+    options:
+      values:
+      - name: preproduction_uniquement
+        label: Préproduction uniquement
+  - name: validation_document_url
+    label: Lien du procès-verbal
+    type: string
+  - *v6version
+  - *v6url
+  - *v6reserve
+  - *id006
+  - *id008
+  - *id010
+  - *id011
+  - *image_layout
+  - name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
+  - name: tag_1
+    label: Tag 1
+    type: string
+  - name: tag_2
+    label: Tag 2
+    type: string
+  - name: tag_3
+    label: Tag 3
+    type: string
+  - name: tag_4
+    label: Tag 4
+    type: string
+  - name: tag_5
+    label: Tag 5
+    type: string
+  - name: mise_en_avant
+    label: Mise en avant
+    type: select
+    default: standard
+    options:
+      values:
+      - une
+      - secondaire
+      - standard
+  - *id009
+  - *id013
+  - *id014
+  - *id015
+
 - name: articles_pilote_v1
   label: Archive du pilote V1 (ne pas publier)
   type: collection
