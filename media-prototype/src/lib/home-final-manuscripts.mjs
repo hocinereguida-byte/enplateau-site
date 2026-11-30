@@ -139,18 +139,18 @@ export const finalManuscripts = [
   },
   {
     "id": "numerique-telecom/cmd-naf-16",
-    "version": "V2.0",
-    "source": "15pWJlH0lKrJkEscSQS-aMVye2h3CiNFW6uL_UyYJ2jo",
+    "version": "V2.1",
+    "source": "1CPOk-Pb9oSTzCAwEJRACHMOFZhWX6nQctBDHHbOb-sE",
     "date": "2026-11-27",
-    "fingerprint": "2c16138f",
+    "fingerprint": "4af4de3d",
     "status": "integrated"
   },
   {
     "id": "education-formation/cmd-naf-12",
-    "version": "V2.1",
-    "source": "1WCeKO93VF3PmCLOofcxyL322Ls9yQV1YOK9sWYpUuxE",
+    "version": "V2.2",
+    "source": "10zwyzZJngRCYAaaPK_FBV_nTeA86JAVKRuQvXpsnwJY",
     "date": "2026-11-27",
-    "fingerprint": "2b23acce",
+    "fingerprint": "e3093074",
     "status": "integrated"
   },
   {
@@ -195,10 +195,10 @@ export const finalManuscripts = [
   },
   {
     "id": "industrie/ind-c1-cst-03-brouillon",
-    "version": "V5.0",
-    "source": "1rdYBNp8gDOcRXztGRrIZoudpedXIiJThwq13sSW8XVA",
+    "version": "V5.1",
+    "source": "1Q7eG4Jx0SRNl3sn3AeQQvsLPnnzy3BqcAVP8_rFwPhY",
     "date": "2026-11-30",
-    "fingerprint": "38dbd29b",
+    "fingerprint": "7ef958dd",
     "status": "integrated"
   },
   {
