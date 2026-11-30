@@ -656,7 +656,19 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  const css=styles.join('\n');
  const wordmarkRules=[...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)]
   .filter(m=>m[1].includes('.press-wordmark')).map(m=>m[2]);
- if(!/family=Space(?:\+|%20)Grotesk/i.test(css))errors.push('UX contemporain : import Space Grotesk absent.');
+ if(!/\/fonts\/sda-fonts\.css/.test(css))errors.push('UX contemporain : feuille de polices locale absente.');
+ const fontCss=read('fonts/sda-fonts.css');
+ for(const family of ['Space Grotesk','IBM Plex Sans','IBM Plex Mono','Playfair Display','Literata'])if(!fontCss.includes("font-family: '"+family+"'"))errors.push('Police locale absente : '+family);
+ const fontFaces=[...fontCss.matchAll(/@font-face\s*\{[^}]+\}/g)];
+ if(fontFaces.length!==28)errors.push('Nombre de déclarations de police inattendu : '+fontFaces.length);
+ for(const m of fontCss.matchAll(/url\(['"]?\/fonts\/([^'")]+)['"]?\)/g)){
+  const file=path.join(root,'fonts',m[1]);
+  if(!fs.existsSync(file))errors.push('Fichier de police absent : '+m[1]);
+  else if(m[1].endsWith('.woff2')&&fs.readFileSync(file).subarray(0,4).toString()!=='wOF2')errors.push('WOFF2 invalide : '+m[1]);
+ }
+ for(const family of ['space-grotesk','ibm-plex-sans','ibm-plex-mono','playfair-display','literata'])if(!read('fonts/'+family+'-LICENSE.txt').includes('SIL OPEN FONT LICENSE'))errors.push('Licence OFL manquante : '+family);
+ const inspectFontRequests=dir=>{for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const file=path.join(dir,entry.name);if(entry.isDirectory())inspectFontRequests(file);else if(entry.name.endsWith('.html')&&/fonts\.(googleapis|gstatic)\.com/.test(fs.readFileSync(file,'utf8')))errors.push('Police distante résiduelle : '+path.relative(root,file));}};
+ inspectFontRequests(root);
  if(!/--sda-display-font\s*:\s*['"]?Space Grotesk\b/i.test(css))errors.push('UX contemporain : variable de police d’affichage absente.');
  if(!wordmarkRules.some(rule=>/text-transform\s*:\s*lowercase\b/i.test(rule)&&/font-family\s*:\s*['"]?Space Grotesk\b/i.test(rule)))errors.push('UX contemporain : logotype Space Grotesk en minuscules absent.');
  const conversationCount=(home.match(/class="sda-v5-conversation-card"/g)||[]).length;
@@ -859,6 +871,27 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  }
  if(!errors.length)console.log('Regards croisés E02 : 177 paragraphes, 28 références, 56 hyperliens et statuts vérifiés.');
  }
+
+
+// E04.6 — accessibilité de l'image agricole et sommaires des analyses, hors corps figés.
+{
+ const alt="Dans un verger de pommiers, un consultant en costume présente des graphiques sur un tableau tandis qu’un arboriculteur l’observe, les bras croisés.";
+ const luc=read('media/articles/agriculture/agr-c1-a02-chronique-vergers/index.html');
+ const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
+ const hero=luc.match(/<img\b[^>]*class="hero hero-editorial"[^>]*>/)?.[0]??'';
+ if(!decode(hero).includes('alt="'+alt+'"'))errors.push('Luc Sapousse : texte alternatif absent ou incorrect.');
+ for(const [slug,count] of [['industrie/ind-c1-cst-regard-croise-01-brouillon',9],['immobilier/imm-c1-rc-regard-01',13]]){
+  const html=read('media/articles/'+slug+'/index.html');
+  const toc=html.match(/<nav\b[^>]*class="analysis-toc"[^>]*>([\s\S]*?)<\/nav>/)?.[1]??'';
+  const story=html.match(/<article\b[^>]*data-article-id="[^"]+"[^>]*>([\s\S]*?)<\/article>/)?.[1]??'';
+  const targets=[...story.matchAll(/<h[23]\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h[23]>/g)].map(m=>[decode(m[1]),decode(m[2].replace(/<[^>]*>/g,''))]);
+  const links=[...toc.matchAll(/<a\b[^>]*href="#([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map(m=>[decodeURIComponent(decode(m[1])),decode(m[2].replace(/<[^>]*>/g,''))]);
+  const normalize=arr=>arr.map(([id,label])=>[id,label.replace(/’/g,"'")]);
+  if(!toc.includes('<details')||!toc.includes('<summary')||targets.length!==count||new Set(targets.map(x=>x[0])).size!==count||JSON.stringify(normalize(links))!==JSON.stringify(normalize(targets)))errors.push('Sommaire non concordant : '+slug+' '+JSON.stringify({targets,links}));
+ }
+ if(read('media/articles/industrie/ind-c1-cst-03-brouillon/index.html').includes('<nav class="analysis-toc"'))errors.push('Sommaire analytique présent dans une fiction.');
+ if(!errors.length)console.log('E04.6 : alt Luc Sapousse, 5 polices locales et 22 ancres analytiques vérifiés.');
+}
 
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('Recette préproduction réussie : '+required.length+' chemins clés et '+articleCount+' articles ; indexation désactivée.');
