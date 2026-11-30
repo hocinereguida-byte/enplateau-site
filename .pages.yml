@@ -146,7 +146,7 @@ content:
     label: Perspective principale V6 — obligatoire pour une Scène
     type: select
     readonly: true
-    description: Une seule Scène par perspective dans une même unité de programmation. Regard croisé : laisser vide.
+    description: "Une seule Scène par perspective dans une même unité de programmation. Regard croisé : laisser vide."
     options:
       values:
       - name: strategie-gouvernance
