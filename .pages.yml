@@ -1,4 +1,7 @@
-# V4.1: correctif sans changement de schema public
+# E05 — corpus figé : consultation et présentation uniquement
+settings:
+  content:
+    merge: true
 media:
   input: media/articles
   output: /media/articles
@@ -14,6 +17,8 @@ content:
   type: collection
   path: content/articles/industrie
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -37,25 +42,28 @@ content:
       sort: publication_date
       order: desc
   fields:
-  - &id001
+  - &e05_title
     name: title
     label: Titre
     type: string
-    required: true
-  - &id002
+    readonly: true
+  - &e05_summary
     name: summary
     label: Chapô
     type: text
+    readonly: true
     description: Facultatif au stade du premier brouillon ; à compléter avant publication.
-  - &id003
+  - &e05_body
     name: body
-    label: Article
-    type: rich-text
-    description: Rédigez ou collez votre article ; vous pourrez revenir compléter les autres informations ultérieurement.
-  - &id004
+    label: Manuscrit figé — texte Markdown
+    type: text
+    readonly: true
+    description: Consultation uniquement. Toute nouvelle version exige un visa et une intégration contrôlée.
+  - &e05_format
     name: format
     label: Format journalistique
     type: select
+    readonly: true
     options:
       values:
       - name: entretien
@@ -73,7 +81,7 @@ content:
   - name: cycle
     label: Cycle
     type: select
-    default: industrie
+    readonly: true
     options:
       values:
       - name: industrie
@@ -81,6 +89,7 @@ content:
   - name: conversation
     label: Conversation — code et intitulé
     type: select
+    readonly: true
     options:
       values:
       - name: C1
@@ -100,6 +109,7 @@ content:
   - name: contexte
     label: Contexte du cycle
     type: select
+    readonly: true
     options:
       values:
       - name: CST
@@ -108,10 +118,11 @@ content:
         label: Adaptation sous contrainte
       - name: RSS
         label: Réinvention sous crise
-  - &id005
+  - &e05_lecture_principale
     name: lecture_principale
     label: Lecture historique (compatibilité — préférer la perspective V6)
     type: select
+    readonly: true
     options:
       values:
       - name: strategie-gouvernance
@@ -130,11 +141,12 @@ content:
         label: Énergie & ressources
       - name: territoires-politiques-publiques
         label: Territoires & politiques publiques
-  - &v6perspective
+  - &e05_perspective_principale
     name: perspective_principale
     label: Perspective principale V6 — obligatoire pour une Scène
     type: select
-    description: Une seule Scène par perspective dans une même unité de programmation. Regard croisé : laisser vide.
+    readonly: true
+    description: "Une seule Scène par perspective dans une même unité de programmation. Regard croisé : laisser vide."
     options:
       values:
       - name: strategie-gouvernance
@@ -153,10 +165,17 @@ content:
         label: Énergie & ressources
       - name: territoires-politiques-publiques
         label: Territoires & politiques publiques
-  - &v6genre
+  - &e05_perspectives_secondaires
+    name: perspectives_secondaires
+    label: Perspectives secondaires
+    type: string
+    readonly: true
+    list: true
+  - &e05_genre_narratif
     name: genre_narratif
     label: Genre de la Scène V6
     type: select
+    readonly: true
     description: Laisser vide pour un Regard croisé ; la satire est un ton, pas un genre.
     options:
       values:
@@ -166,74 +185,125 @@ content:
         label: Récit / comédie
       - name: chronique
         label: Chronique
-  - &v6code
+  - &e05_code_editorial
     name: code_editorial
     label: Identifiant éditorial stable (ne pas changer)
     type: string
-  - &v6unite
+    readonly: true
+  - &e05_unite_programmation
     name: unite_programmation
     label: Unité de programmation — code stable
     type: string
-  - &v6famille
+    readonly: true
+  - &e05_famille_decisionnelle
     name: famille_decisionnelle
     label: Famille décisionnelle (Agriculture)
     type: string
-  - &v6version
+    readonly: true
+  - &e05_angle
+    name: angle
+    label: Angle de programmation
+    type: string
+    readonly: true
+  - &e05_reference_angle
+    name: reference_angle
+    label: Référence stable de l’angle
+    type: string
+    readonly: true
+  - &e05_signature_auteur
+    name: signature_auteur
+    label: Signature éditoriale figée
+    type: string
+    readonly: true
+  - &e05_signature_biographie
+    name: signature_biographie
+    label: Biographie de la signature
+    type: text
+    readonly: true
+  - &e05_signature_tonalite
+    name: signature_tonalite
+    label: Tonalité de la signature
+    type: string
+    readonly: true
+  - &e05_signature_portrait
+    name: signature_portrait
+    label: Portrait de la signature
+    type: string
+    readonly: true
+  - &e05_source_document_version
     name: source_document_version
     label: Version exacte affichée en préproduction
     type: string
-  - &v6url
+    readonly: true
+  - &e05_source_document_url
     name: source_document_url
     label: Lien du manuscrit Drive de cette version
     type: string
-  - &rcvalidationurl
+    readonly: true
+  - &e05_validation_document_url
     name: validation_document_url
     label: Lien du procès-verbal définitif
     type: string
-  - &rcvalidationnarrative
+    readonly: true
+  - &e05_validation_narrative
     name: validation_narrative
     label: Statut de validation éditoriale
     type: string
-  - &rcvalidationdocumentaire
+    readonly: true
+  - &e05_validation_documentaire
     name: validation_documentaire
     label: Statut de validation documentaire
     type: string
-  - &rcautorisation
+    readonly: true
+  - &e05_autorisation_publication
     name: autorisation_publication
-    label: Autorisation de publication
+    label: Autorisation de publication — visa interne
     type: select
+    readonly: true
     options:
       values:
       - name: preproduction_uniquement
         label: Préproduction uniquement
-  - &v6reserve
+  - &e05_classification_reserve
     name: classification_reserve
     label: Réserves de classement (internes)
     type: text
-  - name: tag_1
+    readonly: true
+  - &e05_tag_1
+    name: tag_1
     label: Tag 1 — libre
     type: string
+    readonly: true
     description: Notion économique ou décisionnelle, éviter les doublons avec cycle, conversation et lecture.
-  - name: tag_2
+  - &e05_tag_2
+    name: tag_2
     label: Tag 2 — libre
     type: string
+    readonly: true
     description: Facultatif
-  - name: tag_3
+  - &e05_tag_3
+    name: tag_3
     label: Tag 3 — libre
     type: string
+    readonly: true
     description: Facultatif
-  - name: tag_4
+  - &e05_tag_4
+    name: tag_4
     label: Tag 4 — libre
     type: string
+    readonly: true
     description: Facultatif
-  - name: tag_5
+  - &e05_tag_5
+    name: tag_5
     label: Tag 5 — libre
     type: string
+    readonly: true
     description: Facultatif
-  - &id006
+  - &e05_statut_editorial
     name: statut_editorial
     label: Étape éditoriale
     type: select
+    readonly: true
     options:
       values:
       - name: brouillon
@@ -246,47 +316,37 @@ content:
         label: Consultation en préproduction uniquement
       - name: publie
         label: Publié
-    default: brouillon
-  - &id007
+  - &e05_interview_date
     name: interview_date
-    label: Date de réalisation de l’entretien
-    type: date
-    default: ''
-    options:
-      format: yyyy-MM-dd
-    description: Facultatif et publiable uniquement si cette précision ne met pas la source en danger.
-  - &id008
+    label: Date de réalisation
+    type: string
+    readonly: true
+  - &e05_publication_date
     name: publication_date
-    label: Date de publication (réelle ou programmée)
-    type: date
-    options:
-      time: true
-      format: yyyy-MM-dd'T'HH:mm
-    default: ''
-    description: Facultatif au stade brouillon. À compléter pour diffusion ; la date réelle de première publication
-      ne doit pas être falsifiée. Programmation automatique à développer.
-  - &id009
+    label: Date historique de publication
+    type: string
+    readonly: true
+  - &e05_updated_date
     name: updated_date
-    label: Date de mise à jour substantielle
-    type: date
-    default: ''
-    options:
-      format: yyyy-MM-dd
-    description: Laisser vide tant que l’article n’a pas été substantiellement actualisé.
-  - &id010
+    label: Date de mise à jour
+    type: string
+    readonly: true
+  - &e05_published
     name: published
-    label: Autorisation de publication (contrôle final)
+    label: Consultation en préproduction
     type: boolean
-    description: 'Ce seul commutateur ne publie pas l''article : le futur moteur appliquera les règles d''autorisation
-      et de date.'
-    default: false
-  - &id011
+    readonly: true
+    description: Ne constitue pas un bon à publier public.
+  - &e05_hero_image
     name: hero_image
-    label: Image principale (16:9 recommandé, 1600 × 900 px)
-    type: image
-    description: Privilégier WebP optimisé ou JPEG. Le CMS ne valide pas automatiquement dimensions, cadrage
-      et poids.
-  - &image_layout
+    label: Illustration principale historique
+    type: string
+    readonly: true
+  - &e05_image_alt
+    name: image_alt
+    label: Texte alternatif de l’image principale
+    type: text
+  - &e05_taille_image_liste
     name: taille_image_liste
     label: Format visuel de l'article dans les listes
     type: select
@@ -304,7 +364,8 @@ content:
         label: Vignette (à côté du titre)
       - name: sans
         label: Sans image
-  - name: mise_en_avant
+  - &e05_mise_en_avant
+    name: mise_en_avant
     label: Priorité éditoriale dans les listes
     type: select
     default: standard
@@ -316,7 +377,8 @@ content:
         label: Sujet mis en avant
       - name: standard
         label: Article standard
-  - name: affichage_accueil
+  - &e05_affichage_accueil
+    name: affichage_accueil
     label: Photographie dans la liste d'accueil
     type: select
     default: automatique
@@ -328,7 +390,8 @@ content:
         label: Afficher la photographie
       - name: titre
         label: Titre seul
-  - name: affichage_rubrique
+  - &e05_affichage_rubrique
+    name: affichage_rubrique
     label: Photographie dans les listes de cycle, conversation et lecture
     type: select
     default: automatique
@@ -340,10 +403,11 @@ content:
         label: Afficher la photographie
       - name: titre
         label: Titre seul
-  - &id012
+  - &e05_source_profile
     name: source_profile
     label: Profil professionnel anonymisé (données publiables seulement)
     type: object
+    readonly: true
     description: Uniquement des caractéristiques professionnelles publiables, sans identité réelle ni indice
       de réidentification. Le motif général d’anonymisation relève d’une notice commune affichée par le site.
     fields:
@@ -387,19 +451,21 @@ content:
     - name: experience
       label: Expérience professionnelle (présentation publiable)
       type: text
-  - &id013
+  - &e05_source_notice
     name: source_notice
     label: Présentation journalistique anonymisée (texte facultatif de synthèse)
     type: text
+    readonly: true
     description: Saisir ici un texte de présentation si nécessaire ; les champs structurés ci-dessus servent
       de base. Aucune identité réelle.
-  - &id014
+  - &e05_methodology_specific
     name: methodology_specific
     label: Vérifications ou précisions méthodologiques propres à cet article (facultatif)
     type: text
+    readonly: true
     description: La méthode commune sera affichée automatiquement par le futur site. Indiquer ici uniquement
       les vérifications spécifiques réellement effectuées.
-  - &id015
+  - &e05_seo
     name: seo
     label: Référencement et partage social
     type: object
@@ -416,11 +482,14 @@ content:
     - name: image_alt
       label: Texte alternatif de l’image principale
       type: text
+
 - name: articles_immobilier
   label: Articles — Immobilier
   type: collection
   path: content/articles/immobilier
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -444,14 +513,14 @@ content:
       sort: publication_date
       order: desc
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: immobilier
+    readonly: true
     options:
       values:
       - name: immobilier
@@ -459,6 +528,7 @@ content:
   - name: conversation
     label: Conversation — code et intitulé
     type: select
+    readonly: true
     options:
       values:
       - name: C1
@@ -478,6 +548,7 @@ content:
   - name: contexte
     label: Contexte du cycle
     type: select
+    readonly: true
     options:
       values:
       - name: zone-tendue
@@ -486,94 +557,54 @@ content:
         label: Zone en croissance
       - name: territoire-reconversion
         label: Territoire en reconversion
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - *v6version
-  - *v6url
-  - *rcvalidationurl
-  - *rcvalidationnarrative
-  - *rcvalidationdocumentaire
-  - *rcautorisation
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - *v6reserve
-  - name: tag_1
-    label: Tag 1 — libre
-    type: string
-    description: Notion économique ou décisionnelle, éviter les doublons avec cycle, conversation et lecture.
-  - name: tag_2
-    label: Tag 2 — libre
-    type: string
-    description: Facultatif
-  - name: tag_3
-    label: Tag 3 — libre
-    type: string
-    description: Facultatif
-  - name: tag_4
-    label: Tag 4 — libre
-    type: string
-    description: Facultatif
-  - name: tag_5
-    label: Tag 5 — libre
-    type: string
-    description: Facultatif
-  - *id006
-  - *id007
-  - *id008
-  - *id009
-  - *id010
-  - *id011
-  - *image_layout
-  - name: mise_en_avant
-    label: Priorité éditoriale dans les listes
-    type: select
-    default: standard
-    options:
-      values:
-      - name: une
-        label: À la une
-      - name: secondaire
-        label: Sujet mis en avant
-      - name: standard
-        label: Article standard
-  - name: affichage_accueil
-    label: Photographie dans la liste d'accueil
-    type: select
-    default: automatique
-    options:
-      values:
-      - name: automatique
-        label: Automatique selon position
-      - name: photo
-        label: Afficher la photographie
-      - name: titre
-        label: Titre seul
-  - name: affichage_rubrique
-    label: Photographie dans les listes de cycle, conversation et lecture
-    type: select
-    default: automatique
-    options:
-      values:
-      - name: automatique
-        label: Automatique selon position
-      - name: photo
-        label: Afficher la photographie
-      - name: titre
-        label: Titre seul
-  - *id012
-  - *id013
-  - *id014
-  - *id015
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
+
 - name: articles_agriculture
   label: Articles — Agriculture (préproduction)
   type: collection
   path: content/articles/agriculture
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -589,14 +620,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: agriculture
+    readonly: true
     options:
       values:
       - name: agriculture
@@ -604,6 +635,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C1
@@ -611,6 +643,7 @@ content:
   - name: contexte
     label: Contexte décisionnel précis
     type: select
+    readonly: true
     options:
       values:
       - name: arboriculture-sous-revue-strategique
@@ -619,36 +652,54 @@ content:
         label: Maraîchage — débouchés concurrents
       - name: cereales-recolte-excedentaire
         label: Céréales — récolte exceptionnelle
-  - *v6perspective
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - name: genre_narratif
-    label: Genre narratif V6
-    type: select
-    options:
-      values:
-      - name: grand-entretien
-        label: Grand Entretien
-      - name: recit
-        label: Récit
-      - name: chronique
-        label: Chronique
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *id013
-  - *id014
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_eau_ressources
   label: Articles — Eau & ressources (préproduction)
   type: collection
   path: content/articles/eau-ressources
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -664,14 +715,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: eau-ressources
+    readonly: true
     options:
       values:
       - name: eau-ressources
@@ -679,6 +730,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C1
@@ -686,33 +738,61 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C1-U1
         label: C1-U1 — Bassin agricole sous restrictions
       - name: C1-U2
         label: C1-U2 — Ville touristique en haute saison
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *id013
-  - *id014
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_energie
   label: Articles — Énergie (préproduction)
   type: collection
   path: content/articles/energie
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -728,14 +808,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: energie
+    readonly: true
     options:
       values:
       - name: energie
@@ -743,6 +823,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C5
@@ -750,47 +831,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C5-E
         label: C5-E — Préserver l’équilibre économique
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *id013
-  - *id014
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_banque_financement
   label: Articles — Banque, financement, investissement et assurance (préproduction)
   type: collection
   path: content/articles/banque-financement
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -806,14 +899,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: banque-financement
+    readonly: true
     options:
       values:
       - name: banque-financement
@@ -821,6 +914,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C2
@@ -828,47 +922,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C2-U1
         label: C2-U1 — Entreprise rentable mais en tension de trésorerie
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *id013
-  - *id014
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_emploi_travail
   label: Articles — Emploi, compétences et insertion (préproduction)
   type: collection
   path: content/articles/emploi-travail
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -884,14 +990,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: emploi-travail
+    readonly: true
     options:
       values:
       - name: emploi-travail
@@ -899,6 +1005,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C4
@@ -906,60 +1013,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C4-U1
         label: C4-U1 — Personne éloignée durablement de l’emploi
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - *id009
-  - *id013
-  - *id014
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_services_entreprises
   label: Articles — Services aux entreprises (préproduction)
   type: collection
   path: content/articles/services-entreprises
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -975,14 +1081,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: services-entreprises
+    readonly: true
     options:
       values:
       - name: services-entreprises
@@ -990,6 +1096,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C1
@@ -997,60 +1104,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C1-U2
         label: C1-U2 — Client demande une mission hors expertise
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - *id009
-  - *id013
-  - *id014
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_ess
   label: Articles — Économie sociale et solidaire (préproduction)
   type: collection
   path: content/articles/ess
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -1066,14 +1172,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: ess
+    readonly: true
     options:
       values:
       - name: ess
@@ -1081,6 +1187,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C2
@@ -1088,75 +1195,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C2-U1
         label: C2-U1 — Activité socialement utile mais déficitaire
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - name: tag_4
-    label: Tag 4
-    type: string
-  - name: tag_5
-    label: Tag 5
-    type: string
-  - name: mise_en_avant
-    label: Mise en avant
-    type: select
-    default: standard
-    options:
-      values:
-      - une
-      - secondaire
-      - standard
-  - *id009
-  - *id013
-  - *id014
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_sante
   label: Articles — Santé (préproduction)
   type: collection
   path: content/articles/sante
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -1172,14 +1263,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: sante
+    readonly: true
     options:
       values:
       - name: sante
@@ -1187,6 +1278,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C5
@@ -1194,75 +1286,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C5-U1
         label: C5-U1 — Sortie d’hospitalisation
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - name: tag_4
-    label: Tag 4
-    type: string
-  - name: tag_5
-    label: Tag 5
-    type: string
-  - name: mise_en_avant
-    label: Mise en avant
-    type: select
-    default: standard
-    options:
-      values:
-      - une
-      - secondaire
-      - standard
-  - *id009
-  - *id013
-  - *id014
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_mobilites
   label: Articles — Mobilités et logistique (préproduction)
   type: collection
   path: content/articles/mobilites
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -1278,14 +1354,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: mobilites
+    readonly: true
     options:
       values:
       - name: mobilites
@@ -1293,6 +1369,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C2
@@ -1300,6 +1377,7 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C2-U1
@@ -1312,43 +1390,54 @@ content:
         label: C2-U4 — Mobilité interurbaine nationale
       - name: C2-U5
         label: C2-U5 — Mobilité internationale
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *id013
-  - *id014
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_commerce
   label: "Articles — Commerce, distribution et économie de proximité (préproduction)"
   type: collection
   path: content/articles/commerce
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -1364,14 +1453,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: commerce
+    readonly: true
     options:
       values:
       - name: commerce
@@ -1379,6 +1468,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C3
@@ -1386,78 +1476,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C3-U2
         label: "C3-U2 — Boutique de vêtements — stocks invendus et financement de la nouvelle collection"
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *image_layout
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - name: tag_4
-    label: Tag 4
-    type: string
-  - name: tag_5
-    label: Tag 5
-    type: string
-  - name: mise_en_avant
-    label: Mise en avant
-    type: select
-    default: standard
-    options:
-      values:
-      - une
-      - secondaire
-      - standard
-  - *id009
-  - *id013
-  - *id014
-  - *id015
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_tourisme
   label: "Articles — Tourisme, hôtellerie et restauration (préproduction)"
   type: collection
   path: content/articles/tourisme
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -1473,14 +1544,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: tourisme
+    readonly: true
     options:
       values:
       - name: tourisme
@@ -1488,6 +1559,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C2
@@ -1495,78 +1567,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C2-U1
         label: "C2-U1 — Saison très courte — hôtel indépendant"
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *image_layout
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - name: tag_4
-    label: Tag 4
-    type: string
-  - name: tag_5
-    label: Tag 5
-    type: string
-  - name: mise_en_avant
-    label: Mise en avant
-    type: select
-    default: standard
-    options:
-      values:
-      - une
-      - secondaire
-      - standard
-  - *id009
-  - *id013
-  - *id014
-  - *id015
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_internationalisation
   label: "Articles — Internationalisation et chaînes de valeur mondiales (préproduction)"
   type: collection
   path: content/articles/internationalisation
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -1582,14 +1635,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: internationalisation
+    readonly: true
     options:
       values:
       - name: internationalisation
@@ -1597,6 +1650,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C3
@@ -1604,78 +1658,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C3-U1
         label: "C3-U1 — Fournisseur critique dans une seule région"
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *image_layout
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - name: tag_4
-    label: Tag 4
-    type: string
-  - name: tag_5
-    label: Tag 5
-    type: string
-  - name: mise_en_avant
-    label: Mise en avant
-    type: select
-    default: standard
-    options:
-      values:
-      - une
-      - secondaire
-      - standard
-  - *id009
-  - *id013
-  - *id014
-  - *id015
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_social_medicosocial
   label: "Articles — Social, médico-social et solidarités (préproduction)"
   type: collection
   path: content/articles/social-medicosocial
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -1691,14 +1726,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: social-medicosocial
+    readonly: true
     options:
       values:
       - name: social-medicosocial
@@ -1706,6 +1741,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C2
@@ -1713,78 +1749,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C2-U1
         label: "C2-U1 — Liste d’attente d’un établissement"
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *image_layout
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - name: tag_4
-    label: Tag 4
-    type: string
-  - name: tag_5
-    label: Tag 5
-    type: string
-  - name: mise_en_avant
-    label: Mise en avant
-    type: select
-    default: standard
-    options:
-      values:
-      - une
-      - secondaire
-      - standard
-  - *id009
-  - *id013
-  - *id014
-  - *id015
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_education_formation
   label: "Articles — Éducation, enseignement et formation (préproduction)"
   type: collection
   path: content/articles/education-formation
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -1800,14 +1817,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: education-formation
+    readonly: true
     options:
       values:
       - name: education-formation
@@ -1815,6 +1832,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C5
@@ -1822,78 +1840,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C5-U1
         label: "C5-U1 — Déploiement d’un outil d’IA pédagogique"
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *image_layout
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - name: tag_4
-    label: Tag 4
-    type: string
-  - name: tag_5
-    label: Tag 5
-    type: string
-  - name: mise_en_avant
-    label: Mise en avant
-    type: select
-    default: standard
-    options:
-      values:
-      - une
-      - secondaire
-      - standard
-  - *id009
-  - *id013
-  - *id014
-  - *id015
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_action_publique
   label: "Articles — Action publique, collectivités et services publics (préproduction)"
   type: collection
   path: content/articles/action-publique
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -1909,14 +1908,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: action-publique
+    readonly: true
     options:
       values:
       - name: action-publique
@@ -1924,6 +1923,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C7
@@ -1931,78 +1931,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C7-U1
         label: "C7-U1 — Programme affichant des indicateurs flatteurs mais peu d’effets"
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *image_layout
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - name: tag_4
-    label: Tag 4
-    type: string
-  - name: tag_5
-    label: Tag 5
-    type: string
-  - name: mise_en_avant
-    label: Mise en avant
-    type: select
-    default: standard
-    options:
-      values:
-      - une
-      - secondaire
-      - standard
-  - *id009
-  - *id013
-  - *id014
-  - *id015
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_culture_medias
   label: "Articles — Culture, médias, création et sport (préproduction)"
   type: collection
   path: content/articles/culture-medias
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -2018,14 +1999,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: culture-medias
+    readonly: true
     options:
       values:
       - name: culture-medias
@@ -2033,6 +2014,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C5
@@ -2040,78 +2022,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C5-U1
         label: "C5-U1 — Plateforme de musique indépendante"
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *image_layout
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - name: tag_4
-    label: Tag 4
-    type: string
-  - name: tag_5
-    label: Tag 5
-    type: string
-  - name: mise_en_avant
-    label: Mise en avant
-    type: select
-    default: standard
-    options:
-      values:
-      - une
-      - secondaire
-      - standard
-  - *id009
-  - *id013
-  - *id014
-  - *id015
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_numerique_telecom
   label: "Articles — Numérique, télécommunications et données (préproduction)"
   type: collection
   path: content/articles/numerique-telecom
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -2127,14 +2090,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: numerique-telecom
+    readonly: true
     options:
       values:
       - name: numerique-telecom
@@ -2142,6 +2105,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C4
@@ -2149,78 +2113,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C4-U1
         label: "C4-U1 — Assistant IA dans un service client"
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *image_layout
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - name: tag_4
-    label: Tag 4
-    type: string
-  - name: tag_5
-    label: Tag 5
-    type: string
-  - name: mise_en_avant
-    label: Mise en avant
-    type: select
-    default: standard
-    options:
-      values:
-      - une
-      - secondaire
-      - standard
-  - *id009
-  - *id013
-  - *id014
-  - *id015
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_recherche_innovation
   label: "Articles — Recherche, innovation et entrepreneuriat (préproduction)"
   type: collection
   path: content/articles/recherche-innovation
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -2236,14 +2181,14 @@ content:
     - title
     - summary
   fields:
-  - *id001
-  - *id002
-  - *id003
-  - *id004
+  - *e05_title
+  - *e05_summary
+  - *e05_body
+  - *e05_format
   - name: cycle
     label: Cycle
     type: select
-    default: recherche-innovation
+    readonly: true
     options:
       values:
       - name: recherche-innovation
@@ -2251,6 +2196,7 @@ content:
   - name: conversation
     label: Conversation
     type: select
+    readonly: true
     options:
       values:
       - name: C2
@@ -2258,78 +2204,59 @@ content:
   - name: contexte
     label: Contexte
     type: select
+    readonly: true
     options:
       values:
       - name: C2-U1
         label: "C2-U1 — Prototype prometteur sans marché établi"
-  - *id005
-  - *v6perspective
-  - *v6genre
-  - *v6code
-  - *v6unite
-  - *v6famille
-  - name: angle
-    label: Angle de programmation
-    type: string
-  - name: signature_auteur
-    label: Signature de l’auteur
-    type: string
-  - name: autorisation_publication
-    label: Autorisation de publication
-    type: select
-    default: preproduction_uniquement
-    options:
-      values:
-      - name: preproduction_uniquement
-        label: Préproduction uniquement
-  - name: validation_document_url
-    label: Lien du procès-verbal
-    type: string
-  - *v6version
-  - *v6url
-  - *v6reserve
-  - *id006
-  - *id008
-  - *id010
-  - *id011
-  - *image_layout
-  - name: image_alt
-    label: Texte alternatif de l’image principale
-    type: text
-  - name: tag_1
-    label: Tag 1
-    type: string
-  - name: tag_2
-    label: Tag 2
-    type: string
-  - name: tag_3
-    label: Tag 3
-    type: string
-  - name: tag_4
-    label: Tag 4
-    type: string
-  - name: tag_5
-    label: Tag 5
-    type: string
-  - name: mise_en_avant
-    label: Mise en avant
-    type: select
-    default: standard
-    options:
-      values:
-      - une
-      - secondaire
-      - standard
-  - *id009
-  - *id013
-  - *id014
-  - *id015
+  - *e05_lecture_principale
+  - *e05_perspective_principale
+  - *e05_perspectives_secondaires
+  - *e05_genre_narratif
+  - *e05_code_editorial
+  - *e05_unite_programmation
+  - *e05_famille_decisionnelle
+  - *e05_angle
+  - *e05_reference_angle
+  - *e05_signature_auteur
+  - *e05_signature_biographie
+  - *e05_signature_tonalite
+  - *e05_signature_portrait
+  - *e05_source_document_version
+  - *e05_source_document_url
+  - *e05_validation_document_url
+  - *e05_validation_narrative
+  - *e05_validation_documentaire
+  - *e05_autorisation_publication
+  - *e05_classification_reserve
+  - *e05_tag_1
+  - *e05_tag_2
+  - *e05_tag_3
+  - *e05_tag_4
+  - *e05_tag_5
+  - *e05_statut_editorial
+  - *e05_interview_date
+  - *e05_publication_date
+  - *e05_updated_date
+  - *e05_published
+  - *e05_hero_image
+  - *e05_image_alt
+  - *e05_taille_image_liste
+  - *e05_mise_en_avant
+  - *e05_affichage_accueil
+  - *e05_affichage_rubrique
+  - *e05_source_profile
+  - *e05_source_notice
+  - *e05_methodology_specific
+  - *e05_seo
 
 - name: articles_pilote_v1
-  label: Archive du pilote V1 (ne pas publier)
+  label: Archive du pilote V1 — consultation uniquement
   type: collection
   path: content/articles
   format: yaml-frontmatter
+  operations: false
+  subfolders: false
   filename: '{primary}.md'
   view:
     fields:
@@ -2351,14 +2278,17 @@ content:
   - name: title
     label: Titre
     type: string
+    readonly: true
     required: true
   - name: summary
     label: Chapô
     type: text
+    readonly: true
     required: true
   - name: format
     label: Format journalistique
     type: select
+    readonly: true
     options:
       values:
       - name: entretien
@@ -2376,6 +2306,7 @@ content:
   - name: cycle
     label: Cycle sectoriel
     type: select
+    readonly: true
     required: true
     options:
       values:
@@ -2386,6 +2317,7 @@ content:
   - name: conversation
     label: Conversation (C1 à C7 dans le cycle choisi)
     type: select
+    readonly: true
     required: true
     description: Le code C1 à C7 désigne une conversation différente selon le cycle ; vérifier la correspondance
       avec le cycle.
@@ -2401,6 +2333,7 @@ content:
   - name: contexte
     label: Contexte de la conversation
     type: select
+    readonly: true
     description: Sélectionner uniquement un contexte appartenant au cycle choisi ; champ absent de l'article
       test V1.
     options:
@@ -2420,6 +2353,7 @@ content:
   - name: lecture_principale
     label: Lecture professionnelle principale
     type: select
+    readonly: true
     required: true
     options:
       values:
@@ -2442,6 +2376,7 @@ content:
   - name: lectures_secondaires
     label: Lectures professionnelles secondaires
     type: select
+    readonly: true
     options:
       multiple: true
       values:
@@ -2464,6 +2399,7 @@ content:
   - name: tags
     label: Tags — premiers thèmes proposés (à valider)
     type: select
+    readonly: true
     options:
       multiple: true
       max: 6
@@ -2503,6 +2439,7 @@ content:
   - name: statut_editorial
     label: Étape éditoriale
     type: select
+    readonly: true
     options:
       values:
       - name: brouillon
@@ -2518,28 +2455,34 @@ content:
   - name: publication_date
     label: Publication souhaitée — date et heure
     type: date
+    readonly: true
     options:
       time: true
       format: yyyy-MM-dd'T'HH:mm
   - name: published
     label: Autorisé pour publication (contrôle éditorial)
     type: boolean
+    readonly: true
     description: 'Ce seul commutateur ne publie pas l''article : le futur moteur appliquera les règles d''autorisation
       et de date.'
   - name: hero_image
     label: Illustration
     type: image
+    readonly: true
   - name: source_notice
     label: Présentation anonymisée de la source (publique uniquement)
     type: text
+    readonly: true
     description: Ne pas saisir d'identités, de noms d'entreprises confidentiels, de données de contact ou d'indices
       de réidentification.
   - name: methodology_notice
     label: Comment cet article a été réalisé (public)
     type: text
+    readonly: true
   - name: seo
     label: Référencement et partage social
     type: object
+    readonly: true
     fields:
     - name: seo_title
       label: Titre SEO
@@ -2553,6 +2496,7 @@ content:
   - name: recommandations_manuelles
     label: Recommandations éditoriales manuelles (facultatif)
     type: reference
+    readonly: true
     description: Exception aux cinq blocs automatiques ; sélectionner des articles déjà présents dans la collection.
     options:
       collection: articles
@@ -2561,9 +2505,7 @@ content:
   - name: body
     label: Article
     type: rich-text
-  operations:
-    create: false
-    delete: false
+    readonly: true
 
 - name: illustrations_rubriques
   label: Photographies des rubriques
