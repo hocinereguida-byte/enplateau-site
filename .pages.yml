@@ -2506,9 +2506,6 @@ content:
     label: Article
     type: rich-text
     readonly: true
-  operations:
-    create: false
-    delete: false
 
 - name: illustrations_rubriques
   label: Photographies des rubriques
