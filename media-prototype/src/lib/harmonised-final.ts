@@ -2,7 +2,7 @@
 type Spec={fingerprint:string;interview:boolean;turns:number;headings:number;separators:number;groups:Record<number,string[]>};
 const specs:Record<string,Spec>={
   "industrie/ind-c1-cst-01-brouillon": {
-    "fingerprint": "a2d51ff4",
+    "fingerprint": "6536673d",
     "interview": true,
     "turns": 190,
     "headings": 6,
