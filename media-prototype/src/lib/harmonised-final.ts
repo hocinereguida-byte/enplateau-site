@@ -673,7 +673,7 @@ const specs:Record<string,Spec>={
     }
   },
   "industrie/ind-c1-cst-04-brouillon": {
-    "fingerprint": "de797c58",
+    "fingerprint": "148b9321",
     "interview": false,
     "turns": 59,
     "headings": 5,
@@ -805,7 +805,7 @@ const specs:Record<string,Spec>={
     }
   },
   "immobilier/imm-c1-rc-05-caserne": {
-    "fingerprint": "b2df7265",
+    "fingerprint": "ebd7d23e",
     "interview": false,
     "turns": 60,
     "headings": 5,

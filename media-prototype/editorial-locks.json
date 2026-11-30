@@ -3,12 +3,12 @@
   "baseline_commit": "9dcf5e9aca45b1b1175a749ed02d5c8659115d34",
   "articles": {
     "action-publique/cmd-naf-14.md": {
-      "body": "3353e7f5cd8fd93a6ffcf30bedbb601b288ec4738d56886773e43d9dbb7f64a4",
-      "metadata": "2b66e3f13d54d38f944a87715dd9ab9b3ece97bfdb4102654b9efa28e043b9d0"
+      "body": "a27a643ef93d53962e0f57940e361101ef6b76ca5fb68aa39a09090a4783fc67",
+      "metadata": "e3905771c67143c1608129b32afa451ff7888deb547a38f56567c1b5c97f0c77"
     },
     "agriculture/agr-c1-a02-chronique-vergers.md": {
-      "body": "e39a89bfb62b30ccd642e4fc8635a2628bb4f86d16f0fc6e5e20d75efddfb04e",
-      "metadata": "af15350b512566ca41066a65f6fcfc12ef32a8c2fa243443abe1e6424cae8078"
+      "body": "7beefab6113f038ba4076b0962d92d81fb169f2dc811ab151342f124347be3f5",
+      "metadata": "02f6cdbbcaa99d38c2adebf2417bb57de0d04171b3772df4cfd50a31810a3548"
     },
     "agriculture/agr-c1-b01-maraichage.md": {
       "body": "238de52dbf06fffc26f28ab8aff2c7e40404cc998efd17f6b9fd41ae048f233c",
@@ -31,8 +31,8 @@
       "metadata": "48cc2cc4b8d8f62d744b86a0997bee874ff721e914045ee20fadbd00a0535af7"
     },
     "eau-ressources/eau-c1-u1-str-01-chronique.md": {
-      "body": "df9bccdb3d443ee6f77c8fe35d8861e807aa603ee4be7ee18d92684237305024",
-      "metadata": "f5aaa139c43da523a861c2a85439c95558a5ad5dea58f5c93b5a444013afde03"
+      "body": "5582348dad2e70f8dd132f815fe9c16a20d28f55eeaf8c0a60eb3d4201e00358",
+      "metadata": "1e709535de93ab199d68db2ec46f296a492518ea20d55d3b7c6e1d178503c615"
     },
     "education-formation/cmd-naf-12.md": {
       "body": "27309d8a01e5f6b2e637962ea44a7e89fd7f3847588846c77fb08851f8b4dd46",
@@ -59,8 +59,8 @@
       "metadata": "c2bb70d7fbef2de828f1f95b008304f94f4cf93fe22b0bc2e8ef7b51ae2f60ee"
     },
     "immobilier/imm-c1-rc-05-caserne.md": {
-      "body": "900fe34529b8e27a3b0f24af7a508ee7bc57f044b6d7b0917d7cb8583bac9357",
-      "metadata": "4096808e2e9d3615e1292fe0f7208696c34d9053ff3743cdeec5438be0f390c2"
+      "body": "6ab9059c5a8ad0f34a707d9200885d9799bd05074acbaf013375a593390d66c6",
+      "metadata": "d5aedf4d23be521d02866121c3d4232bfca6f72596a0bf409b063ffc4f8fbf38"
     },
     "immobilier/imm-c1-rc-06-alain.md": {
       "body": "1ff7c8797aa5445f9a37b0fc081965a250c4001f4b6d7fbdb49171e142eb4638",
@@ -87,8 +87,8 @@
       "metadata": "4cc1adf5e2fd434668740bba943ff0aa89328c9a3cbedf53510cae181ae69fd4"
     },
     "industrie/ind-c1-cst-04-brouillon.md": {
-      "body": "3f1fa60290ee13366e2a7f0d7a124f8a449920508e578f7f6167676e507ea422",
-      "metadata": "ff58ef328790a43f35e1834a2caeef96c3ad8d1179c53386d22d75c509d646c1"
+      "body": "1fa9ebe76b87227090080de91f0147d83f86af2236916d431b64ec0bc84bf018",
+      "metadata": "21e95f2613ceec1d2d92770ff3d09978cd644d243955e18d4140ca5ead5c850f"
     },
     "industrie/ind-c1-cst-05-brouillon.md": {
       "body": "805ecadb03d1c39b75d5046c05e08679d5f0be5a36181a81ee7903c41fb551b3",

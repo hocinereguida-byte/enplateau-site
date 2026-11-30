@@ -15,15 +15,15 @@ affichage_accueil: "titre"
 hero_image: "/images/articles/scenes_darbitrage_article_arboriculture_a02_consultant_pommiers.webp"
 image_alt: "Dans un verger de pommiers, un consultant en costume présente des graphiques sur un tableau tandis qu’un arboriculteur l’observe, les bras croisés."
 source_notice: "Les personnages, l'exploitation, les dialogues, les situations et les données du scénario sont fictifs."
-methodology_specific: "Luc Sapousse, Thierry Chmonfils V2.3 définitive figée le 27 novembre 2026. Source exclusive https://docs.google.com/document/d/1Nw62IijZs-rUCqlCqCpcXCz-4AbbKL7LSzwBcQ943yE/edit ; PV https://docs.google.com/document/d/1SjQmsHlUJ8ZUFlbykiq6P2rMotHBYuS-z09KuB9G3vo/edit ; passation https://docs.google.com/document/d/1d_KG6z-eGBvw08QHb_zc_Z6I2fEuxr2j4KqqL813vIk/edit. AR08 / SD11 / D06 internes. Littéraire 92/100, conformité décisionnelle interne 6/6, D1 favorable, D2 favorable de plausibilité sous limites, singularité sur corpus comparé non exhaustive. Matrice 144 : 119 C, 14 PC, 0 NC, 6 NV, 5 NA. Dérogation spécifique 12 082 caractères (142 paragraphes complets joints par un saut simple hors retour final), 5 intertitres, 45 répliques. Visuel historique conservé, concordance visuelle non vérifiée. GO technique utilisateur pour préproduction exclusivement ; aucun bon à publier. Tests lecteurs, oralité, galerie historique, comparaison exhaustive, rendu restent ouverts."
-source_document_url: "https://docs.google.com/document/d/1Nw62IijZs-rUCqlCqCpcXCz-4AbbKL7LSzwBcQ943yE/edit"
+methodology_specific: "Luc Sapousse, Thierry Chmonfils V2.3 définitive figée le 27 novembre 2026. Source historique https://docs.google.com/document/d/1Nw62IijZs-rUCqlCqCpcXCz-4AbbKL7LSzwBcQ943yE/edit ; PV https://docs.google.com/document/d/1SjQmsHlUJ8ZUFlbykiq6P2rMotHBYuS-z09KuB9G3vo/edit ; passation https://docs.google.com/document/d/1d_KG6z-eGBvw08QHb_zc_Z6I2fEuxr2j4KqqL813vIk/edit. AR08 / SD11 / D06 internes. Littéraire 92/100, conformité décisionnelle interne 6/6, D1 favorable, D2 favorable de plausibilité sous limites, singularité sur corpus comparé non exhaustive. Matrice 144 : 119 C, 14 PC, 0 NC, 6 NV, 5 NA. Dérogation spécifique 12 082 caractères (142 paragraphes complets joints par un saut simple hors retour final), 5 intertitres, 45 répliques. Visuel historique conservé, concordance visuelle non vérifiée. GO technique utilisateur pour préproduction exclusivement ; aucun bon à publier. Tests lecteurs, oralité, galerie historique, comparaison exhaustive, rendu restent ouverts. Avenant 18 du 30 novembre 2026 : version active V2.4, 4 paragraphe(s) modifié(s), 11510 caractères du corps hors LF ; visas, note 92/100, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1yIBM_R7K865X2UJ7R3JfiHYpkPZrnryo5O1q27bnki8/edit."
+source_document_url: "https://docs.google.com/document/d/1yIBM_R7K865X2UJ7R3JfiHYpkPZrnryo5O1q27bnki8/edit"
 code_editorial: "AGR-C1-A02"
 tag_1: "Arboriculture"
 tag_2: "Renouvellement des vergers"
 tag_3: "Trésorerie"
 tag_4: "Stratégie"
 tag_5: "Conseil"
-source_document_version: "V2.3"
+source_document_version: "V2.4"
 perspective_principale: "strategie-gouvernance"
 unite_programmation: "AGR-C1-A"
 famille_decisionnelle: "engagement-productif-longue-duree"
@@ -34,7 +34,7 @@ validation_document_url: "https://docs.google.com/document/d/1SjQmsHlUJ8ZUFlbyki
 updated_date: "2026-11-27"
 ---
 
-Quand Benoît, mon rédacteur en chef, m'a demandé d'aller rencontrer un producteur de pommes dans la vallée du Rhône, je lui ai demandé combien il en voulait.
+Quand Redha Kcheff, mon rédacteur en chef, m'a demandé d'aller rencontrer un producteur de pommes dans la vallée du Rhône, je lui ai demandé combien il en voulait.
 
 — Thierry, tu vas faire un reportage.
 
@@ -290,13 +290,13 @@ Ils ont suggéré d'organiser un atelier participatif autour de l'eau.
 
 Ils avaient malheureusement une réunion de préparation de l'atelier.
 
-De mon côté, j'étais remonté à Paris avec des cagettes de pommes. J'en ai offert une à Emma parce qu'elle m'avait invité à déjeuner. Une autre à Winnie, qui m'a promis de m'en acheter la prochaine fois. Oscar a voulu comparer les prix avec ceux de son marché.
+De mon côté, j'étais remonté à Paris avec des cagettes de pommes. J'en ai offert une à ma collègue Emma Santhune parce qu'elle m'avait invité à déjeuner. Une autre à mon collègue Winnie Bouba, qui m'a promis de m'en acheter la prochaine fois. Oscar Sansfroid, un autre collègue, a voulu comparer les prix avec ceux de son marché.
 
 Ma femme avait promis le reste à ses sœurs.
 
-Benoît m'a demandé combien j'avais gagné.
+Redha m'a demandé combien j'avais gagné.
 
-— C'est pas une question d'argent, Benoît. Je suis en train de développer un réseau.
+— C'est pas une question d'argent, Redha. Je suis en train de développer un réseau.
 
 Il m'a demandé de lui rendre mon article.
 

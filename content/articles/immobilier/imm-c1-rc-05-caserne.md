@@ -13,9 +13,9 @@ published: true
 publication_date: "2026-11-25"
 mise_en_avant: "standard"
 source_notice: "Les personnages, les propos, les événements et les chiffres sont fictifs."
-methodology_specific: "V6.5 — manuscrit figé et GO utilisateur pour préproduction uniquement. Source https://docs.google.com/document/d/1Q_o_ugtXNoL--Z9zTFKdyNi6G03eylvh8DVZSMTYgLI/edit ; PV https://docs.google.com/document/d/1fPhOXEeT4M0if7BqsC5LkYNyKblSqqNsC8dqJ6FC-kc/edit ; avenant de figeage. Matrice 144 critères : 122 C / 11 PC / 0 NC / 6 NV / 5 NA. 60 prises de parole, 5 intertitres, 0 séparateurs. 8990 caractères du corps hors séparateurs et signature. Visas littéraire, D1 et singularité sur périmètre comparé favorables ; D2 favorable sous hypothèses et limites. Tests externes, intercycles exhaustifs et rendu visuel à contrôler. Aucun bon à publier ; historique préservé."
-source_document_version: "V6.5"
-source_document_url: "https://docs.google.com/document/d/1Q_o_ugtXNoL--Z9zTFKdyNi6G03eylvh8DVZSMTYgLI/edit"
+methodology_specific: "V6.5 — manuscrit figé et GO utilisateur pour préproduction uniquement. Source https://docs.google.com/document/d/1Q_o_ugtXNoL--Z9zTFKdyNi6G03eylvh8DVZSMTYgLI/edit ; PV https://docs.google.com/document/d/1fPhOXEeT4M0if7BqsC5LkYNyKblSqqNsC8dqJ6FC-kc/edit ; avenant de figeage. Matrice 144 critères : 122 C / 11 PC / 0 NC / 6 NV / 5 NA. 60 prises de parole, 5 intertitres, 0 séparateurs. 8990 caractères du corps hors séparateurs et signature. Visas littéraire, D1 et singularité sur périmètre comparé favorables ; D2 favorable sous hypothèses et limites. Tests externes, intercycles exhaustifs et rendu visuel à contrôler. Aucun bon à publier ; historique préservé. Avenant 17 du 30 novembre 2026 : version active V6.6, 1 paragraphe(s) modifié(s), 8990 caractères du corps hors LF ; visas, note 91/100, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1ATDiWeBE1l1PrfGfjYA-sP3qHGRYJCL-jYnSHLjulaI/edit."
+source_document_version: "V6.6"
+source_document_url: "https://docs.google.com/document/d/1ATDiWeBE1l1PrfGfjYA-sP3qHGRYJCL-jYnSHLjulaI/edit"
 validation_document_url: "https://docs.google.com/document/d/1fPhOXEeT4M0if7BqsC5LkYNyKblSqqNsC8dqJ6FC-kc/edit"
 code_editorial: "IMM-C1-RC-05"
 unite_programmation: "IMM-C1-RC"
@@ -287,7 +287,7 @@ Samira a compté les salles conservées dans les trois projets.
 
 Voilà pourquoi on ne me confie pas le budget d'une commune.
 
-Pas de salle de spectacle accessible et équipée pour les professionnels. Et toujours cette putain de caserne vide.
+Pas de salle de spectacle accessible et équipée pour les professionnels. Et la caserne, elle, était toujours vide.
 
 Michel revient au projet réduit.
 

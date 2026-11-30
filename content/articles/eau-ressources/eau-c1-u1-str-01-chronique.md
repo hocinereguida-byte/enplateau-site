@@ -15,10 +15,10 @@ statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-09T13:00:00+01:00"
 mise_en_avant: "standard"
-source_document_version: "V2.0"
-source_document_url: "https://docs.google.com/document/d/1Nbp0-kbA5oPlXvWh28LrMdtNCiHslo3FHjfskMUzYIc/edit"
+source_document_version: "V2.1"
+source_document_url: "https://docs.google.com/document/d/1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y/edit"
 source_notice: "Les personnages, la commune, les dialogues, les projections chiffrées et les situations sont fictifs."
-methodology_specific: "Gérard Messie, Thierry Chmonfils V2.0 définitive figée le 27 novembre 2026. Source exclusive https://docs.google.com/document/d/1Nbp0-kbA5oPlXvWh28LrMdtNCiHslo3FHjfskMUzYIc/edit ; PV https://docs.google.com/document/d/1v2gE90sbFP2E38Skelj188DJV9SniLwg_PcoivI_fmM/edit ; passation https://docs.google.com/document/d/1loD7aa85IBfk9Kw-Ox87FNQYmMGHycjjBcrKjryqYgM/edit. AR04 / SD17 / D12 internes. Avis littéraire simulé 94/100, D1 favorable, D2 favorable de plausibilité fictionnelle sous limites documentaires, singularité favorable sur périmètre ciblé. Matrice 144 : 121 C, 10 PC, 0 NC, 8 NV, 5 NA. 8 529 caractères (88 paragraphes complets joints par un saut simple hors retour final), 5 intertitres, 19 répliques, aucune dérogation. Aucun visuel. GO technique utilisateur pour préproduction exclusivement ; aucun bon à publier. Hydrologie opérationnelle non certifiée, tests lecteurs, oralité, comparaison non exhaustive, rendu restent ouverts."
+methodology_specific: "Gérard Messie, Thierry Chmonfils V2.0 définitive figée le 27 novembre 2026. Source historique https://docs.google.com/document/d/1Nbp0-kbA5oPlXvWh28LrMdtNCiHslo3FHjfskMUzYIc/edit ; PV https://docs.google.com/document/d/1v2gE90sbFP2E38Skelj188DJV9SniLwg_PcoivI_fmM/edit ; passation https://docs.google.com/document/d/1loD7aa85IBfk9Kw-Ox87FNQYmMGHycjjBcrKjryqYgM/edit. AR04 / SD17 / D12 internes. Avis littéraire simulé 94/100, D1 favorable, D2 favorable de plausibilité fictionnelle sous limites documentaires, singularité favorable sur périmètre ciblé. Matrice 144 : 121 C, 10 PC, 0 NC, 8 NV, 5 NA. 8 529 caractères (88 paragraphes complets joints par un saut simple hors retour final), 5 intertitres, 19 répliques, aucune dérogation. Aucun visuel. GO technique utilisateur pour préproduction exclusivement ; aucun bon à publier. Hydrologie opérationnelle non certifiée, tests lecteurs, oralité, comparaison non exhaustive, rendu restent ouverts. Avenant 18 du 30 novembre 2026 : version active V2.1, 2 paragraphe(s) modifié(s), 7926 caractères du corps hors LF ; visas, note 94/100, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y/edit."
 autorisation_publication: "preproduction_uniquement"
 classification_reserve: "C1-U1 : pertes agricoles et alimentation potable centrales ; maire et camping secondaires. Ne pas dupliquer l'arbitrage agricole dans C1-U2."
 tag_1: "Sécheresse"
@@ -103,7 +103,7 @@ Karine m'a regardé.
 
 — Vous vous êtes sali en conduisant ?
 
-Ah là là ! On ne pouvait plus discuter de l'avenir de la planète sans raconter sa vie privée.
+Aïe aïe aïe ! On pouvait même plus discuter de l'avenir de la planète sans raconter sa vie privée.
 
 ## On pouvait économiser beaucoup d'eau. Chez les autres.
 
@@ -161,7 +161,7 @@ Gérard a regardé par la fenêtre.
 
 Karine lui a demandé à quelle date il les avait prévues.
 
-J'avais de la peine pour Gérard. Le pauvre voulait sauver des emplois et rester copain avec tout le village. Mais il promettait la même eau à plusieurs personnes.
+Ah, Gérard, mon ami ! Le pauvre voulait sauver des emplois et rester copain avec tout le village. Mais il promettait la même eau à plusieurs personnes.
 
 Le conseil a voté l'arrêt des arrosages municipaux non indispensables, le report des plantations décoratives, le suivi hebdomadaire des consommations et une aide aux hébergeurs pour réduire leurs usages évitables.
 

@@ -15,11 +15,11 @@ genre_narratif: "chronique"
 statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-10T01:00:00+01:00"
-source_document_url: "https://docs.google.com/document/d/1YW5LWEYRs1EC4uwocz_xcnfrgTQGkZzsw5C_Hg4lBK0/edit"
-source_document_version: "V2.0"
+source_document_url: "https://docs.google.com/document/d/1iGKTju5Ed3ilUIs4Ryjegl7tGgx69DvSAxoUxoqTAWQ/edit"
+source_document_version: "V2.1"
 autorisation_publication: "preproduction_uniquement"
 source_notice: "Le ministère, les personnages, le programme, les dialogues et les données chiffrées sont fictifs."
-methodology_specific: "Romain Duvent / Thierry Chmonfils V2.0 définitive B7, méthode B. PV https://docs.google.com/document/d/1nTFB37WomGChAi_9SVoSEKKflnr2ypzK-k1Ectf1--g/edit ; passation https://docs.google.com/document/d/14d5ABw7oyVdVxr2FsNlKMN2W1m7q8haYVcPRtOGC4AM/edit. 8952 caractères, 90 paragraphes, 5 intertitres. Visa littéraire simulé 94/100 ; D1/D2 favorables sous hypothèses ; singularité ciblée ; 144 critères : 119 C, 12 PC, 5 NV, 8 NA, 0 NC. AR10/SD10/D12 internes. 100 % objectifs d'activité, effets non établis ; accès aux documents et modification du communiqué distincts. Préproduction uniquement, aucun bon à publier."
+methodology_specific: "Romain Duvent / Thierry Chmonfils V2.0 définitive B7, méthode B. PV https://docs.google.com/document/d/1nTFB37WomGChAi_9SVoSEKKflnr2ypzK-k1Ectf1--g/edit ; passation https://docs.google.com/document/d/14d5ABw7oyVdVxr2FsNlKMN2W1m7q8haYVcPRtOGC4AM/edit. 8952 caractères, 90 paragraphes, 5 intertitres. Visa littéraire simulé 94/100 ; D1/D2 favorables sous hypothèses ; singularité ciblée ; 144 critères : 119 C, 12 PC, 5 NV, 8 NA, 0 NC. AR10/SD10/D12 internes. 100 % objectifs d'activité, effets non établis ; accès aux documents et modification du communiqué distincts. Préproduction uniquement, aucun bon à publier. Avenant 18 du 30 novembre 2026 : version active V2.1, 4 paragraphe(s) modifié(s), 8293 caractères du corps hors LF ; visas, note 94/100, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1iGKTju5Ed3ilUIs4Ryjegl7tGgx69DvSAxoUxoqTAWQ/edit."
 tag_1: "Action publique"
 tag_2: "Transparence"
 tag_3: "Évaluation des politiques publiques"
@@ -44,11 +44,11 @@ Inès m'avait invité pour un reportage sur un programme national destiné à am
 
 — Monsieur le directeur ! Enchanté !
 
-Il m'a dit de l'appeler Romain. Ça m'a fait plaisir. J'ai appelé Benoît Time, mon rédacteur en chef, pour lui dire que j'étais avec Romain.
+Il m'a dit de l'appeler Romain. Ça m'a fait plaisir. J'ai appelé Redha Kcheff, mon rédacteur en chef, pour lui dire que j'étais avec Romain.
 
 — Romain qui ?
 
-Ah, Benoît ! Fallait toujours tout lui expliquer.
+Ah, Redha ! Fallait toujours tout lui expliquer.
 
 ## Il y avait même une banderole
 
@@ -140,7 +140,7 @@ Romain a rangé le rapport dans son tiroir.
 
 — Il l'était déjà, Romain.
 
-J'aurais bien aimé avoir un tiroir comme le sien. Benoît, qui cherche mes dossiers depuis que je suis journaliste, aussi.
+J'aurais bien aimé avoir un tiroir comme le sien. Redha, qui cherche mes dossiers depuis que je suis journaliste, aussi.
 
 Sarah a demandé à Inès de récupérer également les annexes. Il fallait regarder si elles contenaient des informations protégées par la loi, sur la vie privée notamment. On pourrait masquer les mentions qui devaient l'être, lorsque c'était possible, et communiquer le reste.
 
@@ -166,7 +166,7 @@ Ah ! Pour une fois, Nora n'aurait pas besoin de faire ses vingt kilomètres.
 
 La commission rendrait un avis. Si celui-ci était favorable à l'association et que le ministère maintenait son refus, elle pourrait ensuite saisir le tribunal administratif. Un juge pourrait leur ordonner de transmettre les documents auxquels elle avait droit.
 
-J'ai compris pourquoi Sarah avait pas été chargée de préparer la fête.
+Ah, Sarah ! J'ai compris pourquoi on lui avait pas demandé de préparer la fête.
 
 Romain a regardé le calendrier. Il ne voulait pas qu'une association puisse annoncer, le jour de sa conférence, qu'elle n'arrivait pas à obtenir le bilan du programme.
 
