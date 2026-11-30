@@ -203,10 +203,10 @@ export const finalManuscripts = [
   },
   {
     "id": "industrie/ind-c1-cst-01-brouillon",
-    "version": "Variante populaire harmonisée finale",
-    "source": "15vOdDh067Uiv-vooxH-WnKLQNEqc9dDD-tcliHxxDMg",
-    "date": "2026-11-26",
-    "fingerprint": "8b7d8930",
+    "version": "V7.0",
+    "source": "1kIez-TcHc8PqRSfhXATeDvkVL9CXKpLmOZ03obqnjP0",
+    "date": "2026-11-30",
+    "fingerprint": "7e6a549e",
     "status": "integrated"
   },
   {

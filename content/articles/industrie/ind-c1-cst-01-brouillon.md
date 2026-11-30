@@ -1,8 +1,8 @@
 ---
-title: "Les affaires marchaient si bien qu'il a fallu y mettre un terme"
+title: "Une usine récompense son meilleur commercial. Puis découvre combien il lui a coûté."
 hero_image: "/images/ind-c1-cst-01-marc-visuel-v1.webp"
 image_alt: "Gros plan sur les mains d’un dirigeant en costume fermant un cadenas à l’entrée d’une usine en pleine activité, sans visage ni texte ajouté."
-summary: "Dans une usine de deux cents salariés, Marc Voitou distribuait des trophées aux commerciaux qui vendaient le plus. Jusqu'au jour où il a découvert que certaines de leurs commandes lui faisaient perdre du pognon. Il a changé les prix, les primes et les habitudes de travail. Les résultats se sont améliorés. Jean Toksik a rencontré un patron très fier d'avoir réglé un problème qu'il avait lui-même largement contribué à créer."
+summary: "Marc Voitou, directeur d'une usine de deux cents salariés, avait remis un trophée à son meilleur commercial. Plus tard, il expliquait à ses équipes pourquoi la commande de ce même commercial leur avait fait perdre de l'argent. Jean Toksik a demandé à voir les photos de la cérémonie."
 format: "entretien"
 cycle: "industrie"
 conversation: "C1"
@@ -11,7 +11,7 @@ lecture_principale: "strategie-gouvernance"
 statut_editorial: "prepublication"
 published: true
 publication_date: "2026-10-27T15:00:00+01:00"
-updated_date: "2026-11-26"
+updated_date: "2026-11-30"
 mise_en_avant: "standard"
 affichage_accueil: "automatique"
 affichage_rubrique: "automatique"
@@ -21,25 +21,23 @@ tag_3: "Capacité de production"
 tag_4: "Arbitrage commercial"
 tag_5: "Rentabilité"
 source_notice: "Les personnages, l’entreprise, les dialogues, les situations et les données chiffrées sont fictifs."
-methodology_specific: "Variante populaire harmonisée finale — manuscrit figé et GO utilisateur pour préproduction uniquement. Source https://docs.google.com/document/d/15vOdDh067Uiv-vooxH-WnKLQNEqc9dDD-tcliHxxDMg/edit ; PV https://docs.google.com/document/d/1YXux2K7C4NTPe7vbn7yeDV5zX-L5FXLt-bbbTZohb94/edit ; avenant de figeage. Matrice 144 critères : 118 C / 11 PC / 0 NC / 7 NV / 8 NA. 281 prises de parole, 0 intertitres, 8 séparateurs. 14376 caractères du corps hors séparateurs et signature. Visas littéraire, D1 et singularité sur périmètre comparé favorables ; D2 favorable sous hypothèses et limites. Tests externes, intercycles exhaustifs et rendu visuel à contrôler. Aucun bon à publier ; historique préservé."
-source_document_url: "https://docs.google.com/document/d/15vOdDh067Uiv-vooxH-WnKLQNEqc9dDD-tcliHxxDMg/edit"
-source_document_version: "Variante populaire harmonisée finale"
-validation_narrative: "Visa littéraire interne favorable — 26-11-2026"
-validation_documentaire: "D1 favorable ; D2 favorable sous hypothèses et limites — https://docs.google.com/document/d/1YXux2K7C4NTPe7vbn7yeDV5zX-L5FXLt-bbbTZohb94/edit"
+methodology_specific: "Jean Toksik V7.0, Grand Entretien définitif figé sous réserves le 30 novembre 2026. Visa littéraire interne (comité simulé) 96/100 ; D1 favorable ; D2 favorable sous hypothèses et réserves ; singularité favorable ciblée. Audit différentiel 144 critères : 119 C, 10 PC, 0 NC, 7 NV, 8 NA ; 98 constats actualisés et 46 reconduits, A05-C4 PC vers C. 12 136 caractères corps/intertitres hors LF, 224 paragraphes corps/intertitres, 190 répliques dont 158 identiques à un paragraphe historique, 6 H2 ; dérogations +3 136 au plafond général et +136 à la cible acceptées. Nouvelle double accroche, visuel historique conservé sous réserve d'adéquation. Réserves : tests lecteurs externes, lecture humaine orale, dossier préparatoire et corpus exhaustif, pièces RH, contrats et comptes réels non certifiés ; jurisprudences historiques non rouvertes. GO préproduction uniquement ; aucun bon à publier public."
+source_document_url: "https://docs.google.com/document/d/1kIez-TcHc8PqRSfhXATeDvkVL9CXKpLmOZ03obqnjP0/edit"
+source_document_version: "V7.0"
+validation_narrative: "Visa littéraire interne (comité simulé) 96/100 — 30-11-2026"
+validation_documentaire: "D1 favorable ; D2 favorable sous hypothèses et réserves — https://docs.google.com/document/d/1orXQ55UNTOswZcMv92uNUDp1HjF5q0MR8rUwDWJkIFA/edit"
 autorisation_publication: "preproduction_uniquement"
 genre_narratif: "grand-entretien"
 signature_auteur: "Jean Toksik"
 code_editorial: "IND-C1-CST-01"
 perspective_principale: "strategie-gouvernance"
 unite_programmation: "IND-C1-CST"
-validation_document_url: "https://docs.google.com/document/d/1YXux2K7C4NTPe7vbn7yeDV5zX-L5FXLt-bbbTZohb94/edit"
+validation_document_url: "https://docs.google.com/document/d/1orXQ55UNTOswZcMv92uNUDp1HjF5q0MR8rUwDWJkIFA/edit"
 seo:
   image_alt: "Gros plan sur les mains d’un dirigeant en costume fermant un cadenas à l’entrée d’une usine en pleine activité, sans visage ni texte ajouté."
 ---
 
 Par Jean Toksik
-
-Entretien avec Marc Voitou, directeur d'une usine de deux cents salariés.
 
 — Vous avez trouvé facilement ?
 
@@ -48,18 +46,6 @@ Entretien avec Marc Voitou, directeur d'une usine de deux cents salariés.
 — Elle est bien, hein ? Je lui ai dit : « Fais boire les invités. Après, ils osent plus partir. »
 
 — Moi, tant que c'est gratuit, je peux rester des heures. J'ai déjà assisté à un mariage où je connaissais personne.
-
-— Vous êtes spécial, vous.
-
-— On me le dit souvent.
-
-— Vous connaissez ma réputation ?
-
-— On m'a prévenu.
-
-— Et vous êtes venu quand même ?
-
-— Il me fallait un article.
 
 — Vous allez pas me faire de cadeau, j'imagine.
 
@@ -71,19 +57,11 @@ Entretien avec Marc Voitou, directeur d'une usine de deux cents salariés.
 
 — Des journalistes ou des gens qui connaissent mon métier ?
 
-— On va commencer ?
+## Un commercial qui mérite un trophée
 
-Marc a souri.
+— Vous avez décidé de refuser des commandes. Pourquoi ?
 
-*
-
-— Bon. Vous avez une usine, des machines, des ouvriers, des commerciaux qui vous trouvent des clients. Jusque-là, même moi, j'arrive à suivre. Et un jour, vous décidez de refuser des commandes. Pourquoi ?
-
-— Parce que certaines nous coûtaient plus cher à fabriquer qu'elles ne nous rapportaient.
-
-— Vous le saviez quand vous acceptiez les commandes ?
-
-— Non. On prévoyait parfois 18 % de marge.
+— Certaines nous coûtaient plus cher à fabriquer qu'elles nous rapportaient. On prévoyait parfois 18 % de marge.
 
 — Et finalement ?
 
@@ -127,43 +105,27 @@ Marc a repris son café.
 
 — Putain, vous aviez monté une sacrée affaire.
 
-— Vous savez, quand on a des machines à payer et deux cents personnes à faire bosser, on est plutôt content quand le téléphone sonne.
+— Avec deux cents personnes à faire bosser et des machines à payer, on est content quand le téléphone sonne. On aurait dû l'être un peu moins.
 
-— Je veux bien vous croire.
-
-— Le problème, c'est qu'on aurait dû être un peu moins contents à certains moments.
-
-*
+## On avait simplement enlevé son nom
 
 — Vous aviez un commercial de l'année ?
 
-— Oui. On lui avait remis un trophée.
-
-— Pour quoi ?
-
-— Il avait décroché notre plus grosse commande.
+— Oui. Il avait décroché notre plus grosse commande. On lui avait remis un trophée.
 
 — Celle qui vous a fait perdre de l'argent ?
 
 — On ne le savait pas encore.
 
-— Vous lui avez remis vous-même ?
+— Vous lui avez remis vous-même, avec un discours ?
 
 — Oui.
-
-— Avec un discours ?
-
-— Bien sûr.
-
-— Vous lui avez dit quoi ?
-
-— Je sais plus exactement.
 
 — Allez, levez-vous.
 
 — Pourquoi ?
 
-— Faites comme si c'était moi. À la rédaction, Winnie Bouba nous casse les couilles depuis qu'il a reçu un trophée. J'aimerais bien voir ce que ça fait.
+— Faites comme si c'était moi. Winnie Bouba nous casse les couilles avec son trophée. J'aimerais bien voir ce que ça fait.
 
 Marc s'est levé, m'a serré vigoureusement la main et m'a donné deux grandes tapes sur l'épaule.
 
@@ -177,7 +139,7 @@ On s'est rassis.
 
 — Et quand vous avez découvert que sa commande vous faisait perdre du fric ?
 
-— J'ai organisé une réunion pour expliquer les erreurs de notre ancienne politique commerciale.
+— J'ai organisé une réunion sur les erreurs de notre politique commerciale.
 
 — Vous avez parlé de lui ?
 
@@ -185,15 +147,7 @@ On s'est rassis.
 
 — Il était dans la salle ?
 
-— Oui.
-
-— Il a compris que c'était lui ?
-
-— Tout de suite.
-
-— Comment ?
-
-— J'avais projeté une photo de la remise du trophée.
+— Oui. Il a compris tout de suite. J'avais projeté une photo de la remise du trophée.
 
 J'ai reposé ma tasse.
 
@@ -201,15 +155,7 @@ J'ai reposé ma tasse.
 
 — Une photo d'équipe.
 
-— Avec lui dessus ?
-
-— Oui.
-
-— Et vous ?
-
-— Oui.
-
-— En train de lui remettre le trophée ?
+— Avec vous en train de lui remettre le trophée ?
 
 — Oui.
 
@@ -221,47 +167,27 @@ J'ai reposé ma tasse.
 
 — Tout le monde le connaissait, de toute façon.
 
-J'ai eu besoin de quelques secondes.
-
 — Vous aviez écrit quoi au-dessus de la photo ?
 
 — « Sortir de nos anciennes habitudes. »
 
 Je me suis plié en deux.
 
-Marc a attendu.
-
 — Et le commercial ? Il a dit quoi ?
 
-— Il m'a demandé s'il devait rendre son trophée.
+— Il m'a demandé s'il devait rendre son trophée. Je lui ai dit que c'était pas le moment de faire le malin.
 
-— Et vous ?
-
-— Je lui ai dit que c'était pas le moment de faire le malin.
-
-Marc a bu une gorgée de café.
-
-— Vous rigolez, mais il l'a toujours, son trophée.
-
-— Vous l'avez encore, cette photo ?
-
-— Probablement.
-
-— Vous pouvez me l'envoyer ?
+— Vous pouvez me l'envoyer, cette photo ?
 
 — Certainement pas.
 
 — Putain, Marc, vous pensez jamais aux journalistes.
 
-*
+## Deux millions d'euros de commandes refusées
 
 — Qui a fini par vous expliquer que votre système marchait à l'envers ?
 
-— Notre responsable d'atelier.
-
-— Il vous a dit quoi ?
-
-— « Marc, tu veux qu'on fabrique les commandes ou qu'on passe nos journées à expliquer pourquoi on peut pas les fabriquer ? »
+— Notre responsable d'atelier. Il m'a dit : « Marc, tu veux qu'on fabrique les commandes ou qu'on passe nos journées à expliquer pourquoi on peut pas les fabriquer ? »
 
 — Et vous lui avez répondu ?
 
@@ -271,11 +197,9 @@ Marc a bu une gorgée de café.
 
 — Non. Il m'a dit qu'il avait pas le temps. Il devait faire tourner l'atelier.
 
-L'usine fabriquait notamment des arbres de transmission et des supports métalliques. Certaines machines avaient du boulot par-dessus la tête, d'autres beaucoup moins.
+L'usine fabriquait notamment des arbres de transmission et des supports métalliques. Marc voulait occuper les machines qui tournaient peu. Mais les commandes passaient aussi sur celles qui étaient déjà débordées.
 
-Marc voulait faire rentrer davantage de commandes pour occuper les machines qui tournaient peu. Malheureusement, ces commandes avaient aussi besoin de celles qui étaient déjà débordées.
-
-Je vous passe les détails techniques. J'ai demandé deux fois à Marc de m'expliquer ce qu'était un arbre de transmission. À la deuxième, j'ai fait semblant d'avoir compris.
+Je vous passe les détails techniques. Marc m'a expliqué deux fois ce qu'était un arbre de transmission. À la deuxième, j'ai fait semblant d'avoir compris.
 
 — Et vous avez fait quoi ?
 
@@ -283,23 +207,7 @@ Je vous passe les détails techniques. J'ai demandé deux fois à Marc de m'expl
 
 — Vous avez demandé aux gens qui fabriquaient les trucs s'ils pouvaient fabriquer les trucs ?
 
-— Oui.
-
-— Et ça, c'est vous qui avez eu l'idée ?
-
-— Pourquoi ?
-
-— Non, rien. Je suis impressionné.
-
-— Et contrairement à ce que vous avez l'air de penser, c'était pas une décision facile. Quand un commercial est chez un client et qu'il doit lui dire qu'il va rappeler l'usine avant de lui répondre, il peut aussi perdre la commande.
-
-— Ah oui.
-
-— On a refusé près de deux millions d'euros de commandes envisagées sur plusieurs mois. Sur vingt-quatre millions de ventes annuelles, c'est pas rien.
-
-— Deux millions...
-
-— Vous les auriez refusés, vous ?
+— Oui. Mais quand un commercial doit rappeler l'usine avant de répondre à un client, il peut perdre la commande. On a refusé près de deux millions d'euros de commandes envisagées sur plusieurs mois. Sur vingt-quatre millions de ventes annuelles, c'est pas rien. Vous les auriez refusés, vous ?
 
 — Marc, j'ai du mal à refuser un deuxième dessert quand il est offert.
 
@@ -307,29 +215,21 @@ Je vous passe les détails techniques. J'ai demandé deux fois à Marc de m'expl
 
 — Et les commandes déjà signées ?
 
-— On les a maintenues. On avait donné notre parole. C'était pas aux clients de payer pour nos erreurs.
-
-— D'accord.
-
-— Pour les nouvelles affaires, on a revu les prix. Et il fallait aussi revoir le système de primes des commerciaux.
+— On les a maintenues. On avait donné notre parole. C'était pas aux clients de payer pour nos erreurs. Pour les nouvelles affaires, on a revu les prix et il fallait revoir les primes.
 
 — Comment vous leur avez annoncé ça ?
 
 — J'ai fait une présentation.
 
-*
+## Vingt-deux diapositives pour parler des primes
 
 — Combien de diapositives ?
 
 — Vingt-deux.
 
-— Putain, Marc...
+— Putain, Marc... Je pense aux commerciaux.
 
-— Quoi ?
-
-— Rien. Je pense aux commerciaux.
-
-— Je voulais leur expliquer pourquoi on devait changer le calcul des primes pour les prochaines affaires. Ce qu'ils avaient déjà gagné, on n'y touchait pas.
+— Je voulais leur expliquer le nouveau calcul des primes. Pour les prochaines affaires. Ce qu'ils avaient déjà gagné, on n'y touchait pas.
 
 — Vous saviez combien ils allaient toucher avec le nouveau système ?
 
@@ -337,27 +237,11 @@ Je vous passe les détails techniques. J'ai demandé deux fois à Marc de m'expl
 
 — Et vous avez commencé par quoi ?
 
-— J'ai demandé qui pensait qu'on devait améliorer la rentabilité de l'entreprise.
+— J'ai demandé qui pensait qu'on devait améliorer la rentabilité. Tout le monde a levé la main.
 
-— Ils ont levé la main ?
+— Ben oui. Personne allait proposer qu'on fasse faillite avant Noël. Vous l'avez mis dans le compte rendu ?
 
-— Tous.
-
-— Ben oui. Personne allait proposer qu'on fasse faillite avant Noël.
-
-— C'était important de voir qu'on partageait le même objectif.
-
-— Vous l'avez mis dans le compte rendu ?
-
-— Oui. Il y avait une bonne adhésion au principe.
-
-— Ah.
-
-— À la dix-huitième diapositive, un commercial m'a interrompu.
-
-— Pour dire quoi ?
-
-— « Marc, c'est bien beau votre création de valeur, mais moi, à la fin du mois, je touche combien ? »
+— Oui. Il y avait une bonne adhésion au principe. À la dix-huitième diapositive, un commercial m'a interrompu : « Marc, c'est bien beau votre création de valeur, mais moi, à la fin du mois, je touche combien ? »
 
 — Et vous lui avez répondu ?
 
@@ -371,19 +255,11 @@ J'ai regardé Marc.
 
 — D'accord. J'ai cru que j'avais raté un épisode.
 
-— Je voulais qu'on parle de la qualité des ventes.
-
-— Et le commercial ?
-
-— Il m'a répondu : « Et ma banque, elle accepte la création de valeur ? »
+— Je voulais qu'on parle de la qualité des ventes. Il m'a répondu : « Et ma banque, elle accepte la création de valeur ? »
 
 J'ai éclaté de rire.
 
-— Moi, ça m'a pas fait rire.
-
-— Pourquoi ?
-
-— Parce qu'il s'est foutu de moi devant tout le monde.
+— Moi, ça m'a pas fait rire. Il s'est foutu de moi devant tout le monde.
 
 — Ça vous a vexé ?
 
@@ -399,41 +275,23 @@ J'ai éclaté de rire.
 
 — Après ça ?
 
-— Écoutez, c'était déjà assez compliqué de faire venir tout le monde. J'allais pas leur demander de revenir le lendemain pour quatre diapositives.
-
-Marc avait une réponse à tout.
+— J'allais pas leur demander de revenir le lendemain pour quatre diapositives.
 
 Quelques semaines plus tard, la direction et les commerciaux avaient fini par trouver un accord sur le nouveau calcul des primes.
 
-*
+## Enfin vos samedis !
 
 — Et ça a marché, finalement ?
 
-— Oui. Sur les six mois suivants, les ventes ont baissé d'environ 8 % par rapport au semestre comparable. Mais le résultat s'est amélioré.
+— Sur les six mois suivants, les ventes ont baissé d'environ 8 % par rapport au semestre comparable. Mais le résultat s'est amélioré. Moins de pièces à refaire, de transports urgents et de samedis travaillés.
 
-— Vous avez vendu moins et vous vous en êtes mieux sorti ?
-
-— Exactement. Moins de pièces à refaire, moins de transports urgents, moins de samedis travaillés.
-
-— Ah ! Vous avez rendu leurs week-ends aux ouvriers.
-
-— Exactement.
-
-— Comment vous leur avez annoncé ?
+— Vous avez rendu leurs week-ends aux ouvriers. Vous leur avez annoncé comment ?
 
 — Lors d'une réunion d'atelier.
 
 — Sans PowerPoint ?
 
-— Sans PowerPoint. J'avais compris.
-
-— Bravo.
-
-— J'avais fait préparer une petite affiche.
-
-— Ah.
-
-— « Enfin vos samedis ! »
+— Sans PowerPoint. J'avais compris. J'avais fait préparer une petite affiche : « Enfin vos samedis ! »
 
 — Avec quoi dessus ?
 
@@ -445,11 +303,7 @@ Quelques semaines plus tard, la direction et les commerciaux avaient fini par tr
 
 — Et les ouvriers étaient contents ?
 
-— Pas tous.
-
-— Pourquoi ?
-
-— Certains comptaient sur les heures supplémentaires du samedi pour compléter leur paie.
+— Pas tous. Certains comptaient sur les heures supplémentaires du samedi pour compléter leur paie.
 
 — Ah, merde.
 
@@ -475,15 +329,7 @@ Pour le coup, j'avais pas de solution.
 
 — Et l'ouvrier, vous lui avez répondu quoi ?
 
-— Qu'il fallait aussi penser à l'intérêt collectif.
-
-— Ah, Marc...
-
-— Quoi ?
-
-— Rien. Continuez.
-
-— Il voulait savoir si l'argent qu'il ne toucherait plus figurait dans les économies que j'allais présenter à la direction générale.
+— Qu'il fallait aussi penser à l'intérêt collectif. Il voulait savoir si l'argent qu'il ne toucherait plus figurait dans les économies que j'allais présenter à la direction générale.
 
 — Et c'était le cas ?
 
@@ -493,11 +339,7 @@ Pour le coup, j'avais pas de solution.
 
 — Oui.
 
-— Votre direction générale était contente ?
-
-— Très contente.
-
-— Vous avez été félicité ?
+— La direction générale vous a félicité ?
 
 — Oui.
 
@@ -515,21 +357,9 @@ Marc a repris sa tasse.
 
 — Enfin... vous voyez ce que je veux dire.
 
-— Oui.
+— Vous l'avez revu, cet ouvrier ? Pour vous remercier de l'affiche ?
 
-*
-
-— Et cet ouvrier, vous l'avez revu ?
-
-— Quelques jours après.
-
-— Pour vous remercier de l'affiche ?
-
-— Non. Il voulait savoir si ma rémunération avait changé, à moi aussi.
-
-— Et vous lui avez répondu ?
-
-— Que mon salaire personnel ne le regardait pas.
+— Quelques jours après. Il voulait savoir si ma rémunération avait changé, à moi aussi. Je lui ai dit que mon salaire personnel ne le regardait pas.
 
 — Vous connaissiez le sien ?
 
@@ -571,23 +401,17 @@ L'enfoiré venait de retourner mon barbecue contre moi.
 
 J'ai noté sa réponse.
 
-*
-
-— Et votre client historique ? Celui qui travaillait avec vous depuis quinze ans ? Comment il a pris les nouveaux prix ?
+— Et le client qui travaillait avec vous depuis quinze ans ? Comment il a pris les nouveaux prix ?
 
 — Mal. Il m'a dit : « Marc, je peux pas demander à mes clients de payer plus cher parce que vous vous êtes trompés pendant quinze ans. »
 
 — Il avait tort ?
 
-— Non. Mais moi, je pouvais plus continuer comme avant.
-
-— Vous lui avez dit ça ?
-
-— Oui. Et il m'a répondu qu'il allait consulter d'autres fournisseurs.
+— Non. Mais je pouvais plus continuer comme avant. Il m'a dit qu'il allait consulter d'autres fournisseurs.
 
 — Vous avez eu peur de le perdre ?
 
-— Bien sûr. Quinze ans qu'on travaillait ensemble.
+— Bien sûr.
 
 — Vous pouviez pas faire un petit effort ?
 
@@ -611,35 +435,11 @@ J'ai noté sa réponse.
 
 — Doucement, Marc. Ça fait une heure que je suis là. Me filez pas un trophée.
 
-*
+## Et vos objectifs, Marc ?
 
 — Une dernière question.
 
 — Vous avez déjà dit ça.
-
-— Vous avez demandé aux commerciaux de vendre toujours plus.
-
-— Oui.
-
-— Vous avez récompensé ceux qui vendaient le plus.
-
-— Oui.
-
-— Après, vous avez découvert que c'était une connerie.
-
-— Disons que le système avait ses limites.
-
-— Vous avez changé les prix, les primes, les horaires, les objectifs des commerciaux...
-
-— Oui.
-
-— Et les résultats sont meilleurs.
-
-— Exactement.
-
-— La direction générale vous a félicité.
-
-— Oui.
 
 — Vous êtes content ?
 
