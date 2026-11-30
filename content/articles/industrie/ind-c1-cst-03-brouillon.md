@@ -21,9 +21,9 @@ tag_3: "Ergonomie"
 tag_4: "Amélioration continue"
 tag_5: "Industrialisation"
 source_notice: "Les personnages, les propos, l'entreprise et les chiffres sont fictifs."
-methodology_specific: "Lola Genzed V5.0, manuscrit définitif figé sous réserves le 30 novembre 2026. Visa littéraire interne (comité simulé) 95/100 ; D1 favorable ; D2 favorable sous hypothèses et limites ; singularité favorable ciblée. Audit différentiel 144 critères : 114 C, 16 PC, 0 NC, 6 NV, 8 NA. 9 404 caractères hors sauts et signalétique, 105 paragraphes corps et intertitres, 5 intertitres, 19 répliques ; dérogation motivée de 404 caractères au plafond indicatif acceptée. Réserves : tests lecteurs externes, lecture humaine à voix haute, dossier initial incomplet, revue intercycles non exhaustive, plausibilité professionnelle non certifiée. GO technique pour préproduction uniquement ; aucun bon à publier public."
-source_document_url: "https://docs.google.com/document/d/1rdYBNp8gDOcRXztGRrIZoudpedXIiJThwq13sSW8XVA/edit"
-source_document_version: "V5.0"
+methodology_specific: "Lola Genzed V5.0, manuscrit définitif figé sous réserves le 30 novembre 2026. Visa littéraire interne (comité simulé) 95/100 ; D1 favorable ; D2 favorable sous hypothèses et limites ; singularité favorable ciblée. Audit différentiel 144 critères : 114 C, 16 PC, 0 NC, 6 NV, 8 NA. 9 404 caractères hors sauts et signalétique, 105 paragraphes corps et intertitres, 5 intertitres, 19 répliques ; dérogation motivée de 404 caractères au plafond indicatif acceptée. Réserves : tests lecteurs externes, lecture humaine à voix haute, dossier initial incomplet, revue intercycles non exhaustive, plausibilité professionnelle non certifiée. GO technique pour préproduction uniquement ; aucun bon à publier public. Avenant 16 du 30 novembre 2026 : version active V5.1, 1 paragraphe(s) modifié(s), 9405 caractères du corps hors LF ; visas, note 95/100, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1Q7eG4Jx0SRNl3sn3AeQQvsLPnnzy3BqcAVP8_rFwPhY/edit."
+source_document_url: "https://docs.google.com/document/d/1Q7eG4Jx0SRNl3sn3AeQQvsLPnnzy3BqcAVP8_rFwPhY/edit"
+source_document_version: "V5.1"
 validation_narrative: "nathalie_lola_genzed_v50_visa_litteraire_95_100"
 validation_documentaire: "nathalie_lola_genzed_v50_d1_favorable_d2_sous_hypotheses_pv_30_11_2026"
 autorisation_publication: "preproduction_uniquement"
@@ -93,7 +93,7 @@ Au même endroit.
 
 Nathalie rappelle que les robots réduiraient aussi les besoins en personnel et certains gestes pénibles. Tracker aimerait chiffrer les bénéfices.
 
-Mon rédacteur en chef, Benoît Time, me demande régulièrement d'écrire plus vite. Ce même homme met trois jours à ouvrir mes articles.
+Mon rédacteur en chef, Redha Kcheff, me demande régulièrement d'écrire plus vite. Ce même homme met trois jours à ouvrir mes articles.
 
 Pour une fois que je comprends un problème industriel, ça me fait un peu chier que ce soit le mien.
 

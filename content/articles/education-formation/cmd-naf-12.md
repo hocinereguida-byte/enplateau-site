@@ -15,11 +15,11 @@ genre_narratif: "chronique"
 statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-10T00:00:00+01:00"
-source_document_url: "https://docs.google.com/document/d/1WCeKO93VF3PmCLOofcxyL322Ls9yQV1YOK9sWYpUuxE/edit"
-source_document_version: "V2.1"
+source_document_url: "https://docs.google.com/document/d/10zwyzZJngRCYAaaPK_FBV_nTeA86JAVKRuQvXpsnwJY/edit"
+source_document_version: "V2.2"
 autorisation_publication: "preproduction_uniquement"
 source_notice: "Les personnages, l'organisme, les dialogues et les données chiffrées sont fictifs."
-methodology_specific: "Sandrine Chill / Véronique Alachaine, Lola Genzed V2.1 définitive figée le 27 novembre 2026. Source exclusive https://docs.google.com/document/d/1WCeKO93VF3PmCLOofcxyL322Ls9yQV1YOK9sWYpUuxE/edit ; PV https://docs.google.com/document/d/1Qnx5ws4GqjW4QmEOUvntS_Yrc03wE0ij0JMKJmtJcD0/edit ; passation https://docs.google.com/document/d/1hN6GpCrZKqt4tr-vfaUveBn-yWi18TbwG77KZDA0Ijk/edit. Création A ; AR08 / SD07 / D10 internes. Avis littéraire simulé 92/100, conformité commande 5/5, D1 favorable, D2 favorable sous hypothèses, singularité favorable sur périmètre comparé. Matrice 144 : 118 C, 12 PC, 0 NC, 5 NV, 9 NA. 8 227 caractères (71 paragraphes complets joints par un saut simple hors retour final), 5 intertitres, 12 répliques, aucune dérogation. Gain conditionnel 96 h/an et valeur brute 3 840 euros, pas économie de trésorerie ni effet causal de l'IA seule. Visuel historique conservé sous réserve d'inspection visuelle ; description compatible avec la thématique. GO technique utilisateur pour préproduction exclusivement ; aucun bon à publier. Comparabilité, qualité pédagogique, coûts de déploiement, lecture externe et recette visuelle restent ouverts."
+methodology_specific: "Sandrine Chill / Véronique Alachaine, Lola Genzed V2.1 définitive figée le 27 novembre 2026. Source historique https://docs.google.com/document/d/1WCeKO93VF3PmCLOofcxyL322Ls9yQV1YOK9sWYpUuxE/edit ; PV https://docs.google.com/document/d/1Qnx5ws4GqjW4QmEOUvntS_Yrc03wE0ij0JMKJmtJcD0/edit ; passation https://docs.google.com/document/d/1hN6GpCrZKqt4tr-vfaUveBn-yWi18TbwG77KZDA0Ijk/edit. Création A ; AR08 / SD07 / D10 internes. Avis littéraire simulé 92/100, conformité commande 5/5, D1 favorable, D2 favorable sous hypothèses, singularité favorable sur périmètre comparé. Matrice 144 : 118 C, 12 PC, 0 NC, 5 NV, 9 NA. 8 227 caractères (71 paragraphes complets joints par un saut simple hors retour final), 5 intertitres, 12 répliques, aucune dérogation. Gain conditionnel 96 h/an et valeur brute 3 840 euros, pas économie de trésorerie ni effet causal de l'IA seule. Visuel historique conservé sous réserve d'inspection visuelle ; description compatible avec la thématique. GO technique utilisateur pour préproduction exclusivement ; aucun bon à publier. Comparabilité, qualité pédagogique, coûts de déploiement, lecture externe et recette visuelle restent ouverts. Avenant 15 du 30 novembre 2026 : version active V2.2, 3 paragraphe(s) modifié(s), 7658 caractères du corps hors LF ; visas, note 92/100, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/10zwyzZJngRCYAaaPK_FBV_nTeA86JAVKRuQvXpsnwJY/edit."
 tag_1: "Éducation et formation"
 tag_2: "Intelligence artificielle"
 tag_3: "Pédagogie"
@@ -74,9 +74,9 @@ Sandrine lui a demandé ce qu'il faisait de sa fiche de préparation.
 
 Sandrine a proposé de lui envoyer directement le déroulé.
 
-Julien tenait à sa fiche. Chaque mois, il pouvait montrer à Véronique combien il en avait vérifié.
+Julien tenait à sa fiche. Chaque mois, il pouvait montrer à Véronique combien il en avait vérifié. La dinguerie.
 
-J'avais rarement rencontré quelqu'un d'aussi motivé à l'idée de moins travailler. Sandrine était prête à passer deux heures à chercher comment éviter d'en bosser dix. Je lui ai demandé si sa méthode pouvait s'appliquer à mon métier. Elle a proposé de regarder ce que je faisais de mes journées.
+J'avoue, j'avais rarement rencontré quelqu'un d'aussi motivé à l'idée de moins travailler. Sandrine était prête à passer deux heures à chercher comment éviter d'en bosser dix. Je lui ai demandé si sa méthode pouvait s'appliquer à mon métier. Elle a proposé de regarder ce que je faisais de mes journées.
 
 J'ai préféré qu'on reste sur la formation.
 
@@ -100,7 +100,7 @@ Maxime a proposé de revoir le corrigé. Sandrine voulait savoir pourquoi j'avai
 
 Le but, m'a-t-elle expliqué, c'était de savoir traiter une réclamation, pas de trouver la case que l'ordinateur avait prévu de cocher.
 
-J'avais bien aimé la formation de Maxime. Celle de Sandrine commençait à me demander un peu trop d'investissement.
+La formation de Maxime, j'avais adoré. Celle de Sandrine commençait à me demander de bosser. J'étais pas venue pour ça.
 
 Julien a demandé à Sandrine pourquoi elle tenait absolument à conserver les deux heures consacrées à la préparation des exercices.
 
