@@ -647,238 +647,124 @@ const specs:Record<string,Spec>={
     }
   },
   "industrie/ind-c1-cst-02-brouillon": {
-    "fingerprint": "5ba1ab55",
+    "fingerprint": "e5f17f78",
     "interview": false,
-    "turns": 136,
-    "headings": 0,
-    "separators": 8,
+    "turns": 60,
+    "headings": 5,
+    "separators": 0,
     "groups": {
-      "3": [
+      "4": [
         "Philippe Lâche",
         "Malik Agasse",
         "Philippe Lâche",
         "Malik Agasse"
       ],
-      "8": [
-        "Philippe Lâche",
-        "Malik Agasse",
-        "Philippe Lâche",
-        "Malik Agasse"
-      ],
-      "13": [
-        "Philippe Lâche",
-        "Malik Agasse",
-        "Philippe Lâche",
-        "Malik Agasse"
-      ],
-      "18": [
+      "10": [
         "Philippe Lâche"
       ],
-      "20": [
+      "12": [
+        "Malik Agasse"
+      ],
+      "14": [
+        "Malik Agasse",
+        "Sophie Bornée",
         "Malik Agasse"
       ],
       "22": [
-        "Sophie Bornée",
-        "Malik Agasse",
         "Sophie Bornée"
       ],
-      "26": [
+      "27": [
+        "Philippe Lâche",
+        "Sophie Bornée",
+        "Philippe Lâche"
+      ],
+      "32": [
         "Malik Agasse"
       ],
-      "34": [
-        "Sophie Bornée",
-        "Un ouvrier",
-        "Sophie Bornée",
+      "36": [
         "Un ouvrier",
         "Sophie Bornée"
       ],
-      "40": [
-        "Sophie Bornée"
-      ],
-      "42": [
-        "Sophie Bornée",
-        "Un ouvrier",
-        "Sophie Bornée",
-        "Un ouvrier",
-        "Sophie Bornée"
-      ],
-      "51": [
+      "39": [
         "Philippe Lâche",
         "Sophie Bornée",
         "Philippe Lâche",
-        "Sophie Bornée",
-        "Philippe Lâche"
+        "Sophie Bornée"
+      ],
+      "46": [
+        "Malik Agasse"
+      ],
+      "48": [
+        "Malik Agasse"
       ],
       "58": [
-        "Philippe Lâche",
-        "Sophie Bornée",
-        "Philippe Lâche"
+        "Un ouvrier",
+        "Un ouvrier"
       ],
-      "63": [
-        "Malik Agasse",
+      "61": [
         "Sophie Bornée"
       ],
-      "70": [
+      "73": [
         "Sophie Bornée",
-        "Un ouvrier",
-        "Sophie Bornée",
-        "Un ouvrier",
+        "Malik Agasse",
         "Sophie Bornée"
       ],
       "77": [
-        "Un ouvrier",
-        "Sophie Bornée"
-      ],
-      "81": [
-        "Philippe Lâche",
-        "Sophie Bornée",
-        "Philippe Lâche",
-        "Sophie Bornée"
-      ],
-      "88": [
-        "Philippe Lâche",
         "Malik Agasse",
-        "Philippe Lâche"
+        "Sophie Bornée",
+        "Malik Agasse",
+        "Sophie Bornée",
+        "Malik Agasse"
+      ],
+      "84": [
+        "Sophie Bornée",
+        "Malik Agasse"
       ],
       "92": [
+        "La comptable",
+        "Philippe Lâche",
+        "La comptable",
+        "Philippe Lâche"
+      ],
+      "99": [
+        "Sophie Bornée",
+        "Philippe Lâche",
         "Sophie Bornée"
       ],
-      "94": [
-        "Malik Agasse"
+      "103": [
+        "Philippe Lâche",
+        "Sophie Bornée",
+        "Philippe Lâche",
+        "Sophie Bornée",
+        "Philippe Lâche"
       ],
-      "98": [
+      "109": [
+        "Philippe Lâche",
+        "Philippe Lâche"
+      ],
+      "112": [
         "Sophie Bornée"
       ],
-      "101": [
-        "Sophie Bornée",
-        "Un ouvrier",
-        "Sophie Bornée",
-        "Un ouvrier"
-      ],
-      "111": [
-        "Sophie Bornée"
-      ],
-      "113": [
-        "Sophie Bornée",
-        "Un ouvrier",
-        "Sophie Bornée",
-        "Un ouvrier"
-      ],
-      "118": [
-        "Un ouvrier"
+      "117": [
+        "Le commercial",
+        "Le client"
       ],
       "120": [
-        "Sophie Bornée"
-      ],
-      "137": [
-        "Sophie Bornée",
-        "Malik Agasse",
-        "Sophie Bornée"
-      ],
-      "141": [
-        "Malik Agasse",
-        "Sophie Bornée",
-        "Malik Agasse",
-        "Sophie Bornée",
-        "Malik Agasse",
-        "Sophie Bornée",
-        "Malik Agasse",
-        "Sophie Bornée",
-        "Malik Agasse"
-      ],
-      "151": [
-        "Sophie Bornée",
-        "Malik Agasse"
-      ],
-      "156": [
-        "Sophie Bornée",
-        "Malik Agasse",
-        "Sophie Bornée",
-        "Malik Agasse"
-      ],
-      "168": [
-        "Philippe Lâche",
-        "Sophie Bornée",
-        "Philippe Lâche",
-        "Sophie Bornée"
-      ],
-      "174": [
-        "Philippe Lâche",
-        "Sophie Bornée",
-        "Philippe Lâche"
-      ],
-      "181": [
-        "La comptable",
-        "Philippe Lâche",
-        "La comptable",
-        "Philippe Lâche"
-      ],
-      "189": [
-        "Sophie Bornée",
-        "Philippe Lâche",
-        "Sophie Bornée"
-      ],
-      "193": [
-        "Philippe Lâche",
-        "Sophie Bornée",
-        "Philippe Lâche",
-        "Sophie Bornée",
-        "Philippe Lâche"
-      ],
-      "200": [
-        "Philippe Lâche",
-        "Sophie Bornée",
-        "Philippe Lâche",
-        "Sophie Bornée"
-      ],
-      "205": [
-        "Philippe Lâche"
-      ],
-      "208": [
-        "Philippe Lâche",
-        "Sophie Bornée",
-        "Philippe Lâche"
-      ],
-      "212": [
-        "Sophie Bornée"
-      ],
-      "222": [
-        "Le commercial",
-        "Le client",
-        "Le commercial",
-        "Le client",
-        "Le commercial",
         "Le client"
       ],
-      "229": [
-        "Le commercial",
+      "124": [
         "Le client"
       ],
-      "233": [
-        "Le client",
-        "Le commercial",
-        "Le client",
-        "Le commercial",
-        "Le client"
-      ],
-      "245": [
-        "Sophie Bornée",
+      "132": [
         "Malik Agasse",
         "Sophie Bornée"
       ],
-      "249": [
-        "Malik Agasse",
-        "Sophie Bornée"
-      ],
-      "260": [
-        "Philippe Lâche"
-      ],
-      "262": [
-        "Malik Agasse",
-        "Philippe Lâche"
-      ],
-      "266": [
+      "140": [
         "Philippe Lâche",
+        "Malik Agasse",
+        "Philippe Lâche"
+      ],
+      "144": [
         "Sophie Bornée"
       ]
     }
