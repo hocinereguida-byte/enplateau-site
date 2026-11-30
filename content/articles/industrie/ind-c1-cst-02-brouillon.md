@@ -11,7 +11,7 @@ lecture_principale: "operations-organisation"
 statut_editorial: "prepublication"
 published: true
 publication_date: "2026-10-27T15:00:00+01:00"
-updated_date: "2026-11-26"
+updated_date: "2026-11-30"
 mise_en_avant: "standard"
 affichage_accueil: "automatique"
 affichage_rubrique: "automatique"
@@ -21,23 +21,25 @@ tag_3: "Maintenance"
 tag_4: "Qualité industrielle"
 tag_5: "Organisation des opérations"
 source_notice: "Les personnages, les propos, les événements et les chiffres sont fictifs."
-methodology_specific: "V9.2 — manuscrit figé et GO utilisateur pour préproduction uniquement. Source https://docs.google.com/document/d/1-ekpGzW9BFNRFKCE6XUzc_LZRwGQ6o99BLVYsn1k4zs/edit ; PV https://docs.google.com/document/d/1fPhOXEeT4M0if7BqsC5LkYNyKblSqqNsC8dqJ6FC-kc/edit ; avenant de figeage. Matrice 144 critères : 115 C / 14 PC / 0 NC / 6 NV / 9 NA. 136 prises de parole, 0 intertitres, 8 séparateurs. 12648 caractères du corps hors séparateurs et signature. Dérogation de longueur spécifique accordée, réserves de densité maintenues. Visas littéraire, D1 et singularité sur périmètre comparé favorables ; D2 favorable sous hypothèses et limites. Tests externes, intercycles exhaustifs et rendu visuel à contrôler. Aucun bon à publier ; historique préservé."
-source_document_url: "https://docs.google.com/document/d/1-ekpGzW9BFNRFKCE6XUzc_LZRwGQ6o99BLVYsn1k4zs/edit"
-source_document_version: "V9.2"
-validation_narrative: "Visa littéraire interne favorable — 26-11-2026"
-validation_documentaire: "D1 favorable ; D2 favorable sous hypothèses et limites — https://docs.google.com/document/d/1fPhOXEeT4M0if7BqsC5LkYNyKblSqqNsC8dqJ6FC-kc/edit"
+methodology_specific: "Oscar Sansfroid V10.0, manuscrit définitif figé sous réserves le 30 novembre 2026 après microcorrection autorisée. Visa littéraire interne (comité simulé) 95/100 ; D1 favorable ; D2 favorable sous hypothèses et réserves ; singularité favorable ciblée. Audit différentiel 144 critères : 116 C, 13 PC, 0 NC, 6 NV, 9 NA. 9 975 caractères hors séparateurs et signalétique, 152 paragraphes corps et intertitres, 5 intertitres, 60 répliques historiques ; dérogation motivée de 975 caractères acceptée. Réserves : tests lecteurs externes, lecture humaine à voix haute, dossier préparatoire incomplet, revue intercycles non exhaustive, sécurité réelle et faisabilité professionnelle non certifiées. GO technique préproduction uniquement ; aucun bon à publier public."
+source_document_url: "https://docs.google.com/document/d/1dlXuJoIMA7mOc1UYIX-Tb-jicWK_M5tlAqI4WLbwSPs/edit"
+source_document_version: "V10.0"
+validation_narrative: "Visa littéraire interne (comité simulé) 95/100 — 30-11-2026"
+validation_documentaire: "D1 favorable ; D2 favorable sous hypothèses et réserves — https://docs.google.com/document/d/1dYnyLTw2IbekbhaRjdOVyQvk1t58g0lr7FhAEwpUIcc/edit"
 autorisation_publication: "preproduction_uniquement"
 genre_narratif: "chronique"
 code_editorial: "IND-C1-CST-02"
 perspective_principale: "operations-organisation"
 unite_programmation: "IND-C1-CST"
 signature_auteur: "Oscar Sansfroid"
-validation_document_url: "https://docs.google.com/document/d/1fPhOXEeT4M0if7BqsC5LkYNyKblSqqNsC8dqJ6FC-kc/edit"
+validation_document_url: "https://docs.google.com/document/d/1dYnyLTw2IbekbhaRjdOVyQvk1t58g0lr7FhAEwpUIcc/edit"
 seo:
   image_alt: "Photographie minimaliste d’un espace industriel consacré à la maintenance."
 ---
 
 Par Oscar Sansfroid
+
+## Trente-six heures sans perdre une minute
 
 Lundi matin, Philippe Lâche, directeur de l'usine, a réuni Sophie Bornée, sa responsable de production, et Malik Agasse, son responsable maintenance.
 
@@ -51,27 +53,9 @@ Un client attend sa livraison jeudi. Philippe aimerait que tout le monde fasse u
 
 — Pour lui expliquer comment je suis mort.
 
-Philippe n'a pas rigolé. Il a sorti le planning de production.
+Philippe n'a pas rigolé. Il fallait trente-six heures d'affilée.
 
-— Il vous faut combien de temps, exactement ?
-
-— Trente-six heures.
-
-— D'affilée ?
-
-— Oui.
-
-Philippe prend sa calculatrice.
-
-— Six interventions de six heures, ça ferait trente-six heures.
-
-— Oui.
-
-— Bon.
-
-— Et il faudrait démonter et remonter la machine à chaque fois.
-
-Philippe efface son calcul.
+Philippe sort sa calculatrice. Six fois six heures. Malik lui rappelle qu'il faudra démonter et remonter la machine à chaque fois. Philippe efface son calcul.
 
 — Et trois fois douze heures ?
 
@@ -79,79 +63,33 @@ Malik regarde Sophie.
 
 — Il va tous nous les faire ?
 
-Sophie récupère le planning.
-
-— Si on démarre la réparation jeudi après le départ du camion ?
+Sophie propose de commencer jeudi, après le départ du camion.
 
 — Ça fait trois semaines que tu me dis jeudi.
 
 — Oui, mais là, c'est jeudi.
 
-Malik se lève.
-
 — Prévenez-moi quand vous aurez choisi votre jeudi.
-
-Philippe lui demande de se rasseoir. La réunion n'est pas terminée.
-
----
-
-Depuis trois semaines, la machine fabrique des pièces dont une partie est inutilisable.
 
 J'ai demandé à Malik de m'expliquer précisément ce qui déconne. J'ai pris des notes pendant quatre minutes. En les relisant, j'ai compris pourquoi j'étais journaliste et lui responsable maintenance.
 
 En gros, la machine ne fabrique plus les pièces aux bonnes dimensions. Pour régler le problème, Malik doit en démonter une bonne partie.
 
-La première semaine, Sophie a demandé aux ouvriers de vérifier davantage de pièces.
+## Une usine qui optimise ses déchets
 
-La deuxième, elle s'est aperçue que les ouvriers passaient de plus en plus de temps à les vérifier.
+La première semaine, Sophie a demandé davantage de contrôles. La deuxième, les ouvriers produisaient moins. Contrôler plus vite risquait de laisser passer des pièces ratées.
 
-— Pourquoi vous en faites moins ?
-
-— Parce qu'on les contrôle.
-
-— Vous pouvez pas les contrôler plus vite ?
-
-— Si on les contrôle plus vite, on risque de laisser passer des pièces ratées.
-
-— Bon. Continuez comme ça.
-
-Une heure plus tard, Sophie est revenue.
-
-— Vous en êtes à combien ?
-
-L'ouvrier lui a montré les pièces qu'il venait de vérifier.
-
-— Celles-là, elles sont bonnes ?
-
-— Non.
-
-— Et celles-là ?
-
-— Non plus.
+Sophie demande à voir les pièces vérifiées. Les premières sont mauvaises. Les suivantes aussi.
 
 — Putain, mais montrez-moi les bonnes !
 
-Il lui a montré une petite caisse.
-
-Sophie est repartie sans rien dire.
+Un ouvrier lui montre une petite caisse.
 
 La troisième semaine, elle a fait rapprocher la benne de la machine. Les ouvriers perdaient trop de temps à traverser l'atelier pour jeter les pièces ratées.
 
-Philippe est venu constater l'amélioration.
-
-— Vous avez gagné du temps ?
-
-— Oui.
-
-— Excellent ! Prenez une photo.
-
-— De quoi ?
-
-— De la nouvelle organisation.
+Philippe, ravi du temps gagné, demande une photo de la nouvelle organisation.
 
 Sophie photographie la benne.
-
-Philippe regarde la photo.
 
 — Attendez, on voit toutes les pièces ratées.
 
@@ -165,39 +103,17 @@ Malik découvre la photo.
 
 — Vous voulez que je vous installe une deuxième benne ? On pourrait doubler les résultats.
 
-— Malik, s'il te plaît...
+Sophie connaît pourtant son boulot. Le client menace de changer de fournisseur. Elle croit encore pouvoir sauver sa livraison de jeudi.
 
----
-
-Sophie connaît pourtant son boulot. Et si elle s'obstine à faire tourner cette machine, c'est qu'elle croit encore pouvoir sauver sa livraison de jeudi.
-
-Le client a déjà menacé de changer de fournisseur. Chaque heure d'arrêt, c'est autant de pièces qu'elle ne pourra pas fabriquer.
-
-Alors elle s'accroche.
-
-Un ouvrier vient lui signaler que les pièces sont de plus en plus mauvaises.
-
-— T'en as combien de bonnes ?
-
-— Pas beaucoup.
-
-— Mais t'en as ?
-
-— Oui.
-
-— Bon. Continue.
+Un ouvrier lui signale qu'il fabrique de moins en moins de bonnes pièces. Comme il en a encore quelques-unes, Sophie lui dit de continuer.
 
 Quelques heures plus tard, Sophie lui demande pourquoi la benne est déjà pleine.
-
-L'ouvrier la regarde.
 
 — Tu veux que je réponde ?
 
 — Non.
 
-En réunion, Philippe présente le nombre d'heures pendant lesquelles la machine a tourné.
-
-Sophie présente le nombre de pièces qu'on peut réellement livrer au client.
+En réunion, Philippe présente les heures de marche de la machine. Sophie, les pièces réellement livrables.
 
 — Il ne faudrait pas que les problèmes de qualité nous empêchent de voir les résultats de production, explique Philippe.
 
@@ -211,43 +127,21 @@ Dans le compte rendu de la réunion, le chiffre de Philippe figure en première 
 
 Celui de Sophie est en annexe, à la fin du document.
 
-Malik demande quand il pourra réparer sa machine.
-
-— Il faut d'abord qu'on mesure les conséquences de l'arrêt, répond Philippe.
+Malik demande quand il pourra réparer. Philippe veut mesurer les conséquences de l'arrêt.
 
 — Et les conséquences de pas l'arrêter ?
 
-— Vous voyez bien qu'on est en train d'en parler !
-
-Sophie intervient.
-
-— Attendez jeudi. Après, je vous la laisse.
-
-Malik se tourne vers elle.
+Sophie lui demande d'attendre jeudi.
 
 — Tu me la laisses dans quel état ?
 
----
+## Jeudi, avec ou sans les pièces
 
-Mardi matin, Sophie reçoit les résultats du dernier lot.
-
-Près d'une pièce sur deux n'a pas passé le contrôle.
-
-— C'est pas possible. Refaites les contrôles.
-
-Les ouvriers refont les contrôles.
+Mardi matin, près d'une pièce sur deux du dernier lot n'a pas passé le contrôle. Sophie fait refaire les mesures.
 
 Même résultat.
 
-— Vous avez utilisé le même appareil ?
-
-— Non.
-
-— Pourquoi ?
-
-— Parce que la dernière fois, tu nous as demandé d'en utiliser un autre.
-
-Sophie récupère les résultats.
+Les ouvriers avaient même changé d'appareil, à sa demande.
 
 Elle compte les bonnes pièces qu'elle a en stock, celles qui manquent et les heures qui restent avant jeudi.
 
@@ -257,21 +151,9 @@ Je connais assez bien ce réflexe. C'est comme quand on consulte son compte banc
 
 Malheureusement pour Sophie, sa calculatrice fonctionne parfaitement.
 
-Elle retourne dans l'atelier.
-
-— Vous pensez pouvoir en sortir combien d'ici jeudi ?
-
-L'ouvrier lui donne une estimation.
-
-— Même en tournant sans arrêt ?
-
-— Oui.
-
-— Et en allant un peu plus vite ?
+Un ouvrier lui confirme que même sans arrêt, il n'y aura pas assez de bonnes pièces jeudi. Sophie lui demande d'aller plus vite.
 
 — Sophie, si on va plus vite, on en rate davantage.
-
-Elle ne répond pas.
 
 — Tu veux qu'on continue ?
 
@@ -279,9 +161,7 @@ Sophie regarde la benne.
 
 — Attends.
 
-Elle retourne dans son bureau avec les chiffres qu'elle avait déjà.
-
-Cette fois, il faut bien se rendre à l'évidence : même en faisant tourner la machine jusqu'au départ du camion, la commande restera incomplète.
+Dans son bureau, Sophie pose les résultats à côté du planning du lundi. Elle avait entouré le départ du camion.
 
 En gros, si Sophie arrête la machine, elle ne livre pas toute la commande jeudi. Si elle continue, elle ne livre pas toute la commande jeudi non plus, mais elle remplit encore quelques bennes.
 
@@ -293,43 +173,23 @@ Sophie aussi.
 
 Elle va maintenant devoir leur expliquer qu'il faut absolument arrêter.
 
----
+Sophie demande à Malik combien de temps il lui faudra pour la réparation. Trente-six heures, si tout se passe bien.
+
+## Un euro cinquante et une machine à l'arrêt
 
 Dans cette usine, Sophie peut arrêter la production si elle ne peut plus garantir la qualité des pièces.
 
 En revanche, c'est normalement à Philippe de donner le feu vert pour les trente-six heures de réparation.
 
-Elle appelle le directeur.
-
-Une fois.
-
-Deux fois.
-
-Trois fois.
-
-Pas de réponse.
-
-Malik passe devant son bureau.
-
-— Tu peux toujours la réparer en trente-six heures ?
-
-— Si tout se passe bien.
+Elle appelle Philippe trois fois. Pas de réponse.
 
 — Alors tu l'arrêtes.
-
-Malik ne bouge pas.
 
 — Maintenant ?
 
 — Maintenant. Et tu commences la réparation.
 
-— T'as vu avec Philippe ?
-
-— Non.
-
-— Ah.
-
-— Quoi, « ah » ?
+Malik lui demande si Philippe est au courant. Non.
 
 — C'est toi qui me demandes de l'arrêter ou c'est toi qui m'autorises à la démonter ?
 
@@ -337,21 +197,13 @@ Malik ne bouge pas.
 
 — Tu peux me le mettre par écrit ?
 
-Sophie le regarde.
-
 — Ça fait trois semaines que tu me casses les couilles pour réparer cette machine.
 
 — Oui, mais ça fait aussi trois semaines que Philippe dit non.
 
-Elle ouvre sa messagerie.
-
-Elle confirme par écrit qu'elle prend la décision d'arrêter la production et de lancer la réparation.
+Sophie ouvre sa messagerie. Elle confirme par écrit qu'elle prend la décision d'arrêter la production et de lancer la réparation.
 
 Malik lit le message sur son téléphone.
-
-— C'est bon ? demande Sophie.
-
-— Oui.
 
 — Tu veux que je prévienne ta femme aussi ?
 
@@ -359,45 +211,15 @@ Malik lit le message sur son téléphone.
 
 Quelques minutes plus tard, la machine s'arrête.
 
-Un ouvrier retire ses protections auditives. Son collègue lui demande ce qui se passe.
-
 Malik coupe les alimentations de la machine et les bloque pour que personne ne puisse la remettre en marche pendant qu'il travaille dessus.
 
 Puis il ouvre le capot.
 
-Pour la première fois depuis trois semaines, il peut enfin faire son boulot.
+Philippe apprend l'arrêt par un ouvrier. Sophie lui dit qu'elle l'a appelé trois fois. Il regarde son téléphone. Trois appels manqués. Il avait coupé la sonnerie.
 
----
+Il n'était pas avec un client. Une opératrice avait déclaré neuf euros de frais de déplacement pour un plafond interne de sept euros cinquante.
 
-Philippe apprend l'arrêt par un ouvrier.
-
-Il descend dans l'atelier.
-
-— Qui a décidé ça ?
-
-— Moi, répond Sophie.
-
-— Sans me prévenir ?
-
-— Je vous ai appelé trois fois.
-
-Philippe consulte son téléphone.
-
-Trois appels manqués.
-
-— J'avais coupé la sonnerie.
-
-— Vous étiez avec un client ?
-
-— Non. J'avais un problème avec la comptabilité.
-
-Une opératrice avait déclaré neuf euros de frais de déplacement alors que l'entreprise avait fixé une limite à sept euros cinquante.
-
-La comptable estimait que, pour un euro cinquante, on pouvait laisser passer.
-
-Philippe n'était pas de cet avis.
-
-Il a demandé à voir la note de frais, puis le règlement, puis les précédentes notes de frais de l'opératrice.
+La comptable voulait laisser passer l'euro cinquante. Philippe a réclamé la note, le règlement et les précédentes notes de frais.
 
 — Philippe, ça va me prendre un temps fou de ressortir tout ça.
 
@@ -407,13 +229,11 @@ Il a demandé à voir la note de frais, puis le règlement, puis les précédent
 
 — C'est une question de principe.
 
-La comptable a repris ses recherches.
-
 Vingt-trois minutes plus tard, Philippe avait obtenu gain de cause.
 
 J'ai calculé que ça lui faisait trois euros quatre-vingt-onze de l'heure.
 
-J'étais assez fier de mon calcul. Personne ne m'avait demandé de le faire.
+J'ai refait le calcul pour être certain. J'avais moi aussi commencé à perdre du temps avec cet euro cinquante.
 
 — Vous avez récupéré combien ? demande Sophie.
 
@@ -421,21 +241,7 @@ J'étais assez fier de mon calcul. Personne ne m'avait demandé de le faire.
 
 — Bon. Ben nous, on va vous coûter un peu plus cher.
 
-Philippe range son téléphone.
-
-— Vous savez ce que représente ce client pour nous ?
-
-— Oui.
-
-— Vous savez ce qui se passera s'il s'en va ?
-
-— Oui.
-
-— Et vous arrêtez quand même la machine ?
-
-Sophie lui tend les résultats du dernier lot.
-
-Philippe les consulte.
+Philippe rappelle l'importance du client. Sophie lui tend les résultats du dernier lot.
 
 — On ne pourra pas livrer jeudi ?
 
@@ -445,17 +251,11 @@ Philippe les consulte.
 
 — Même en continuant.
 
-Philippe regarde l'atelier.
-
 — Putain...
-
-Pendant quelques secondes, personne ne parle.
 
 Il reprend les résultats.
 
 — Sur le fond, je comprends votre décision.
-
-— Tant mieux.
 
 — Mais sur la méthode, on a un problème.
 
@@ -463,39 +263,19 @@ Sophie désigne Malik, penché sur la machine.
 
 — Lui aussi. Il est en train de le régler.
 
-Philippe remonte dans son bureau.
+Dans son bureau, Philippe félicite ses équipes par écrit pour avoir réagi rapidement et précise que l'arrêt a été décidé sans son accord.
 
-Il rédige un compte rendu dans lequel il félicite ses équipes pour avoir réagi rapidement et précise que l'arrêt a été décidé sans son accord.
+## Le client envisage d'élargir ses consultations
 
----
+Le commercial doit annoncer au client que sa livraison sera incomplète jeudi. Sur sa feuille de mots interdits : « panne », « retard ». Il a même barré « malheureusement ».
 
-Pendant ce temps, le commercial doit annoncer au client qu'il ne recevra pas toute sa commande jeudi.
-
-Il s'est préparé une feuille avec les mots qu'il peut utiliser et ceux qu'il doit éviter.
-
-« Panne » figure dans la deuxième colonne.
-
-« Retard » aussi.
-
-Il a même barré « malheureusement », qu'il trouve trop négatif.
-
-Il prend son téléphone.
-
-— Nous avons décidé de prendre des mesures exceptionnelles pour sécuriser la qualité de votre commande.
-
-— Vous livrez jeudi ?
-
-— Nous avons décidé de privilégier la qualité.
-
-— Donc j'aurai pas toute ma commande jeudi ?
+Au téléphone, il explique qu'ils privilégient la qualité. Le client en déduit qu'il n'aura pas toute sa commande jeudi.
 
 — C'est vous qui le dites.
 
 — Ben oui, puisque vous voulez pas le dire !
 
-Le commercial regarde sa feuille.
-
-— Ce que je peux vous assurer, c'est que nos équipes sont pleinement mobilisées.
+Le commercial assure que les équipes sont pleinement mobilisées.
 
 — Je m'en fous. Il me faut des pièces. Mes équipes aussi sont mobilisées. Et sans vos pièces, elles vont bientôt se retrouver à rien foutre.
 
@@ -503,13 +283,7 @@ Le commercial retourne sa feuille.
 
 Il n'a rien écrit au dos.
 
-— Je pourrai avoir le reste de ma commande quand ?
-
-— Nous travaillons actuellement à fiabiliser le calendrier.
-
-— À quoi ?
-
-— À vous donner une date fiable.
+Pour le reste de la commande, le commercial travaille à fiabiliser le calendrier. À donner une date fiable, quoi.
 
 — Très bien. Pendant que vous cherchez une date, je vais chercher un autre fournisseur.
 
@@ -521,27 +295,17 @@ Le commercial rédige son compte rendu :
 
 Il classe le dossier dans les relations à consolider.
 
----
-
 Trente-six heures plus tard, la machine est réparée.
 
 Malik vérifie que tout est remonté correctement et que la machine peut redémarrer sans danger. Puis il fait fabriquer quelques pièces d'essai, les contrôle et apporte les résultats à Sophie.
 
-— C'est bon ?
-
-— C'est bon.
-
-— T'es sûr ?
-
-Malik récupère la feuille.
+Sophie lui demande s'il est sûr. Malik récupère la feuille.
 
 — Attends, je vais refaire les contrôles.
 
 — Non !
 
-Il sourit.
-
-Sophie aussi.
+Ils sourient tous les deux.
 
 Dans l'atelier, la machine fabrique enfin des pièces aux bonnes dimensions. Certaines des pièces ratées pourront être récupérées. Les autres finiront à la benne.
 
@@ -551,39 +315,21 @@ Malgré la reprise de la production, l'usine ne pourra pas livrer toute la comma
 
 Et personne ne sait encore si le client passera la suivante.
 
----
-
-Quelques jours plus tard, Philippe réunit ses équipes pour faire le bilan.
-
-Il félicite Malik pour son professionnalisme, Sophie pour son courage et le commercial pour avoir réussi à maintenir le contact avec le client.
+Quelques jours plus tard, Philippe félicite Malik pour son professionnalisme, Sophie pour son courage et le commercial pour avoir maintenu le contact avec le client.
 
 — Je crois qu'on a tous démontré notre capacité à prendre des décisions difficiles.
-
-Malik lève la main.
 
 — Moi, ça fait trois semaines que je demandais qu'on l'arrête.
 
 — Et vous avez eu raison d'insister, Malik.
 
-Philippe rappelle ensuite qu'il faut savoir prendre des décisions rapidement.
-
-Sophie commence à sourire.
-
-— Qu'est-ce qu'il y a ? lui demande Philippe.
+Philippe rappelle qu'il faut décider rapidement. Sophie sourit. Il lui demande pourquoi.
 
 — Rien. Continuez.
 
-Le directeur annonce qu'il faut désormais mieux définir qui a le droit de décider quoi.
+Philippe charge Sophie de rédiger une procédure pour définir qui a le droit de décider quoi.
 
-Une nouvelle procédure sera donc rédigée.
-
-Sophie en est chargée.
-
-Quelques jours plus tard, elle remet le document à Philippe.
-
-Il le parcourt attentivement.
-
-Tout lui paraît satisfaisant jusqu'à une ligne.
+Quelques jours plus tard, elle lui remet le document. Tout lui paraît satisfaisant jusqu'à une ligne.
 
 Responsable des décisions : Philippe Lâche
 
