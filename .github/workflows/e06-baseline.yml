@@ -1,0 +1,20 @@
+name: E06 baseline SHA-256
+on:
+  push:
+    branches: [e06-empreintes-source-20261130]
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+        working-directory: media-prototype
+      - name: Compute baseline from unmodified corpus
+        working-directory: media-prototype
+        run: node scripts/check-frozen-corpus.mjs --snapshot
