@@ -1,3 +1,4 @@
+import {formatOf,formatLabels} from './editorial-formats.mjs';
 export const cycleCatalogue = [
   {
     "code": "immobilier",
@@ -596,18 +597,14 @@ export const publicCycleScope = (code: string): string =>
   editorialCycleScopes[canonicalCycleCode(code)] ?? publicCycleTechnicalLabel(code);
 
 export const publicPerspectiveLabel = (code: string): string => publicPerspectives[code]?.label ?? readings[code] ?? code;
-export const publicGenreLabel = (data: any): string =>
-  data.format === 'regard-croise' ? 'Le fond du problème'
-    : genreOf(data) === 'chronique' ? 'Raisons et déraisons'
-    : genreOf(data) === 'grand-entretien' ? 'Les interrogatoires'
-    : narrativeGenres[genreOf(data) || ''] || 'Fiction économique';
+export const publicGenreLabel = (data: any): string => formatLabels[formatOf(data) ?? ''] || 'Fiction économique';
 
 // V6 : Perspectives éditoriales. Conserver les identifiants historiques pour la stabilité des URL.
 export const perspectives = readings;
 export const narrativeGenres: Record<string, string> = {
-  'grand-entretien': 'Les interrogatoires',
-  recit: 'Raisons et déraisons',
-  chronique: 'Raisons et déraisons',
+  'grand-entretien': 'Les Petits Entretiens',
+  recit: 'Sur le terrain',
+  chronique: 'Sur le terrain',
 };
 export const perspectiveOf = (data: any): string =>
   data.format === 'regard-croise' ? '' : (data.perspective_principale || data.lecture_principale || '');
