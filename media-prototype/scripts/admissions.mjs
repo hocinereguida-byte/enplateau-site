@@ -3,7 +3,7 @@ import {grandInterviewAdmissions} from '../src/lib/editorial-admissions.mjs';
 
 export function validateAdmissions(entries, protectedPreview=false){
  assert(Array.isArray(entries)&&entries.length<=15,'Registre E07.2 invalide ou quota dépassé');
- if(entries.length)assert(protectedPreview,'Admission interdite : confirmer un dépôt privé et un aperçu authentifié avant le build (SDA_PROTECTED_PREVIEW=1). Ce signal ne remplace pas un contrôle d’accès.');
+ for(const a of entries)assert(protectedPreview||(a?.previewExposure==='public_non_indexee'&&typeof a.previewExposureAuthorization==='string'&&a.previewExposureAuthorization.trim()),'Admission interdite : aperçu protégé ou autorisation explicite individuelle de préproduction publique requise.');
  const paths=new Set(),codes=new Set(),angles=new Set();
  for(const a of entries){
   assert(a&&typeof a==='object','Entrée d’admission invalide');

@@ -33,3 +33,7 @@ Avant tout dépôt de texte non public : vérifier la visibilité privée du dé
 Recette d’admission : exécuter `npm run build` et la recette de préproduction ; comparer chaque paragraphe rendu à la source, vérifier sommaire, liens, accès anonyme et ergonomie mobile/desktop. Ne pas attribuer automatiquement les répliques ; toute attribution doit être relue. Aucun article artificiel de démonstration ni publication publique.
 
 La consultation d’un Grand Entretien admis en préproduction ne requiert pas de date fictive de publication. Les traitements de dialogue historiques par alternance sont désactivés pour ce format. La recette statique E07.2 compare le texte intégral rendu, le sommaire, la signature, la notice, les références et les principales routes. La recette réelle mobile/desktop et le contrôle d’accès restent séparés.
+
+## E07.3 — Dérogation individuelle de préproduction
+
+GO direction du 1er décembre 2026 : le premier Grand Entretien peut être diffusé dans la préproduction accessible sans authentification, non indexable. Le registre conserve l'autorisation individuelle explicite ; elle ne s'applique pas aux autres manuscrits. L'annexe interne est exclue, le statut reste prepublication et l'autorisation preproduction_uniquement. Aucun bon à publier définitif.
