@@ -24,6 +24,7 @@ jobs:
       - run: npm run build
       - run: node scripts/check-preview.mjs
       - run: node scripts/check-ux-v7-visual.mjs
+      - run: node scripts/check-home-v8.mjs
       - name: Vérifier la mosaïque et son étanchéité
         run: |
           node --input-type=module <<'JS'
@@ -31,7 +32,7 @@ jobs:
           import assert from 'node:assert/strict';
           const html=fs.readFileSync('dist/media/index.html','utf8');
           assert(html.includes('ux-v7-mosaique-v01-20261201'),'Révision UX V7 absente');
-          assert(html.includes('class="ux7-mosaic"'),'Mosaïque absente');
+          assert(html.includes('class="ux7-mosaic ux8-mosaic"'),'Mosaïque absente');
           const count=[...html.matchAll(/data-ux7-card="(?:lead|photo|text)"/g)].length;
           assert.equal(count,7,'Sept cartes d’articles attendues');
           assert(html.includes('name="robots" content="noindex,nofollow"'),'Préproduction indexable');
