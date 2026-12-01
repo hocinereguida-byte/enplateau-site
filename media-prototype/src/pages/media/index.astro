@@ -9,6 +9,9 @@ import MediaHeader from '../../components/MediaHeader.astro';
 const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)).sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
 const {featured,latest}=selectHomeArticles(articles);
 const selection=[...(featured?[featured]:[]),...latest];
+// Réservations UX uniquement : aucune citation n'est injectée avant visa et rattachement.
+// Cette collection sera remplacée par le référentiel commun lors de son admission.
+const homePunchlines: ReadonlyArray<{text:string;author:string;href:string}> = [];
 // Les Regards croisés figés sous réserves restent distincts du registre des fictions définitives.
 const previewAnalyses=siteSettings.environment==='preview'&&!siteSettings.indexable
  ? articles.filter(a=>a.data.format==='regard-croise'&&a.data.statut_editorial==='prepublication'&&a.data.autorisation_publication==='preproduction_uniquement') : [];
@@ -55,7 +58,9 @@ html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12
    const format=publicGenreLabel(a.data);
    const photo=!!a.data.hero_image&&a.data.affichage_accueil!=='titre'&&(index===0||index===3||a.data.affichage_accueil==='photo');
    const variant=index===0?'lead':photo?'photo':'text';
-   return <article class={`ux7-tile ux7-${variant} ux7-tone-${index%4}`} data-ux7-card={variant}>
+   const slot=index===1?0:index===4?1:-1;
+   const punchline=slot>=0?homePunchlines[slot]:undefined;
+   return <><article class={`ux7-tile ux7-${variant} ux7-tone-${index%4}`} data-ux7-card={variant}>
     {photo&&<img class="ux7-photo-image" src={a.data.hero_image!} alt={String(a.data.image_alt??a.data.seo?.image_alt??'')} loading={index===0?'eager':'lazy'} decoding="async"/>}
     <div class="ux7-tile-copy">
      <p class="ux7-kicker">{format} <span aria-hidden="true">/</span> {cycleLabel(a.data.cycle)}</p>
@@ -63,7 +68,9 @@ html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12
      {index===0&&a.data.summary&&<p class="ux7-deck">{a.data.summary}</p>}
      <div class="ux7-byline">{a.data.signature_auteur&&<span>{a.data.signature_auteur}</span>}<span aria-hidden="true">↗</span></div>
     </div>
-   </article>;
+   </article>{punchline&&<article class="ux7-tile ux7-punchline" aria-label="Punchline">
+    <div class="ux7-tile-copy"><p class="ux7-kicker">Punchline</p><blockquote>{punchline.text}</blockquote><div class="ux7-byline"><span>{punchline.author}</span><a href={punchline.href} aria-label="Consulter la punchline">↗</a></div></div>
+   </article>}</>;
  })}
  </div>
  {!selection.length&&<p>Les premières publications apparaîtront ici dès leur mise à disposition.</p>}
@@ -137,6 +144,9 @@ html body.ux7-home .sda-v5-intro p{color:#4b4945!important}
 .ux7-tile h3 a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 .ux7-deck{font:400 16px/1.5 'IBM Plex Sans',Arial,sans-serif!important;color:inherit!important;margin:0!important}
 .ux7-byline{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px;border-top:1px solid currentColor;font:600 13px/1.5 'IBM Plex Sans',Arial,sans-serif!important}
+.ux7-punchline{background:#242522;color:#fff;grid-column:span 4}
+.ux7-punchline blockquote{margin:0!important;padding:0!important;border:0!important;color:inherit!important;font:650 clamp(25px,3vw,39px)/1.13 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.035em;overflow-wrap:anywhere}
+.ux7-punchline a{color:inherit!important}
 .ux7-explore{border-top:1px solid #201f1e;margin-top:30px}
 .ux7-explore>summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font:700 clamp(20px,3vw,30px)/1.2 'Space Grotesk',Arial,sans-serif!important;list-style:none}
 .ux7-explore>summary::-webkit-details-marker{display:none}
