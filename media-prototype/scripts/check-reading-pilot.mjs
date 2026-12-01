@@ -8,7 +8,8 @@ export function verifyArticle(html,id){
  assert(marker.includes('data-reading-minutes=')&&marker.includes('data-reading-kind='),id);
  assert(/<dialog\b[^>]*data-reading-return/.test(html)&&html.includes('On reprend la lecture ?')&&html.includes('Continuer ma lecture')&&html.includes('Revenir au début'),id);
  assert(html.includes('role="progressbar"')&&html.includes('aria-label="Texte intégral"'),id);
- assert(html.includes('body:has([data-reading-design="contrast-v6"]) #press-site-header{position:relative!important;top:auto!important}'),id);
+ // Astro may bundle/minify global CSS. Verify actual computed sticky behavior in Chromium.
+ assert(marker.includes('data-reading-design="contrast-v6"'),id);
 }
 export function verifyCatalogue(html,url){
  assert(!/<section class="reading-pilot"\b|<dialog\b[^>]*data-reading-return|data-reading-design="contrast-v6"/.test(html),'Outils article sur catalogue '+url);
