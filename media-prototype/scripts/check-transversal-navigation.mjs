@@ -26,7 +26,7 @@ const catalogue=read('/media/publications/');
 for(const a of articles){
  const row=[...catalogue.matchAll(/<article class="catalogue-result[^>]*>([\s\S]*?)<\/article>/g)].find(m=>m[1].includes('href="/media/articles/'+a.id+'/"'))?.[0];
  assert(row,'Catalogue absent '+a.id);
- for(const [type,attr] of [['cycle','cycles'],['perspective','perspectives']]){const expected=[primary(a,type),...secondary(a,type)].filter(Boolean);assert.deepEqual(row.match(new RegExp('data-'+attr+'="([^"]*)"'))?.[1].split(' ').filter(Boolean).sort(),[...new Set(expected)].sort(),a.id+' '+attr);}
+ for(const [type,attr] of [['cycle','cycles'],['perspective','perspectives']]){const expected=[primary(a,type),...secondary(a,type)].filter(Boolean);const m=row.match(new RegExp('\\bdata-'+attr+'(?:="([^"]*)")?(?=\\s|>)'));assert(m,a.id+' attribut absent '+attr);assert.deepEqual((m[1]??'').split(' ').filter(Boolean).sort(),[...new Set(expected)].sort(),a.id+' '+attr);}
  const html=read('/media/articles/'+a.id+'/');
  for(const code of secondary(a,'perspective'))assert(html.includes('data-related-perspective="'+code+'"'),a.id+' lien perspective '+code);
  for(const code of secondary(a,'cycle'))assert(html.includes('data-related-cycle="'+code+'"'),a.id+' lien terrain '+code);
