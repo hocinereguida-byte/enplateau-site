@@ -29,6 +29,11 @@ jobs:
         run: npm run build
       - name: Verify unlisted reading trial and preproduction route guards
         run: node scripts/check-preview.mjs
+      - name: Verify reading pilot in Chromium (mobile and desktop)
+        run: |
+          npm install --no-save --package-lock=false --no-audit --no-fund playwright
+          npx playwright install chromium --with-deps
+          node scripts/check-reading-pilot-browser.mjs
       - name: Assert deployment manifest and article generated
         run: |
           test -s dist/deployment.json

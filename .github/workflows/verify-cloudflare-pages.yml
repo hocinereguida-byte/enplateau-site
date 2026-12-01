@@ -80,6 +80,14 @@ jobs:
                       sleep 20
                       continue
                     fi
+                    pilotControl=$(mktemp)
+                    if ! curl --fail --silent --show-error --location --max-time 20 "${BASE_URL}${GE}?check=${EXPECTED_SHA}" -o "$pilotControl" ||
+                       ! (cd media-prototype && node scripts/check-reading-pilot.mjs "$page" "$pilotControl"); then
+                      rm -f "$pilotControl" "$home" "$page"
+                      sleep 20
+                      continue
+                    fi
+                    rm -f "$pilotControl"
                     echo "Grand Entretien vérifié : ${BASE_URL}${CAROLINE}" >> "$GITHUB_STEP_SUMMARY"
                     echo "Grand Entretien vérifié : ${BASE_URL}${CAROLINE}"
                   fi
