@@ -3,10 +3,5 @@ import registry from '../../../content/rubriques/illustrations.json';
 export const photoCycle=(cycle:string):string=>String((registry.cycles as Record<string,string>)[cycle]??'').trim();
 export const photoConversation=(cycle:string,conversation:string):string=>String((registry.conversations as Record<string,string>)[cycle+'_'+conversation]??'').trim();
 export const photoLecture=(lecture:string):string=>String((registry.lectures as Record<string,string>)[lecture]??'').trim();
-/** Le contenu possède toujours sa photo, indépendamment de son affichage dans une liste. */
-export const afficherPhotoListe=(article:any,zone:'accueil'|'rubrique',position:number):boolean=>{
- const choix=zone==='accueil'?article.affichage_accueil:article.affichage_rubrique;
- if(choix==='photo')return true;
- if(choix==='titre')return false;
- return article.mise_en_avant==='une'||article.mise_en_avant==='secondaire'||position===0;
-};
+/** UX V7 : aucun article illustré en liste. Les actifs et métadonnées sources sont conservés. */
+export const afficherPhotoListe=(_article:any,_zone:'accueil'|'rubrique',_position:number):boolean=>false;
