@@ -9,7 +9,7 @@ try{
  browser=await chromium.launch({headless:true});
  for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
   const page=await browser.newPage({viewport});let errors=[];page.on('pageerror',e=>errors.push(e.message));
-  await page.goto(base+pilot);await page.locator('[data-reading-pilot][data-ready]').waitFor();await page.evaluate(()=>document.fonts.ready);
+  await page.goto(base+pilot);await page.locator('[data-reading-pilot][data-ready]').waitFor({timeout:8000}).catch(async e=>{throw Error('Initialisation du pilote : '+JSON.stringify({errors,html:await page.locator('[data-reading-pilot]').count(),url:page.url()})+' ; '+e.message)});await page.evaluate(()=>document.fonts.ready);
   assert.equal(await page.locator('article h2').count(),8);assert.equal(await page.locator('article [data-grand-turn]').count(),242);
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Débordement horizontal');
   await page.locator('[data-reading-pilot] summary').click();await page.locator('[data-reading-pilot] nav a').nth(3).click();
