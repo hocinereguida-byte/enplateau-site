@@ -122,6 +122,26 @@ try{
    assert.equal(await page.locator('main [data-perspective-domain="'+code+'"]').innerText(),label);
    assert.equal(await page.locator('#press-site-header').evaluate(el=>getComputedStyle(el).position),'sticky');
   }
+  const ministry='/media/articles/action-publique/cmd-naf-14/';
+  const bus='/media/articles/mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio/';
+  for(const [url,href,kind] of [['/media/lectures/territoires-politiques-publiques/',ministry,'perspective'],['/media/cycles/action-publique/',bus,'cycle']]){
+   await page.goto(base+url);
+   const item=page.locator('[data-navigation-list="related"][data-navigation-kind="'+kind+'"] [data-navigation-link][href="'+href+'"]');
+   assert.equal(await item.count(),1);assert(await item.isVisible());
+   assert.equal(await page.locator('[data-navigation-list="primary"] [data-navigation-link][href="'+href+'"]').count(),0);
+   assert(await item.locator('xpath=ancestor::article').locator('.sda-related-reason').isVisible());
+   const columns=await page.locator('[data-navigation-list="related"]').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length);
+   assert.equal(columns,viewport.width===390?1:2);
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Débordement '+url);
+  }
+  await page.goto(base+'/media/publications/?lecture=territoires-politiques-publiques');
+  const ministryRow=page.locator('.catalogue-result').filter({has:page.locator('a[href="'+ministry+'"]')});
+  assert.equal(await ministryRow.count(),1);assert(await ministryRow.isVisible());assert(await ministryRow.locator('[data-associated-result]').isVisible());
+  await page.goto(base+'/media/publications/?cycle=action-publique');
+  const busRow=page.locator('.catalogue-result').filter({has:page.locator('a[href="'+bus+'"]')});
+  assert.equal(await busRow.count(),1);assert(await busRow.isVisible());assert(await busRow.locator('[data-associated-result]').isVisible());
+  await page.locator('#conversation').selectOption('C7');assert(!(await busRow.isVisible()),'Le sujet doit rester rattaché à son terrain propriétaire');
+  console.log('Navigation transversale '+viewport.width+'×'+viewport.height+' : groupes, liens, grille et filtres interactifs vérifiés.');
   assert.equal(errors.length,0,errors.join('; '));await page.close();
   console.log('UX taxonomies '+viewport.width+'×'+viewport.height+' : huit perspectives, menu, accueil, annuaire et destinations vérifiés.');
   console.log('UX V6 '+viewport.width+'×'+viewport.height+' : '+sample.length+' articles et '+catalogues.length+' pages de navigation contrôlés.');

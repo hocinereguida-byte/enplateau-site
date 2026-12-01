@@ -1,0 +1,44 @@
+---
+import {urlOf,publicGenreLabel,publicCycleLabel,publicCycleTechnicalLabel,publicPerspectiveLabel,readings,perspectiveOf,canonicalCycleCode,navigationRelation} from '../lib/editorial';
+import {afficherPhotoListe} from '../lib/photographies';
+const {items,kind,code,related=false}=Astro.props;
+---
+<div class="sda-related-list" data-navigation-list={related?'related':'primary'} data-navigation-kind={kind} data-navigation-code={code}>
+{items.map((a:any,i:number)=><article class="sda-related-card" data-navigation-article={a.id}>
+{a.data.hero_image&&afficherPhotoListe(a.data,'rubrique',i)&&<a class="sda-related-photo" href={urlOf(a.id)} tabindex="-1" aria-hidden="true"><img src={a.data.hero_image} alt="" loading="lazy"/></a>}
+<div class="sda-related-copy">
+<p class="sda-related-kicker">{publicGenreLabel(a.data)} · {a.data.format==='regard-croise'?'Analyse journalistique':'Fiction satirique'}</p>
+<h3><a data-navigation-link href={urlOf(a.id)}>{a.data.title}</a></h3>
+{a.data.summary&&<p class="sda-related-summary">{a.data.summary}</p>}
+<div class="sda-related-meta">
+{(kind==='perspective'||related)&&<span><strong>Terrain d’origine</strong><a href={'/media/cycles/'+canonicalCycleCode(a.data.cycle)+'/'}>{publicCycleLabel(a.data.cycle)}</a><small>{publicCycleTechnicalLabel(a.data.cycle)}</small></span>}
+{(kind==='cycle'||related)&&perspectiveOf(a.data)&&<span><strong>Perspective principale</strong><a href={'/media/lectures/'+perspectiveOf(a.data)+'/'}>{publicPerspectiveLabel(perspectiveOf(a.data))}</a><small>{readings[perspectiveOf(a.data)]}</small></span>}
+</div>
+{related&&<p class="sda-related-reason"><strong>Pourquoi ici ?</strong> {navigationRelation(a,kind,code)}</p>}
+</div>
+</article>)}
+</div>
+<style is:global>
+.sda-related-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0 34px}
+.sda-related-card{background:#fffefa;border:1px solid #ded8ce;min-width:0;display:flex;flex-direction:column}
+.sda-related-copy{padding:20px;display:flex;flex-direction:column;flex:1;min-width:0}
+.sda-related-photo{display:block;width:100%;aspect-ratio:16/9;overflow:hidden}
+.sda-related-photo img{width:100%;height:100%;object-fit:cover;display:block;margin:0}
+.sda-related-card h3{font:400 clamp(23px,2.4vw,30px)/1.24 Georgia,serif!important;margin:9px 0 12px!important;letter-spacing:-.02em!important;overflow-wrap:break-word}
+.sda-related-card h3 a{text-decoration:none}
+.sda-related-card h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.sda-related-card .sda-related-kicker{font:600 10px/1.5 'IBM Plex Mono',monospace!important;text-transform:uppercase;letter-spacing:.08em;color:#a34733;margin:0!important}
+.sda-related-card .sda-related-summary{font:400 15px/1.55 'IBM Plex Sans',Arial,sans-serif!important;color:#59564f;margin:0 0 16px!important}
+.sda-related-meta{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:auto;padding-top:12px;border-top:1px solid #ddd8ce}
+.sda-related-meta span{display:flex;flex-direction:column;min-width:0;gap:2px;max-width:100%;overflow-wrap:break-word}
+.sda-related-meta strong{font:600 10px/1.4 'IBM Plex Mono',monospace;color:#68645d;text-transform:uppercase;letter-spacing:.05em}
+.sda-related-meta a{font:600 14px/1.4 'IBM Plex Sans',Arial,sans-serif;text-underline-offset:3px}
+.sda-related-meta small{font:400 12px/1.4 'IBM Plex Sans',Arial,sans-serif;color:#666159}
+.sda-related-card .sda-related-reason{font:400 13px/1.5 'IBM Plex Sans',Arial,sans-serif!important;background:#f1ece3;border-left:2px solid #b94e39;padding:10px 12px;margin:14px 0 0!important;color:#514b43}
+.sda-navigation-section{scroll-margin-top:100px;margin:34px 0 40px}
+.sda-navigation-section h2{font-size:clamp(26px,3vw,37px)!important;margin:0 0 8px!important;line-height:1.2!important}
+.sda-navigation-section>p{font:400 15px/1.5 'IBM Plex Sans',Arial,sans-serif;color:#5d5951;margin:0 0 16px}
+.sda-navigation-jumps{display:flex;flex-wrap:wrap;gap:10px 20px;margin:16px 0 0;font:600 14px/1.5 'IBM Plex Sans',Arial,sans-serif}
+.sda-navigation-jumps a{text-underline-offset:4px}
+@media(max-width:700px){.sda-related-list{grid-template-columns:1fr;gap:12px}.sda-related-copy{padding:16px}.sda-related-card h3{font-size:23px!important}.sda-related-card .sda-related-summary{font-size:14px!important}.sda-navigation-section{margin:28px 0}.sda-related-photo{aspect-ratio:2/1}}
+</style>

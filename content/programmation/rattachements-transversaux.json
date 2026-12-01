@@ -1,0 +1,318 @@
+{
+  "schema": 1,
+  "date": "2026-12-01",
+  "doctrine": "Association de navigation documentée ; ne remplace ni le cycle propriétaire ni la perspective principale ni le visa d'angle. Les Regards croisés restent transversaux.",
+  "articles": [
+    {
+      "id": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux",
+      "perspectives": {
+        "ressources-humaines-competences": "Acquisition de compétences locales et transfert de savoir-faire.",
+        "finance-investissement": "Contribution sacrifiée à court terme pour développer une offre."
+      },
+      "cycles": {
+        "internationalisation": "Adaptation et pilotage d’une campagne sur le marché chinois."
+      }
+    },
+    {
+      "id": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "perspectives": {
+        "territoires-politiques-publiques": "Accessibilité des services dans les hameaux et arbitrage entre communes.",
+        "operations-organisation": "Dimensionnement des lignes, réservations et tournées."
+      },
+      "cycles": {
+        "action-publique": "Décision intercommunale sur le niveau de service public."
+      }
+    },
+    {
+      "id": "energie/ene-c5-e02-alain-chossadouille",
+      "perspectives": {
+        "finance-investissement": "Répartition des coûts fixes et modèle de rémunération.",
+        "energie-ressources": "Baisse des consommations de chaleur et adaptation du réseau."
+      },
+      "cycles": {
+        "immobilier": "Effet de l’isolation des immeubles sur les charges et le réseau de chaleur."
+      }
+    },
+    {
+      "id": "recherche-innovation/cmd-naf-17",
+      "perspectives": {
+        "finance-investissement": "Financement par étapes et préservation de la trésorerie.",
+        "technologie-innovation": "Critères expérimentaux de poursuite d’une molécule."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "numerique-telecom/cmd-naf-16",
+      "perspectives": {
+        "technologie-innovation": "Limites de l’automatisation et organisation du transfert humain.",
+        "ressources-humaines-competences": "Réaffectation des conseillers aux demandes complexes."
+      },
+      "cycles": {
+        "services-entreprises": "Organisation d’une prestation de relation client externalisée."
+      }
+    },
+    {
+      "id": "culture-medias/cmd-naf-15",
+      "perspectives": {
+        "strategie-gouvernance": "Révision du modèle de partage de la valeur et des promotions."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "action-publique/cmd-naf-14",
+      "perspectives": {
+        "territoires-politiques-publiques": "Évaluation de l’accès aux services publics et effets réels pour les habitants."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "emploi-travail/cmd-naf-13",
+      "perspectives": {
+        "territoires-politiques-publiques": "Utilité de l’accompagnement et effets des indicateurs de politique d’insertion.",
+        "strategie-gouvernance": "Préserver la mission malgré les incitations financières."
+      },
+      "cycles": {
+        "ess": "Viabilité et mission sociale d’une association d’insertion."
+      }
+    },
+    {
+      "id": "education-formation/cmd-naf-12",
+      "perspectives": {
+        "operations-organisation": "Suppression de tâches inutiles et réallocation des heures pédagogiques.",
+        "technologie-innovation": "Comparaison de l’automatisation par IA avec la simplification du travail."
+      },
+      "cycles": {
+        "numerique": "Arbitrage entre automatisation documentaire et simplification des processus."
+      }
+    },
+    {
+      "id": "social-medicosocial/cmd-naf-11",
+      "perspectives": {
+        "ressources-humaines-competences": "Pénurie de professionnels qualifiés et capacité réelle d’accueil.",
+        "territoires-politiques-publiques": "Choix entre places en établissement et accompagnement local."
+      },
+      "cycles": {
+        "emploi-travail": "Recrutement de professionnels qualifiés et tension sur les effectifs."
+      }
+    },
+    {
+      "id": "sante/cmd-naf-10",
+      "perspectives": {
+        "ressources-humaines-competences": "Disponibilité des intervenants et temps de coordination.",
+        "territoires-politiques-publiques": "Coordination territoriale entre hôpital, domicile et structures d’accueil."
+      },
+      "cycles": {
+        "social-medicosocial": "Aide à domicile et solutions d’accueil après hospitalisation."
+      }
+    },
+    {
+      "id": "internationalisation/cmd-naf-09",
+      "perspectives": {
+        "finance-investissement": "Coûts de qualification, stocks et risques de rupture.",
+        "strategie-gouvernance": "Dépendance stratégique et diversification du fournisseur critique."
+      },
+      "cycles": {
+        "industrie": "Sécurisation des composants et continuité de la fabrication."
+      }
+    },
+    {
+      "id": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "perspectives": {
+        "finance-investissement": "Contribution aux charges communes et résultat après fermeture.",
+        "ressources-humaines-competences": "Maintien des postes et de l’accompagnement des salariés."
+      },
+      "cycles": {
+        "emploi-travail": "Préservation des parcours de salariés en insertion."
+      }
+    },
+    {
+      "id": "banque-financement/ban-c2-u1-fin-01-etienne-valbrun",
+      "perspectives": {
+        "operations-organisation": "Délai d’instruction et traitement des demandes de crédit urgentes.",
+        "strategie-gouvernance": "Arbitrage du risque de crédit et continuité du client."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "tourisme/tou-c2-u1-fin-01-marianne-delmas",
+      "perspectives": {
+        "operations-organisation": "Fermeture d’étages et réorganisation du ménage."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "commerce/com-c3-u2-fin-01-chronique",
+      "perspectives": {
+        "strategie-gouvernance": "Politique promotionnelle et fidélisation sans dépendance aux remises.",
+        "operations-organisation": "Gestion des invendus et achats de la prochaine collection."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "eau-ressources/eau-c1-u1-str-01-chronique",
+      "perspectives": {
+        "energie-ressources": "Répartition d’une ressource physique rare entre usages concurrents.",
+        "territoires-politiques-publiques": "Arbitrage collectif entre habitants, producteurs et services publics."
+      },
+      "cycles": {
+        "agriculture": "Restrictions d’irrigation et conséquences sur les cultures.",
+        "action-publique": "Concertation municipale et allocation de l’eau potable."
+      }
+    },
+    {
+      "id": "industrie/ind-c1-cst-01-brouillon",
+      "perspectives": {
+        "finance-investissement": "Marge des commandes et coût des ventes non rentables.",
+        "ressources-humaines-competences": "Primes commerciales et objectifs individuels de performance."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "industrie/ind-c1-cst-02-brouillon",
+      "perspectives": {
+        "strategie-gouvernance": "Responsabilité du directeur dans l’autorisation d’arrêt.",
+        "finance-investissement": "Coût des rebuts et des retards comparé au coût de réparation."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "industrie/ind-c1-cst-03-brouillon",
+      "perspectives": {
+        "ressources-humaines-competences": "Savoir-faire des opérateurs et évolution des rôles.",
+        "operations-organisation": "Diagnostic des causes du retard avant automatisation."
+      },
+      "cycles": {
+        "numerique": "Robotisation et IA confrontées au travail réel."
+      }
+    },
+    {
+      "id": "industrie/ind-c1-cst-04-brouillon",
+      "perspectives": {
+        "operations-organisation": "Organisation du temps de formation en production.",
+        "strategie-gouvernance": "Dépendance à un expert et responsabilité du management."
+      },
+      "cycles": {
+        "emploi-travail": "Recrutement, formation et autonomie des nouveaux salariés.",
+        "education-formation": "Transmission des compétences et validation des apprentissages en situation."
+      }
+    },
+    {
+      "id": "industrie/ind-c1-cst-05-brouillon",
+      "perspectives": {
+        "operations-organisation": "Approvisionnement du métal et calendrier de production."
+      },
+      "cycles": {
+        "banque-financement": "Financement du besoin de fonds de roulement lié au contrat."
+      }
+    },
+    {
+      "id": "immobilier/imm-c1-rc-06-alain",
+      "perspectives": {
+        "strategie-gouvernance": "Choix de renoncer à un investissement malgré le prix d’achat."
+      },
+      "cycles": {
+        "tourisme": "Viabilité économique de l’exploitation hôtelière envisagée."
+      }
+    },
+    {
+      "id": "immobilier/imm-c1-rc-02-thomas",
+      "perspectives": {
+        "finance-investissement": "Coût de transformation et rendement des surfaces.",
+        "droit-regulation": "Autorisations nécessaires et contraintes du changement d’usage."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "immobilier/imm-c1-rc-07-patrick",
+      "perspectives": {
+        "finance-investissement": "Charges communes, loyers et viabilité du projet.",
+        "operations-organisation": "Organisation des animations et des services collectifs."
+      },
+      "cycles": {
+        "commerce": "Coopération des commerçants et conditions de fonctionnement de la galerie."
+      }
+    },
+    {
+      "id": "immobilier/imm-c1-rc-04-karim",
+      "perspectives": {
+        "finance-investissement": "Indemnisation et coût de libération des locaux."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "immobilier/imm-c1-rc-05-caserne",
+      "perspectives": {
+        "finance-investissement": "Coût du projet et arbitrage sur les investissements publics.",
+        "strategie-gouvernance": "Choix des usages et redimensionnement de la reconversion."
+      },
+      "cycles": {
+        "culture-medias": "Programmation culturelle confrontée aux usages des habitants.",
+        "action-publique": "Choix municipal d’équipement et allocation des moyens."
+      }
+    },
+    {
+      "id": "agriculture/agr-c1-a02-chronique-vergers",
+      "perspectives": {
+        "finance-investissement": "Trésorerie et financement du renouvellement progressif des vergers.",
+        "operations-organisation": "Choix des surfaces et calendrier de renouvellement."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "agriculture/agr-c1-b01-maraichage",
+      "perspectives": {
+        "operations-organisation": "Capacités de récolte, conditionnement et livraisons concurrentes.",
+        "droit-regulation": "Engagements de livraison et pénalités contractuelles."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "agriculture/agr-c1-b04-cereales",
+      "perspectives": {
+        "finance-investissement": "Coût des débouchés et conséquences d’une collecte saturée.",
+        "energie-ressources": "Conservation du grain, humidité et capacités de séchage."
+      },
+      "cycles": {
+        "mobilites": "Disponibilité des camions et des créneaux de collecte."
+      }
+    },
+    {
+      "id": "industrie/ind-c4-rss-04-philippe-lardelaguere",
+      "perspectives": {
+        "strategie-gouvernance": "Choix de maintenir, moderniser ou redéployer un site.",
+        "energie-ressources": "Accès à l’énergie, aux infrastructures et ressources territoriales."
+      },
+      "cycles": {
+        "action-publique": "Leviers des collectivités et conditions du soutien aux sites."
+      }
+    },
+    {
+      "id": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton",
+      "perspectives": {
+        "strategie-gouvernance": "Arbitrage entre recettes, accès des publics et fidélité.",
+        "technologie-innovation": "Outils de prévision, billetterie et tarification dynamique."
+      },
+      "cycles": {}
+    },
+    {
+      "id": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "perspectives": {
+        "strategie-gouvernance": "Maîtrise des dépendances et capacité de changement de prestataire.",
+        "droit-regulation": "Contrats, accès aux données et conditions de réversibilité."
+      },
+      "cycles": {
+        "numerique": "Architecture de réservation, interopérabilité et dépendance logicielle."
+      }
+    },
+    {
+      "id": "immobilier/imm-c1-rc-regard-01",
+      "perspectives": {},
+      "cycles": {}
+    },
+    {
+      "id": "industrie/ind-c1-cst-regard-croise-01-brouillon",
+      "perspectives": {},
+      "cycles": {}
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import { isPublic, validClassification, urlOf, conversations, readings, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicationInstant, cycleCatalogue, publicCycleLabel } from '../../../lib/editorial';
+import {secondaryPerspectiveCodes,byArticleRecency} from '../../../lib/editorial';
+import NavigationArticleList from '../../../components/NavigationArticleList.astro';
 import { articleStyle } from '../../../lib/article-style';
 import { photoLecture, afficherPhotoListe } from '../../../lib/photographies';
 import MediaFooter from '../../../components/MediaFooter.astro';
@@ -8,8 +10,8 @@ import MediaHeader from '../../../components/MediaHeader.astro';
 export function getStaticPaths(){return Object.keys(readings).map(lecture=>({params:{lecture}}));}
 const {lecture}=Astro.params;
 const published=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data));
-const items=published.filter(a=>a.data.format!=='regard-croise'&&perspectiveOf(a.data)===lecture)
-  .sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
+const items=published.filter(a=>a.data.format!=='regard-croise'&&perspectiveOf(a.data)===lecture).sort(byArticleRecency);
+const related=published.filter(a=>a.data.format!=='regard-croise'&&perspectiveOf(a.data)!==lecture&&secondaryPerspectiveCodes(a).includes(lecture)).sort(byArticleRecency);
 const name=publicPerspectiveLabel(lecture);
 const descriptor=publicPerspectives[lecture]?.description??'Un autre regard sur les décisions économiques.';
 const original=readings[lecture];
@@ -37,15 +39,10 @@ const original=readings[lecture];
 <header class="sda-v6-angles-intro">
 <p class="micro">LES ANGLES MORTS</p>
 <h1>{name}</h1><p class="sda-taxonomy-subtitle sda-taxonomy-page" data-perspective-domain={lecture}>{original}</p><p class="lead">{descriptor}</p>
-<p class="sda-v6-angles-summary">Une même logique de décision, à travers plusieurs terrains d’arbitrage et des fictions satiriques différentes.</p>
+<p class="sda-v6-angles-summary">Une même logique de décision, à travers plusieurs terrains d’arbitrage et des fictions satiriques différentes.</p><nav class="sda-navigation-jumps" aria-label="Publications de cette perspective"><a href="#perspective-primary">Au cœur de cette perspective ({items.length})</a>{related.length>0&&<a href="#perspective-related">Éclairages complémentaires ({related.length})</a>}</nav>
 </header>
-{items.length===0 ? <p class="sda-v6-angles-summary">Aucune fiction publiée pour cet angle pour le moment.</p> :
-<div class="sda-v6-angles-grid">{items.map((a,i)=><article class="sda-v6-angles-card">
-{a.data.hero_image&&afficherPhotoListe(a.data,'rubrique',i)&&<img class="article-list-photo" src={a.data.hero_image} alt={a.data.seo?.image_alt||''} loading="lazy"/>}
-<p class="micro">{publicGenreLabel(a.data)} · {publicCycleLabel(a.data.cycle)}</p>
-<h2><a href={urlOf(a.id)}>{a.data.title}</a></h2>
-{a.data.summary&&<p>{a.data.summary}</p>}
-</article>)}</div>}
+<section class="sda-navigation-section" aria-labelledby="perspective-primary"><h2 id="perspective-primary">Au cœur de cette perspective</h2><p>{items.length} fiction{items.length!==1?'s':''} dont c’est l’angle principal.</p>{items.length===0 ? <p>Aucune fiction centrée sur cette perspective pour le moment.</p> : <NavigationArticleList items={items} kind="perspective" code={lecture}/>}</section>
+{related.length>0&&<section class="sda-navigation-section" aria-labelledby="perspective-related"><h2 id="perspective-related">À lire également sous cet angle</h2><p>{related.length} fiction{related.length!==1?'s':''} offrant un éclairage complémentaire.</p><NavigationArticleList items={related} kind="perspective" code={lecture} related={true}/></section>}
 <section class="sda-v6-angles-next" aria-labelledby="angle-analysis">
 <p class="micro">AUTRE REGISTRE</p><h2 id="angle-analysis">Le fond du problème</h2>
 <p>Des analyses journalistiques autonomes, fondées sur des faits et des sources réelles. Elles éclairent les grandes questions économiques sans être des fictions satiriques et sans se limiter à cet angle.</p>
