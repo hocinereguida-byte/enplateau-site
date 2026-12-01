@@ -3,6 +3,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
+import { admissions } from './admissions.mjs';
 
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const dir=path.join(root,'content/articles');
@@ -59,12 +60,17 @@ if(process.argv.includes('--snapshot')){
  const expected=JSON.parse(fs.readFileSync(manifestPath,'utf8'));
  const actual=snapshot(),errors=[];
  if(expected.schema!==1||typeof expected.articles!=='object')throw Error('Registre d’empreintes invalide');
- const entries=expected.articles;
+ if(Object.keys(expected.articles).length!==32)errors.push('Le corpus historique E06 doit rester à 32 articles.');
+ const entries={...expected.articles};
+ for(const a of admissions){
+  if(Object.hasOwn(entries,a.path))errors.push('Admission en collision avec un verrou historique : '+a.path);
+  else entries[a.path]={body:a.bodySha256,metadata:a.metadataSha256};
+ }
  for(const name of new Set([...Object.keys(entries),...Object.keys(actual)])){
   if(!entries[name]||!actual[name])errors.push('Article ajouté, supprimé ou renommé : '+name);
   else for(const key of ['body','metadata'])if(actual[name][key]!==entries[name][key])errors.push((key==='body'?'Corps figé':'Métadonnées figées')+' modifié : '+name);
  }
- if(Object.keys(entries).length!==32)errors.push('Le corpus actuel doit compter 32 articles.');
+ if(Object.keys(entries).length!==32+admissions.length)errors.push('Nombre d’entrées autorisées incohérent.');
  const settings=fs.readFileSync(path.join(root,'media-prototype/src/lib/site-settings.ts'),'utf8');
  if(!/\benvironment:\s*'preview'\s+as const/.test(settings)||!/\bindexable:\s*false\b/.test(settings)||!/\banalyticsToken:\s*''/.test(settings))errors.push('Configuration de préproduction modifiée : visa de publication distinct requis.');
  if(errors.length){console.error(errors.join('\n'));process.exit(1)}

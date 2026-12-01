@@ -4,12 +4,13 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/prepare-fonts.mjs && astro dev",
-    "build": "npm run check:classification && npm run check:cms && npm run check:frozen && npm run check:angles && node scripts/write-deployment-manifest.mjs && node scripts/prepare-fonts.mjs && astro build && node scripts/check-home-selection.mjs",
+    "build": "npm run check:admissions && npm run check:classification && npm run check:cms && npm run check:frozen && npm run check:angles && node scripts/write-deployment-manifest.mjs && node scripts/prepare-fonts.mjs && astro build && node scripts/check-home-selection.mjs && node scripts/check-admission-render.mjs",
     "preview": "astro preview",
     "check:classification": "node scripts/check-classification.mjs",
     "check:cms": "node scripts/check-cms.mjs",
     "check:frozen": "node scripts/check-frozen-corpus.mjs",
-    "check:angles": "node scripts/check-angles.mjs"
+    "check:angles": "node scripts/check-angles.mjs",
+    "check:admissions": "node scripts/check-admissions.mjs"
   },
   "dependencies": {
     "astro": "^5.0.0",

@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import {grandInterviewAdmissions} from '../src/lib/editorial-admissions.mjs';
+
+export function validateAdmissions(entries, protectedPreview=false){
+ assert(Array.isArray(entries)&&entries.length<=15,'Registre E07.2 invalide ou quota dépassé');
+ for(const a of entries)assert(protectedPreview||(a?.previewExposure==='public_non_indexee'&&typeof a.previewExposureAuthorization==='string'&&a.previewExposureAuthorization.trim()),'Admission interdite : aperçu protégé ou autorisation explicite individuelle de préproduction publique requise.');
+ const paths=new Set(),codes=new Set(),angles=new Set();
+ for(const a of entries){
+  assert(a&&typeof a==='object','Entrée d’admission invalide');
+  for(const k of ['path','code','cycle','conversation','context','unit','perspective','version','driveId','visaUrl','angleId','question','author','sourceSignature','date','bodySha256','metadataSha256','publicFingerprint','homeFingerprint'])assert(typeof a[k]==='string'&&a[k].trim(),'Admission : champ absent '+k);
+  assert(/^[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(a.path)&&a.path.startsWith(a.cycle+'/'),'Chemin admission invalide');
+  assert(/^C[0-9]+$/.test(a.conversation)&&/^V[0-9]+\.[0-9]+$/.test(a.version),'Conversation ou version invalide');
+  assert(/^[0-9a-f]{64}$/.test(a.bodySha256)&&/^[0-9a-f]{64}$/.test(a.metadataSha256),'SHA-256 manquant');
+  assert(/^[0-9a-f]{8}$/.test(a.publicFingerprint)&&/^[0-9a-f]{8}$/.test(a.homeFingerprint),'Empreinte de lecture invalide');
+  assert(/^\d{4}-\d{2}-\d{2}$/.test(a.date)&&!Number.isNaN(Date.parse(a.date)),'Date d’admission invalide');
+  assert(/^[A-Za-z0-9_-]+$/.test(a.driveId)&&/^https:\/\/docs\.google\.com\/document\/d\/[A-Za-z0-9_-]+\//.test(a.visaUrl),'Source ou visa invalide');
+  assert(a.sourceSignature===a.author+' — Les Grands Entretiens','Signature source invalide');
+  for(const k of ['paragraphs','headings','references'])assert(Number.isInteger(a[k])&&a[k]>0,'Structure admission invalide : '+k);
+  assert(a.paragraphs>a.headings+4,'Structure du corps invalide');
+  assert(!paths.has(a.path)&&!codes.has(a.code)&&!angles.has(a.angleId),'Admission dupliquée');
+  paths.add(a.path);codes.add(a.code);angles.add(a.angleId);
+ }
+ return entries;
+}
+export const admissions=validateAdmissions(grandInterviewAdmissions,process.env.SDA_PROTECTED_PREVIEW==='1');
+export const expectedArticleCount=32+admissions.length;

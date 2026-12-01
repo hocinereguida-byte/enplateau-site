@@ -1,7 +1,24 @@
 {
   "schema": 1,
   "baseline_commit": "49ac9b212c6021a7d39775aaa7d046225558323c",
-  "angles": [],
+  "angles": [
+    {
+      "id": "IND-C4-RSS-04",
+      "statut": "valide",
+      "question_editoriale": "Comment les possibilités offertes par un territoire influencent-elles la décision de maintenir, transformer ou redéployer une activité industrielle ?",
+      "cycle": "industrie",
+      "conversation": "C4",
+      "contexte": "RSS",
+      "unite_programmation": "IND-C4-RSS",
+      "perspective_principale": "territoires-politiques-publiques",
+      "traitement_local": null,
+      "reference_validation": "https://docs.google.com/document/d/1u_gOKGVKS9O5nZ1hehshcNg61b0ZqjoAkUQpl0qaIX8/edit",
+      "articles": {
+        "terrain": null,
+        "approfondissement": "industrie/ind-c4-rss-04-philippe-lardelaguere"
+      }
+    }
+  ],
   "rattachements_a_valider": [
     {
       "article_id": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux",

@@ -46,7 +46,23 @@ jobs:
                     sleep 20
                     continue
                   fi
-                  rm -f "$home"
+                  if [[ -f content/articles/industrie/ind-c4-rss-04-philippe-lardelaguere.md ]]; then
+                    GE="/media/articles/industrie/ind-c4-rss-04-philippe-lardelaguere/"
+                    if ! curl --fail --silent --show-error --location --max-time 20 --header 'Cache-Control: no-cache' "${BASE_URL}${GE}?check=${EXPECTED_SHA}" -o "$page" ||
+                       ! grep -Fq 'data-editorial-format="grand-entretien-approfondi"' "$page" ||
+                       ! grep -Fq 'Philippe Lardelaguère' "$page" ||
+                       ! grep -Fq 'Sur le plan industriel, je veux dire.' "$page" ||
+                       ! grep -Fq 'grand-interview-notice' "$page" ||
+                       ! grep -Fq 'name="robots" content="noindex,nofollow"' "$page" ||
+                       grep -Fq 'ANNEXE INTERNE' "$page"; then
+                      rm -f "$home" "$page"
+                      sleep 20
+                      continue
+                    fi
+                    echo "Grand Entretien vérifié : ${BASE_URL}${GE}" >> "$GITHUB_STEP_SUMMARY"
+                    echo "Grand Entretien vérifié : ${BASE_URL}${GE}"
+                  fi
+                  rm -f "$home" "$page"
                   echo "SUCCESS: Cloudflare serves expected commit, verified home selection and harmonisation finale (avenant 20)"
                   echo "### Cloudflare Pages verified" >> "$GITHUB_STEP_SUMMARY"
                   echo "Commit: \`${EXPECTED_SHA}\`" >> "$GITHUB_STEP_SUMMARY"
