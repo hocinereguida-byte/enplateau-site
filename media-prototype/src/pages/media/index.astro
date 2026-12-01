@@ -27,7 +27,18 @@ const cycleLabel=publicCycleLabel;
 <meta name="sda-home-selection" content={homeRevision}/>
 <title>Scènes d’Arbitrage — Les décisions qui font l’économie</title>
 <meta name="description" content="La fiction pour explorer. L’analyse pour comprendre. Découvrez les arbitrages économiques à travers Sur le terrain, Les Petits Entretiens, Les Grands Entretiens et Le fond du problème."/>
-<style is:inline set:html={articleStyle}/></head>
+<style is:inline set:html={articleStyle}/>
+<style is:inline>
+/* Each public name and its official domain form a single navigation item. */
+html body.media-home .sda-v5-family a.sda-taxonomy-pair{display:block!important;padding:9px 0!important;margin:0!important;text-decoration:none!important}
+html body.media-home .sda-v5-family a.sda-taxonomy-pair+a.sda-taxonomy-pair{margin-top:5px!important}
+html body.media-home .sda-v5-family .sda-taxonomy-public-name{display:block!important;font:650 18px/1.3 'IBM Plex Sans',Arial,sans-serif!important;color:#f5f2ec!important;letter-spacing:0!important;text-transform:none!important}
+html body.media-home .sda-v5-family a.sda-taxonomy-pair .sda-taxonomy-subtitle{display:block!important;font:400 13px/1.4 'IBM Plex Sans',Arial,sans-serif!important;color:#c3bfb7!important;margin:2px 0 0!important;letter-spacing:0!important;text-transform:none!important}
+html body.media-home .sda-v5-family a.sda-taxonomy-pair:hover .sda-taxonomy-public-name{text-decoration:underline;text-underline-offset:3px}
+html body.media-home .sda-v5-family a.sda-taxonomy-pair:focus-visible{outline:2px solid #d6a28d;outline-offset:3px}
+html body.media-home .sda-v6-perspective-card .sda-v6-perspective-title{font-size:clamp(17px,1.65vw,20px)!important;font-weight:650!important;line-height:1.3!important;letter-spacing:0!important;text-transform:none!important}
+html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12px/1.4 'IBM Plex Sans',Arial,sans-serif!important;margin:3px 0 9px!important}
+</style></head>
 <body class="media-home">
 <a class="skip" href="#contenu">Aller au contenu</a><MediaHeader active="accueil"/>
 <main class="sda-v5-home" id="contenu">
@@ -78,7 +89,7 @@ const cycleLabel=publicCycleLabel;
 <div class="sda-v5-families">{cycleFamilies.map(family=><section class="sda-v5-family" aria-label={publicFamilyLabel(family.id)}>
 <small>{family.codes.length} TERRAINS</small>
 <h3>{publicFamilyLabel(family.id)}</h3>
-{family.codes.map(code=><a href={'/media/cycles/'+code+'/'}>{cycleLabel(code)}<small class="sda-taxonomy-subtitle">{publicCycleTechnicalLabel(code)}</small></a>)}
+{family.codes.map(code=><a class="sda-taxonomy-pair" href={'/media/cycles/'+code+'/'}><span class="sda-taxonomy-public-name">{cycleLabel(code)}</span><small class="sda-taxonomy-subtitle">{publicCycleTechnicalLabel(code)}</small></a>)}
 </section>)}</div>
 </section>
 <section class="sda-v5-section" aria-labelledby="home-conversations">
