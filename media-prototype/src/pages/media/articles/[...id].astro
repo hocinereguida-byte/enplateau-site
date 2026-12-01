@@ -304,7 +304,7 @@ const shareBase=canonical;
 })();
 </script><section class="contribute-callout"><p class="micro">SUGGÉRER UNE PISTE ÉDITORIALE</p><h2>Une question ou une source à nous signaler ?</h2><p>Proposez une question économique, une référence documentaire ou un mécanisme à explorer. Les Scènes demeurent des fictions ; les Regards croisés reposent sur des sources réelles.</p><a href={`/media/proposer-un-eclairage/?cycle=${encodeURIComponent(d.cycle)}&conversation=${encodeURIComponent(d.conversation)}`}>Contribuer</a></section>
 <MediaFooter/>
-{d.format==='entretien'&&!hasHarmonisedFinal(article.id)&&article.id!=='immobilier/imm-c1-rc-06-alain'&&article.id!=='industrie/ind-c1-cst-05-brouillon'&&article.id!=='immobilier/imm-c1-rc-04-karim'&&<script is:inline>
+{!isLongInterview&&d.format==='entretien'&&!hasHarmonisedFinal(article.id)&&article.id!=='immobilier/imm-c1-rc-06-alain'&&article.id!=='industrie/ind-c1-cst-05-brouillon'&&article.id!=='immobilier/imm-c1-rc-04-karim'&&<script is:inline>
 (function(){
  const root=document.querySelector('article.article');if(!root)return;
  const intro=(root.textContent||'').match(/(?:Je m.appelle|Moi, c.est|Je suis)\s+([A-ZÀ-ÖØ-Ý][a-zà-öø-ÿ-]+)/i);
@@ -353,7 +353,7 @@ const shareBase=canonical;
    The speaker sequence is reviewed against the approved manuscript, not guessed from alternation. */
 (function(){
  const root=document.querySelector('.article-literary[data-article-id]');
- if(!root)return;
+ if(!root||root.getAttribute('data-editorial-format')==='grand-entretien-approfondi')return;
  const articleId=root.getAttribute('data-article-id');
  const casts={}; // Registre ancien désactivé ; composition statique validée pour Claire/Kevin.
  // All Chroniques: format explicitly attributed manuscript dialogue without changing source text.

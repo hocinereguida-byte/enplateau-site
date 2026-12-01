@@ -1,0 +1,45 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {parse} from 'yaml';
+import {admissions} from './admissions.mjs';
+
+const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&nbsp;/g,'\u00a0').replace(/&amp;/g,'&');
+const plain=s=>decode(s.replace(/<[^>]*>/g,'')).trim();
+for(const a of admissions){
+ const id=a.path.slice(0,-3),href='/media/articles/'+id+'/';
+ const md=fs.readFileSync('../content/articles/'+a.path,'utf8').replace(/\r\n/g,'\n');
+ const [,front,body]=md.match(/^---\n([\s\S]*?)\n---\n\n([\s\S]*)$/);
+ const d=parse(front);
+ const html=fs.readFileSync('dist'+href+'index.html','utf8');
+ const story=html.match(/<article\b[^>]*data-article-id="[^"]+"[^>]*>([\s\S]*?)<\/article>/i)?.[1];
+ assert(story,'Corps public absent : '+id);
+ const actual=[...story.matchAll(/<(p|h2)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>(m[1]==='h2'?'## ':'')+plain(m[2]));
+ assert.deepEqual(actual,body.trim().split(/\n\n+/),'Texte intégral rendu différent : '+id);
+ assert.equal(plain(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1]??''),d.title);
+ assert.equal(plain(html.match(/<p class="lead">([\s\S]*?)<\/p>/)?.[1]??''),d.summary);
+ assert.equal(plain(html.match(/<p class="micro grand-interview-byline">([\s\S]*?)<\/p>/)?.[1]??''),a.sourceSignature);
+ const notice=html.match(/<p class="small grand-interview-notice"[^>]*>([\s\S]*?)<\/p>/)?.[1];
+ assert.equal(plain(notice??''),d.source_notice);
+ assert.equal(decode(html).split(d.source_notice).length-1,1,'Notice dupliquée ou absente');
+ assert(html.indexOf('class="grand-interview-notice"')<0||html.indexOf('grand-interview-notice" role="note"')>html.indexOf('class="lead"'));
+ assert(html.includes('data-editorial-format="grand-entretien-approfondi"'));
+ assert(html.includes('name="robots" content="noindex,nofollow"'));
+ assert(!/ANNEXE INTERNE|FICHE DE CLASSEMENT CMS — HORS TEXTE PUBLIC|REGISTRE ÉDITORIAL INTERNE — HORS PUBLICATION/.test(decode(html)));
+ assert(!html.includes('const speaker=turn%2'),'Attribution automatique active');
+ const toc=html.match(/<nav class="analysis-toc"[^>]*>([\s\S]*?)<\/nav>/)?.[1]??'';
+ const tocLinks=[...toc.matchAll(/href="#([^"]+)"/g)].map(m=>m[1]);
+ assert.equal(tocLinks.length,a.headings,'Sommaire incomplet');
+ assert.equal(new Set(tocLinks).size,a.headings,'Ancres dupliquées');
+ for(const anchor of tocLinks)assert(story.includes('id="'+anchor+'"'),'Ancre sans intertitre : '+anchor);
+ const references=html.match(/<section class="panel" aria-labelledby="ge-sources">([\s\S]*?)<\/section>/)?.[1]??'';
+ assert.equal([...references.matchAll(/<li>/g)].length,a.references,'Références rendues incomplètes');
+ for(const r of d.references_documentaires)assert(decode(references).includes(r.url),'Référence absente');
+ for(const page of ['media/publications/index.html','media/cycles/'+a.cycle+'/index.html','media/cycles/'+a.cycle+'/conversations/'+a.conversation+'/index.html','media/cycles/'+a.cycle+'/contextes/'+a.context+'/index.html','media/scenes/index.html','media/lectures/'+a.perspective+'/index.html']){
+  assert(fs.readFileSync('dist/'+page,'utf8').includes(href),'Navigation absente : '+page);
+ }
+ const author=html.match(/grand-interview-byline"><a href="([^"]+)"/)?.[1];
+ assert(author?.startsWith('/media/auteurs/'),'Lien auteur absent');
+ assert(fs.readFileSync('dist'+author+'index.html','utf8').includes(href),'Catalogue auteur incomplet');
+ console.log('E07.2 rendu exact : '+id+', sommaire, notice, références et navigation vérifiés.');
+}
+console.log('E07.2 : '+admissions.length+' Grand(s) Entretien(s) admis à la recette statique.');
