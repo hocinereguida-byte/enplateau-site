@@ -2,7 +2,7 @@
 export const formatLabels=Object.freeze({
  'sur-le-terrain':'Reportages',
  'petit-entretien':'Interviews',
- 'grand-entretien-approfondi':'Les Grands Entretiens',
+ 'grand-entretien-approfondi':'Décryptages',
  'regard-croise':'Le fond du problème'
 });
 export const fictionFormats=['sur-le-terrain','petit-entretien','grand-entretien-approfondi'];

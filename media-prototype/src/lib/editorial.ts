@@ -604,7 +604,7 @@ export const publicCycleScope = (code: string): string =>
   editorialCycleScopes[canonicalCycleCode(code)] ?? publicCycleTechnicalLabel(code);
 
 export const publicPerspectiveLabel = (code: string): string => publicPerspectives[code]?.label ?? readings[code] ?? code;
-export const publicGenreLabel = (data: any): string => { const format=formatOf(data); return format==='sur-le-terrain'?'Reportage':format==='petit-entretien'?'Interview':formatLabels[format??'']||'Fiction économique'; };
+export const publicGenreLabel = (data: any): string => { const format=formatOf(data); return format==='sur-le-terrain'?'Reportage':format==='petit-entretien'?'Interview':format==='grand-entretien-approfondi'?'Décryptage':formatLabels[format??'']||'Fiction économique'; };
 
 // V6 : Perspectives éditoriales. Conserver les identifiants historiques pour la stabilité des URL.
 export const perspectives = readings;

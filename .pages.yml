@@ -83,7 +83,7 @@ content:
     label: Traitement éditorial explicite (nouveaux manuscrits)
     type: select
     readonly: true
-    description: Les valeurs historiques restent intactes. Le nouveau Grand Entretien doit être explicitement identifié.
+    description: Les valeurs historiques restent intactes. Le format Décryptage (grand entretien approfondi) doit être explicitement identifié.
     options:
       values:
       - name: sur-le-terrain
@@ -91,10 +91,10 @@ content:
       - name: petit-entretien
         label: Interviews
       - name: grand-entretien-approfondi
-        label: Les Grands Entretiens
+        label: Décryptages
   - &e07_references_documentaires
     name: references_documentaires
-    label: Références documentaires (Grand Entretien)
+    label: Références documentaires (Décryptage)
     type: object
     list: true
     readonly: true
@@ -2976,7 +2976,7 @@ content:
         type: string
         readonly: true
       - name: approfondissement
-        label: Grand Entretien
+        label: Décryptage — Grand Entretien
         type: string
         readonly: true
   - name: rattachements_a_valider

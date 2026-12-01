@@ -273,7 +273,7 @@ const shareBase=canonical;
 
 </style></head><body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/><main class="shell" id="contenu"><div class="reading">
 
-<header><p class="kicker"><a href={`/media/cycles/${canonicalCycleCode(d.cycle)}/`}>{publicCycleLabel(d.cycle)}</a> / <a href={`/media/cycles/${d.cycle}/conversations/${d.conversation}/`}>{classification}</a> / <a href={`/media/cycles/${d.cycle}/contextes/${d.contexte}/`}>{context}</a></p>{isLongInterview&&authorSignature&&<p class="micro grand-interview-byline"><a href={authorHref}>{authorSignature}</a> — Les Grands Entretiens</p>}<h1>{d.title}</h1>
+<header><p class="kicker"><a href={`/media/cycles/${canonicalCycleCode(d.cycle)}/`}>{publicCycleLabel(d.cycle)}</a> / <a href={`/media/cycles/${d.cycle}/conversations/${d.conversation}/`}>{classification}</a> / <a href={`/media/cycles/${d.cycle}/contextes/${d.contexte}/`}>{context}</a></p>{isLongInterview&&authorSignature&&<p class="micro grand-interview-byline"><a href={authorHref}>{authorSignature}</a> — Décryptages</p>}<h1>{d.title}</h1>
 {d.hero_image&&<img class="hero hero-editorial" src={d.hero_image} alt={imageAlt} loading="eager" decoding="async" fetchpriority="high"/>}
 {d.summary&&<p class="lead">{d.summary}</p>}
 {isLongInterview&&summaryProfile&&<p class="small grand-interview-notice" role="note">{summaryProfile}</p>}

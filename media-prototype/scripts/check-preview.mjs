@@ -31,7 +31,7 @@ const visit=(dir)=>{
   if(file.isDirectory())visit(full);
   else if(file.name==='index.html'){
    const html=fs.readFileSync(full,'utf8');articleCount++;
-   const renamed={'sur-le-terrain':'Reportage','petit-entretien':'Interview'}[html.match(/data-editorial-format="([^"]+)"/)?.[1]];
+   const renamed={'sur-le-terrain':'Reportage','petit-entretien':'Interview','grand-entretien-approfondi':'Décryptage'}[html.match(/data-editorial-format="([^"]+)"/)?.[1]];
    if(renamed&&!html.includes('Fiction satirique · '+renamed))errors.push('Nom public de format incorrect: '+full);
    if(!/name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Article indexable en préproduction: '+full);
    if(!/rel="canonical"/.test(html))errors.push('Canonique manquant: '+full);

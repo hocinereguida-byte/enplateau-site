@@ -39,7 +39,9 @@ for(const a of admissions){
  }
  assert.equal(plain(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1]??''),d.title);
  assert.equal(plain(html.match(/<p class="lead">([\s\S]*?)<\/p>/)?.[1]??''),d.summary);
- assert.equal(plain(html.match(/<p class="micro grand-interview-byline">([\s\S]*?)<\/p>/)?.[1]??''),a.sourceSignature);
+ // Source signature stays frozen for the manuscript fingerprint; the collection label is presentation metadata.
+ assert.equal(plain(html.match(/<p class="micro grand-interview-byline">([\s\S]*?)<\/p>/)?.[1]??''),a.author+' — Décryptages');
+ assert(html.includes('Fiction satirique · Décryptage'),'Libellé public Décryptage absent : '+id);
  const notice=html.match(/<p class="small grand-interview-notice"[^>]*>([\s\S]*?)<\/p>/)?.[1];
  assert.equal(plain(notice??''),d.source_notice);
  assert.equal(decode(html).split(d.source_notice).length-1,1,'Notice dupliquée ou absente');
