@@ -35,7 +35,7 @@ const anchor=(p:any)=>p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').t
 .pl-card a{color:inherit!important;text-underline-offset:3px}
 .pl-author{margin-top:auto;font:600 14px/1.5 'IBM Plex Sans',Arial,sans-serif}
 .pl-source{display:block;font:400 14px/1.45 'IBM Plex Sans',Arial,sans-serif;padding-top:10px;border-top:1px solid currentColor}
-.pl-page{background:#f6f3eb!important;color:#242522!important}.pl-card{background:#e8dfd0;color:#242522;border:0}.pl-card:nth-child(4n+1){background:#242522;color:white}.pl-card:nth-child(4n+2){background:#f1c74c;color:#242522}.pl-card:nth-child(4n+3){background:#386458;color:white}
+.pl-page{background:#fff!important;color:#20211f!important}.pl-card{background:#f1c74c;color:#20211f;border:0}
 @media(max-width:850px){.pl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.pl-grid{grid-template-columns:1fr}.pl-card{padding:20px}.pl-filters label{width:100%}}
 </style></head>
@@ -86,12 +86,13 @@ function filter(){
  if(count)count.textContent=visible.length+' Punchline'+(visible.length>1?'s':'');
  if(empty)empty.hidden=visible.length!==0;
 }
-function chooseCollection(id:string){collection=collection===id?'':id;author='';if(search)search.value='';filter();document.querySelector('#pl-flow-title')?.scrollIntoView({block:'start'});}
-authorButtons.forEach(b=>b.addEventListener('click',()=>{author=b.dataset.authorFilter??'';collection='';filter()}));
+function updateLocation(){const url=new URL(location.href);if(collection)url.searchParams.set('recueil',collection);else url.searchParams.delete('recueil');history.replaceState(null,'',url);}
+function chooseCollection(id:string){collection=collection===id?'':id;author='';if(search)search.value='';filter();updateLocation();document.querySelector('#pl-flow-title')?.scrollIntoView({block:'start'});}
+authorButtons.forEach(b=>b.addEventListener('click',()=>{author=b.dataset.authorFilter??'';collection='';filter();updateLocation()}));
 collectionButtons.forEach(b=>b.addEventListener('click',()=>chooseCollection(b.dataset.collection??'')));
 document.querySelectorAll<HTMLButtonElement>('[data-open-collection]').forEach(b=>b.addEventListener('click',()=>chooseCollection(b.dataset.openCollection??'')));
-collectionToggle?.addEventListener('click',()=>{collection='';filter()});
-reset?.addEventListener('click',()=>{collection='';author='';if(search)search.value='';filter()});
+collectionToggle?.addEventListener('click',()=>{collection='';filter();updateLocation()});
+reset?.addEventListener('click',()=>{collection='';author='';if(search)search.value='';filter();updateLocation()});
 search?.addEventListener('input',filter);
 const initial=new URLSearchParams(location.search).get('recueil');if(initial&&collectionButtons.some(b=>b.dataset.collection===initial)){collection=initial;filter();}
 </script></body></html>
