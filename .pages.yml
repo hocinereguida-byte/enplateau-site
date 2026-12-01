@@ -2090,6 +2090,8 @@ content:
       values:
       - name: C5-U1
         label: "C5-U1 — Plateforme de musique indépendante"
+      - name: C5-U2
+        label: "C5-U2 — Événement sportif à billetterie accessible"
   - *e05_lecture_principale
   - *e05_perspective_principale
   - *e05_perspectives_secondaires

@@ -28,8 +28,49 @@ const philippeV25 = {
     294:'L'
   }
 };
+// Source : annexe E07.6 validée, 1qnNnCArCF51DcHRQSiDdWrED8hSgAHk7549R7VHROLY
+const carolineV25 = {
+  "version": "V2.5",
+  "fingerprint": "236829f6",
+  "paragraphs": 279,
+  "turns": 242,
+  "continuations": 3,
+  "names": {
+    "L": "Lola Genzed",
+    "G": "Caroline Guicheton"
+  },
+  "journalist": "L",
+  "groups": {
+    "1": "LG",
+    "5": "G",
+    "8": "LGCCLGLGL",
+    "18": "LGLGLG",
+    "26": "LGCLGLGLGL",
+    "37": "GLGLGLGLGL",
+    "48": "LGLGLGLGLG",
+    "59": "LGLGLGL",
+    "67": "GLGLG",
+    "73": "LGLGLGLGLGLG",
+    "86": "LGLGLGL",
+    "94": "GGLGLGLG",
+    "103": "GLLGLGLGLGLG",
+    "116": "LGLGLGLG",
+    "125": "LGLGLGLGLGLGLGLGLG",
+    "145": "LGLGLGL",
+    "153": "LGLGLGLGLGLGLG",
+    "168": "LGL",
+    "172": "GLGLGLG",
+    "180": "LGLGLGLGLGLGLG",
+    "195": "LGLGLGLGLGGLGLGLGLG",
+    "215": "LGLGLGLGLGLGLGLGLGL",
+    "235": "GGLGLG",
+    "242": "LGLGLGLGLGLGLGLGLGLGLGLGLGLG",
+    "272": "GLG"
+  }
+};
 export const reviewedGrandInterviewDialogues={
-  'industrie/ind-c4-rss-04-philippe-lardelaguere':philippeV25
+  'industrie/ind-c4-rss-04-philippe-lardelaguere':philippeV25,
+  'culture-medias/cul-c5-u2-fin-01-caroline-guicheton':carolineV25
 };
 
 const fingerprint=s=>{let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;return h.toString(16).padStart(8,'0')};

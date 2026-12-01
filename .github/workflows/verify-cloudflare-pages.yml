@@ -72,6 +72,17 @@ jobs:
                     echo "Grand Entretien vérifié : ${BASE_URL}${GE}" >> "$GITHUB_STEP_SUMMARY"
                     echo "Grand Entretien vérifié : ${BASE_URL}${GE}"
                   fi
+                  if [[ -f content/articles/culture-medias/cul-c5-u2-fin-01-caroline-guicheton.md ]]; then
+                    CAROLINE="/media/articles/culture-medias/cul-c5-u2-fin-01-caroline-guicheton/"
+                    if ! curl --fail --silent --show-error --location --max-time 20 --header 'Cache-Control: no-cache' "${BASE_URL}${CAROLINE}?check=${EXPECTED_SHA}" -o "$page" ||
+                       ! (cd media-prototype && node scripts/check-caroline-live.mjs "$page"); then
+                      rm -f "$home" "$page"
+                      sleep 20
+                      continue
+                    fi
+                    echo "Grand Entretien vérifié : ${BASE_URL}${CAROLINE}" >> "$GITHUB_STEP_SUMMARY"
+                    echo "Grand Entretien vérifié : ${BASE_URL}${CAROLINE}"
+                  fi
                   rm -f "$home" "$page"
                   echo "SUCCESS: Cloudflare serves expected commit, verified home selection and harmonisation finale (avenant 20)"
                   echo "### Cloudflare Pages verified" >> "$GITHUB_STEP_SUMMARY"
