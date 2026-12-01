@@ -6,7 +6,7 @@ const words=(body.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)??[]).length;
 const minutes=Math.max(1,Math.ceil(words/200));
 const sections=headings.filter(h=>h.depth===2);
 ---
-<section class="reading-pilot" data-reading-pilot="caroline-v1" data-reading-key={articleId+':'+version} data-reading-minutes={minutes} aria-label="Outils de lecture longue">
+<section class="reading-pilot" data-reading-pilot="caroline-v1" data-reading-design="contrast-v2" data-reading-key={articleId+':'+version} data-reading-minutes={minutes} aria-label="Outils de lecture longue">
  <div class="pilot-metrics">
   <span class="pilot-duration">{minutes} min de lecture</span>
   <span class="pilot-live" hidden><span data-reading-percent>0 %</span><span class="pilot-dot" aria-hidden="true"> · </span><span data-reading-remaining>{minutes} min restantes</span></span>
@@ -18,29 +18,32 @@ const sections=headings.filter(h=>h.depth===2);
  <div class="pilot-track" role="progressbar" aria-label="Progression dans l’entretien" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><span></span></div>
 </section>
 <style is:global>
-.reading-pilot{position:relative;margin:12px 0 22px;padding:9px 0 0;border-top:1px solid #d6c3b3;border-bottom:1px solid #d6c3b3;background:#fff1e5;color:#262a33;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;font:500 13px/1.4 'IBM Plex Sans',Arial,sans-serif}
-.reading-pilot[data-ready]{position:sticky;top:var(--pilot-header-offset,0px);z-index:90}
+/* Le site conserve son en-tête habituel au sommet. Seul le pilote dispose d'un bandeau fixe. */
+body:has([data-reading-design="contrast-v2"]) #press-site-header{position:relative!important;top:auto!important}
+.reading-pilot{position:relative;margin:12px 0 22px;padding:8px 12px 0;border:1px solid #142b39;border-bottom:0;background:#142b39;color:#fff;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;font:500 13px/1.35 'IBM Plex Sans',Arial,sans-serif}
+.reading-pilot[data-ready]{position:sticky;top:0;z-index:90}
 .reading-pilot [hidden]{display:none!important}
 .reading-pilot .pilot-metrics{display:flex;flex-direction:column;gap:2px;min-width:0}
-.reading-pilot .pilot-duration{font-weight:600}
-.reading-pilot .pilot-live{color:#66574d;font-size:12px;font-variant-numeric:tabular-nums}
+.reading-pilot .pilot-duration{font-weight:600;color:#fff}
+.reading-pilot .pilot-live{color:#d8e6ee;font-size:12px;font-variant-numeric:tabular-nums}
 .reading-pilot .pilot-controls{display:flex;align-items:center;gap:10px}
-.reading-pilot .analysis-toc{margin:0;padding:0;border:0;background:transparent;position:relative}
-.reading-pilot .analysis-toc details{margin:0}
-.reading-pilot .analysis-toc summary{padding:9px 2px;color:#245f68;cursor:pointer;font:600 13px/1.4 'IBM Plex Sans',Arial,sans-serif;white-space:nowrap;min-height:44px;display:flex;align-items:center;gap:4px}
+.reading-pilot .analysis-toc,.reading-pilot .analysis-toc details{margin:0;padding:0;border:0;background:transparent;position:static}
+.reading-pilot .analysis-toc summary{padding:7px 8px;color:#fff;cursor:pointer;font:600 13px/1.35 'IBM Plex Sans',Arial,sans-serif;white-space:nowrap;min-height:44px;display:flex;align-items:center;gap:4px;border:1px solid #91acbb;border-radius:4px}
 .reading-pilot .analysis-toc summary::after{content:'⌄';margin-left:3px}
-.reading-pilot .analysis-toc summary span{font-size:11px;color:#66574d}
-.reading-pilot .analysis-toc ul{position:absolute;right:0;top:100%;margin:0;padding:9px 14px;list-style:none;background:#fff8f1;border:1px solid #d6c3b3;box-shadow:0 6px 16px #34221825;width:min(380px,calc(100vw - 42px));max-height:var(--pilot-menu-height,45vh);overflow-y:auto;z-index:2}
-.reading-pilot .analysis-toc li{margin:0;padding:0;border-bottom:1px solid #ead8c9}
+.reading-pilot .analysis-toc details[open] summary::after{content:'⌃'}
+.reading-pilot .analysis-toc summary span{font-size:11px;color:#d8e6ee}
+.reading-pilot .analysis-toc ul{position:absolute;left:0;right:0;top:100%;margin:0;padding:8px 12px;list-style:none;background:#fff;border:1px solid #142b39;border-top:3px solid #23738b;box-shadow:0 10px 24px #142b3960;width:100%;max-height:var(--pilot-menu-height,65vh);overflow-y:auto;overscroll-behavior:contain;z-index:2}
+.reading-pilot .analysis-toc li{margin:0;padding:0;border-bottom:1px solid #d5dce1}
 .reading-pilot .analysis-toc li:last-child{border-bottom:0}
-.reading-pilot .analysis-toc a{display:block;color:#262a33;padding:10px 0;line-height:1.35;text-decoration:none}
-.reading-pilot .analysis-toc a[aria-current="location"]{font-weight:700;color:#176b78}
-.reading-pilot .pilot-resume{font:600 12px/1.35 'IBM Plex Sans',Arial,sans-serif;color:#245f68;background:none;border:1px solid #b6a79b;border-radius:4px;padding:8px;min-height:44px;cursor:pointer;max-width:120px}
-.reading-pilot :is(a,button,summary):focus-visible{outline:2px solid #176b78;outline-offset:3px}
-.reading-pilot .pilot-track{grid-column:1/-1;width:100%;height:4px;overflow:hidden;background:#e4cfc0}
-.reading-pilot .pilot-track span{display:block;height:100%;width:0;background:#176b78}
-.reading-pilot ~ article h2{scroll-margin-top:var(--pilot-anchor-offset,100px)}
-@media(max-width:480px){.reading-pilot{gap:4px 8px;padding-top:5px;margin:9px 0 18px}.reading-pilot .pilot-controls{gap:7px}.reading-pilot .pilot-duration{font-size:12px}.reading-pilot .pilot-live{font-size:11px}.reading-pilot .pilot-resume{max-width:90px;font-size:11px;padding:5px}.reading-pilot .analysis-toc summary{font-size:12px}.reading-pilot .analysis-toc ul{right:0;width:min(320px,calc(100vw - 42px))}.reading-pilot:has(.pilot-resume:not([hidden])) .pilot-controls{flex-wrap:wrap;justify-content:flex-end}.reading-pilot:has(.pilot-resume:not([hidden])) .analysis-toc ul{right:auto;left:0;transform:translateX(-35%)}}
+.reading-pilot .analysis-toc a{display:block;color:#18212e;padding:12px 10px;line-height:1.35;text-decoration:none}
+.reading-pilot .analysis-toc a[aria-current="location"]{font-weight:700;color:#125267;background:#e8f2f6;border-left:3px solid #23738b;padding-left:7px}
+.reading-pilot .pilot-resume{font:600 12px/1.35 'IBM Plex Sans',Arial,sans-serif;color:#142b39;background:#fff;border:1px solid #91acbb;border-radius:4px;padding:7px;min-height:44px;cursor:pointer;max-width:120px}
+.reading-pilot :is(button,summary):focus-visible{outline:2px solid #9de0ef;outline-offset:3px}
+.reading-pilot .analysis-toc a:focus-visible{outline:2px solid #125267;outline-offset:-2px}
+.reading-pilot .pilot-track{grid-column:1/-1;width:calc(100% + 24px);margin-left:-12px;height:4px;overflow:hidden;background:#597483}
+.reading-pilot .pilot-track span{display:block;height:100%;width:0;background:#7de0e0}
+.reading-pilot ~ article h2{scroll-margin-top:var(--pilot-anchor-offset,76px)}
+@media(max-width:480px){.reading-pilot{gap:4px 8px;padding:5px 8px 0;margin:9px 0 18px}.reading-pilot .pilot-controls{gap:7px}.reading-pilot .pilot-duration{font-size:12px}.reading-pilot .pilot-live{font-size:11px}.reading-pilot .pilot-resume{max-width:90px;font-size:11px;padding:5px}.reading-pilot .analysis-toc summary{font-size:12px;padding:5px 6px}.reading-pilot .pilot-track{width:calc(100% + 16px);margin-left:-8px}.reading-pilot:has(.pilot-resume:not([hidden])) .pilot-controls{flex-wrap:wrap;justify-content:flex-end}}
 @media print{.reading-pilot{display:none!important}}
 </style>
 <script is:inline>
@@ -60,12 +63,9 @@ document.addEventListener('DOMContentLoaded',function(){
  if(stored)resume.hidden=false;
  progress.hidden=false;root.querySelector('.pilot-live').hidden=false;root.dataset.ready='';
  function layout(){
-  const h=header.getBoundingClientRect();
-  const top=Math.max(0,Math.round(h.bottom));
-  root.style.setProperty('--pilot-header-offset',top+'px');
-  root.style.setProperty('--pilot-menu-height',Math.max(90,Math.min(window.innerHeight*.55,window.innerHeight-top-root.offsetHeight-16))+'px');
-  article.style.setProperty('--pilot-anchor-offset',top+root.offsetHeight+12+'px');
-  return top+root.offsetHeight+12;
+  root.style.setProperty('--pilot-menu-height',Math.max(90,Math.min(window.innerHeight*.65,window.innerHeight-root.offsetHeight-16))+'px');
+  article.style.setProperty('--pilot-anchor-offset',root.offsetHeight+12+'px');
+  return root.offsetHeight+12;
  }
  function snapshot(line){
   let low=0,high=paragraphs.length-1;

@@ -1,3 +1,7 @@
 # UX — Test de lecture continue, Caroline V2.5
 
 Pilote exclusivement sur CUL-C5-U2-FIN-01 V2.5. Philippe Lardelaguère reste le témoin sans changement. Lecture intégrale sur une page, temps de lecture estimé à 200 mots/minute, sommaire accessible pendant la lecture, progression en fonction du défilement, temps restant indicatif, reprise explicite d'une position mémorisée dans le stockage local du navigateur (clé article/version ; aucun transfert réseau). Le texte, les locuteurs, les sources et les intertitres demeurent inchangés. Aucun emplacement publicitaire actif, aucune collecte analytique, aucune citation ajoutée, aucune pagination. Le composant s'active seulement pour cet identifiant et cette version. Réversibilité : retirer l'activation dans la page article. La recette statique et les tests Chromium à deux tailles de viewport ne remplacent pas l'appréciation visuelle du lecteur sur son appareil.
+
+## V2 — Retour de lecture sur smartphone
+
+En-tête principal remis dans le flux normal uniquement sur Caroline : logo et menu disparaissent naturellement en défilant. Le bandeau de lecture est le seul élément sticky. Fond bleu nuit opaque, texte blanc, progression turquoise ; sommaire sur blanc, bordure sombre et section active identifiée par un filet bleu. Le menu reste défilable et ne déborde pas horizontalement. Aucun autre article n'est concerné. Contrôle Chromium renforcé : en-tête hors écran pendant la lecture, bandeau au sommet, couleurs calculées, sommaire dans la fenêtre et Philippe témoin toujours sticky.
