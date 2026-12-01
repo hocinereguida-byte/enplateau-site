@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import { isPublic, validClassification, urlOf, conversations, publicPerspectiveLabel, publicGenreLabel, publicationInstant, cycleCatalogue, cycleBriefs, publicCycleLabel, publicCycleScope, cycleFamilies, publicFamilyLabel, publicConversationContextLabels } from '../../../lib/editorial';
+import { isPublic, validClassification, urlOf, conversations, publicPerspectiveLabel, publicGenreLabel, publicationInstant, cycleCatalogue, cycleBriefs, publicCycleLabel, publicCycleTechnicalLabel, publicCycleScope, cycleFamilies, publicFamilyLabel, publicConversationContextLabels } from '../../../lib/editorial';
 import { articleStyle } from '../../../lib/article-style';
 import MediaFooter from '../../../components/MediaFooter.astro';
 import MediaHeader from '../../../components/MediaHeader.astro';
@@ -56,7 +56,7 @@ const labelGenre=(a:any)=>publicGenreLabel(a.data).toLocaleUpperCase('fr-FR')+(a
 <nav class="kicker" aria-label="Fil d’Ariane"><a href="/media/">Accueil</a> / <a href="/media/cycles/">Là où ça se joue</a> / {familyLabel&&<>{familyLabel} / </>}{cycleName}</nav>
 <header class="sda-v5-cycle-intro">
 <div><p class="sda-v5-cycle-kicker">{familyLabel??'LÀ OÙ ÇA SE JOUE'}</p>
-<h1>{cycleName}</h1><p class="sda-v5-cycle-technical">{cycleScope}</p><p class="lead">{brief?.ambition}</p>
+<h1>{cycleName}</h1><p class="sda-taxonomy-subtitle sda-taxonomy-page" data-cycle-domain={cycle}>{publicCycleTechnicalLabel(cycle)}</p><p class="sda-v5-cycle-technical">{cycleScope}</p><p class="lead">{brief?.ambition}</p>
 <p class="sda-v5-cycle-kicker">{items.length ? items.length+' PUBLICATION'+(items.length>1?'S':'')+' DISPONIBLE'+(items.length>1?'S':'') : 'EN PRÉPARATION'}</p></div>
 <div class="sda-v5-cycle-overview"><p class="sda-v5-cycle-kicker">LES ARBITRAGES</p><p>{brief?.enjeux_et_arbitrages}</p></div>
 </header>

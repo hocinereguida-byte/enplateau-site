@@ -35,8 +35,8 @@ const original=readings[lecture];
 <main class="shell" id="contenu">
 <nav class="kicker" aria-label="Fil d’Ariane"><a href="/media/">Accueil</a> / <a href="/media/lectures/">Les angles morts</a> / {name}</nav>
 <header class="sda-v6-angles-intro">
-<p class="micro">LES ANGLES MORTS · {original}</p>
-<h1>{name}</h1><p class="lead">{descriptor}</p>
+<p class="micro">LES ANGLES MORTS</p>
+<h1>{name}</h1><p class="sda-taxonomy-subtitle sda-taxonomy-page" data-perspective-domain={lecture}>{original}</p><p class="lead">{descriptor}</p>
 <p class="sda-v6-angles-summary">Une même logique de décision, à travers plusieurs terrains d’arbitrage et des fictions satiriques différentes.</p>
 </header>
 {items.length===0 ? <p class="sda-v6-angles-summary">Aucune fiction publiée pour cet angle pour le moment.</p> :

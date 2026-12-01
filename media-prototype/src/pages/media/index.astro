@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import { isPublic, validClassification, urlOf, conversations, publicationInstant, cycleCatalogue, cycleFamilies, publicFamilyLabel, publicConversationContextLabels, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicCycleLabel } from '../../lib/editorial';
+import { isPublic, validClassification, urlOf, conversations, publicationInstant, cycleCatalogue, cycleFamilies, publicFamilyLabel, readings, publicCycleTechnicalLabel, publicConversationContextLabels, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicCycleLabel } from '../../lib/editorial';
 import { articleStyle } from '../../lib/article-style';
 import { selectHomeArticles, homeRevision } from '../../lib/home-selection.mjs';
 import { siteSettings } from '../../lib/site-settings';
@@ -19,7 +19,6 @@ const heroConversation=groups.find(g=>g.cycle===featured?.data.cycle&&g.code===f
 const genreLabel=(a:any)=>`${publicGenreLabel(a.data)} · ${publicCycleLabel(a.data.cycle)}`.toLocaleUpperCase('fr-FR');
 const perspectiveLabel=(a:any)=>publicPerspectiveLabel(perspectiveOf(a.data));
 const cycleLabel=publicCycleLabel;
-const perspectiveCategories: Record<string,string> = {'strategie-gouvernance':'Stratégie','finance-investissement':'Finance','droit-regulation':'Droit','operations-organisation':'Opérations','technologie-innovation':'Technologie','ressources-humaines-competences':'Ressources humaines','energie-ressources':'Énergie','territoires-politiques-publiques':'Territoires'};
 ---
 <!doctype html>
 <html lang="fr"><head>
@@ -79,7 +78,7 @@ const perspectiveCategories: Record<string,string> = {'strategie-gouvernance':'S
 <div class="sda-v5-families">{cycleFamilies.map(family=><section class="sda-v5-family" aria-label={publicFamilyLabel(family.id)}>
 <small>{family.codes.length} TERRAINS</small>
 <h3>{publicFamilyLabel(family.id)}</h3>
-{family.codes.map(code=><a href={'/media/cycles/'+code+'/'}>{cycleLabel(code)}</a>)}
+{family.codes.map(code=><a href={'/media/cycles/'+code+'/'}>{cycleLabel(code)}<small class="sda-taxonomy-subtitle">{publicCycleTechnicalLabel(code)}</small></a>)}
 </section>)}</div>
 </section>
 <section class="sda-v5-section" aria-labelledby="home-conversations">
@@ -97,8 +96,7 @@ const perspectiveCategories: Record<string,string> = {'strategie-gouvernance':'S
 <p class="sda-v6-perspective-intro">Stratégie, finance, droit, opérations, technologie, ressources humaines, énergie et territoires : huit manières de comprendre ce qu’une décision laisse dans l’ombre.</p>
 <div class="sda-v6-perspective-grid">{Object.entries(publicPerspectives).map(([code,entry],index)=><a class="sda-v6-perspective-card" href={'/media/lectures/'+code+'/'}>
 <span class="sda-v6-perspective-top" aria-hidden="true"><span>{String(index+1).padStart(2,'0')}</span><span class="sda-v6-perspective-arrow">↗</span></span>
-<span class="sda-v6-perspective-category">{perspectiveCategories[code]}</span>
-<span class="sda-v5-label sda-v6-perspective-title">{entry.label}</span><span class="sda-v6-perspective-description">{entry.description}</span>
+<span class="sda-v5-label sda-v6-perspective-title">{entry.label}</span><small class="sda-taxonomy-subtitle" data-perspective-domain={code}>{readings[code]}</small><span class="sda-v6-perspective-description">{entry.description}</span>
 </a>)}</div>
 </section>
 <aside class="sda-v5-bottom"><div><h2>Un média qui s’enrichit chaque semaine.</h2><p>Retrouvez les nouvelles publications et parcourez les terrains d’arbitrage sans changer vos repères.</p></div><a class="sda-v5-link" href="/media/publications/">Explorer le catalogue ↗</a></aside>

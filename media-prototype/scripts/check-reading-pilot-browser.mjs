@@ -85,7 +85,34 @@ try{
    if(viewport.width===390){types[info.format]=(types[info.format]??0)+1;if(!info.visible)noToc++;if(!representatives.has(info.format))representatives.set(info.format,url);}
   }
   for(const url of catalogues){await page.goto(base+url);assert.equal(await page.locator('[data-reading-pilot]').count(),0,url);assert.equal(await page.locator('#press-site-header').evaluate(el=>getComputedStyle(el).position),'sticky',url);}
+  await page.goto(base+'/media/');
+  const expected={"strategie-gouvernance":"Stratégie & gouvernance","finance-investissement":"Finance & investissement","droit-regulation":"Droit & régulation","operations-organisation":"Opérations & organisation","technologie-innovation":"Technologie & innovation","ressources-humaines-competences":"Ressources humaines & compétences","energie-ressources":"Énergie & ressources","territoires-politiques-publiques":"Territoires & politiques publiques"};
+  if(viewport.width===390)await page.locator('.press-menu-toggle').click();
+  const menu=page.locator('#press-site-header details.press-dropdown').filter({has:page.locator('summary').filter({hasText:'Les angles morts'})});
+  await menu.locator('summary').first().click();
+  const items=menu.locator('a.press-perspective-link');
+  assert.equal(await items.count(),8);
+  for(const [code,label] of Object.entries(expected)){
+   const link=menu.locator('a[href="/media/lectures/'+code+'/"]');
+   assert.equal(await link.locator('small').innerText(),label);
+   assert(await link.locator('small').isVisible());
+   const styles=await link.evaluate(el=>({title:parseFloat(getComputedStyle(el.querySelector('span')).fontSize),detail:parseFloat(getComputedStyle(el.querySelector('small')).fontSize)}));
+   assert(styles.detail<styles.title,'Sous-libellé pas plus petit '+code);
+  }
+  await menu.locator('summary').first().click();
+  if(viewport.width===390)await page.locator('.press-menu-toggle').click();
+  for(const url of ['/media/','/media/lectures/']){
+   await page.goto(base+url);
+   for(const [code,label] of Object.entries(expected))assert.equal(await page.locator('main [data-perspective-domain="'+code+'"]').innerText(),label);
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Débordement '+url);
+  }
+  for(const [code,label] of Object.entries(expected)){
+   await page.goto(base+'/media/lectures/'+code+'/');
+   assert.equal(await page.locator('main [data-perspective-domain="'+code+'"]').innerText(),label);
+   assert.equal(await page.locator('#press-site-header').evaluate(el=>getComputedStyle(el).position),'sticky');
+  }
   assert.equal(errors.length,0,errors.join('; '));await page.close();
+  console.log('UX taxonomies '+viewport.width+'×'+viewport.height+' : huit perspectives, menu, accueil, annuaire et destinations vérifiés.');
   console.log('UX V6 '+viewport.width+'×'+viewport.height+' : '+sample.length+' articles et '+catalogues.length+' pages de navigation contrôlés.');
  }
  assert.equal(representatives.size,4);console.log('UX V6 formats : '+JSON.stringify(types)+' ; sans sommaire : '+noToc);
