@@ -1,0 +1,43 @@
+name: UX V7 - recette indépendante
+on:
+  push:
+    branches: [ux-v7]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ux-v7-quality
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - run: node scripts/check-preview.mjs
+      - name: Vérifier la mosaïque et son étanchéité
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const html=fs.readFileSync('dist/media/index.html','utf8');
+          assert(html.includes('ux-v7-mosaique-v01-20261201'),'Révision UX V7 absente');
+          assert(html.includes('class="ux7-mosaic"'),'Mosaïque absente');
+          const count=[...html.matchAll(/data-ux7-card="(?:lead|photo|text)"/g)].length;
+          assert.equal(count,7,'Sept cartes d’articles attendues');
+          assert(html.includes('name="robots" content="noindex,nofollow"'),'Préproduction indexable');
+          console.log('UX V7 : sept articles, sélection et garde-fous contrôlés.');
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ux-v7-preview
+          path: media-prototype/dist/
+          retention-days: 7
