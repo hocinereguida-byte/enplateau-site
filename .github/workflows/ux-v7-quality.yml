@@ -23,6 +23,7 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npm run build
       - run: node scripts/check-preview.mjs
+      - run: node scripts/check-ux-v7-visual.mjs
       - name: Vérifier la mosaïque et son étanchéité
         run: |
           node --input-type=module <<'JS'
