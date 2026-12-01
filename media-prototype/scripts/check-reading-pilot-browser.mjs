@@ -26,9 +26,9 @@ try{
   const menu=await page.locator('[data-reading-pilot] nav ul').evaluate(el=>({bg:getComputedStyle(el).backgroundColor,rect:el.getBoundingClientRect().toJSON(),w:innerWidth}));
   assert.equal(menu.bg,'rgb(255, 255, 255)');
   assert(menu.rect.left>=0&&menu.rect.right<=menu.w+1,'Sommaire déborde');
-  const veil=page.locator('[data-reading-backdrop]');assert(await veil.isVisible());assert.equal(await veil.evaluate(el=>getComputedStyle(el).backgroundColor),'rgba(10, 18, 24, 0.55)');
+  const veil=page.locator('[data-reading-backdrop]');await veil.waitFor({state:'visible',timeout:3000});assert.equal(await veil.evaluate(el=>getComputedStyle(el).backgroundColor),'rgba(10, 18, 24, 0.55)');
   await page.keyboard.press('Escape');assert.equal(await veil.isVisible(),false);
-  await page.locator('[data-reading-pilot] summary').click();await veil.click({position:{x:4,y:viewport.height-5}});assert.equal(await veil.isVisible(),false);
+  await page.locator('[data-reading-pilot] summary').click();await veil.waitFor({state:'visible',timeout:3000});await veil.click({position:{x:4,y:viewport.height-5}});assert.equal(await veil.isVisible(),false);
   await page.evaluate(()=>window.scrollBy({top:200,behavior:'instant'}));await page.waitForTimeout(700);
   const old=await page.evaluate(()=>Number(document.querySelector('[role=progressbar]').getAttribute('aria-valuenow')));
   assert(old>5&&old<100);

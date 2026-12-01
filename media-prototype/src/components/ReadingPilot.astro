@@ -124,7 +124,9 @@ document.addEventListener('DOMContentLoaded',function(){
  resume.addEventListener('click',()=>{if(!stored)return;const pos={...stored};history.replaceState(null,'',location.pathname+location.search);go(paragraphs[pos.index],pos.fraction);});
  restart.addEventListener('click',()=>{dismiss();stored=null;hasScrolled=false;try{localStorage.removeItem(key);}catch{}history.replaceState(null,'',location.pathname+location.search);window.scrollTo({top:0,behavior:'instant'});initialScroll=0;queue();});
  links.forEach(a=>a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;const h=document.getElementById(decodeURIComponent(a.hash.slice(1)));if(!h)return;e.preventDefault();history.replaceState(null,'',a.hash);go(h);h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}));
- details.addEventListener('toggle',()=>{backdrop.hidden=!details.open;});
+ const syncBackdrop=()=>{backdrop.hidden=!details.open;};
+ details.addEventListener('toggle',syncBackdrop);
+ details.querySelector('summary').addEventListener('click',()=>queueMicrotask(syncBackdrop));
  backdrop.addEventListener('click',()=>{closeMenu();details.querySelector('summary').focus();});
  document.addEventListener('click',e=>{if(!root.contains(e.target))closeMenu();});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&details.open){e.preventDefault();closeMenu();details.querySelector('summary').focus();}});
