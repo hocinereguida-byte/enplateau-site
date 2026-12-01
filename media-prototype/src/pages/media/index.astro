@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { rotatePunchlines } from '../../lib/punchline-rotation.mjs';
 import punchlineCorpus from '../../../../content/punchlines/preprod.json';
 import { isPublic, validClassification, urlOf, conversations, publicationInstant, cycleCatalogue, cycleFamilies, publicFamilyLabel, readings, publicCycleTechnicalLabel, publicConversationContextLabels, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicCycleLabel } from '../../lib/editorial';
 import { articleStyle } from '../../lib/article-style';
@@ -13,8 +14,9 @@ const selection=[...(featured?[featured]:[]),...latest];
 // Réservations UX uniquement : aucune citation n'est injectée avant visa et rattachement.
 // Cette collection sera remplacée par le référentiel commun lors de son admission.
 const eligiblePunchlines=siteSettings.environment==='preview'&&!siteSettings.indexable&&punchlineCorpus.usage==='preproduction_uniquement'?punchlineCorpus.items.filter(p=>p.priority==='prioritaire'&&articles.some(a=>a.id===p.articleId)):[];
-const first=eligiblePunchlines[0];
-const second=eligiblePunchlines.find(p=>p.author!==first?.author);
+const rotatedPunchlines=rotatePunchlines(eligiblePunchlines);
+const first=rotatedPunchlines[0];
+const second=rotatedPunchlines.find(p=>p.articleId!==first?.articleId&&p.author!==first?.author)??rotatedPunchlines.find(p=>p.articleId!==first?.articleId);
 const homePunchlines=[first,second].filter((p):p is NonNullable<typeof p>=>!!p).map(p=>({text:p.text,author:p.author,href:'/media/punchlines/#'+p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+p.key.split('|').at(-1)?.toLowerCase()}));
 // Les Regards croisés figés sous réserves restent distincts du registre des fictions définitives.
 const previewAnalyses=siteSettings.environment==='preview'&&!siteSettings.indexable
