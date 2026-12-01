@@ -53,7 +53,7 @@ const genreName=(a:any)=>publicGenreLabel(a.data);
 <p class="sda-v5-conv-kicker">{items.length} PUBLICATION{items.length>1?'S':''} DISPONIBLE{items.length>1?'S':''}</p>
 </header>
 {contextGroups.map(group=><section class="sda-v5-conv-context" aria-labelledby={'ctx-'+group.code}>
-<p class="sda-v5-conv-kicker">LES CAS DE FIGURE</p><h2 id={'ctx-'+group.code}>{group.label}</h2>
+<p class="sda-v5-conv-kicker">LES CAS DE FIGURE</p><h2 id={'ctx-'+group.code}>{group.label}</h2>{contexts[cycle]?.[group.code]&&contexts[cycle][group.code]!==group.label&&<p class="sda-taxonomy-subtitle">{contexts[cycle][group.code]}</p>}
 <div class="sda-v5-conv-grid">{group.articles.map(a=><article class="sda-v5-conv-card">
 <p class="sda-v5-conv-kicker">{genreName(a)} · {publicPerspectiveLabel(perspectiveOf(a.data)) || cycleName}</p>
 <h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>

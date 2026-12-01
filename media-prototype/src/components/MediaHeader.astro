@@ -1,5 +1,5 @@
 ---
-import { publicPerspectives, cycleCatalogue, cycleFamilies, publicCycleLabel, publicFamilyLabel, publicCycleScope } from '../lib/editorial';
+import { publicPerspectives, readings, cycleCatalogue, cycleFamilies, publicCycleLabel, publicFamilyLabel, publicCycleScope } from '../lib/editorial';
 const {active=''}=Astro.props;
 const groupedCycles=cycleFamilies.map(f=>({label:publicFamilyLabel(f.id),items:f.codes.map(code=>cycleCatalogue.find(c=>c.code===code)).filter(Boolean)}));
 ---
@@ -11,8 +11,8 @@ const groupedCycles=cycleFamilies.map(f=>({label:publicFamilyLabel(f.id),items:f
   <a class="press-home-link" href="/media/" aria-current={active==='accueil'?'page':undefined}>À la une</a>
   <details class="press-dropdown"><summary>Là où ça se joue <span aria-hidden="true">⌄</span></summary><div class="press-dropdown-content press-cycle-dropdown"><strong>Six grands univers · vingt rubriques</strong><div class="press-cycle-groups">{groupedCycles.map(f=><details class="press-cycle-family"><summary><span class="press-family-title">{f.label}</span><span aria-hidden="true">›</span></summary><div>{f.items.map(item=><a href={`/media/cycles/${item.code}/`}><span class="press-editorial-cycle-name">{publicCycleLabel(item.code)}</span><small class="press-editorial-cycle-scope">{publicCycleScope(item.code)}</small></a>)}</div></details>)}</div><a class="press-dropdown-more" href="/media/cycles/">Explorer les vingt rubriques</a></div></details>
   <a class="press-home-link" href="/media/conversations/">Les sujets qui fâchent</a>
-  <details class="press-dropdown"><summary>Les angles morts <span aria-hidden="true">⌄</span></summary><div class="press-dropdown-content"><strong>Huit points de vue sur les décisions</strong>{Object.entries(publicPerspectives).map(([code,entry])=><a href={`/media/lectures/${code}/`}>{entry.label}</a>)}<a class="press-dropdown-more" href="/media/lectures/">Tous les angles morts</a></div></details>
-  <details class="press-dropdown"><summary>Les formats <span aria-hidden="true">⌄</span></summary><div class="press-dropdown-content"><strong>Satire & analyse</strong><a href="/media/scenes/#sur-le-terrain">Sur le terrain</a><a href="/media/scenes/#petit-entretien">Les Petits Entretiens</a><a href="/media/scenes/#grand-entretien-approfondi">Les Grands Entretiens</a><a href="/media/regards-croises/">Le fond du problème</a><a class="press-dropdown-more" href="/media/publications/">Toutes les publications</a></div></details>
+  <details class="press-dropdown"><summary>Les angles morts <span aria-hidden="true">⌄</span></summary><div class="press-dropdown-content"><strong>Huit points de vue sur les décisions</strong>{Object.entries(publicPerspectives).map(([code,entry])=><a class="press-perspective-link" href={`/media/lectures/${code}/`}><span class="press-editorial-cycle-name">{entry.label}</span><small class="press-editorial-cycle-scope">{readings[code]}</small></a>)}<a class="press-dropdown-more" href="/media/lectures/">Tous les angles morts</a></div></details>
+  <details class="press-dropdown"><summary>Les formats <span aria-hidden="true">⌄</span></summary><div class="press-dropdown-content"><strong>Satire & analyse</strong><a href="/media/scenes/#sur-le-terrain"><span class="press-editorial-cycle-name">Sur le terrain</span><small class="press-editorial-cycle-scope">Reportages fictifs et satiriques</small></a><a href="/media/scenes/#petit-entretien"><span class="press-editorial-cycle-name">Les Petits Entretiens</span><small class="press-editorial-cycle-scope">Entretiens fictifs avec des décideurs</small></a><a href="/media/scenes/#grand-entretien-approfondi"><span class="press-editorial-cycle-name">Les Grands Entretiens</span><small class="press-editorial-cycle-scope">Entretiens fictifs d’expertise</small></a><a href="/media/regards-croises/"><span class="press-editorial-cycle-name">Le fond du problème</span><small class="press-editorial-cycle-scope">Regards croisés · Analyses journalistiques</small></a><a class="press-dropdown-more" href="/media/publications/">Toutes les publications</a></div></details>
   <a class="press-home-link" href="/media/institution/qui-sommes-nous/">Le média</a>
   <a class="press-search" href="/media/publications/" aria-label="Rechercher des publications"><span aria-hidden="true">⌕</span> Rechercher</a>
  </nav>
@@ -184,6 +184,17 @@ const groupedCycles=cycleFamilies.map(f=>({label:publicFamilyLabel(f.id),items:f
 #press-site-header .press-wordmark::after{content:'.';color:#e69a83}
 @media(max-width:760px){#press-site-header .press-wordmark-mobile{font-size:clamp(16px,5.3vw,23px)!important}}
 @media(max-width:340px){#press-site-header .press-wordmark-mobile{font-size:16px!important}}
+/* Double niveau éditorial : nom public d'abord, domaine explicatif ensuite. */
+#press-site-header .press-perspective-link{padding-top:10px!important;padding-bottom:10px!important}
+#press-site-header .press-editorial-cycle-scope{color:#c3bfb7!important}
+#press-site-header .press-dropdown-content:has(.press-perspective-link){max-height:min(72vh,620px);overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:760px){#press-site-header .press-dropdown-content:has(.press-perspective-link){max-height:none;overflow:visible}}
+html body .sda-taxonomy-subtitle{display:block;color:#575c5a!important;font:500 clamp(13px,1.3vw,16px)/1.45 'IBM Plex Sans',Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;margin:4px 0 12px!important;overflow-wrap:break-word}
+html body .sda-taxonomy-subtitle.sda-taxonomy-page{font-size:clamp(16px,1.8vw,22px)!important;margin:0 0 18px!important}
+html body .sda-v5-family a .sda-taxonomy-subtitle{color:#c3bfb7!important;font-size:12px!important;margin:3px 0 0!important}
+html body .sda-v6-perspective-card .sda-taxonomy-subtitle{font-size:13px!important;margin:3px 0 8px!important;color:#575c5a!important}
+html body .sda-taxonomy-inline{font:400 12px/1.5 'IBM Plex Sans',Arial,sans-serif!important;color:#575c5a!important;text-transform:none!important;letter-spacing:0!important}
+html body .sda-taxonomy-inline-link{display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px}
 </style>
 <script is:inline>
 const pressHeader=document.getElementById('press-site-header');
