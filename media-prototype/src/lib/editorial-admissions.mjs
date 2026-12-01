@@ -26,5 +26,31 @@ export const grandInterviewAdmissions = [
     "references": 15,
     "previewExposure": "public_non_indexee",
     "previewExposureAuthorization": "GO direction 2026-12-01 — diffusion de cet entretien en préproduction accessible sans authentification ; substitution V2.5 selon passation et visas renouvelés, aucune autorisation de publication définitive."
+  },
+  {
+    "path": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton.md",
+    "code": "CUL-C5-U2-FIN-01",
+    "cycle": "culture-medias",
+    "conversation": "C5",
+    "context": "C5-U2",
+    "unit": "CUL-C5-U2",
+    "perspective": "finance-investissement",
+    "version": "V2.5",
+    "driveId": "1NJwA1xhwC9tgW05lL_YbFC8NkdYZlG_yUUE69wE7ryQ",
+    "visaUrl": "https://docs.google.com/document/d/1NmYloODsUwzS80wNZaETkpaSt15iYx9BRTqfEmugt5g/edit",
+    "angleId": "CUL-C5-U2-FIN-01",
+    "question": "Construire une grille tarifaire couvrant les coûts fixes",
+    "author": "Lola Genzed",
+    "sourceSignature": "Lola Genzed — Les Grands Entretiens",
+    "date": "2026-12-01",
+    "bodySha256": "e635f38b951beb18728f6d6170209e519402082373edb4f14b3ecec6c6041682",
+    "metadataSha256": "6b44546ecc439227d822337b6a171090701caf951dfb6126b1d1106846ecd77b",
+    "publicFingerprint": "b149ffe0",
+    "homeFingerprint": "f5b4353c",
+    "paragraphs": 283,
+    "headings": 8,
+    "references": 15,
+    "previewExposure": "public_non_indexee",
+    "previewExposureAuthorization": "GO direction du 1er décembre 2026 — réponse affirmative explicite à la demande de diffusion de Caroline Guicheton V2.5 en préproduction publique non indexée ; aucune autorisation de production définitive."
   }
 ];

@@ -17,6 +17,22 @@
         "terrain": null,
         "approfondissement": "industrie/ind-c4-rss-04-philippe-lardelaguere"
       }
+    },
+    {
+      "id": "CUL-C5-U2-FIN-01",
+      "statut": "valide",
+      "question_editoriale": "Construire une grille tarifaire couvrant les coûts fixes",
+      "cycle": "culture-medias",
+      "conversation": "C5",
+      "contexte": "C5-U2",
+      "unite_programmation": "CUL-C5-U2",
+      "perspective_principale": "finance-investissement",
+      "traitement_local": null,
+      "reference_validation": "https://docs.google.com/document/d/1NmYloODsUwzS80wNZaETkpaSt15iYx9BRTqfEmugt5g/edit",
+      "articles": {
+        "terrain": null,
+        "approfondissement": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton"
+      }
     }
   ],
   "rattachements_a_valider": [

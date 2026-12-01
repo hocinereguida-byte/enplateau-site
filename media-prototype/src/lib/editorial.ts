@@ -417,6 +417,7 @@ export const contexts: Record<string, Record<string, string>> = {
   },
   'culture-medias': {
     'C5-U1': 'Plateforme de musique indépendante',
+    'C5-U2': 'Événement sportif à billetterie accessible',
   },
   'action-publique': {
     'C7-U1': 'Programme affichant des indicateurs flatteurs mais peu d’effets',
@@ -480,7 +481,8 @@ export const editorialContextNames: Record<string, Record<string,string>> = {
     "C4-U1": "L'IA au bout du fil"
   },
   "culture-medias": {
-    "C5-U1": "La musique cherche son modèle"
+    "C5-U1": "La musique cherche son modèle",
+    "C5-U2": "Événement sportif à billetterie accessible"
   },
   "action-publique": {
     "C7-U1": "Tous les voyants au vert, et alors ?"
