@@ -67,11 +67,11 @@ content:
     options:
       values:
       - name: entretien
-        label: Entretien individuel — Les Petits Entretiens
+        label: Entretien individuel — Interview
       - name: recit
-        label: Récit — Sur le terrain
+        label: Récit — Reportage
       - name: chronique
-        label: Reportage — Sur le terrain
+        label: Reportage
       - name: regard-croise
         label: Le fond du problème
       - name: analyse-sectorielle
@@ -83,18 +83,18 @@ content:
     label: Traitement éditorial explicite (nouveaux manuscrits)
     type: select
     readonly: true
-    description: Les valeurs historiques restent intactes. Le nouveau Grand Entretien doit être explicitement identifié.
+    description: Les valeurs historiques restent intactes. Le format Décryptage (grand entretien approfondi) doit être explicitement identifié.
     options:
       values:
       - name: sur-le-terrain
-        label: Sur le terrain
+        label: Reportages
       - name: petit-entretien
-        label: Les Petits Entretiens
+        label: Interviews
       - name: grand-entretien-approfondi
-        label: Les Grands Entretiens
+        label: Décryptages
   - &e07_references_documentaires
     name: references_documentaires
-    label: Références documentaires (Grand Entretien)
+    label: Références documentaires (Décryptage)
     type: object
     list: true
     readonly: true
@@ -211,7 +211,7 @@ content:
       - name: grand-entretien
         label: Entretien individuel historique
       - name: recit
-        label: Récit — Sur le terrain
+        label: Récit — Reportage
       - name: chronique
         label: Reportage historique
   - &e05_code_editorial
@@ -2365,11 +2365,11 @@ content:
     options:
       values:
       - name: entretien
-        label: Entretien individuel — Les Petits Entretiens
+        label: Entretien individuel — Interview
       - name: recit
-        label: Récit — Sur le terrain
+        label: Récit — Reportage
       - name: chronique
-        label: Reportage — Sur le terrain
+        label: Reportage
       - name: regard-croise
         label: Le fond du problème
       - name: analyse-sectorielle
@@ -2976,7 +2976,7 @@ content:
         type: string
         readonly: true
       - name: approfondissement
-        label: Grand Entretien
+        label: Décryptage — Grand Entretien
         type: string
         readonly: true
   - name: rattachements_a_valider

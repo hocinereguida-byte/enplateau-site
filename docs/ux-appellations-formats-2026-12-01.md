@@ -1,0 +1,7 @@
+# Appellations publiques des formats — 1er décembre 2026
+
+Décision direction : remplacer « Sur le terrain » par « Reportages », « Les Petits Entretiens » par « Interviews ». Au singulier, sur un article et ses cartes : Reportage, Interview. Les deux autres noms publics restent « Les Grands Entretiens » et « Le fond du problème ». Les mentions de fiction satirique et les notices demeurent explicites. Les clés `sur-le-terrain`, `petit-entretien`, les routes, les ancres, les métadonnées figées et les manuscrits ne changent pas. Les libellés publics du menu, de l'annuaire, des filtres, des articles et des pages institutionnelles ainsi que les libellés du CMS sont harmonisés. Pas de changement de la programmation de l'accueil à ce stade.
+
+## Complément — GO Décryptages
+
+Décision direction : remplacer « Les Grands Entretiens » par « Décryptages », au singulier « Décryptage » sur les articles et cartes. Le sous-titre « Grands entretiens fictifs d’expertise » explicite le dispositif narratif. Le fond du problème conserve son statut d’analyse journalistique non fictionnelle. Les clés `grand-entretien-approfondi`, les ancres, les URLs, les signatures source et leurs empreintes restent inchangées. Le libellé de collection rendu après le nom d’auteur est « Décryptages » ; les contrôles vérifient explicitement cette présentation sans modifier la signature du manuscrit archivé. Le moteur de sélection de l’accueil est hors périmètre.
