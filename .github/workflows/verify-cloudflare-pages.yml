@@ -91,6 +91,11 @@ jobs:
                     echo "Grand Entretien vérifié : ${BASE_URL}${CAROLINE}" >> "$GITHUB_STEP_SUMMARY"
                     echo "Grand Entretien vérifié : ${BASE_URL}${CAROLINE}"
                   fi
+                  if ! (cd media-prototype && node scripts/check-reading-all-live.mjs "$BASE_URL" "$EXPECTED_SHA"); then
+                    rm -f "$home" "$page"
+                    sleep 20
+                    continue
+                  fi
                   rm -f "$home" "$page"
                   echo "SUCCESS: Cloudflare serves expected commit, verified home selection and harmonisation finale (avenant 20)"
                   echo "### Cloudflare Pages verified" >> "$GITHUB_STEP_SUMMARY"

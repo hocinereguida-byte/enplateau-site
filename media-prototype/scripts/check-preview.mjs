@@ -929,7 +929,9 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
   const normalize=arr=>arr.map(([id,label])=>[id,label.replace(/’/g,"'")]);
   if(!toc.includes('<details')||!toc.includes('<summary')||targets.length!==count||new Set(targets.map(x=>x[0])).size!==count||JSON.stringify(normalize(links))!==JSON.stringify(normalize(targets)))errors.push('Sommaire non concordant : '+slug+' '+JSON.stringify({targets,links}));
  }
- if(read('media/articles/industrie/ind-c1-cst-03-brouillon/index.html').includes('<nav class="analysis-toc"'))errors.push('Sommaire analytique présent dans une fiction.');
+ // V6 : le sommaire devient un outil commun aux fictions et analyses ; pour les
+ // anciens rendus, les ancres sont construites à partir des intertitres du HTML.
+ if(!read('media/articles/industrie/ind-c1-cst-03-brouillon/index.html').includes('data-reading-design="contrast-v6"'))errors.push('Outils de lecture absents dans une fiction.');
  if(!errors.length)console.log('E04.6 : alt Luc Sapousse, 5 polices locales et 22 ancres analytiques vérifiés.');
 }
 

@@ -2,7 +2,7 @@ import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
 const server=spawn(process.execPath,['node_modules/astro/astro.js','preview','--host','127.0.0.1','--port','4321'],{stdio:'ignore'});
-const base='http://127.0.0.1:4321',pilot='/media/articles/culture-medias/cul-c5-u2-fin-01-caroline-guicheton/',control='/media/articles/industrie/ind-c4-rss-04-philippe-lardelaguere/';
+const base='http://127.0.0.1:4321',pilot='/media/articles/culture-medias/cul-c5-u2-fin-01-caroline-guicheton/',control='/media/publications/';
 let browser;
 try{
  for(let i=0;i<60;i++){try{if((await fetch(base+pilot)).ok)break;}catch{}await new Promise(r=>setTimeout(r,500));}
@@ -44,10 +44,12 @@ try{
   assert.equal(modalStyle.backdrop,'rgba(10, 18, 24, 0.72)');
   assert(Math.abs(modalStyle.rect.left+modalStyle.rect.width/2-modalStyle.w/2)<3&&Math.abs(modalStyle.rect.top+modalStyle.rect.height/2-modalStyle.h/2)<3,'Modale non centrée');
   assert(modalStyle.focus,'Focus hors modale');
+  assert.equal(await modal.locator('[data-reading-saved]').textContent(),'Vous avez déjà parcouru '+saved.percent+' % de cet entretien.');
+  assert.equal(await modal.locator('#pilot-return-note').textContent(),'Vous pouvez quitter l’article et reprendre votre lecture plus tard.');
   await page.keyboard.press('Escape');await modal.waitFor({state:'hidden'});
   assert.deepEqual(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),storageKey),saved,'Échap efface la position');
   await page.goto(base+pilot);await modal.waitFor({state:'visible'});
-  assert.equal(await page.locator('[data-reading-resume]').textContent(),'Reprendre là où vous en étiez');
+  assert.equal(await page.locator('[data-reading-resume]').textContent(),'Continuer ma lecture');
   await page.locator('[data-reading-resume]').click();
   await page.waitForFunction(n=>Math.abs(Number(document.querySelector('[role=progressbar]').getAttribute('aria-valuenow'))-n)<=2,old);
   await page.waitForTimeout(500);
@@ -56,7 +58,35 @@ try{
   await page.goto(base+pilot);await page.locator('[data-reading-return]').waitFor({state:'visible'});await page.locator('[data-reading-restart]').click();await page.waitForTimeout(250);
   assert.equal(await page.evaluate(k=>localStorage.getItem(k),storageKey),null);assert.equal(await page.evaluate(()=>scrollY),0);assert.equal(await page.locator('[data-reading-return]').isVisible(),false);
   assert.equal(errors.length,0,errors.join('; '));
-  console.log('UX Caroline '+viewport.width+'×'+viewport.height+' : sommaire, progression, reprise locale, texte et témoin vérifiés.');
+  console.log('UX V6 parcours Caroline '+viewport.width+'×'+viewport.height+' : sommaire, progression, reprise locale, texte et témoin vérifiés.');
   await page.close();
  }
+ // Verify every current article on mobile, and every format plus navigation on desktop.
+ const fs=await import('node:fs'),path=await import('node:path');
+ const visit=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?visit(path.join(dir,e.name)):e.name==='index.html'?[path.join(dir,e.name)]:[]);
+ const routes=visit('dist/media/articles').map(f=>'/'+f.replace(/^dist\//,'').replace(/index\.html$/,''));
+ const representatives=new Map(),types={};let noToc=0;
+ const catalogues=['/media/','/media/publications/','/media/lectures/','/media/conversations/','/media/cycles/','/media/scenes/','/media/regards-croises/','/media/lectures/finance-investissement/','/media/cycles/industrie/','/media/cycles/industrie/conversations/C1/'];
+ for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
+  const page=await browser.newPage({viewport});let errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const sample=viewport.width===390?routes:[...representatives.values()];
+  for(const url of sample){
+   await page.goto(base+url);await page.locator('[data-reading-pilot][data-ready]').waitFor({timeout:8000});
+   const info=await page.evaluate(()=>{
+    const root=document.querySelector('[data-reading-pilot]'),article=document.querySelector('article[data-article-id]'),header=document.getElementById('press-site-header'),nav=root.querySelector('nav');
+    const headings=Array.from(article.querySelectorAll('h2,h3')).filter(h=>h.textContent.trim()&&h.getClientRects().length);
+    const links=Array.from(nav.querySelectorAll('a[href^="#"]'));
+    return {format:article.dataset.editorialFormat,id:article.dataset.articleId,key:root.dataset.readingKey,kind:root.dataset.readingKind,header:getComputedStyle(header).position,bar:getComputedStyle(root).position,headings:headings.length,links:links.length,visible:!nav.hidden,targets:links.every(a=>article.contains(document.getElementById(decodeURIComponent(a.hash.slice(1))))),modal:document.querySelector('[data-reading-return]').open};
+   });
+   assert.equal(info.header,'relative',url);assert.equal(info.bar,'sticky',url);assert(info.key.startsWith(info.id+':'),url);
+   assert.equal(info.kind,info.format.includes('entretien')?'entretien':'article',url);
+   assert(info.targets&&info.links===info.headings&&info.visible===(info.links>0),url+' '+JSON.stringify(info));
+   assert(!info.modal,'Première visite : popup intempestif '+url);
+   if(viewport.width===390){types[info.format]=(types[info.format]??0)+1;if(!info.visible)noToc++;if(!representatives.has(info.format))representatives.set(info.format,url);}
+  }
+  for(const url of catalogues){await page.goto(base+url);assert.equal(await page.locator('[data-reading-pilot]').count(),0,url);assert.equal(await page.locator('#press-site-header').evaluate(el=>getComputedStyle(el).position),'sticky',url);}
+  assert.equal(errors.length,0,errors.join('; '));await page.close();
+  console.log('UX V6 '+viewport.width+'×'+viewport.height+' : '+sample.length+' articles et '+catalogues.length+' pages de navigation contrôlés.');
+ }
+ assert.equal(representatives.size,4);console.log('UX V6 formats : '+JSON.stringify(types)+' ; sans sommaire : '+noToc);
 }finally{await browser?.close();server.kill();}
