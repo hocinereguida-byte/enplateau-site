@@ -106,6 +106,17 @@ try{
    for(const [code,label] of Object.entries(expected))assert.equal(await page.locator('main [data-perspective-domain="'+code+'"]').innerText(),label);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Débordement '+url);
   }
+  await page.goto(base+'/media/');
+  const hierarchy=await page.locator('.sda-v5-family a.sda-taxonomy-pair').evaluateAll(nodes=>nodes.map((el,i)=>{
+   const a=el.querySelector('.sda-taxonomy-public-name'),b=el.querySelector('.sda-taxonomy-subtitle'),s=getComputedStyle(a),t=getComputedStyle(b),r=a.getBoundingClientRect(),q=b.getBoundingClientRect(),n=el.nextElementSibling?.querySelector('.sda-taxonomy-public-name');
+   return {name:a.textContent,detail:b.textContent,titleSize:parseFloat(s.fontSize),detailSize:parseFloat(t.fontSize),titleWeight:parseInt(s.fontWeight),detailWeight:parseInt(t.fontWeight),titleColor:s.color,detailColor:t.color,within:q.top-r.bottom,between:n?n.getBoundingClientRect().top-q.bottom:null};
+  }));
+  assert.equal(hierarchy.length,20);
+  for(const p of hierarchy){assert(p.titleSize>=p.detailSize*1.3&&p.titleWeight>=600&&p.detailWeight<=400&&p.titleColor!==p.detailColor&&p.within>=0&&p.within<=6&&(p.between===null||p.between>=p.within+10),'Hiérarchie terrain '+JSON.stringify(p));}
+  assert(hierarchy.some(p=>p.name==='La pierre et les promesses'&&p.detail==='Immobilier & fabrique des territoires'));
+  const perspectiveHierarchy=await page.locator('.sda-v6-perspective-card').evaluateAll(nodes=>nodes.map(el=>{const a=getComputedStyle(el.querySelector('.sda-v6-perspective-title')),b=getComputedStyle(el.querySelector('.sda-taxonomy-subtitle'));return [parseFloat(a.fontSize),parseFloat(b.fontSize),parseInt(a.fontWeight),parseInt(b.fontWeight)];}));
+  assert.equal(perspectiveHierarchy.length,8);for(const [a,b,c,d] of perspectiveHierarchy)assert(a>=b*1.3&&c>=600&&d<=400,'Hiérarchie perspective');
+  console.log('UX hiérarchie '+viewport.width+'×'+viewport.height+' : 20 paires de terrains et 8 perspectives, tailles, graisses, contraste et regroupement contrôlés.');
   for(const [code,label] of Object.entries(expected)){
    await page.goto(base+'/media/lectures/'+code+'/');
    assert.equal(await page.locator('main [data-perspective-domain="'+code+'"]').innerText(),label);
