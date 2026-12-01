@@ -52,5 +52,31 @@ export const grandInterviewAdmissions = [
     "references": 15,
     "previewExposure": "public_non_indexee",
     "previewExposureAuthorization": "GO direction du 1er décembre 2026 — réponse affirmative explicite à la demande de diffusion de Caroline Guicheton V2.5 en préproduction publique non indexée ; aucune autorisation de production définitive."
+  },
+  {
+    "path": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec.md",
+    "code": "TOU-C3-U1-TEC-01",
+    "cycle": "tourisme",
+    "conversation": "C3",
+    "context": "C3-U1",
+    "unit": "TOU-C3-U1",
+    "perspective": "technologie-innovation",
+    "version": "V2.3",
+    "driveId": "11pEefYwfgNOJ4W4OOr03AM2Wjf4oL8c1QuQL_LfRB-I",
+    "visaUrl": "https://docs.google.com/document/d/1tHND5W_FJ4ssdvfamhKmqKCGCh-sUq7Jkn5pBF09CO8/edit",
+    "angleId": "TOU-C3-U1-TEC-01",
+    "question": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+    "author": "Lola Genzed",
+    "sourceSignature": "Lola Genzed — Les Grands Entretiens",
+    "date": "2026-12-01",
+    "bodySha256": "64b31287a2b1c9ec45bc6870b60b015151ad53ca8b121974945eb3715598fac4",
+    "metadataSha256": "1ea63117c7133970295ea3a476fac9a323c36cd9afc6802a09f4c2ac83bcd8b6",
+    "publicFingerprint": "84c74cfb",
+    "homeFingerprint": "389070ad",
+    "paragraphs": 248,
+    "headings": 8,
+    "references": 16,
+    "previewExposure": "public_non_indexee",
+    "previewExposureAuthorization": "GO direction du 1er décembre 2026 — admission et diffusion en préproduction uniquement selon passation 11nvsoCbOfMIX2Qa-Ny-XRXdwjjyaWPZxbbbzcpy2rLk ; environnement public non indexé déjà accepté, aucune autorisation de production définitive."
   }
 ];

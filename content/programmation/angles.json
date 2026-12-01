@@ -33,6 +33,22 @@
         "terrain": null,
         "approfondissement": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton"
       }
+    },
+    {
+      "id": "TOU-C3-U1-TEC-01",
+      "statut": "valide",
+      "question_editoriale": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "cycle": "tourisme",
+      "conversation": "C3",
+      "contexte": "C3-U1",
+      "unite_programmation": "TOU-C3-U1",
+      "perspective_principale": "technologie-innovation",
+      "traitement_local": null,
+      "reference_validation": "https://docs.google.com/document/d/1tHND5W_FJ4ssdvfamhKmqKCGCh-sUq7Jkn5pBF09CO8/edit",
+      "articles": {
+        "terrain": null,
+        "approfondissement": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec"
+      }
     }
   ],
   "rattachements_a_valider": [
