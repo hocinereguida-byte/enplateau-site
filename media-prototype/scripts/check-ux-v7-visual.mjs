@@ -22,5 +22,7 @@ const actualCollections=new Set([...punchlines.matchAll(/data-collection="([^"]+
 assert.deepEqual(actualCollections,expectedCollections,'Recueil absent ou en trop');
 assert(punchlines.includes('data-author-filter='),'Filtres par signature absents');
 assert(read('conversations').includes('data-terrain-filter='),'Filtres par secteur absents');
+assert(!read('conversations').includes('id="conversation-search"'),'Recherche par mot-clé non retirée des sujets');
+assert(read('conversations').includes('Le spectacle a un prix'),'Libellé culture-sport absent des sujets');
 assert(home.includes('press-family-technical'),'Sous-titres du menu absents');
 console.log('V7.3 : '+core.length+' gabarits, '+corpus.length+' Punchlines, '+actualCollections.size+' recueils ; charte sans photographies vérifiée.');
