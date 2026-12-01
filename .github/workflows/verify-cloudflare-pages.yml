@@ -46,6 +46,16 @@ jobs:
                     sleep 20
                     continue
                   fi
+                  marc=$(mktemp)
+                  kevin=$(mktemp)
+                  if ! curl --fail --silent --show-error --location --max-time 20 "${BASE_URL}${ARTICLE}?check=${EXPECTED_SHA}" -o "$marc" ||
+                     ! curl --fail --silent --show-error --location --max-time 20 "${BASE_URL}/media/articles/recherche-innovation/cmd-naf-17/?check=${EXPECTED_SHA}" -o "$kevin" ||
+                     ! (cd media-prototype && node scripts/check-pe-dialogues.mjs "$marc" "$kevin"); then
+                    rm -f "$marc" "$kevin" "$home" "$page"
+                    sleep 20
+                    continue
+                  fi
+                  rm -f "$marc" "$kevin"
                   if [[ -f content/articles/industrie/ind-c4-rss-04-philippe-lardelaguere.md ]]; then
                     GE="/media/articles/industrie/ind-c4-rss-04-philippe-lardelaguere/"
                     if ! curl --fail --silent --show-error --location --max-time 20 --header 'Cache-Control: no-cache' "${BASE_URL}${GE}?check=${EXPECTED_SHA}" -o "$page" ||

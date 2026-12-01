@@ -12,7 +12,7 @@ const groups: Record<number,string> = {
   "48": "JAJ",
   "53": "JAJ",
   "57": "JAJAJAJAJ",
-  "67": "JAJAJAJ",
+  "67": "JAJJAJA",
   "75": "A",
   "77": "AJAJ",
   "82": "JAJAJAJAJA",
