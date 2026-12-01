@@ -21,7 +21,8 @@ for(const a of admissions){
  const notice=html.match(/<p class="small grand-interview-notice"[^>]*>([\s\S]*?)<\/p>/)?.[1];
  assert.equal(plain(notice??''),d.source_notice);
  assert.equal(decode(html).split(d.source_notice).length-1,1,'Notice dupliquée ou absente');
- assert(html.indexOf('class="grand-interview-notice"')<0||html.indexOf('grand-interview-notice" role="note"')>html.indexOf('class="lead"'));
+ const leadPosition=html.indexOf('<p class="lead">'),noticePosition=html.indexOf('<p class="small grand-interview-notice"'),bodyPosition=html.indexOf('<article ');
+ assert(leadPosition>=0&&noticePosition>leadPosition&&bodyPosition>noticePosition,'Notice hors séquence chapô / notice / corps');
  assert(html.includes('data-editorial-format="grand-entretien-approfondi"'));
  assert(html.includes('name="robots" content="noindex,nofollow"'));
  assert(!/ANNEXE INTERNE|FICHE DE CLASSEMENT CMS — HORS TEXTE PUBLIC|REGISTRE ÉDITORIAL INTERNE — HORS PUBLICATION/.test(decode(html)));
