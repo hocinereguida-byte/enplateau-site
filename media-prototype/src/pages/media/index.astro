@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import punchlineCorpus from '../../../../content/punchlines/preprod.json';
 import { isPublic, validClassification, urlOf, conversations, publicationInstant, cycleCatalogue, cycleFamilies, publicFamilyLabel, readings, publicCycleTechnicalLabel, publicConversationContextLabels, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicCycleLabel } from '../../lib/editorial';
 import { articleStyle } from '../../lib/article-style';
 import { selectHomeArticles, homeRevision } from '../../lib/home-selection.mjs';
@@ -11,7 +12,10 @@ const {featured,latest}=selectHomeArticles(articles);
 const selection=[...(featured?[featured]:[]),...latest];
 // Réservations UX uniquement : aucune citation n'est injectée avant visa et rattachement.
 // Cette collection sera remplacée par le référentiel commun lors de son admission.
-const homePunchlines: ReadonlyArray<{text:string;author:string;href:string}> = [];
+const eligiblePunchlines=siteSettings.environment==='preview'&&!siteSettings.indexable&&punchlineCorpus.usage==='preproduction_uniquement'?punchlineCorpus.items.filter(p=>p.priority==='prioritaire'&&articles.some(a=>a.id===p.articleId)):[];
+const first=eligiblePunchlines[0];
+const second=eligiblePunchlines.find(p=>p.author!==first?.author);
+const homePunchlines=[first,second].filter((p):p is NonNullable<typeof p>=>!!p).map(p=>({text:p.text,author:p.author,href:'/media/punchlines/#'+p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+p.key.split('|').at(-1)?.toLowerCase()}));
 // Les Regards croisés figés sous réserves restent distincts du registre des fictions définitives.
 const previewAnalyses=siteSettings.environment==='preview'&&!siteSettings.indexable
  ? articles.filter(a=>a.data.format==='regard-croise'&&a.data.statut_editorial==='prepublication'&&a.data.autorisation_publication==='preproduction_uniquement') : [];
@@ -52,7 +56,7 @@ html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12
 <p>La fiction pour explorer. L’analyse pour comprendre.</p>
 </section>
 <section class="ux7-selection" aria-labelledby="home-latest">
- <div class="ux7-section-heading"><h2 id="home-latest">À la une</h2><a href="/media/publications/">Toutes les publications <span aria-hidden="true">↗</span></a></div>
+ <div class="ux7-section-heading"><h2 id="home-latest">À la une</h2><div><a href="/media/punchlines/">Toutes les Punchlines</a> · <a href="/media/publications/">Toutes les publications <span aria-hidden="true">↗</span></a></div></div>
  <div class="ux7-mosaic">
  {selection.map((a,index)=>{
    const format=publicGenreLabel(a.data);
