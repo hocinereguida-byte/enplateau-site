@@ -1,0 +1,73 @@
+---
+import { getCollection } from 'astro:content';
+import { isPublic, validClassification, urlOf } from '../../../lib/editorial';
+import { authorUrl } from '../../../lib/authors';
+import { articleStyle } from '../../../lib/article-style';
+import { siteSettings } from '../../../lib/site-settings';
+import MediaHeader from '../../../components/MediaHeader.astro';
+import MediaFooter from '../../../components/MediaFooter.astro';
+import corpus from '../../../../../content/punchlines/preprod.json';
+const articles=new Map((await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)).map(a=>[a.id,a]));
+const entries=siteSettings.environment==='preview'&&!siteSettings.indexable&&corpus.usage==='preproduction_uniquement'?corpus.items.filter(p=>articles.has(p.articleId)):[];
+const authors=[...new Set(entries.map(p=>p.author))];
+const sorted=[...entries].sort((a,b)=>Number(b.priority==='prioritaire')-Number(a.priority==='prioritaire'));
+const anchor=(p:any)=>p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+p.key.split('|').at(-1).toLowerCase();
+---
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>Punchlines — Scènes d’Arbitrage</title>
+<style is:inline set:html={articleStyle}/>
+<style is:global>
+.pl-shell{max-width:1180px;margin:0 auto;padding:clamp(18px,4vw,48px);box-sizing:border-box}
+.pl-intro{padding:24px 0 32px;border-bottom:1px solid currentColor}
+.pl-intro h1{font:700 clamp(46px,8vw,96px)/.95 'Space Grotesk',Arial,sans-serif;letter-spacing:-.055em;margin:12px 0}
+.pl-intro p{font:400 18px/1.5 'IBM Plex Sans',Arial,sans-serif;max-width:680px}
+.pl-filters{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:24px 0}
+.pl-filters label{display:flex;flex-direction:column;gap:5px;font:600 14px/1.4 'IBM Plex Sans',Arial,sans-serif}
+.pl-filters select,.pl-filters input{font:400 16px/1.4 'IBM Plex Sans',Arial,sans-serif;padding:9px 10px;max-width:100%;border:1px solid #888;background:white;color:#202020}
+.pl-filters button{padding:10px 14px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.pl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch}
+.pl-card{display:flex;flex-direction:column;gap:18px;padding:24px;min-width:0;box-sizing:border-box;scroll-margin-top:100px;border:1px solid #bbb}
+.pl-card[hidden]{display:none!important}
+.pl-card blockquote{margin:0!important;padding:0!important;border:0!important;color:inherit!important;font:600 clamp(21px,2.4vw,29px)/1.35 'Literata',Georgia,serif!important;letter-spacing:-.015em;overflow-wrap:anywhere}
+.pl-card a{color:inherit!important;text-underline-offset:3px}
+.pl-author{margin-top:auto;font:600 14px/1.5 'IBM Plex Sans',Arial,sans-serif}
+.pl-source{display:block;font:400 14px/1.45 'IBM Plex Sans',Arial,sans-serif;padding-top:10px;border-top:1px solid currentColor}
+.pl-card{background:var(--paper,#fff);color:#242522;border-radius:4px}
+@media(max-width:850px){.pl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pl-grid{grid-template-columns:1fr}.pl-card{padding:20px}.pl-filters label{width:100%}}
+</style></head>
+<body class="pl-page"><a class="skip" href="#punchlines">Aller aux Punchlines</a><MediaHeader/>
+<main id="punchlines" class="pl-shell">
+<section class="pl-intro"><p><a href="/media/">Accueil</a> / Punchlines</p><h1>Punchlines</h1><p>Des pensées signées pour interroger les décisions économiques, et des histoires pour aller plus loin.</p><p>Les signatures sont des personnages journalistiques de fiction.</p></section>
+<form class="pl-filters" id="pl-filters" role="search">
+<label>Signature<select name="author" id="pl-author"><option value="">Tous les auteurs</option>{authors.map(a=><option value={a}>{a}</option>)}</select></label>
+<label>Rechercher<input id="pl-search" type="search" placeholder="Une expression, un sujet…"/></label>
+<button type="reset">Réinitialiser</button>
+<p id="pl-count" aria-live="polite">{entries.length} Punchlines</p>
+</form>
+<div class="pl-grid" id="pl-grid">{sorted.map(p=><article class="pl-card" id={anchor(p)} data-punchline={p.key} data-author={p.author}>
+<blockquote>{p.text}</blockquote>
+<div class="pl-author"><a href={authorUrl(p.author)}>{p.author}</a></div>
+<a class="pl-source" href={urlOf(p.articleId)}>Lire l’article d’origine : {articles.get(p.articleId)?.data.title} ↗</a>
+</article>)}</div>
+{entries.length===0&&<p>Les premières Punchlines seront disponibles ici après validation.</p>}
+</main><MediaFooter/>
+<script>
+const form=document.querySelector<HTMLFormElement>('#pl-filters');
+const author=document.querySelector<HTMLSelectElement>('#pl-author');
+const search=document.querySelector<HTMLInputElement>('#pl-search');
+const count=document.querySelector('#pl-count');
+const cards=[...document.querySelectorAll<HTMLElement>('[data-punchline]')];
+const normalize=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function filter(){
+ let n=0;
+ for(const card of cards){
+  const show=(!author?.value||card.dataset.author===author.value)&&normalize(card.textContent??'').includes(normalize(search?.value??''));
+  card.hidden=!show;if(show)n++;
+ }
+ if(count)count.textContent=n+' Punchline'+(n>1?'s':'');
+}
+form?.addEventListener('input',filter);
+form?.addEventListener('submit',e=>{e.preventDefault();filter()});
+form?.addEventListener('reset',()=>requestAnimationFrame(filter));
+</script></body></html>
