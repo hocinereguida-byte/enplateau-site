@@ -1,8 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import { planHomeV81 } from '../src/lib/home-uniqueness-v81.mjs';
 import { finalManuscripts } from '../src/lib/home-final-manuscripts.mjs';
-import { matchesFinal,selectHomeArticles,homeRevision } from '../src/lib/home-selection.mjs';
+import { matchesFinal,homeRevision } from '../src/lib/home-selection.mjs';
 
 const ids=new Set();
 const articles=[];
@@ -25,7 +26,9 @@ for(const entry of finalManuscripts){
  assert.equal(data.autorisation_publication,'preproduction_uniquement');
  articles.push(article);
 }
-const {featured,latest}=selectHomeArticles(articles);
+const corpus=JSON.parse(fs.readFileSync('../content/punchlines/preprod.json','utf8')).items;
+const plan=planHomeV81(articles,corpus);
+const {featured,latest}=plan;
 const selected=[featured,...latest].filter(Boolean);
 const html=fs.readFileSync(process.argv[2]??'dist/media/index.html','utf8');
 assert(html.includes('name="sda-home-selection" content="'+homeRevision+'"'),'Révision accueil absente');
