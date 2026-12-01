@@ -11,7 +11,7 @@ export function validateAngleRegistry(registry,articles){
   assert(typeof angle.id==='string'&&angle.id.trim()&&!ids.has(angle.id),'Angle absent ou dupliqué : '+angle.id);ids.add(angle.id);
   assert(angle.statut==='valide'&&typeof angle.question_editoriale==='string'&&angle.question_editoriale.trim(),'Question ou visa angle absent : '+angle.id);
   assert(keys.every(k=>typeof angle[k]==='string'&&angle[k].trim()),'Classification incomplète : '+angle.id);
-  assert(local.has(angle.traitement_local),'Traitement local invalide : '+angle.id);
+  assert(local.has(angle.traitement_local)||(angle.traitement_local===null&&!angle.articles?.terrain),'Traitement local invalide : '+angle.id);
   assert(typeof angle.reference_validation==='string'&&angle.reference_validation.trim(),'Référence de validation absente : '+angle.id);
   assert(angle.articles&&Object.keys(angle.articles).every(k=>['terrain','approfondissement'].includes(k)),'Deux emplacements exclusivement : '+angle.id);
   for(const [role,id] of Object.entries(angle.articles??{})){

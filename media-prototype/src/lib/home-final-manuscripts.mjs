@@ -1,6 +1,8 @@
 // Registre éditorial de la page d’accueil. Ordre : intégrations les plus récentes d'abord, à date égale.
 // Modifier uniquement à réception d'un figeage et après vérification Drive/Markdown. Pas de comparaison numérique de versions.
+import {grandInterviewAdmissions} from './editorial-admissions.mjs';
 export const finalManuscripts = [
+  ...grandInterviewAdmissions.map(a=>({id:a.path.slice(0,-3),version:a.version,source:a.driveId,date:a.date,fingerprint:a.homeFingerprint,status:'integrated'})),
   {
     "id": "sante/cmd-naf-10",
     "version": "V2.0",

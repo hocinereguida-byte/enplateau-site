@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'yaml';
+import { expectedArticleCount } from './admissions.mjs';
 const root=path.resolve('..');
 const config=parse(fs.readFileSync(path.join(root,'.pages.yml'),'utf8'),{maxAliasCount:10000});
 const expected=["title","summary","body","format","traitement_editorial","references_documentaires","cycle","conversation","contexte","lecture_principale","perspective_principale","perspectives_secondaires","genre_narratif","code_editorial","unite_programmation","famille_decisionnelle","angle","reference_angle","signature_auteur","signature_biographie","signature_tonalite","signature_portrait","source_document_version","source_document_url","validation_document_url","validation_narrative","validation_documentaire","autorisation_publication","classification_reserve","tag_1","tag_2","tag_3","tag_4","tag_5","statut_editorial","interview_date","publication_date","updated_date","published","hero_image","image_alt","taille_image_liste","mise_en_avant","affichage_accueil","affichage_rubrique","source_profile","source_notice","methodology_specific","seo"],editable=new Set(["image_alt","taille_image_liste","mise_en_avant","affichage_accueil","affichage_rubrique","seo"]);
@@ -31,7 +32,7 @@ for(const c of collections){
   assert(d.statut_editorial==='prepublication'&&d.published===true&&d.autorisation_publication==='preproduction_uniquement',name+' : autorisation non conforme');
  }
 }
-assert(count===32,'32 articles attendus : '+count);
+assert(count===expectedArticleCount,expectedArticleCount+' articles autorisés attendus : '+count);
 const archive=config.content.find(c=>c.name==='articles_pilote_v1');
 assert(archive?.operations===false&&archive?.subfolders===false&&archive.fields.every(f=>f.readonly===true),'Archive V1 non protégée');
 const angleFile=config.content.find(c=>c.name==='referentiel_angles_e07');

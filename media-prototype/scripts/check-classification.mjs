@@ -3,6 +3,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { admissions } from './admissions.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../content/articles');
 const records = [
@@ -42,6 +43,8 @@ const records = [
   const [path, code, cycle, version, perspective, unit, family, context, format, genre, driveId] = line.split('|');
   return { path, code, cycle, version, perspective, unit, family, context, format, genre, driveId };
 });
+for (const a of admissions) records.push({...a,format:'entretien',genre:'grand-entretien',admission:true});
+const angleRegistry=JSON.parse(readFileSync(resolve(root,'../programmation/angles.json'),'utf8'));
 const errors = [];
 const perspectives = new Set(['strategie-gouvernance','finance-investissement','droit-regulation','operations-organisation','technologie-innovation','ressources-humaines-competences','energie-ressources','territoires-politiques-publiques']);
 const parse = source => {
@@ -59,15 +62,16 @@ const parse = source => {
 const actual = readdirSync(root,{withFileTypes:true}).filter(d=>d.isDirectory()).flatMap(d => readdirSync(join(root,d.name)).filter(x=>x.endsWith('.md')).map(x=>d.name+'/'+x));
 const expectedPaths = new Set(records.map(r=>r.path));
 for (const p of actual) if (!expectedPaths.has(p)) errors.push('Fichier non référencé : '+p);
-const usedCodes = new Set(), usedPerspectives = new Set();
+const usedCodes = new Set(), usedPerspectives = new Map();
 for (const r of records) {
   let source;
   try { source = readFileSync(join(root,r.path),'utf8'); } catch { errors.push('Fichier manquant : '+r.path); continue; }
   const d = parse(source);
   if (!d) { errors.push('Frontmatter absent : '+r.path); continue; }
-  const tests = {code_editorial:r.code,cycle:r.cycle,conversation:r.code==='MOB-C2-U3-STR-01'?'C2':r.code==='ENE-C5-E02'?'C5':r.code==='CMD-NAF-09'?'C3':r.code==='CMD-NAF-10'?'C5':r.code==='CMD-NAF-11'?'C2':r.code==='CMD-NAF-12'?'C5':r.code==='CMD-NAF-13'?'C4':r.code==='CMD-NAF-14'?'C7':r.code==='CMD-NAF-15'?'C5':r.code==='CMD-NAF-16'?'C4':r.code==='CMD-NAF-17'?'C2':['tourisme','banque-financement','ess'].includes(r.cycle)?'C2':r.cycle==='commerce'?'C3':'C1',source_document_version:r.version,unite_programmation:r.unit,contexte:r.context,format:r.format,statut_editorial:'prepublication'};
+  const tests = {code_editorial:r.code,cycle:r.cycle,conversation:r.conversation??(r.code==='MOB-C2-U3-STR-01'?'C2':r.code==='ENE-C5-E02'?'C5':r.code==='CMD-NAF-09'?'C3':r.code==='CMD-NAF-10'?'C5':r.code==='CMD-NAF-11'?'C2':r.code==='CMD-NAF-12'?'C5':r.code==='CMD-NAF-13'?'C4':r.code==='CMD-NAF-14'?'C7':r.code==='CMD-NAF-15'?'C5':r.code==='CMD-NAF-16'?'C4':r.code==='CMD-NAF-17'?'C2':['tourisme','banque-financement','ess'].includes(r.cycle)?'C2':r.cycle==='commerce'?'C3':'C1'),source_document_version:r.version,unite_programmation:r.unit,contexte:r.context,format:r.format,statut_editorial:'prepublication'};
   if (r.perspective) { tests.perspective_principale=r.perspective; tests.genre_narratif=r.genre; }
   if (r.family) tests.famille_decisionnelle=r.family;
+  if (r.admission) Object.assign(tests,{traitement_editorial:'grand-entretien-approfondi',signature_auteur:r.author,reference_angle:r.angleId,angle:r.question,autorisation_publication:'preproduction_uniquement'});
   if (r.code==='CMD-NAF-10') { tests.autorisation_publication='preproduction_uniquement'; tests.signature_auteur='Oscar Sansfroid'; }
   if (r.code==='CMD-NAF-08') { tests.angle="Maintenir le service ou recentrer l'organisation"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='B2B-C1-U2-STR-01') { tests.angle="Accepter pour apprendre ou refuser pour protéger la réputation"; tests.autorisation_publication='preproduction_uniquement'; }
@@ -88,11 +92,15 @@ for (const r of records) {
   if (r.perspective) {
     if (!perspectives.has(r.perspective)) errors.push(r.code+' : perspective inconnue');
     const key=r.cycle+'/'+d.conversation+'/'+r.unit+'/'+r.perspective;
-    if (usedPerspectives.has(key)) errors.push('Perspective dupliquée dans la même unité : '+key);
-    usedPerspectives.add(key);
+    const previous=usedPerspectives.get(key);
+    if (previous) {
+      const pair=r.admission&&!previous.admission&&angleRegistry.angles.some(a=>a.statut==='valide'&&a.id===r.angleId&&a.articles?.terrain===previous.path.slice(0,-3)&&a.articles?.approfondissement===r.path.slice(0,-3));
+      if(!pair)errors.push('Perspective dupliquée sans binôme validé : '+key);
+    }
+    usedPerspectives.set(key,r);
     if (d.lecture_principale && d.lecture_principale !== r.perspective) errors.push(r.code+' : lecture historique et perspective V6 divergent');
   } else if (d.genre_narratif || d.perspective_principale) errors.push(r.code+' : un Regard croisé est transversal, sans genre de Scène ni perspective principale');
-  if (source.includes('FICHE DE CLASSEMENT CMS — HORS TEXTE PUBLIC') || source.includes('REGISTRE ÉDITORIAL INTERNE — HORS PUBLICATION')) errors.push(r.code+' : note interne importée dans le texte');
+  if (source.includes('FICHE DE CLASSEMENT CMS — HORS TEXTE PUBLIC') || source.includes('REGISTRE ÉDITORIAL INTERNE — HORS PUBLICATION') || source.includes('ANNEXE INTERNE — NON DESTINÉE AU TEXTE PUBLIC')) errors.push(r.code+' : note interne importée dans le texte');
 }
 if (errors.length) { process.stderr.write('Échec classement éditorial V6 :\n'+errors.map(e=>' - '+e).join('\n')+'\n'); process.exit(1); }
 console.log('Classement V6 vérifié : '+records.length+' contenus, versions Drive verrouillées, genres, perspectives et unités sans doublon.');
