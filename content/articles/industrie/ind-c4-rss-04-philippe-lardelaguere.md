@@ -3,7 +3,7 @@ title: "Une usine peut avoir tout intérêt à rester là où elle n'a plus int�
 summary: "Quand une usine perd en compétitivité, faut-il la moderniser, lui trouver une nouvelle activité ou déplacer sa production ? Encore faut-il savoir ce que l'on emporte et ce que l'on laisse derrière soi. Philippe Lardelaguère, associé du cabinet McMickey & Company, accompagne depuis une vingtaine d'années des industriels confrontés à ces décisions. Lola Genzed l'a rencontré. Elle pensait qu'il suffisait de comparer les coûts de production. Lui aussi, il y a vingt ans."
 format: "entretien"
 traitement_editorial: "grand-entretien-approfondi"
-references_documentaires: [{"title":"CEA — FAMES : ligne pilote à Grenoble et accès des industriels aux moyens de prototypage et qualification.","url":"https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx"},{"title":"RTE — Schéma de développement du réseau : investissements dans les pôles de Dunkerque et du Havre.","url":"https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau"},{"title":"BASF — Rapport 2024 : système intégré Verbund et adaptation des capacités du site de Ludwigshafen.","url":"https://report.basf.com/2024/en/combined-managements-report/fundamentals-of-the-group/basf-group/goals-for-the-ludwigshafen-site.html"},{"title":"OCDE — Études économiques Mexique 2024 : chaînes de valeur nord-américaines, infrastructures, énergie et eau.","url":"https://www.oecd.org/en/publications/oecd-economic-surveys-mexico-2024_b8d974db-en/full-report/component-6.html"},{"title":"EUR-Lex — Lignes directrices relatives aux aides d'État à finalité régionale : garde-fous contre les déplacements d'activité financés par des aides publiques.","url":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"},{"title":"Bpifrance Création — Le plan de trésorerie dans un projet de création d'entreprise : distinction entre résultat et encaissements/décaissements.","url":"https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/plan-tresorerie-projet"},{"title":"Légifrance — Code du travail, article L1233-4 : obligations de formation, d'adaptation et de reclassement en cas de licenciement économique.","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261863/2026-05-18"},{"title":"Légifrance — Code du travail, article L1233-61 : plan de sauvegarde de l'emploi lorsque les conditions légales sont réunies.","url":"https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000036261733/2026-03-03"},{"title":"EUR-Lex — Lignes directrices relatives aux aides d'État à finalité régionale : effet incitatif et conditions d'admissibilité.","url":"https://eur-lex.europa.eu/FR/legal-content/summary/guidelines-on-regional-state-aid.html"}]
+references_documentaires: [{"title":"CEA FAMES — ligne pilote et accès industriels","url":"https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx"},{"title":"RTE Dunkerquois — renforcement réseau","url":"https://www.rte-france.com/projets/nos-projets/decarbonation-dunkerque"},{"title":"RTE Boucles de la Seine — Port-Jérôme et Le Havre","url":"https://www.rte-france.com/projets/nos-projets/transition-energetique-boucles-seine"},{"title":"BASF rapport 2024 — intégration Verbund, coûts énergétiques et compétitivité","url":"https://report.basf.com/2024/en/combined-managements-report/fundamentals-of-the-group/basf-group/goals-for-the-ludwigshafen-site.html"},{"title":"BASF Site Logistics — rôle historique du Rhin et du rail","url":"https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/the-site/site-logistics"},{"title":"BASF A Strong Region — bassin Rhin-Neckar","url":"https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/neighbor-basf/economic"},{"title":"Hochschule Ludwigshafen — ville en Rhénanie-Palatinat face à Mannheim","url":"https://www.hwg-lu.de/international/exchange-students-from-partner-institutions/before-mobility/about-ludwigshafen-am-rhein"},{"title":"Facts about Germany — Ruhr, Munich et Rhin-Neckar","url":"https://www.tatsachen-ueber-deutschland.de/en/global-trade-partner/industry-germany"},{"title":"OCDE Mexique 2024 — nearshoring et contraintes infrastructure, eau et électricité","url":"https://www.oecd.org/en/publications/oecd-economic-surveys-mexico-2024_b8d974db-en/full-report/component-6.html"},{"title":"Bpifrance Création — plan de trésorerie","url":"https://bpifrance-creation.fr/encyclopedie/reprendre-entreprise-etapes/faire-son-business-plan-reprise/plan-tresorerie-reprise"},{"title":"Code du travail L1233-4","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261863/2026-05-18"},{"title":"Code du travail L1233-61","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261733/2026-06-03"},{"title":"CGCT L1511-2","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045213549/2026-04-28"},{"title":"CGCT L1511-3","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031104374/2026-06-20"},{"title":"EUR-Lex — aides régionales, effet incitatif et relocalisations","url":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"}]
 cycle: "industrie"
 conversation: "C4"
 contexte: "RSS"
@@ -15,11 +15,11 @@ unite_programmation: "IND-C4-RSS"
 angle: "Comment les possibilités offertes par un territoire influencent-elles la décision de maintenir, transformer ou redéployer une activité industrielle ?"
 reference_angle: "IND-C4-RSS-04"
 signature_auteur: "Lola Genzed"
-source_document_version: "V2.3"
-source_document_url: "https://docs.google.com/document/d/1Nk3dqqVn28BKYhuHw3UQqtYBAp1j0iEqUMU6SMLqTus/edit"
-validation_document_url: "https://docs.google.com/document/d/1u_gOKGVKS9O5nZ1hehshcNg61b0ZqjoAkUQpl0qaIX8/edit"
-validation_narrative: "Visa littéraire simulé 95/100 ; lectures professionnelles simulées 96 et 95/100 ; GO éditorial préproduction sous réserves"
-validation_documentaire: "D1 favorable sous hypothèses ; D2 favorable sous réserves ; visa de singularité ciblé"
+source_document_version: "V2.5"
+source_document_url: "https://docs.google.com/document/d/1F9W7TfakOEB3AuksgpUkn8Q3LJ8vU4x24hp9htx2Skw/edit"
+validation_document_url: "https://docs.google.com/document/d/1WPQFl_BBbNEHSlvXWaPIXnyjTO2VLecp3w7uq7KWeFA/edit"
+validation_narrative: "Visa littéraire et professionnel favorable ; DG, associé conseil et rédacteur en chef satirique simulés 97/100 chacun ; GO éditorial préproduction sous réserves"
+validation_documentaire: "D1 favorable sous hypothèses ; D2 favorable sous réserves documentées ; singularité ciblée favorable ; 50 critères réexaminés, 94 hérités non retestés"
 autorisation_publication: "preproduction_uniquement"
 statut_editorial: "prepublication"
 published: true
@@ -43,9 +43,23 @@ Il m'a demandé si je souhaitais également quelque chose à manger.
 
 J'ai commencé à comprendre pourquoi les entreprises avaient du mal à se passer de leurs consultants.
 
-Lola Genzed — Vous conseillez des entreprises qui se demandent si elles doivent fermer leur usine ?
+Lola Genzed — Philippe, qui êtes-vous ?
 
-Philippe Lardelaguère — Entre autres. Certaines se demandent surtout comment ne pas la fermer.
+Philippe Lardelaguère — Alors, j'ai commencé dans un cabinet de conseil généraliste, comme consultant junior. À l'époque, je faisais surtout des diagnostics dans l'industrie. J'allais dans les ateliers, je rencontrais les équipes et je travaillais sur les coûts de production.
+
+Puis je me suis spécialisé dans les transformations industrielles. J'ai travaillé dans des cabinets de tailles différentes, avec des PME, des entreprises de taille intermédiaire et de grands groupes internationaux. J'ai accompagné des ouvertures d'usines, des modernisations, des transferts et des fermetures. Pas toujours avec les mêmes conclusions.
+
+Aujourd'hui, je suis associé chez McMickey & Company. Ça fait une vingtaine d'années que j'accompagne des industriels. En fait, mon rôle, c'est de les aider à examiner les différentes possibilités avant de prendre une décision. La décision, ce sont eux qui la prennent.
+
+— Attendez, vous avez été dans les usines, pour de vrai ? Pas juste dans les salles de réunion ?
+
+— Oui, Lola.
+
+— Ah, je préfère.
+
+— Vous conseillez des entreprises qui se demandent si elles doivent fermer leur usine ?
+
+— Entre autres. Certaines se demandent surtout comment ne pas la fermer.
 
 — Ah, c'est déjà plus sympa.
 
@@ -67,7 +81,7 @@ Philippe Lardelaguère — Entre autres. Certaines se demandent surtout comment 
 
 ## Le problème n'est pas toujours dans l'usine
 
-— Imaginons que je fabrique des pièces automobiles dans une petite ville française. Mon usine fonctionne, mes salariés connaissent leur boulot, mais je gagne de moins en moins d'argent. Pourquoi est-ce que je devrais m'intéresser à ce qui se passe autour de mon usine ?
+— Bon, j'ai une usine de pièces auto dans une petite ville française. Elle tourne, mes salariés connaissent leur boulot, mais je gagne de moins en moins de pognon. Pourquoi je devrais m'intéresser à ce qui se passe autour ?
 
 — Parce que votre usine ne fonctionne pas toute seule. Prenez un restaurant. Vous pouvez avoir le meilleur cuisinier du monde, si vous n'avez plus de fournisseurs, plus de clients à proximité et que vos employés mettent deux heures pour venir travailler, vous avez un problème.
 
@@ -75,13 +89,13 @@ Philippe Lardelaguère — Entre autres. Certaines se demandent surtout comment 
 
 — Justement. Et si les gens qui lui fournissent ses produits, qui réparent son matériel et qui ont formé son équipe sont tous installés dans le quartier, vous allez peut-être réfléchir à deux fois avant de déménager.
 
-— Donc ce qui fait la valeur de mon usine, ce n'est pas uniquement ce que je possède ?
+— Attendez… Donc une partie de ce qui fait marcher mon usine, c'est des trucs qui sont même pas à moi ?
 
-— Exactement. Une partie de votre capacité à produire appartient, en quelque sorte, au territoire. Elle se trouve chez vos fournisseurs, dans les établissements de formation, chez les entreprises de maintenance, dans les infrastructures publiques. Parfois même chez vos concurrents.
+— Exactement. Regardez : une partie de ce qui vous permet de produire se trouve chez vos fournisseurs, dans les écoles qui forment vos salariés, chez ceux qui entretiennent vos machines, dans les infrastructures publiques. Parfois même chez vos concurrents. Vous ne possédez pas tout ça.
 
 — Chez mes concurrents ?
 
-— Deux entreprises concurrentes peuvent avoir besoin des mêmes formations, des mêmes sous-traitants, des mêmes laboratoires. Elles se disputent des clients, mais leur présence commune permet de faire vivre tout un environnement professionnel.
+— Oui. Deux entreprises peuvent se disputer les mêmes clients et avoir besoin des mêmes formations, des mêmes sous-traitants, des mêmes laboratoires. Si elles sont toutes les deux là, il y a suffisamment d'activité pour faire vivre une partie de cet environnement.
 
 — Elles ne peuvent pas se blairer, mais elles ont besoin l'une de l'autre.
 
@@ -89,11 +103,11 @@ Philippe Lardelaguère — Entre autres. Certaines se demandent surtout comment 
 
 — Merci. Je vais la garder.
 
-— Regardez la microélectronique à Grenoble. L'intérêt du territoire ne tient pas simplement à la présence d'usines. Vous avez des laboratoires, des écoles, des ingénieurs spécialisés, des équipements de recherche auxquels les industriels peuvent accéder. Le CEA-Leti dispose notamment de moyens permettant de développer et de tester de nouvelles technologies avant leur passage à la production industrielle.
+— Regardez la microélectronique à Grenoble. Vous n'avez pas simplement des usines. Vous avez des laboratoires, des écoles, des ingénieurs spécialisés, des équipements de recherche auxquels les industriels peuvent accéder. Le CEA-Leti, par exemple, leur permet de développer et de tester de nouvelles technologies avant de les produire à l'échelle industrielle.
 
 Si vous déplacez une usine, vous pouvez déplacer ses machines. Reconstituer autour d'elle plusieurs décennies de coopération scientifique et industrielle, c'est une autre histoire.
 
-— Attendez. Ça veut dire que si je compare deux usines, l'une en France et l'autre dans un pays où les salaires sont deux fois moins élevés, je risque de comparer deux choses qui ne sont pas vraiment comparables ?
+— Attendez. Si je compare mon usine en France à une autre où les salaires sont deux fois moins élevés, je compare peut-être deux trucs qui sont pas tout à fait comparables ?
 
 — Tout à fait. Vous comparez peut-être deux bâtiments, alors que vous devriez comparer deux systèmes de production.
 
@@ -117,25 +131,25 @@ J'ai levé les yeux de mon carnet.
 
 ## « Vous avez de l'électricité ? Non, mais on a un terrain. »
 
-— Quand une entreprise envisage de transformer son activité, qu'est-ce qu'elle regarde en premier dans un territoire ?
+— Bon, je veux changer ce que je fabrique. Je regarde quoi en premier dans le territoire où je suis installée ?
 
-— Ça dépend de ce qu'elle fabrique. Une industrie très énergivore regarde la puissance électrique disponible ; la pharmacie, les compétences et la maîtrise des procédés ; l'agroalimentaire, la proximité des matières premières. Il n'y a pas de meilleur territoire dans l'absolu.
+— Ça dépend de ce que vous fabriquez. Si votre usine consomme énormément d'électricité, la première chose, c'est de savoir si le réseau peut vous fournir la puissance nécessaire. Dans l'industrie pharmaceutique, vous allez notamment regarder si vous trouvez les compétences et la maîtrise des procédés dont vous avez besoin. Dans l'agroalimentaire, la proximité des matières premières peut être déterminante. Il n'y a pas de meilleur territoire dans l'absolu.
 
-— C'est embêtant pour les collectivités qui se présentent toutes comme le territoire idéal pour accueillir les entreprises.
+— Ça va être gênant pour toutes les collectivités qui se vendent comme le territoire idéal pour accueillir les entreprises.
 
-— Certaines découvrent tardivement qu'il leur manque une ressource indispensable.
+— Oui, et parfois elles découvrent un peu tard qu'il manque quelque chose d'indispensable.
 
 — Genre ?
 
 — Une entreprise veut électrifier sa production. Elle est prête à investir, elle a le terrain et le soutien des élus. Mais le réseau local ne pourra pas fournir la puissance nécessaire à temps.
 
-— Donc elle a tout, sauf de quoi faire fonctionner son usine.
+— Donc elle a tout, sauf de quoi faire fonctionner son usine. La dinguerie.
 
 — Voilà.
 
-— Ça, normalement, vous le découvrez avant de faire la brochure avec le maire et le casque de chantier ?
+— Et ça, vous le découvrez avant ou après la photo avec le maire et son casque de chantier ?
 
-— De préférence.
+— Avant, de préférence.
 
 — Mais pas toujours.
 
@@ -143,17 +157,17 @@ J'ai levé les yeux de mon carnet.
 
 — Et qu'est-ce qu'elle fait, l'entreprise ? Elle attend ?
 
-— Elle peut attendre si elle en a les moyens. Elle peut aussi modifier son projet, l'étaler dans le temps ou envisager un autre site.
+— Si elle en a les moyens, oui. Sinon, elle peut revoir son projet, le réaliser en plusieurs étapes ou chercher un autre site.
 
-C'est notamment pour permettre ces transformations que RTE développe les réseaux électriques dans des bassins industriels comme Dunkerque ou Le Havre.
+C'est notamment pour permettre ce type de transformation que RTE développe les réseaux électriques dans des bassins industriels comme Dunkerque ou Le Havre.
 
 — Et là, on parle de plusieurs années ?
 
 — Potentiellement, oui. Entre les études, les autorisations, les équipements et les travaux, on ne parle pas de faire venir un électricien un mardi matin.
 
-— J'avais compris, Philippe.
+— Oui, merci, Philippe. J'ai capté.
 
-— Les calendriers de l'entreprise et des infrastructures publiques ne coïncident pas toujours. L'entreprise doit décider dans dix-huit mois. Le raccordement sera disponible dans quatre ans. Le territoire a une solution, mais l'entreprise n'a pas le temps de l'attendre.
+— Le problème, c'est qu'une entreprise et une infrastructure publique n'avancent pas toujours au même rythme. Imaginez : vous devez décider dans dix-huit mois, mais le raccordement ne sera disponible que dans quatre ans. Le territoire a une solution. Vous, vous n'avez pas le temps de l'attendre.
 
 — Donc une possibilité qui arrive trop tard, ce n'est plus vraiment une possibilité.
 
@@ -161,19 +175,19 @@ C'est notamment pour permettre ces transformations que RTE développe les résea
 
 ## Une usine peut partir sans que personne ait décidé de la fermer
 
-— Il y a un truc que je ne comprends pas. Les industriels savent quand même assez longtemps à l'avance qu'ils vont devoir remplacer leurs équipements, non ?
+— Y a un truc que je pige pas. Les industriels, ils savent quand même assez longtemps à l'avance qu'ils vont devoir changer leurs machines, non ?
 
 — En principe.
 
-— Pourquoi est-ce qu'on se retrouve régulièrement avec des salariés qui découvrent qu'il faut sauver leur usine dans les six prochains mois ?
+— Alors pourquoi y a des salariés qui apprennent qu'ils ont six mois pour sauver leur usine ?
 
-— Parce que la disparition d'une activité industrielle est parfois le résultat d'une succession de petites décisions plutôt que d'une grande décision.
+— Parce qu'une usine ne disparaît pas toujours à la suite d'une grande décision. Parfois, ce sont plusieurs petites décisions, prises les unes après les autres.
 
 — Comment ça ?
 
-— Vous avez un groupe qui possède quatre usines. Il dispose d'un budget pour moderniser deux d'entre elles. Il choisit les deux qui présentent les meilleures perspectives.
+— Imaginez un groupe qui possède quatre usines. Il a de quoi en moderniser deux, pas quatre. Il choisit celles qui ont les meilleures perspectives.
 
-L'année suivante, il développe un nouveau produit. Il confie naturellement sa fabrication aux sites qui viennent d'être modernisés. Puis il y affecte les meilleurs ingénieurs. Les autres usines continuent à produire les anciennes références. Elles tournent encore, mais elles n'ont plus les mêmes possibilités d'évolution.
+L'année suivante, il développe un nouveau produit. Où va-t-il le fabriquer ? Dans les usines qu'il vient de moderniser, naturellement. Puis il y affecte les meilleurs ingénieurs. Les deux autres sites continuent à fabriquer les anciens produits. Ils tournent encore, mais leurs possibilités d'évolution se réduisent.
 
 — Elles se font larguer progressivement.
 
@@ -181,17 +195,17 @@ L'année suivante, il développe un nouveau produit. Il confie naturellement sa 
 
 — Oui, c'est ce que je viens de dire.
 
-— Et lorsque la direction annonce finalement une fermeture, elle peut présenter des chiffres parfaitement exacts démontrant que le site est devenu moins performant que les autres.
+— Et le jour où la direction annonce la fermeture, elle peut vous montrer des chiffres parfaitement exacts : le site est devenu moins performant que les autres.
 
-— Sauf que c'est elle qui l'a laissé devenir moins performant.
+— Mais… le culot ! C'est quand même elle qui l'a laissée devenir moins performante.
 
-— Parfois. Mais attention, les décisions initiales pouvaient être économiquement justifiées. L'entreprise n'avait peut-être pas les moyens de moderniser ses quatre sites.
+— Parfois, oui. Mais il faut aussi se replacer au moment où les premières décisions ont été prises. Le groupe n'avait peut-être tout simplement pas les moyens de moderniser ses quatre usines.
 
 J'ai relu ce que je venais de noter.
 
-— Oui, mais à quel moment le territoire intervient là-dedans ?
+— OK. Mais là-dedans, le territoire, il intervient quand ?
 
-— Très en amont. Il peut aider un site à présenter une meilleure candidature lorsqu'un groupe répartit ses investissements. Des compétences disponibles, un raccordement électrique crédible, une coopération avec un centre technique, un accès à de nouveaux clients… Tout cela peut modifier la décision.
+— Bien avant la crise. Quand un groupe hésite entre plusieurs de ses usines pour investir, le territoire peut aider l'une d'elles à présenter un projet plus solide. Est-ce qu'on trouve les compétences sur place ? Le raccordement électrique est-il crédible ? Peut-on travailler avec un centre technique, accéder à de nouveaux clients ? Tout ça peut faire pencher la balance.
 
 — Donc il faudrait commencer à sauver les usines avant qu'elles aient besoin d'être sauvées.
 
@@ -201,7 +215,7 @@ J'ai relu ce que je venais de noter.
 
 ## Ce que vous économisez ici, vous le repayez ailleurs
 
-— Revenons à mon usine française. J'ai trouvé un autre territoire où produire me coûterait, mettons, 20 % moins cher. Pourquoi je n'y vais pas ?
+— Bon, je reprends mon usine. J'ai trouvé un endroit où produire me coûterait, allez, 20 % moins cher. Pourquoi j'y vais pas ?
 
 — Peut-être que vous devriez y aller.
 
@@ -215,19 +229,19 @@ J'ai relu ce que je venais de noter.
 
 — Philippe, c'est vous le consultant.
 
-— Très bien. Imaginons que le transfert coûte huit millions d'euros d'investissement et quatre millions pour le déménagement, la fermeture de l'ancien site et le démarrage du nouveau. Vous espérez économiser deux millions par an sur le fonctionnement.
+— Très bien, prenons un exemple. Le transfert vous demande huit millions d'euros d'investissement. Ajoutez quatre millions pour le déménagement, la fermeture de l'ancien site et le démarrage du nouveau. Et vous espérez économiser deux millions par an sur le fonctionnement.
 
 — Douze millions pour économiser deux millions par an.
 
-— Six ans si ces deux millions représentent bien de la trésorerie nette supplémentaire chaque année, dès le démarrage. C'est un délai de récupération simple, sans tenir compte de la valeur de l'argent dans le temps, du financement ni des aléas. Ce n'est pas encore une preuve de rentabilité.
+— Six ans, oui, à condition que ces deux millions soient bien de la trésorerie nette supplémentaire chaque année, dès le démarrage. C'est ce qu'on appelle un délai de récupération simple. On ne tient compte ici ni de la valeur de l'argent dans le temps, ni du financement, ni des imprévus. Ça vous donne un premier repère. Ça ne prouve pas encore que l'investissement sera rentable.
 
-— Six ans, c'est long quand même.
+— Six ans ? Ah ouais, quand même.
 
-— Et si vous devez transporter vos produits plus loin, immobiliser davantage d'argent dans les stocks ou faire venir des techniciens de l'ancien site, vous récupérerez moins vite votre mise.
+— Et encore. Si vos produits doivent voyager plus loin, si vous avez davantage d'argent bloqué dans les stocks ou si vous devez faire venir des techniciens de l'ancien site, il vous faudra plus de temps pour récupérer votre mise.
 
 — Je vais finir par rester chez moi.
 
-— Peut-être. Mais si vos clients se déplacent durablement vers un nouveau marché que votre site actuel ne peut plus servir correctement, le transfert peut devenir pertinent malgré ces dépenses.
+— Peut-être. Mais imaginez que vos clients se déplacent durablement vers un nouveau marché. Si votre usine actuelle ne peut plus les servir correctement, il peut être pertinent de partir malgré toutes ces dépenses.
 
 — Donc il ne faut pas seulement calculer combien ça coûte de partir. Il faut aussi calculer combien ça coûte de rester.
 
@@ -235,21 +249,21 @@ J'ai relu ce que je venais de noter.
 
 — Avec les mêmes personnes ?
 
-— Pas forcément les mêmes métiers, mais une partie des compétences, des installations et des relations commerciales. Une entreprise d'usinage de précision peut chercher d'autres débouchés. Elle ne passera pas de l'automobile au médical en quinze jours : les certifications, les exigences techniques et les relations commerciales diffèrent.
+— Pas forcément en conservant exactement les mêmes métiers. Mais vous pouvez réutiliser une partie de vos compétences, de vos installations et de vos relations commerciales. Prenez une entreprise d'usinage de précision. Elle peut chercher d'autres débouchés. Seulement, elle ne passe pas de l'automobile au médical en quinze jours : les certifications, les exigences techniques et les relations commerciales ne sont pas les mêmes.
 
-— D'accord. Mais si je change de métier et que les clients de ce nouveau métier sont ailleurs, je ne suis pas forcément mieux lotie ?
+— OK. Mais si je change de métier et que mes nouveaux clients sont ailleurs, j'ai pas forcément gagné grand-chose ?
 
-— Non. Il faut que le territoire permette la transformation : formations accessibles, partenaires techniques et marché que vous pouvez servir. Vos capacités actuelles ne garantissent pas la réussite.
+— Non. Il faut regarder si vous trouvez sur place les formations et les partenaires techniques nécessaires, et si vous pouvez servir votre nouveau marché. Ce que vous savez faire aujourd'hui ne suffit pas à garantir que ça marchera demain.
 
-— Mais on parle depuis tout à l'heure des raisons pour lesquelles j'aurais tort de partir. À quel moment j'aurais franchement tort de rester ?
+— Bon, depuis tout à l'heure, vous me donnez plein de raisons de pas bouger. Mais à quel moment je fais une connerie en restant ?
 
-— Quand ce qui vous empêche de produire correctement n'est plus un problème que vous pouvez résoudre sur place. Si les clients vous demandent désormais des livraisons quotidiennes, que vous êtes à deux jours de route et qu'aucune réorganisation des stocks ne permet de tenir le délai, vous risquez de perdre vos contrats. Même avec une usine parfaitement rentable aujourd'hui.
+— Quand vous êtes face à un problème que vous ne pouvez plus résoudre sur place. Imaginez que vos clients vous demandent une livraison chaque jour. Vous êtes à deux jours de route et, même en réorganisant vos stocks, vous ne pouvez pas tenir le délai. Là, vous risquez de perdre vos contrats. Même si votre usine est parfaitement rentable aujourd'hui.
 
-— Et la belle équipe de techniciens dont vous me parliez, je fais quoi avec elle ?
+— Et ma super équipe de techniciens, là, j'en fais quoi ?
 
-— Vous pouvez étudier un transfert partiel, conserver sur le premier site les activités qui y trouvent encore leur intérêt et rapprocher du marché celles qui en ont besoin. Le choix n'est pas forcément de tout garder ou de tout déplacer.
+— Vous pouvez aussi envisager de ne déplacer qu'une partie de l'activité. Vous gardez sur le premier site ce qui a encore intérêt à y être produit, et vous rapprochez du marché ce qui doit l'être. Vous n'êtes pas obligée de choisir entre tout garder et tout déplacer.
 
-— Ça vous est déjà arrivé de conseiller à quelqu'un de rester alors qu'il aurait mieux fait de partir ?
+— En vrai, ça vous est déjà arrivé de conseiller à quelqu'un de rester alors qu'il aurait mieux fait de se barrer ?
 
 Il a pris le temps de finir son café.
 
@@ -273,11 +287,11 @@ Il a pris le temps de finir son café.
 
 ## Le paradis des industriels n'existe pas.
 
-— Est-ce qu'il y a des pays qui ont mieux compris que nous cette histoire de territoire ?
+— Y a des pays qui ont mieux capté que nous cette histoire de territoire ?
 
-— Certains ont développé des modèles industriels particulièrement solides, mais ils ont aussi leurs fragilités.
+— Oui, certains ont construit des systèmes industriels très solides. Mais ils ont aussi leurs points faibles.
 
-Prenez l'Allemagne. Dans la chimie, le site de BASF à Ludwigshafen repose sur une forte intégration des installations. Ce qui sort d'une unité peut servir à une autre. Des équipements et des ressources sont mutualisés. Cela crée des avantages importants, mais aussi des dépendances.
+Prenez l'Allemagne. On pense souvent à la Ruhr, ou à la Bavière et à ses constructeurs automobiles. Mais il y a aussi le bassin Rhin-Neckar, dans le sud-ouest du pays. C'est là, en Rhénanie-Palatinat, à Ludwigshafen, juste en face de Mannheim, que BASF a développé son immense site chimique. Le Rhin et le chemin de fer ont compté dès le choix du site. Et sur place, les unités de production sont reliées entre elles. Ce qui sort de l'une peut servir à l'autre. Elles partagent des équipements et des ressources. C'est un avantage considérable, mais ça crée aussi des dépendances.
 
 — C'est comme une coloc où tout le monde partage le frigo ?
 
@@ -285,11 +299,11 @@ Prenez l'Allemagne. Dans la chimie, le site de BASF à Ludwigshafen repose sur u
 
 — Ah oui. C'est une coloc de mecs, quoi.
 
-— Ce modèle peut être très efficace. Pourtant, BASF a engagé des restructurations à Ludwigshafen, notamment dans un contexte de coûts énergétiques élevés et de difficultés de compétitivité.
+— Ça peut être très efficace. Et pourtant, BASF a engagé des restructurations à Ludwigshafen, notamment parce que le site subissait des coûts énergétiques élevés et des difficultés de compétitivité.
 
 — Mais fermer une installation, ça peut aussi mettre les autres en difficulté ?
 
-— Oui. C'est une question centrale. Il faut regarder ce que la fermeture change pour l'ensemble du site, pas seulement pour l'unité concernée.
+— Oui, et c'est tout le problème. Il faut regarder ce que cette fermeture change pour les autres unités, pour le site dans son ensemble. Pas seulement les comptes de l'installation que vous voulez fermer.
 
 — Vous avez travaillé dans combien de pays, exactement ?
 
@@ -311,19 +325,19 @@ Il a souri.
 
 — Oui, s'il vous plaît. On est quand même là pour travailler.
 
-— Le Mexique offre un autre exemple. Sa proximité avec le marché nord-américain et son intégration dans les chaînes de production automobile et électronique attirent des industriels qui veulent rapprocher leur fabrication de leurs clients.
+— Le Mexique, c'est un autre cas de figure. Vous êtes à proximité du marché nord-américain. Vous avez déjà des chaînes de production automobile et électronique qui s'étendent sur plusieurs pays. Des industriels ont donc intérêt à s'y installer pour produire plus près de leurs clients.
 
-Selon les régions, l'électricité, l'eau, les transports ou les compétences peuvent toutefois limiter les projets.
+Mais, selon l'endroit où vous vous installez, vous pouvez manquer d'électricité, d'eau, de moyens de transport ou de personnel qualifié.
 
-— Donc même quand tout le monde veut aller quelque part, ça peut devenir une mauvaise idée d'y aller ?
+— Attendez, donc le bon plan, quand tout le monde a le même, ça peut devenir un mauvais plan ?
 
-— L'arrivée de nombreuses entreprises peut faire monter les loyers, saturer les infrastructures et intensifier la concurrence pour recruter. Un territoire peut devenir victime de son propre succès.
+— Bien sûr. Plus il y a d'entreprises qui arrivent, plus les loyers peuvent augmenter, plus les infrastructures peuvent être sollicitées, plus il peut devenir difficile de recruter. Un territoire peut devenir victime de son propre succès.
 
 — Comme les stations balnéaires où tout le monde va parce qu'il paraît que c'est tranquille.
 
 — C'est une assez bonne image.
 
-— Vous voyez, je pourrais faire du conseil.
+— Vous voyez ? Je pourrais grave faire du conseil.
 
 — Vous pourriez.
 
@@ -333,17 +347,17 @@ Selon les régions, l'électricité, l'eau, les transports ou les compétences p
 
 ## Qui a vraiment le pouvoir de retenir une usine ?
 
-— Quand une grande entreprise menace de partir, j'ai toujours l'impression que le maire, le président de région et le ministre se mettent soudain à lui parler très gentiment.
+— Quand un gros groupe menace de se barrer, j'ai l'impression que le maire, le président de région et le ministre deviennent tous hyper sympas avec lui.
 
-— Ils savent qu'une fermeture peut avoir des conséquences beaucoup plus larges que la disparition des seuls emplois directs.
+— Parce qu'ils savent qu'une fermeture, ce n'est pas seulement les emplois qui disparaissent dans l'usine. Les conséquences peuvent être beaucoup plus larges.
 
 — Donc elle peut faire monter les enchères.
 
-— Elle peut mettre plusieurs territoires en concurrence. Mais dispose-t-elle vraiment de plusieurs solutions ou cherche-t-elle surtout à améliorer les conditions sur son site actuel ?
+— Elle peut effectivement mettre plusieurs territoires en concurrence. Mais la question, c'est de savoir si elle a réellement le choix. Est-ce qu'elle peut produire ailleurs ? Ou est-ce qu'elle cherche surtout à obtenir de meilleures conditions sur son site actuel ?
 
 — Comment vous faites la différence ?
 
-— En examinant le coût réel du départ, ce qu'elle pourrait produire ailleurs, dans quels délais et avec quels moyens. Une collectivité devrait le savoir avant de négocier.
+— Il faut regarder combien lui coûterait réellement un départ, ce qu'elle pourrait produire ailleurs, avec quels moyens et dans quels délais. Une collectivité a intérêt à connaître les réponses avant de négocier.
 
 — Elle peut faire appel à votre cabinet ?
 
@@ -357,25 +371,25 @@ Selon les régions, l'électricité, l'eau, les transports ou les compétences p
 
 — Lola…
 
-— Non, je pose la question parce que si je suis maire d'une petite ville face à un groupe international, je n'ai probablement pas ses moyens pour vérifier ce qu'il me raconte.
+— Non mais en vrai, si je suis maire d'une petite ville et que j'ai un groupe international en face, j'ai pas ses moyens pour vérifier ce qu'il me raconte.
 
 — C'est vrai. Et c'est une forme d'asymétrie très importante.
 
 — Stop, stop, stop. C'est quoi une asymétrie ?
 
-— L'un des deux négociateurs connaît beaucoup mieux la situation que l'autre. Il sait quelles sont ses véritables options, alors que son interlocuteur doit essayer de les deviner.
+— L'un des deux négociateurs connaît beaucoup mieux la situation que l'autre. Il sait quelles sont ses vraies possibilités. En face, il y a quelqu'un qui doit essayer de les deviner.
 
 — Donc il joue au poker et moi je regarde mes cartes pendant qu'il regarde les siennes et les miennes.
 
 — Il connaît au moins beaucoup mieux le jeu.
 
-— C'est rassurant pour mes impôts.
+— Hyper rassurant pour mes impôts.
 
-— D'où l'intérêt de mutualiser les compétences publiques. Une petite commune ne peut pas entretenir une équipe de spécialistes de la stratégie industrielle. Elle peut s'appuyer sur des structures régionales ou nationales.
+— C'est pour ça qu'il est intéressant de partager les moyens et les compétences entre collectivités. Une petite commune n'a pas forcément de quoi entretenir une équipe de spécialistes de la stratégie industrielle. Elle peut s'appuyer sur des structures régionales ou nationales.
 
 — Et les salariés, ils sont où dans votre histoire ?
 
-— Ils détiennent souvent une information essentielle sur ce que le site sait réellement faire. Ils peuvent identifier des possibilités de reconversion, des compétences transférables, des améliorations techniques qui n'apparaissent pas dans les tableaux de la direction générale.
+— Les salariés savent souvent des choses que vous ne trouvez pas dans les tableaux de la direction générale. Ils connaissent les machines, les compétences qu'on pourrait utiliser pour une autre activité, les améliorations qu'on pourrait apporter. Ils peuvent aussi voir des possibilités de reconversion que la direction n'a pas identifiées.
 
 — Donc vous avez intérêt à les écouter.
 
@@ -385,21 +399,21 @@ Selon les régions, l'électricité, l'eau, les transports ou les compétences p
 
 — Nous essayons.
 
-— C'est marrant, « nous essayons ». C'est quand même moins affirmatif que vos réponses sur la stratégie industrielle.
+— Le « nous essayons », là, c'est marrant. Vous étiez vachement plus sûr de vous tout à l'heure.
 
 — Vous êtes redoutable, Lola.
 
 — Merci.
 
-J'ai souri. Il avait l'air sincère.
+J'ai souri. J'avoue, j'étais flattée. Il avait l'air sincère.
 
 — Par contre, vous facturez combien à une collectivité pour lui expliquer qu'elle s'est fait avoir par un industriel ?
 
-— Cela dépend de la nature de la mission.
+— Ça dépend de la mission.
 
 J'ai reposé mon stylo.
 
-— Ah non. On s'entendait super bien jusqu'ici. Ne commencez pas à me sortir des réponses de consultant.
+— Ah non, Philippe. On s'entendait super bien, là. Me sortez pas des réponses de consultant.
 
 — Lola, vérifier les hypothèses d'un transfert et chercher un repreneur pendant six mois, ce n'est pas le même travail. Vous voulez que je vous donne un chiffre qui ne veut rien dire ?
 
@@ -409,17 +423,17 @@ J'ai reposé mon stylo.
 
 ## Faut-il mettre de l'argent public dans une usine qui veut partir ?
 
-— Est-ce qu'une collectivité doit mettre de l'argent sur la table chaque fois qu'une entreprise annonce qu'elle risque de fermer ?
+— Est-ce qu'une collectivité doit sortir le pognon chaque fois qu'une entreprise annonce qu'elle risque de fermer ?
 
 — Non. Il faut d'abord comprendre ce que cet argent permettrait de changer.
 
 — Sauver des emplois, déjà.
 
-— Mais pendant combien de temps ? Imaginons une activité dont le marché se contracte et qui manque de deux millions d'euros de trésorerie pour assurer douze mois d'exploitation. Ce n'est pas forcément le montant de sa perte comptable. Si ce besoin est bien couvert, vous pouvez lui acheter une année, à condition que l'aide soit autorisée.
+— Mais pendant combien de temps ? Prenez une activité dont le marché se réduit. Il lui manque deux millions d'euros de trésorerie pour tenir douze mois. Attention, ces deux millions ne correspondent pas forcément à sa perte comptable. Si vous couvrez réellement ce besoin, vous pouvez lui acheter une année, à condition que l'aide soit autorisée.
 
 — C'est toujours une année de salaire pour les gens qui y travaillent.
 
-— Absolument. Elle peut servir à préparer une reconversion, chercher un repreneur ou éviter une fermeture brutale. Mais vous financez une transition, pas nécessairement le retour à la rentabilité.
+— Absolument. Pendant cette année, on peut préparer une reconversion, chercher un repreneur ou éviter une fermeture brutale. Mais il faut être clair sur ce que vous financez : une transition, pas forcément un retour à la rentabilité.
 
 — Donc ce n'est pas forcément de l'argent foutu en l'air ?
 
@@ -427,39 +441,39 @@ J'ai reposé mon stylo.
 
 — Et dans quel cas vous mettriez davantage d'argent ?
 
-— Si un investissement permettait de corriger un handicap durable ou de rendre possible une activité économiquement crédible.
+— Si cet argent permet de lever un obstacle durable ou de développer une activité qui peut réellement devenir viable.
 
-Une infrastructure électrique qui bénéficie à plusieurs industriels, un centre de formation accessible à différentes entreprises ou la réhabilitation d'une friche peuvent avoir des effets bien au-delà d'une seule usine.
+Un réseau électrique qui sert à plusieurs industriels, un centre de formation où différentes entreprises peuvent envoyer leurs salariés, une ancienne friche réhabilitée… Ce sont des investissements qui peuvent profiter à bien d'autres entreprises que celle qui les a demandés.
 
 — Même si l'entreprise qui avait demandé cette infrastructure finit par partir ?
 
 — Justement. Est-ce que l'équipement restera utile au territoire ou perdra-t-il toute sa valeur lorsque l'entreprise partira ?
 
-— En gros, vous conseillez de ne pas acheter un cadeau trop personnalisé à quelqu'un qui risque de nous quitter.
+— En gros, vous conseillez de pas faire un cadeau trop perso à quelqu'un qui risque de nous larguer.
 
 — Je n'aurais pas formulé les choses comme ça, mais oui.
 
-— Et est-ce que les élus peuvent promettre tout ce qu'ils veulent ?
+— Et les élus, ils peuvent promettre tout ce qu'ils veulent ?
 
-— Non. En Europe, les aides publiques aux entreprises sont encadrées. Tout dépend du projet, de sa localisation et du régime d'aide. Certaines relocalisations sont soumises à des restrictions.
+— Non. En Europe, il y a des règles pour les aides publiques aux entreprises. Ça dépend du projet, de sa localisation et du régime d'aide. Et certaines relocalisations sont soumises à des restrictions.
 
 — Donc on ne peut pas simplement sortir le chéquier municipal.
 
 — Heureusement.
 
-— Mais comment on sait si on a bien dépensé cet argent ? Si l'usine est encore ouverte l'année suivante, ça suffit ?
+— OK, mais comment je sais si j'ai pas balancé le fric par les fenêtres ? Si l'usine est encore ouverte l'année suivante, ça suffit ?
 
-— Non. Vérifiez ce que l'année de transition a permis. Pour un investissement de transformation, regardez plutôt si les équipements entrent en service et si l'activité devient viable. Il faut s'entendre sur les critères avant de financer.
+— Non. Si vous avez payé une année de transition, demandez-vous ce qu'on a fait de cette année. Si vous avez financé un investissement de transformation, regardez plutôt si les équipements entrent en service et si l'activité devient viable. Il faut s'être mis d'accord sur les critères avant de donner l'argent.
 
-— Mais je ne suis pas complètement d'accord avec vous. Si une entreprise annonce qu'elle va supprimer deux cents emplois et que la collectivité accepte de financer une année de transition, vous me dites que cet argent peut avoir de la valeur. Très bien. Sauf que le groupe peut très bien avoir décidé de fermer depuis le début et attendre que la collectivité paie une partie de la facture.
+— Non mais attendez, là, je suis pas complètement d'accord. Une entreprise annonce qu'elle va supprimer deux cents emplois et la collectivité accepte de financer une année de transition. Vous me dites que cet argent peut avoir de la valeur. Très bien. Sauf que le groupe peut très bien avoir décidé de fermer depuis le début et attendre que la collectivité paie une partie de la facture. C'est un peu lunaire, non ?
 
 — C'est possible.
 
 — Bah alors pourquoi vous présentez ça comme une solution ?
 
-— Parce que je distingue l'intérêt du groupe de celui du territoire. Si l'année supplémentaire permet aux salariés de se former et à un repreneur d'accéder au site, elle peut être utile même si le groupe avait prévu de partir. Mais en France, l'employeur a déjà des obligations, notamment de formation, d'adaptation et de reclassement en cas de licenciement économique. Il faut vérifier ce que l'entreprise doit financer, ce qui est déjà pris en charge et ce que l'aide permettrait réellement de faire en plus, dans les limites du régime applicable.
+— Parce que l'intérêt du groupe et celui du territoire, ce n'est pas forcément le même. Si cette année supplémentaire permet aux salariés de se former et à un repreneur d'accéder au site, elle peut être utile même si le groupe avait prévu de partir. Mais attention : en France, l'employeur a déjà des obligations, notamment de formation, d'adaptation et de reclassement en cas de licenciement économique. Il faut regarder ce que l'entreprise doit financer elle-même, ce qui est déjà pris en charge, et ce que l'aide permettrait vraiment de faire en plus. Le tout dans les limites du régime d'aide applicable.
 
-— Et si le groupe ne s'engage sur rien ?
+— Et si le groupe, lui, s'engage sur rien ?
 
 — Dans ce cas, je ne recommanderais pas de financer son maintien.
 
@@ -471,17 +485,17 @@ J'ai fait un petit signe de la main. Ça allait, il pouvait continuer.
 
 ## Le jour où il devient trop tard
 
-— Comment sait-on qu'une usine est arrivée au point où il n'y a plus rien à faire ?
+— Comment je sais que mon usine, là, elle est arrivée à un stade où c'est foutu ?
 
-— On ne le sait pas toujours. Mais quand les compétences disparaissent, que les clients ne souhaitent plus qualifier de nouveaux produits sur le site et que les équipements ne sont plus renouvelés, vous perdez progressivement des possibilités.
+— On ne le sait pas toujours. Mais si les compétences disparaissent, si les clients ne souhaitent plus qualifier de nouveaux produits sur le site et si on ne renouvelle plus les équipements, il y a de moins en moins de choses que vous pouvez faire.
 
 — Qualifier des produits ?
 
-— Dans certaines industries, un client doit vérifier qu'une usine est capable de fabriquer un produit conformément à des exigences précises avant de lui passer commande. Changer de site peut donc nécessiter de recommencer des essais et des contrôles.
+— Dans certaines industries, avant de vous passer commande, un client doit vérifier que votre usine est capable de fabriquer un produit selon des exigences précises. Si vous changez de site, il faudra peut-être recommencer les essais et les contrôles.
 
 — Même si c'est la même entreprise et les mêmes machines ?
 
-— Oui, selon les produits et les exigences applicables.
+— Oui, ça dépend du produit et des exigences du client.
 
 — D'accord. Et les compétences, on ne peut pas les faire revenir ?
 
@@ -493,13 +507,13 @@ J'ai arrêté d'écrire quelques secondes.
 
 — Et si le groupe décide de les licencier, le territoire peut encore faire quelque chose ?
 
-— Il peut essayer de conserver ces compétences dans d'autres entreprises locales, faciliter des reconversions ou les mobiliser dans un projet de reprise. Mais il ne maîtrise ni les choix des salariés ni toutes les conditions économiques du projet.
+— Il peut essayer de faire en sorte que ces compétences restent dans d'autres entreprises locales, aider les salariés à se reconvertir ou les mobiliser dans un projet de reprise. Mais il ne décide pas à la place des salariés, et il ne maîtrise pas toutes les conditions économiques du projet.
 
-L'idée importante, c'est que fermer est parfois beaucoup plus facile que reconstruire. C'est ce qui donne à certaines décisions industrielles leur caractère presque irréversible.
+C'est ça qui est important : fermer, c'est parfois beaucoup plus facile que reconstruire. Et c'est pour ça que certaines décisions industrielles sont presque irréversibles.
 
 — Et pour éviter ça, on doit garder toutes les usines ouvertes ?
 
-— Non. Il faut identifier ce qu'il serait particulièrement coûteux ou impossible de reconstituer. Ce n'est pas nécessairement toute l'usine. Cela peut être un atelier, une équipe, une technologie, un réseau de fournisseurs.
+— Non. Il faut se demander ce qui serait très coûteux, voire impossible, à reconstituer. Ce n'est pas forcément l'usine tout entière. Ça peut être un atelier, une équipe, une technologie ou un réseau de fournisseurs.
 
 — Donc on peut perdre une activité sans forcément perdre tout ce qui permettrait d'en développer une autre.
 
@@ -507,11 +521,11 @@ L'idée importante, c'est que fermer est parfois beaucoup plus facile que recons
 
 — Avant, d'accord, mais trois ans avant ? Cinq ans ? Je suis directrice de site, là. Je regarde quoi lundi matin ?
 
-— Je commencerais par ce qui se dégrade autour de vous. Recruter un technicien de maintenance prend-il plus de temps qu'il y a trois ans ? Combien de fournisseurs peuvent encore réparer vos équipements dans les délais ? Vos futurs clients se rapprochent-ils ou s'éloignent-ils ? Ensuite, regardez ce que le groupe confie au site : nouveaux produits, investissements, budgets de formation. Il faut suivre les tendances, pas simplement photographier la situation.
+— Je commencerais par regarder ce qui se dégrade autour de vous. Est-ce qu'il vous faut plus de temps qu'il y a trois ans pour recruter un technicien de maintenance ? Combien de fournisseurs peuvent encore réparer vos équipements dans les délais ? Vos futurs clients se rapprochent-ils ou s'éloignent-ils ? Ensuite, regardez ce que le groupe confie à votre site : les nouveaux produits, les investissements, les budgets de formation. Il faut regarder comment les choses évoluent, pas seulement faire une photographie de la situation.
 
-— Donc je peux avoir des comptes impeccables et commencer à paniquer ?
+— Donc je peux avoir des comptes nickel et commencer à paniquer ?
 
-— Pas à paniquer. À préparer d'autres options. Une usine qui perd un fournisseur n'est pas condamnée. Mais si le recrutement se complique et que le groupe ne lui confie plus de projets, les difficultés peuvent se renforcer mutuellement.
+— Pas à paniquer, non. À préparer d'autres options. Perdre un fournisseur ne condamne pas une usine. Mais si vous avez aussi du mal à recruter et que le groupe vous confie de moins en moins de projets, ces difficultés peuvent se renforcer les unes les autres.
 
 — Et vous attendez que tout passe au rouge ?
 
@@ -523,21 +537,21 @@ L'idée importante, c'est que fermer est parfois beaucoup plus facile que recons
 
 ## En 2035, qu'est-ce qui fera encore la différence ?
 
-— Si je suis aujourd'hui à la tête d'une usine qui doit investir pour les quinze prochaines années, qu'est-ce que je dois regarder dans mon territoire ?
+— Bon, je dirige une usine, je dois investir pour les quinze prochaines années. Je regarde quoi autour de moi ?
 
-— Je regarderais d'abord les ressources dont la disponibilité risque de changer. L'électricité, l'eau, les compétences, les infrastructures de transport.
+— Je regarderais d'abord les ressources que je risque d'avoir plus de mal à trouver demain. L'électricité, l'eau, les compétences, les infrastructures de transport.
 
 — L'eau, vraiment ?
 
-— Pour certaines activités, oui. Un territoire qui connaît des restrictions de prélèvement de plus en plus fréquentes peut obliger une entreprise à modifier ses procédés, à recycler davantage son eau ou à limiter certaines productions.
+— Ah oui, pour certaines activités. Si vous êtes dans un territoire où les restrictions de prélèvement deviennent de plus en plus fréquentes, il faudra peut-être modifier vos procédés, recycler davantage d'eau ou limiter certaines productions.
 
 — Et si l'usine est déjà là ?
 
-— Il faut voir si elle peut s'adapter à un coût raisonnable. Déménager n'est pas toujours nécessaire, mais compter sur des conditions inchangées serait imprudent.
+— Il faut voir si elle peut s'adapter à un coût raisonnable. Elle n'est pas forcément obligée de déménager. Mais elle aurait tort de partir du principe que les conditions vont rester les mêmes.
 
-— Et les robots ? Parce qu'on nous explique que les usines vont de plus en plus s'automatiser. Est-ce que ça ne va pas rendre le choix du territoire moins important ?
+— Et les robots ? Parce qu'on nous répète que les usines vont de plus en plus s'automatiser. Ça change pas la donne sur le choix du territoire ?
 
-— Ça peut réduire l'importance de certains écarts de coûts salariaux. Mais une usine automatisée peut aussi avoir besoin de davantage de techniciens spécialisés, d'une alimentation électrique fiable et de fournisseurs capables d'intervenir rapidement.
+— Ça peut réduire l'importance de certains écarts de coûts salariaux, oui. Mais regardez ce dont vous avez besoin pour faire tourner une usine automatisée : parfois davantage de techniciens spécialisés, une alimentation électrique fiable et des fournisseurs capables d'intervenir rapidement.
 
 Les critères changent. La géographie ne disparaît pas.
 
@@ -545,11 +559,11 @@ Les critères changent. La géographie ne disparaît pas.
 
 — Pour certaines productions, oui. Mais il restera des industries où le coût du travail pèsera fortement dans les décisions.
 
-— Et est-ce que tous les territoires français peuvent espérer récupérer des activités industrielles ?
+— Mais du coup, tous les territoires français peuvent espérer récupérer des activités industrielles ?
 
-— Tous ne peuvent pas accueillir les mêmes activités. Et ils ne devraient probablement pas tous essayer.
+— Tous ne peuvent pas accueillir les mêmes activités. Et, à mon avis, ils ne devraient pas tous essayer.
 
-Un bassin qui dispose de compétences dans la mécanique de précision n'a pas nécessairement intérêt à courir après les mêmes projets qu'une zone portuaire capable d'accueillir des installations très énergivores.
+Si vous êtes dans un bassin qui a des compétences en mécanique de précision, vous n'avez pas nécessairement intérêt à chercher à attirer les mêmes industriels qu'une zone portuaire capable d'accueillir des installations très énergivores.
 
 — Donc plutôt que de demander quelle usine on aimerait avoir, il faudrait se demander quelle usine aurait intérêt à être chez nous.
 
@@ -557,11 +571,11 @@ Un bassin qui dispose de compétences dans la mécanique de précision n'a pas n
 
 — Parce que ce n'est pas forcément la même chose ?
 
-— Pas toujours. Une implantation peut créer des emplois et des recettes, tout en consommant beaucoup de ressources ou en générant des nuisances. Le territoire doit lui aussi faire un choix.
+— Pas toujours. Une usine peut vous apporter des emplois et des recettes, mais aussi consommer beaucoup de ressources ou créer des nuisances. Vous avez, vous aussi, en tant que territoire, un choix à faire.
 
-— Finalement, personne n'est obligé de dire oui à personne.
+— En vrai, personne est obligé de dire oui à personne.
 
-— En théorie, non. En pratique, les marges de négociation sont très inégales.
+— En théorie, non. Après, dans la réalité, tout le monde n'a pas le même pouvoir de négociation.
 
 — Philippe, si vous deviez résumer votre méthode en trois questions, avant de décider de maintenir, de transformer ou de déplacer une usine, vous demanderiez quoi ?
 
@@ -579,13 +593,13 @@ Un bassin qui dispose de compétences dans la mécanique de précision n'a pas n
 
 — Ici. Dans le huitième arrondissement.
 
-— Ça ne vous coûte pas une fortune ?
+— Ça vous coûte pas une blinde ?
 
 — Si.
 
-— Vous n'avez jamais envisagé de vous installer dans un territoire moins cher ?
+— Vous avez jamais envisagé de vous installer dans un coin moins cher ?
 
-— Nous y avons réfléchi. Mais nous avons besoin d'être proches de nos clients, d'attirer des collaborateurs, de rencontrer nos partenaires…
+— On y a réfléchi, oui. Mais il faut qu'on soit proches de nos clients, qu'on puisse attirer des collaborateurs, rencontrer nos partenaires…
 
 — Philippe, vous êtes en train de me faire votre PowerPoint.
 
@@ -595,11 +609,17 @@ Avant mon départ, il m'a tendu sa carte.
 
 — N'hésitez pas à m'appeler si vous avez besoin de moi.
 
-— Ah bon ?
+— Philippe… On va peut-être se calmer, hein. Vous pourriez être mon père.
 
-— Pour les vérifications avant publication.
+— Je parlais des vérifications avant publication.
 
-— Oui, évidemment.
+— Ah.
+
+Petit moment de solitude.
+
+— Oui, bah précisez aussi. C'est gênant, là.
+
+Il a éclaté de rire.
 
 J'ai rangé sa carte dans mon sac.
 
