@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import { isPublic, validClassification, urlOf } from '../../../lib/editorial';
 import { authorUrl } from '../../../lib/authors';
+import { collectionTitles } from '../../../lib/punchline-collections';
 import { rotatePunchlines } from '../../../lib/punchline-rotation.mjs';
 import { articleStyle } from '../../../lib/article-style';
 import { siteSettings } from '../../../lib/site-settings';
@@ -12,6 +13,7 @@ const articles=new Map((await getCollection('articles')).filter(a=>isPublic(a.da
 const entries=siteSettings.environment==='preview'&&!siteSettings.indexable&&corpus.usage==='preproduction_uniquement'?corpus.items.filter(p=>articles.has(p.articleId)):[];
 const authors=[...new Set(entries.map(p=>p.author))];
 const sorted=rotatePunchlines(entries);
+const collections=[...new Set(entries.map(p=>p.articleId))].map(id=>({id,title:collectionTitles[id]??articles.get(id)?.data.title??id,author:entries.find(p=>p.articleId===id)?.author??'',count:entries.filter(p=>p.articleId===id).length}));
 const anchor=(p:any)=>p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+p.key.split('|').at(-1).toLowerCase();
 ---
 <!doctype html>
@@ -40,39 +42,56 @@ const anchor=(p:any)=>p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').t
 <body class="pl-page"><a class="skip" href="#punchlines">Aller aux Punchlines</a><MediaHeader/>
 <main id="punchlines" class="pl-shell">
 <section class="pl-intro"><p><a href="/media/">Accueil</a> / Punchlines</p><h1>Punchlines</h1><p>Des pensées signées pour interroger les décisions économiques, et des histoires pour aller plus loin.</p><p>Les signatures sont des personnages journalistiques de fiction.</p></section>
-<form class="pl-filters" id="pl-filters" role="search">
-<label>Signature<select name="author" id="pl-author"><option value="">Tous les auteurs</option>{authors.map(a=><option value={a}>{a}</option>)}</select></label>
-<label>Rechercher<input id="pl-search" type="search" placeholder="Une expression, un sujet…"/></label>
-<button type="reset">Réinitialiser</button>
-<p id="pl-count" aria-live="polite">{entries.length} Punchlines</p>
-</form>
+<section aria-labelledby="recueils-title"><h2 id="recueils-title">Explorer les recueils</h2>
+<div class="ux7-recueils-grid">{collections.map(c=><button type="button" class="ux7-recueil" data-collection={c.id} aria-pressed="false"><span>{c.author}</span><strong>{c.title}</strong><small>{c.count} Punchlines · Découvrir ↗</small></button>)}</div></section>
+<section aria-labelledby="pl-flow-title"><h2 id="pl-flow-title">Toutes les Punchlines</h2>
+<div id="pl-filters" role="search" aria-label="Filtrer les Punchlines">
+<div class="ux7-filterbar"><label class="ux7-searchbox"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="pl-search" type="search" aria-label="Rechercher une Punchline" placeholder="Une pensée, un sujet…" /></label><button class="ux7-chip" type="button" id="pl-collection-toggle" aria-pressed="false" hidden>Recueil sélectionné ×</button></div>
+<div class="ux7-chipbar" role="group" aria-label="Filtrer par auteur"><button type="button" class="ux7-chip" data-author-filter="" aria-pressed="true">Tous</button>{authors.map(a=><button type="button" class="ux7-chip" data-author-filter={a} aria-pressed="false">{a}</button>)}</div>
+<div class="ux7-countline"><span id="pl-count" role="status" aria-live="polite">{entries.length} Punchlines</span><button type="button" class="ux7-reset" id="pl-reset" hidden>Tout effacer ×</button></div>
+</div>
 <div class="pl-grid" id="pl-grid">{sorted.map(p=><article class="pl-card" id={anchor(p)} data-punchline={p.key} data-author={p.author} data-article-id={p.articleId} data-priority={p.priority}>
 <blockquote>{p.text}</blockquote>
-<div class="pl-author"><a href={authorUrl(p.author)}>{p.author}</a></div>
+<div class="pl-author"><a href={authorUrl(p.author)}>{p.author}</a><br/><button type="button" class="ux7-chip pl-recueil-link" data-open-collection={p.articleId}> {collectionTitles[p.articleId]??"Voir le recueil"} ↗</button></div>
 <a class="pl-source" href={urlOf(p.articleId)}>Lire l’article d’origine : {articles.get(p.articleId)?.data.title} ↗</a>
 </article>)}</div>
-{entries.length===0&&<p>Les premières Punchlines seront disponibles ici après validation.</p>}
+<p id="pl-empty" hidden>Aucune Punchline ne correspond. Essayez un autre terme ou effacez les filtres.</p></section>{entries.length===0&&<p>Les premières Punchlines seront disponibles ici après validation.</p>}
 </main><MediaFooter/>
 <script>
 import { rotatePunchlines } from '../../../lib/punchline-rotation.mjs';
-const form=document.querySelector<HTMLFormElement>('#pl-filters');
-const author=document.querySelector<HTMLSelectElement>('#pl-author');
 const search=document.querySelector<HTMLInputElement>('#pl-search');
 const count=document.querySelector('#pl-count');
 const cards=[...document.querySelectorAll<HTMLElement>('[data-punchline]')];
 const normalize=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const grid=document.querySelector('#pl-grid');
+const authorButtons=[...document.querySelectorAll<HTMLButtonElement>('[data-author-filter]')];
+const collectionButtons=[...document.querySelectorAll<HTMLButtonElement>('[data-collection]')];
+const collectionToggle=document.querySelector<HTMLButtonElement>('#pl-collection-toggle');
+const reset=document.querySelector<HTMLButtonElement>('#pl-reset');
+const empty=document.querySelector<HTMLElement>('#pl-empty');
+let author='',collection='';
 function filter(){
  const visible:HTMLElement[]=[],hidden:HTMLElement[]=[];
+ const term=normalize(search?.value.trim()??'');
  for(const card of cards){
-  const show=(!author?.value||card.dataset.author===author.value)&&normalize(card.textContent??'').includes(normalize(search?.value??''));
+  const show=(!author||card.dataset.author===author)&&(!collection||card.dataset.articleId===collection)&&normalize(card.textContent??'').includes(term);
   card.hidden=!show;(show?visible:hidden).push(card);
  }
- const ordered=(!author?.value&&!search?.value)?visible:rotatePunchlines(visible.map(card=>({articleId:card.dataset.articleId,author:card.dataset.author,priority:card.dataset.priority,card}))).map(entry=>entry.card);
+ const ordered=(!author&&!collection&&!term)?visible:rotatePunchlines(visible.map(card=>({articleId:card.dataset.articleId,author:card.dataset.author,priority:card.dataset.priority,card}))).map(entry=>entry.card);
  grid?.append(...ordered,...hidden);
+ authorButtons.forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.authorFilter??'')===author)));
+ collectionButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.collection===collection)));
+ if(collectionToggle){collectionToggle.hidden=!collection;collectionToggle.setAttribute('aria-pressed',String(!!collection));}
+ if(reset)reset.hidden=!(author||collection||term);
  if(count)count.textContent=visible.length+' Punchline'+(visible.length>1?'s':'');
+ if(empty)empty.hidden=visible.length!==0;
 }
-form?.addEventListener('input',filter);
-form?.addEventListener('submit',e=>{e.preventDefault();filter()});
-form?.addEventListener('reset',()=>requestAnimationFrame(filter));
+function chooseCollection(id:string){collection=collection===id?'':id;author='';if(search)search.value='';filter();document.querySelector('#pl-flow-title')?.scrollIntoView({block:'start'});}
+authorButtons.forEach(b=>b.addEventListener('click',()=>{author=b.dataset.authorFilter??'';collection='';filter()}));
+collectionButtons.forEach(b=>b.addEventListener('click',()=>chooseCollection(b.dataset.collection??'')));
+document.querySelectorAll<HTMLButtonElement>('[data-open-collection]').forEach(b=>b.addEventListener('click',()=>chooseCollection(b.dataset.openCollection??'')));
+collectionToggle?.addEventListener('click',()=>{collection='';filter()});
+reset?.addEventListener('click',()=>{collection='';author='';if(search)search.value='';filter()});
+search?.addEventListener('input',filter);
+const initial=new URLSearchParams(location.search).get('recueil');if(initial&&collectionButtons.some(b=>b.dataset.collection===initial)){collection=initial;filter();}
 </script></body></html>
