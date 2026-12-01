@@ -3,7 +3,7 @@ const registry=JSON.parse(fs.readFileSync('../content/programmation/rattachement
 const perspectives=["strategie-gouvernance","finance-investissement","droit-regulation","operations-organisation","technologie-innovation","ressources-humaines-competences","energie-ressources","territoires-politiques-publiques"];
 const cycles=["immobilier","industrie","agriculture","energie","eau-ressources","mobilites","commerce","tourisme","services-entreprises","banque-financement","sante","social-medicosocial","education-formation","emploi-travail","ess","action-publique","culture-medias","numerique","recherche-innovation","internationalisation"];
 const canonical=c=>c==='numerique-telecom'?'numerique':c;
-const files=(dir,prefix='')=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(x=>x.isDirectory()?files(path.join(dir,x.name),prefix+x.name+'/'):x.name.endsWith('.md')?[{id:prefix+x.name.slice(0,-3),d:parse(fs.readFileSync(path.join(dir,x.name),'utf8').match(/^---\\r?\\n([\\s\\S]*?)\\r?\\n---\\r?\\n/)[1])}]:[]);
+const files=(dir,prefix='')=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(x=>x.isDirectory()?files(path.join(dir,x.name),prefix+x.name+'/'):x.name.endsWith('.md')?[{id:prefix+x.name.slice(0,-3),d:parse(fs.readFileSync(path.join(dir,x.name),'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/)[1])}]:[]);
 const articles=files('../content/articles'),byId=new Map(articles.map(a=>[a.id,a.d])),links=new Map();
 assert.equal(registry.schema,1);
 for(const r of registry.articles){assert(byId.has(r.id)&&!links.has(r.id),'Lien absent ou dupliqué '+r.id);links.set(r.id,r);const d=byId.get(r.id);
@@ -24,7 +24,7 @@ for(const [type,codes,route] of [['cycle',cycles,'cycles'],['perspective',perspe
 }
 const catalogue=read('/media/publications/');
 for(const a of articles){
- const row=[...catalogue.matchAll(/<article class="catalogue-result[^>]*>([\\s\\S]*?)<\\/article>/g)].find(m=>m[1].includes('href="/media/articles/'+a.id+'/"'))?.[0];
+ const row=[...catalogue.matchAll(/<article class="catalogue-result[^>]*>([\s\S]*?)<\/article>/g)].find(m=>m[1].includes('href="/media/articles/'+a.id+'/"'))?.[0];
  assert(row,'Catalogue absent '+a.id);
  for(const [type,attr] of [['cycle','cycles'],['perspective','perspectives']]){const expected=[primary(a,type),...secondary(a,type)].filter(Boolean);assert.deepEqual(row.match(new RegExp('data-'+attr+'="([^"]*)"'))?.[1].split(' ').filter(Boolean).sort(),[...new Set(expected)].sort(),a.id+' '+attr);}
  const html=read('/media/articles/'+a.id+'/');
