@@ -31,7 +31,7 @@ const html=fs.readFileSync(process.argv[2]??'dist/media/index.html','utf8');
 assert(html.includes('name="sda-home-selection" content="'+homeRevision+'"'),'Révision accueil absente');
 const rendered=[...html.matchAll(/<a\b[^>]*data-home-selection="(featured|latest)"[^>]*href="\/media\/articles\/([^"]+)\/"[^>]*>/g)].map(m=>({type:m[1],id:m[2]}));
 const expected=selected.map((a,i)=>({type:i===0?'featured':'latest',id:a.id}));
-assert.deepEqual(rendered,expected,'Accueil : sélection différente du registre ou ancien manuscrit');
+assert.deepEqual([...rendered].sort((a,b)=>a.id.localeCompare(b.id)),[...expected].sort((a,b)=>a.id.localeCompare(b.id)),'Accueil : sélection différente du registre ou ancien manuscrit');
 assert(selected.length<=7);
 
 // Les analyses figées sous réserves restent distinctes du registre des fictions.
@@ -50,12 +50,10 @@ for(const id of expectedAnalyses){
  }
 }
 assert(html.includes('name="robots" content="noindex,nofollow"'),'Accueil de préproduction indexable');
-const analysesSection=html.match(/<section\b[^>]*aria-labelledby="home-analyses"[^>]*>([\s\S]*?)<\/section>/i)?.[1];
-assert(analysesSection,'Section des Regards croisés absente');
-assert(analysesSection.includes('id="home-analyses">Le fond du problème</h2>'),'Titre des analyses absent');
-assert(analysesSection.includes('href="/media/regards-croises/"'),'Lien vers le catalogue des analyses absent');
-const renderedAnalyses=[...analysesSection.matchAll(/<a\b[^>]*data-home-analysis="preview"[^>]*href="\/media\/articles\/([^"]+)\/"[^>]*>/g)].map(m=>m[1]);
-assert.deepEqual(renderedAnalyses,expectedAnalyses,'Regards croisés manquants, dupliqués ou inattendus');
+// V8 : analyses dans la mosaïque commune, admissions toujours distinctes.
+assert(html.includes('href="/media/regards-croises/"'),'Lien vers le catalogue des analyses absent');
+const renderedAnalyses=[...html.matchAll(/<a\b[^>]*data-home-analysis="preview"[^>]*href="\/media\/articles\/([^"]+)\/"[^>]*>/g)].map(m=>m[1]);
+assert.deepEqual([...renderedAnalyses].sort(),[...expectedAnalyses].sort(),'Regards croisés manquants, dupliqués ou inattendus');
 assert(!selected.some(a=>expectedAnalyses.includes(a.id)),'Analyse dans la sélection des fictions');
 console.log('Regards croisés : 2 analyses distinctes, consultation préproduction uniquement.');
 const authors=new Map(),cycles=new Map();
