@@ -1,7 +1,6 @@
 ---
 import { cycleCatalogue, cycleFamilies, cycleBriefs, publicCycleLabel, publicCycleTechnicalLabel, publicFamilyLabel, publicCycleScope, canonicalCycleCode, publicationInstant, isPublic, validClassification } from '../../../lib/editorial';
 import { getCollection } from 'astro:content';
-import { photoCycle } from '../../../lib/photographies';
 import { articleStyle } from '../../../lib/article-style';
 import MediaHeader from '../../../components/MediaHeader.astro';
 import MediaFooter from '../../../components/MediaFooter.astro';
@@ -24,7 +23,7 @@ const rankedCycles=cycleCatalogue.map(item=>{
 <p class="lead">Six grands univers, vingt terrains d’arbitrage. Chacun réunit des acteurs, des métiers et des institutions dont les décisions interdépendantes façonnent la création et le partage de la valeur. Les périmètres indiqués sont des repères, non des frontières.</p>
 <section class="cycle-family-directory" aria-labelledby="cycle-ranking-title">
 <h2 id="cycle-ranking-title">Les terrains à explorer</h2>
-<div class="directory-grid">{rankedCycles.map(item=><a class="directory-tile" href={`/media/cycles/${item.code}/`}>{photoCycle(item.code)?<img src={photoCycle(item.code)} alt="" loading="lazy"/>:<div class="photo-placeholder"><span>TERRAIN D’ARBITRAGE</span></div>}<span class="micro">{item.count ? item.count+' publication'+(item.count>1?'s':'') : 'En préparation'}</span><h3>{publicCycleLabel(item.code)}</h3><small class="sda-taxonomy-subtitle" data-cycle-domain={item.code}>{publicCycleTechnicalLabel(item.code)}</small><p class="micro">{publicFamilyLabel(item.familyId)} · {publicCycleScope(item.code)}</p><p>{cycleBriefs[item.code]?.ambition}</p><span>Explorer le terrain ↗</span></a>)}</div>
+<div class="directory-grid">{rankedCycles.map(item=><a class="directory-tile" href={`/media/cycles/${item.code}/`}><span class="micro">{item.count ? item.count+' publication'+(item.count>1?'s':'') : 'En préparation'}</span><h3>{publicCycleLabel(item.code)}</h3><small class="sda-taxonomy-subtitle" data-cycle-domain={item.code}>{publicCycleTechnicalLabel(item.code)}</small><p class="micro">{publicFamilyLabel(item.familyId)} · {publicCycleScope(item.code)}</p><p>{cycleBriefs[item.code]?.ambition}</p><span>Explorer le terrain ↗</span></a>)}</div>
 </section>
 <p><a href="/media/publications/">Explorer les publications disponibles</a></p>
 </main><MediaFooter/></body></html>
