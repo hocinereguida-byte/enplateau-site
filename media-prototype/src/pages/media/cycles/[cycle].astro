@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { formatOf as uxFormatOf } from '../../../lib/editorial-formats.mjs';
 import { isPublic, validClassification, urlOf, conversations, publicPerspectiveLabel, publicGenreLabel, publicationInstant, cycleCatalogue, cycleBriefs, publicCycleLabel, publicCycleTechnicalLabel, publicCycleScope, cycleFamilies, publicFamilyLabel, publicConversationContextLabels } from '../../../lib/editorial';
 import { articleStyle } from '../../../lib/article-style';
 import MediaFooter from '../../../components/MediaFooter.astro';
@@ -69,7 +70,7 @@ const labelGenre=(a:any)=>publicGenreLabel(a.data).toLocaleUpperCase('fr-FR')+(a
 </article>)}</div></section>}
 <section class="sda-v5-cycle-group" aria-labelledby="cycle-published">
 <p class="sda-v5-cycle-kicker">À DÉCOUVRIR</p><h2 id="cycle-published">À lire sur ce terrain</h2>
-{items.length ? <div class="sda-v5-cycle-grid">{items.map(a=><article class="sda-v5-cycle-article">
+{items.length ? <div class="sda-v5-cycle-grid">{items.map(a=><article class="sda-v5-cycle-article" data-ux-format={uxFormatOf(a.data)}>
 <p class="sda-v5-cycle-kicker">{labelGenre(a)}</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>
 {a.data.summary&&<p>{a.data.summary}</p>}
 <footer><span>{publicPerspectiveLabel(a.data.perspective_principale || a.data.lecture_principale || '') || 'Analyse documentée'}</span><a href={urlOf(a.id)}>Lire ↗</a></footer>
