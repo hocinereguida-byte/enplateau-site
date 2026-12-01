@@ -7,11 +7,11 @@ const core=['','punchlines','conversations','publications','cycles','lectures','
 for(const p of core){
  const html=main(p);
  assert(html,'Gabarit principal absent : '+p);
- assert(!/<img\b/i.test(html),'Photographie dans le contenu V7.3 : '+p);
+ assert(!/<img\b/i.test(html),'Photographie dans le contenu V8 : '+p);
  assert(read(p).includes('name="robots"'),'Garde-fou robots absent : '+p);
 }
 const home=read('');
-assert(home.includes('name="sda-ux-revision" content="ux-v7.3-20261201"'),'Révision V7.3 absente');
+assert(home.includes('name="sda-ux-revision" content="ux-v8-candidate-20261202"'),'Révision V8 absente');
 assert(!/data-ux7-card="photo"/.test(home),'Ancienne carte photo active');
 assert(home.includes('data-ux-format="punchline"'),'Punchline absente de la mosaïque');
 const punchlines=read('punchlines');
@@ -25,4 +25,4 @@ assert(read('conversations').includes('data-terrain-filter='),'Filtres par secte
 assert(!read('conversations').includes('id="conversation-search"'),'Recherche par mot-clé non retirée des sujets');
 assert(read('conversations').includes('Le spectacle a un prix'),'Libellé culture-sport absent des sujets');
 assert(home.includes('press-family-technical'),'Sous-titres du menu absents');
-console.log('V7.3 : '+core.length+' gabarits, '+corpus.length+' Punchlines, '+actualCollections.size+' recueils ; charte sans photographies vérifiée.');
+console.log('V8 : '+core.length+' gabarits, '+corpus.length+' Punchlines, '+actualCollections.size+' recueils ; charte sans photographies vérifiée.');
