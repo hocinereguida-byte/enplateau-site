@@ -1,67 +1,62 @@
-name: Synchronisation contrôlée vers UX V7
+name: Synchronisation éditoriale UX V7 - recette sans publication
 on:
-  push:
-    branches: [prototype-pages-cms]
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
-  group: sync-preprod-ux-v7
+  group: sync-preprod-ux-v7-rehearsal
   cancel-in-progress: false
 jobs:
-  sync:
-    if: github.ref == 'refs/heads/prototype-pages-cms'
+  rehearsal:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Préparer une fusion à sens unique sans écraser les travaux UX
-        id: prepare
+      - name: Préparer une projection des seules données éditoriales
         shell: bash
         run: |
           set -euo pipefail
           git fetch origin refs/heads/prototype-pages-cms:refs/remotes/origin/prototype-pages-cms refs/heads/ux-v7:refs/remotes/origin/ux-v7
           source=origin/prototype-pages-cms
           target=origin/ux-v7
-          if git merge-base --is-ancestor "$source" "$target"; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          base=$(git merge-base "$source" "$target")
-          python3 - "$base" "$source" "$target" <<'PY'
-          import subprocess, sys
-          base, source, target = sys.argv[1:]
-          def changed(ref):
-              return set(subprocess.check_output(["git", "diff", "--name-only", "-z", base, ref]).split(b"\0")) - {b""}
-          overlap = changed(source) & changed(target)
-          if overlap:
-              print("Synchronisation bloquée : fichiers modifiés dans les deux branches.")
-              for path in sorted(overlap):
-                  print(path.decode(errors="replace"))
-              sys.exit(1)
+          git switch --detach "$target"
+          # Liste fermée de données et actifs éditoriaux existants.
+          # Les fichiers TS/JS, composants, CSS, gabarits, tests, configuration
+          # et CMS ne sont jamais copiés implicitement.
+          paths=(content/articles/ content/programmation/angles.json content/rubriques/conversations.json content/rubriques/illustrations.json media-prototype/editorial-locks.json images/articles/ images/conversations/ images/cycles/ images/genres/ images/perspectives/ media-prototype/public/images/)
+          # Ne pas admettre les Punchlines par ce workflow candidat.
+          # Les futurs fichiers de Punchlines exigent leur propre visa de confidentialité.
+          git restore --source="$source" --staged --worktree -- "${paths[@]}"
+          git diff --cached --name-only -z > /tmp/ux7-delta
+          python3 - <<'PY'
+          from pathlib import Path
+          prefixes = ("content/articles/", "images/articles/", "images/conversations/", "images/cycles/", "images/genres/", "images/perspectives/", "media-prototype/public/images/")
+          files = {"content/programmation/angles.json", "content/rubriques/conversations.json", "content/rubriques/illustrations.json", "media-prototype/editorial-locks.json"}
+          images = {".png", ".jpg", ".jpeg", ".webp", ".avif", ".gif"}
+          for raw in Path("/tmp/ux7-delta").read_bytes().split(b"\0"):
+              if not raw:
+                  continue
+              p = raw.decode("utf-8")
+              valid = p in files or (p.startswith("content/articles/") and p.endswith(".md")) or (p.startswith(prefixes[1:]) and Path(p).suffix.lower() in images)
+              if not valid:
+                  raise SystemExit("Fichier hors contrat de synchronisation : " + p)
           PY
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c ux-v7-sync-candidate "$target"
-          git merge --no-ff --no-edit "$source"
-          git diff --exit-code "$source" HEAD -- content/ .pages.yml media-prototype/editorial-locks.json media-prototype/src/content.config.ts media-prototype/src/lib/ media-prototype/public/images/ images/
-          echo "changed=true" >> "$GITHUB_OUTPUT"
-      - name: Compiler et contrôler la version candidate
-        if: steps.prepare.outputs.changed == 'true'
+          git diff --cached --stat
+          git diff --exit-code "$source" -- "${paths[@]}"
+          echo "Projection candidate : aucune fusion, aucun push."
+      - name: Compiler et vérifier les données et le rendu
         working-directory: media-prototype
         run: |
           npm install --no-audit --no-fund
           npm run build
           node scripts/check-preview.mjs
-      - name: Mettre à jour uniquement UX V7 après succès
-        if: steps.prepare.outputs.changed == 'true'
-        shell: bash
+      - name: Résultat de la recette
         run: |
-          set -euo pipefail
-          git fetch origin refs/heads/prototype-pages-cms:refs/remotes/origin/prototype-pages-cms
-          git merge-base --is-ancestor origin/prototype-pages-cms HEAD
-          git push origin HEAD:refs/heads/ux-v7
+          echo "Recette uniquement ; aucune mise à jour des références Git."
+          echo "Une évolution des registres éditoriaux intégrés au code doit être traitée par une adaptation explicite, jamais par copie automatique."
