@@ -615,6 +615,15 @@ export const narrativeGenres: Record<string, string> = {
 };
 export const perspectiveOf = (data: any): string =>
   data.format === 'regard-croise' ? '' : (data.perspective_principale || data.lecture_principale || '');
+import transversalRegistry from '../../../content/programmation/rattachements-transversaux.json';
+const transversalById=new Map(transversalRegistry.articles.map(r=>[r.id,r]));
+type NavigableArticle={id:string,data:any};
+export const secondaryPerspectiveCodes=(a:NavigableArticle):string[]=>a.data.format==='regard-croise'?[]:[...new Set<string>([...(a.data.perspectives_secondaires??[]),...Object.keys(transversalById.get(a.id)?.perspectives??{})])].filter(code=>code!==perspectiveOf(a.data)&&Boolean(readings[code]));
+export const associatedCycleCodes=(a:NavigableArticle):string[]=>Object.keys(transversalById.get(a.id)?.cycles??{}).filter(code=>code!==canonicalCycleCode(a.data.cycle)&&cycleCatalogue.some(c=>c.code===code));
+export const allPerspectiveCodes=(a:NavigableArticle):string[]=>[perspectiveOf(a.data),...secondaryPerspectiveCodes(a)].filter(Boolean);
+export const allCycleCodes=(a:NavigableArticle):string[]=>[canonicalCycleCode(a.data.cycle),...associatedCycleCodes(a)].filter(Boolean);
+export const navigationRelation=(a:NavigableArticle,kind:'cycle'|'perspective',code:string):string=>((kind==='cycle'?transversalById.get(a.id)?.cycles:transversalById.get(a.id)?.perspectives) as Record<string,string>|undefined)?.[code]??'Éclairage complémentaire identifié dans le classement éditorial.';
+export const byArticleRecency=(a:NavigableArticle,b:NavigableArticle)=> (publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0)||a.id.localeCompare(b.id);
 export const genreOf = (data: any): string | null =>
   data.format === 'regard-croise' ? null : (data.genre_narratif || (data.format === 'entretien' ? 'grand-entretien' : null));
 

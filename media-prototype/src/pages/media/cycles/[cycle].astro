@@ -1,13 +1,17 @@
 ---
 import { getCollection } from 'astro:content';
 import { isPublic, validClassification, urlOf, conversations, publicPerspectiveLabel, publicGenreLabel, publicationInstant, cycleCatalogue, cycleBriefs, publicCycleLabel, publicCycleTechnicalLabel, publicCycleScope, cycleFamilies, publicFamilyLabel, publicConversationContextLabels } from '../../../lib/editorial';
+import {canonicalCycleCode,associatedCycleCodes,byArticleRecency} from '../../../lib/editorial';
+import NavigationArticleList from '../../../components/NavigationArticleList.astro';
 import { articleStyle } from '../../../lib/article-style';
 import MediaFooter from '../../../components/MediaFooter.astro';
 import MediaHeader from '../../../components/MediaHeader.astro';
 export function getStaticPaths(){return cycleCatalogue.map(({code:cycle})=>({params:{cycle}}));}
 const {cycle}=Astro.params;
 const sourceCycle=cycle==='numerique'?'numerique-telecom':cycle;
-const items=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)&&(a.data.cycle===cycle||a.data.cycle===sourceCycle)).sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
+const published=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)).sort(byArticleRecency);
+const items=published.filter(a=>canonicalCycleCode(a.data.cycle)===cycle);
+const related=published.filter(a=>canonicalCycleCode(a.data.cycle)!==cycle&&associatedCycleCodes(a).includes(cycle));
 const cycleName=publicCycleLabel(cycle);
 const cycleScope=publicCycleScope(cycle);
 const family=cycleFamilies.find(f=>f.codes.some(code=>code===cycle));
@@ -57,8 +61,8 @@ const labelGenre=(a:any)=>publicGenreLabel(a.data).toLocaleUpperCase('fr-FR')+(a
 <header class="sda-v5-cycle-intro">
 <div><p class="sda-v5-cycle-kicker">{familyLabel??'LÀ OÙ ÇA SE JOUE'}</p>
 <h1>{cycleName}</h1><p class="sda-taxonomy-subtitle sda-taxonomy-page" data-cycle-domain={cycle}>{publicCycleTechnicalLabel(cycle)}</p><p class="sda-v5-cycle-technical">{cycleScope}</p><p class="lead">{brief?.ambition}</p>
-<p class="sda-v5-cycle-kicker">{items.length ? items.length+' PUBLICATION'+(items.length>1?'S':'')+' DISPONIBLE'+(items.length>1?'S':'') : 'EN PRÉPARATION'}</p></div>
-<div class="sda-v5-cycle-overview"><p class="sda-v5-cycle-kicker">LES ARBITRAGES</p><p>{brief?.enjeux_et_arbitrages}</p></div>
+<p class="sda-v5-cycle-kicker">{items.length+related.length ? (items.length+related.length)+' PUBLICATION'+(items.length+related.length>1?'S':'')+' À DÉCOUVRIR' : 'EN PRÉPARATION'}</p></div>
+<div class="sda-v5-cycle-overview"><p class="sda-v5-cycle-kicker">LES ARBITRAGES</p><p>{brief?.enjeux_et_arbitrages}</p><nav class="sda-navigation-jumps" aria-label="Publications de ce terrain"><a href="#cycle-published">Sur ce terrain ({items.length})</a>{related.length>0&&<a href="#cycle-related">Terrains associés ({related.length})</a>}</nav></div>
 </header>
 {conv.length>0&&<section class="sda-v5-cycle-group" aria-labelledby="cycle-conversations">
 <p class="sda-v5-cycle-kicker">LES QUESTIONS</p><h2 id="cycle-conversations">Les sujets qui fâchent</h2>
@@ -67,13 +71,10 @@ const labelGenre=(a:any)=>publicGenreLabel(a.data).toLocaleUpperCase('fr-FR')+(a
 <h3><a href={'/media/cycles/'+sourceCycle+'/conversations/'+c.code+'/'}>{c.title}</a></h3>
 <footer><span>{c.items.length} publication{c.items.length>1?'s':''}</span><a href={'/media/cycles/'+sourceCycle+'/conversations/'+c.code+'/'}>Explorer ↗</a></footer>
 </article>)}</div></section>}
-<section class="sda-v5-cycle-group" aria-labelledby="cycle-published">
-<p class="sda-v5-cycle-kicker">À DÉCOUVRIR</p><h2 id="cycle-published">À lire sur ce terrain</h2>
-{items.length ? <div class="sda-v5-cycle-grid">{items.map(a=><article class="sda-v5-cycle-article">
-<p class="sda-v5-cycle-kicker">{labelGenre(a)}</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>
-{a.data.summary&&<p>{a.data.summary}</p>}
-<footer><span>{publicPerspectiveLabel(a.data.perspective_principale || a.data.lecture_principale || '') || 'Analyse documentée'}</span><a href={urlOf(a.id)}>Lire ↗</a></footer>
-</article>)}</div> : <div class="sda-v5-cycle-empty"><p>Les premières publications de ce terrain sont en préparation.</p><a class="sda-v5-cycle-link" href="/media/publications/">Découvrir les publications disponibles ↗</a></div>}
+<section class="sda-navigation-section" aria-labelledby="cycle-published">
+<h2 id="cycle-published">À lire sur ce terrain</h2><p>{items.length} publication{items.length!==1?'s':''} dont ce terrain est le point d’ancrage.</p>
+{items.length ? <NavigationArticleList items={items} kind="cycle" code={cycle}/> : <div class="sda-v5-cycle-empty"><p>Les premières publications propres à ce terrain sont en préparation.</p><a class="sda-v5-cycle-link" href="/media/publications/">Découvrir les publications disponibles ↗</a></div>}
 </section>
+{related.length>0&&<section class="sda-navigation-section" aria-labelledby="cycle-related"><h2 id="cycle-related">Ce terrain, vu d’ailleurs</h2><p>{related.length} publication{related.length!==1?'s':''} issue{related.length!==1?'s':''} d’autres terrains et directement liée{related.length!==1?'s':''} à celui-ci.</p><NavigationArticleList items={related} kind="cycle" code={cycle} related={true}/></section>}
 <section class="sda-v5-cycle-group" aria-label="Méthode"><p class="sda-v5-cycle-kicker">NOTRE MÉTHODE</p><h2>La fiction pour explorer. L’analyse pour comprendre.</h2><p class="lead">{brief?.approche_narrative}</p></section>
 </main><MediaFooter/></body></html>
