@@ -1,0 +1,1207 @@
+{
+  "schema": 1,
+  "usage": "preproduction_uniquement",
+  "sourceVersion": "V1.0",
+  "items": [
+    {
+      "key": "Jean Toksik|V1.3|P01",
+      "text": "« Le problème avec les objectifs à la con, c’est qu’il y a toujours des gens compétents pour les atteindre. »",
+      "author": "Jean Toksik",
+      "priority": "prioritaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|P02",
+      "text": "« Il y a des gens payés pour faire des promesses et d’autres pour les tenir. Ce serait bien qu’ils se parlent. »",
+      "author": "Jean Toksik",
+      "priority": "prioritaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|P03",
+      "text": "« On ne demande jamais aux gens de prendre de la hauteur pour leur annoncer une augmentation. »",
+      "author": "Jean Toksik",
+      "priority": "prioritaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|P04",
+      "text": "« Si vous connaissez mon salaire et que je n’ai pas le droit de connaître le vôtre, arrêtez de me casser les couilles avec la transparence. »",
+      "author": "Jean Toksik",
+      "priority": "prioritaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|P05",
+      "text": "« J'adore expliquer aux patrons ce qu'ils devraient faire. L'avantage, c'est que je n'ai jamais à payer les salaires. »",
+      "author": "Jean Toksik",
+      "priority": "prioritaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|P06",
+      "text": "« Avant de mesurer la compétence de ceux qui atteignent les objectifs, il faudrait peut-être mesurer celle de ceux qui les fixent. »",
+      "author": "Jean Toksik",
+      "priority": "prioritaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|P07",
+      "text": "« Tout le monde peut reconnaître une erreur. C'est quand il faut reconnaître la sienne que ça devient un sujet de gouvernance. »",
+      "author": "Jean Toksik",
+      "priority": "prioritaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R01",
+      "text": "« Le chiffre d'affaires, c'est le chiffre qu'on annonce. Avant d'applaudir, regardez ce qu'il reste. »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R02",
+      "text": "« C’est quand même pratique, la responsabilité collective, quand on est personnellement responsable. »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R03",
+      "text": "« Putain, mais depuis quand parler d’argent dans une discussion sur les salaires, c’est manquer de hauteur de vue ? »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R04",
+      "text": "« Une économie pour vous peut être une perte de revenus pour quelqu’un. Vous voulez qu’il applaudisse quoi, exactement ? »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R05",
+      "text": "« La reconnaissance, c’est parfois ce qu’on distribue quand on a décidé de garder le pognon. »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R06",
+      "text": "« Vous pouvez avoir raison sur le plan économique et vous comporter comme un connard sur le plan humain. C’est pas incompatible. »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R07",
+      "text": "« Humilier quelqu’un en public sans citer son nom, c’est de la délicatesse ou c’est un jeu de devinettes ? »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R08",
+      "text": "« Être d’accord sur le principe ne veut pas dire être d’accord pour payer la facture. »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R09",
+      "text": "« Vous voulez responsabiliser vos salariés ? Commencez par leur laisser le droit de vous dire que vous déconnez. »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R10",
+      "text": "« Le temps libre, c'est formidable. Le temps libre qu'on n'a pas les moyens de vivre, un peu moins. »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R11",
+      "text": "« La fidélité n’oblige personne à financer les bonnes affaires de l’autre. »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R12",
+      "text": "« Avoir une excellente raison de faire chier quelqu’un ne dispense pas de lui demander comment il va. »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Jean Toksik|V1.3|R13",
+      "text": "« Je me méfie des décisions difficiles dont ceux qui les prennent sortent grandis et ceux qui les subissent appauvris. »",
+      "author": "Jean Toksik",
+      "priority": "complementaire",
+      "articleId": "industrie/ind-c1-cst-01-brouillon",
+      "angleId": null,
+      "angleQuestion": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|P01",
+      "text": "« Il est possible de perdre de l’argent avec des clients très satisfaits. C’est même une excellente façon de les fidéliser. »",
+      "author": "Oscar Sansfroid",
+      "priority": "prioritaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|P02",
+      "text": "« Pour connaître les vraies priorités d’une organisation, je préfère consulter les rendez-vous annulés. »",
+      "author": "Oscar Sansfroid",
+      "priority": "prioritaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|P03",
+      "text": "« Les objectifs sont rarement contradictoires dans un tableau. Il suffit de les placer dans des colonnes différentes. »",
+      "author": "Oscar Sansfroid",
+      "priority": "prioritaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|P04",
+      "text": "« La taille d’une organisation a cet avantage sur son utilité qu’elle est beaucoup plus facile à mesurer. »",
+      "author": "Oscar Sansfroid",
+      "priority": "prioritaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|P05",
+      "text": "« Le plan d’économies est souvent terminé bien avant les économies. »",
+      "author": "Oscar Sansfroid",
+      "priority": "prioritaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|P06",
+      "text": "« J’ai tendance à trouver les décisions plus simples lorsque je ne suis pas chargé de les appliquer. »",
+      "author": "Oscar Sansfroid",
+      "priority": "prioritaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R01",
+      "text": "« Pour supprimer un déficit, il suffit parfois d’un crayon. Pour supprimer les dépenses, il faut généralement davantage de matériel. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R02",
+      "text": "« Une activité peut disparaître du bilan sans que toutes ses factures disparaissent de la boîte aux lettres. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R03",
+      "text": "« Une économie se calcule sur ce que l’on ne paiera plus, non sur ce que l’on ne veut plus voir. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R04",
+      "text": "« Le chiffre d’affaires mesure assez bien les affaires. Il mesure moins bien les bonnes. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R06",
+      "text": "« Une heure consacrée à l’urgence est rarement disponible pour prévenir la suivante. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R07",
+      "text": "« Il est plus facile de déplacer un poste de travail que de trouver du travail pour celui qui l’occupe. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R08",
+      "text": "« Il arrive qu'une organisation n'ait plus le temps de remplir sa mission. Elle a beaucoup de travail. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R09",
+      "text": "« On peut mesurer très précisément une activité sans savoir si elle a servi à quelque chose. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R10",
+      "text": "« Le plus difficile, dans une prévision, est de convaincre l’avenir de respecter les hypothèses. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R11",
+      "text": "« Un service peut être indispensable sans être rentable. Cela ne le dispense pas de trouver quelqu’un pour le financer. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R12",
+      "text": "« On mesure assez facilement ce que l’on a produit. Il est plus délicat de mesurer ce que l’on a renoncé à faire pour le produire. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Oscar Sansfroid|V1.2|R13",
+      "text": "« Supprimer une dépense est relativement simple. Supprimer la facture qui va avec l'est parfois moins. »",
+      "author": "Oscar Sansfroid",
+      "priority": "complementaire",
+      "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "angleId": null,
+      "angleQuestion": "Maintenir le service ou recentrer l'organisation",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Lola Genzed|V1.2|P01",
+      "text": "« Non mais le culot : tu vends de l’indépendance et tu factures le droit de te quitter. »",
+      "author": "Lola Genzed",
+      "priority": "prioritaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|P02",
+      "text": "« En vrai, je suis très attachée à la protection de mes données. Sauf quand on me propose dix pour cent de réduction. Là, j’ai quelques principes négociables. »",
+      "author": "Lola Genzed",
+      "priority": "prioritaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|P03",
+      "text": "« Si ce qui est simple pour toi complique la vie de ceux qui bossent derrière, tu n’as pas simplifié grand-chose. Tu as juste changé le problème de place. »",
+      "author": "Lola Genzed",
+      "priority": "prioritaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|P04",
+      "text": "« Si tu dois appeler un mec pour exercer tes droits, le pouvoir, apparemment, c’est son numéro de téléphone. »",
+      "author": "Lola Genzed",
+      "priority": "prioritaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|P05",
+      "text": "« J’adore les trucs gratuits. Je trouve juste qu’ils pourraient annoncer un peu plus clairement la monnaie dans laquelle on les paie. »",
+      "author": "Lola Genzed",
+      "priority": "prioritaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|P06",
+      "text": "« Les mecs qui vendent des solutions universelles devraient essayer de vivre une journée avec les problèmes des autres. »",
+      "author": "Lola Genzed",
+      "priority": "prioritaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R01",
+      "text": "« Un abonnement, c’est un peu comme un couple. Si tu restes uniquement parce que la rupture coûte trop cher, j’ai envie de te parler deux minutes. »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R03",
+      "text": "« Le jour où ton logiciel tombe en panne, tu découvres la différence entre un service client et un service rendu au client. »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R04",
+      "text": "« Je trouve ça hyper gênant, les entreprises qui veulent créer une relation avec leurs clients avant même de leur avoir rendu un service. »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R05",
+      "text": "« Une technologie qui te fait gagner du temps ne devrait pas te demander d’en perdre autant pour prouver qu’elle fonctionne. »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R07",
+      "text": "« Le vrai luxe numérique, c’est de pouvoir changer d’avis sans changer tout le reste. »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R08",
+      "text": "« Avant de tomber amoureuse d’un logiciel, je conseille de rencontrer son service après-vente. Le charme, c’est bien ; la disponibilité, c’est mieux. »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R09",
+      "text": "« Quand tout le monde a des preuves que ce n’est pas sa faute, j’aimerais bien rencontrer la personne qui peut régler le problème. »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R10",
+      "text": "« Le meilleur outil du monde, s’il ne sait pas bosser avec les autres, c’est juste un collègue relou qui coûte cher. »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R12",
+      "text": "« En vrai, si tu ne peux rien faire de ce qui t’appartient sans demander la permission, c’est quoi exactement qui t’appartient ? »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R13",
+      "text": "« Je voulais donner mon adresse pour recevoir une confirmation. Pas pour qu’on prenne de mes nouvelles jusqu’à ma retraite. »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R14",
+      "text": "« Je ne sais pas pourquoi on appelle ça un parcours client quand le client a surtout envie d’en sortir. »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R15",
+      "text": "« J’avoue, je veux bien qu’on teste mes idées. Mais si elles sont mauvaises, est-ce qu’on peut éviter de donner mon nom au test ? »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Lola Genzed|V1.2|R16",
+      "text": "« Une boîte qui mesure son succès au nombre de gens qui ont cliqué devrait aussi compter ceux qui ont regretté de l’avoir fait. »",
+      "author": "Lola Genzed",
+      "priority": "complementaire",
+      "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "angleId": "TOU-C3-U1-TEC-01",
+      "angleQuestion": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "angleStatus": "valide"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|P01",
+      "text": "« Mon ami, dans les bonnes affaires, faut toujours prévoir un peu d'argent pour découvrir pourquoi elles étaient si bonnes. »",
+      "author": "Thierry Chmonfils",
+      "priority": "prioritaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|P02",
+      "text": "« Moi, quand je change d’avis, ce n’est pas que j’avais tort. C’est que je viens de retrouver une excellente idée que j’avais oubliée. »",
+      "author": "Thierry Chmonfils",
+      "priority": "prioritaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|P03",
+      "text": "« Mon ami, les gens trouvent toujours trop cher de payer un mec pour leur éviter une mauvaise affaire. C’est quand ils l’ont faite qu’ils demandent son numéro. »",
+      "author": "Thierry Chmonfils",
+      "priority": "prioritaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|P04",
+      "text": "« Moi, j’ai un réseau formidable. Il y a même des gens qui ne savent pas encore qu’ils en font partie. »",
+      "author": "Thierry Chmonfils",
+      "priority": "prioritaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|P05",
+      "text": "« Mon ami, quand tu as payé pour apprendre que tu allais te ruiner, ne te ruine pas pour justifier ce que tu as payé. »",
+      "author": "Thierry Chmonfils",
+      "priority": "prioritaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|P06",
+      "text": "« Bravo, mon ami ! Tu as trouvé une solution. Maintenant, présente-la aux gens à qui elle va créer des problèmes. »",
+      "author": "Thierry Chmonfils",
+      "priority": "prioritaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|P07",
+      "text": "« Un homme qui a beaucoup d’amis connaît toujours quelqu’un qui peut l’aider. Il lui reste à trouver un ami qui ose lui dire qu’il ferait mieux de ne rien faire. »",
+      "author": "Thierry Chmonfils",
+      "priority": "prioritaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R01",
+      "text": "« Aïe aïe aïe… Si ton économie coûte deux fois plus cher à ton voisin, ne viens pas me dire que vous avez fait une bonne affaire ensemble. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R02",
+      "text": "« Mon ami, le prix que tu négocies, c’est celui de ton achat. Le prix de ta connerie, tu le découvres après. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R03",
+      "text": "« Moi, je connais des gens qui ont tellement bien négocié le prix de leur voiture qu’ils n’ont plus les moyens de mettre de l’essence dedans. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R04",
+      "text": "« Quand deux personnes se disputent pour savoir qui va faire économiser le plus d’argent à la troisième, vérifiez quand même que c’est bien la troisième qui va en profiter. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R05",
+      "text": "« Un bon vendeur te donne envie d’acheter. Un bon conseiller sait aussi te dire de rentrer chez toi avec ton pognon. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R06",
+      "text": "« Mon ami, tu peux négocier avec le vendeur, avec le banquier, avec ta femme… Mais quand tu commences à négocier avec un mur porteur, appelle quelqu’un de sérieux. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R08",
+      "text": "« Le mec qui te dit qu’il y a du potentiel, demande-lui combien il faut de pognon pour que le potentiel devienne quelque chose. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R09",
+      "text": "« Dans une affaire, je me méfie des gens qui me garantissent le bénéfice avant de savoir combien on va dépenser. Sauf quand c’est moi qui les appelle. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R10",
+      "text": "« Une affaire à moitié prix qui te coûte le double à l’arrivée, franchement, elle aurait mérité de rester au magasin. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R11",
+      "text": "« Un beau projet, ça se vend très bien. Surtout à ceux qui ne vont pas avoir à le construire. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R12",
+      "text": "« Je trouve toujours quelqu’un pour faire une affaire avec moi. Le plus difficile, c’est de trouver une affaire pour faire quelque chose avec lui. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R13",
+      "text": "« Tu veux rendre service à un commerçant ? Amène-lui des clients. Évite de lui expliquer ensuite pourquoi il devrait les servir moins cher. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R14",
+      "text": "« Le problème avec les devis qu’on négocie séparément, c’est que les factures, elles, ont tendance à se retrouver au même endroit. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Thierry Chmonfils|V1.3|R15",
+      "text": "« Je connais des gens qui savent négocier un euro pendant une heure. À ce tarif-là, j’espère qu’ils ne sont pas payés à l’heure. »",
+      "author": "Thierry Chmonfils",
+      "priority": "complementaire",
+      "articleId": "immobilier/imm-c1-rc-02-thomas",
+      "angleId": null,
+      "angleQuestion": "Quand les investigations techniques rendent-elles une reconversion non viable ?",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|P01",
+      "text": "« Je trouve ça très joli, la solidarité entre voisins. J’aimerais simplement qu’on puisse aussi aller faire ses courses le lendemain d’une dispute. »",
+      "author": "Emma Santhune",
+      "priority": "prioritaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|P02",
+      "text": "« Un service que les gens ne connaissent pas et un service qui n’intéresse personne, ça fait exactement le même chiffre dans un tableau. »",
+      "author": "Emma Santhune",
+      "priority": "prioritaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|P03",
+      "text": "« Je trouve qu’une voiture pour deux, c’est très romantique. Jusqu’au jour où chacun veut aller quelque part. »",
+      "author": "Emma Santhune",
+      "priority": "prioritaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|P04",
+      "text": "« Quand quelqu’un fait des économies et que c’est moi qui paie la différence, est-ce qu’on appelle toujours ça des économies ? »",
+      "author": "Emma Santhune",
+      "priority": "prioritaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|P05",
+      "text": "« Je ne comprends pas très bien les économies qui obligent quelqu’un d’autre à prendre un jour de congé. »",
+      "author": "Emma Santhune",
+      "priority": "prioritaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|P06",
+      "text": "« Je croyais que les services publics étaient là pour nous éviter d’avoir besoin de connaître les bonnes personnes. »",
+      "author": "Emma Santhune",
+      "priority": "prioritaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R01",
+      "text": "« Moi, quand quelqu'un me dit qu'un service public coûte trop cher, j'aimerais bien savoir combien il dépense, lui, pour s'en passer. »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R02",
+      "text": "« Si on ne compte que les gens qui ont réussi à accéder à un service, comment fait-on pour savoir combien de gens en ont besoin ? »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R03",
+      "text": "« Je suis très favorable aux économies de carburant. Surtout depuis que je connais des gens qui ont une voiture et qui peuvent venir me chercher. »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R04",
+      "text": "« Quand un service s’améliore, j’aimerais bien qu’on demande aussi leur avis aux gens qui pouvaient s’en servir avant. »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R05",
+      "text": "« Quand on me donne le prix d’un aller, j’aime bien qu’on me dise aussi si j’aurai les moyens de rentrer. »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R06",
+      "text": "« Je ne savais pas que le succès pouvait être un problème de financement. Je pensais que c’était surtout le cas de mes échecs. »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R07",
+      "text": "« Il paraît que le temps, c’est de l’argent. Est-ce que le temps que je passe à attendre le bus figure quelque part dans le budget des transports ? »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R09",
+      "text": "« Quand on me dit que les habitants se débrouillent très bien sans un service, j’aimerais savoir combien de personnes doivent se débrouiller pour chacun d’eux. »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R10",
+      "text": "« Je suis toujours très impressionnée par le prix d’une voiture. Beaucoup moins par ce qu’elle me coûte quand je monte dans celle des autres. »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R11",
+      "text": "« Le voyage le moins cher n’est pas toujours celui qu’on peut se permettre. Il faut parfois avoir beaucoup de temps pour le faire. »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R12",
+      "text": "« Si vous voulez savoir si votre village est bien desservi, essayez d’y inviter quelqu’un qui n’a pas le permis. »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R13",
+      "text": "« On me dit que j'ai le choix. Mais si aucune des solutions n'est possible pour moi, je choisis quoi ? »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Emma Santhune|V1.2|R16",
+      "text": "« Quand on me dit qu’il y a peu de voyageurs, j’ai toujours envie de demander combien de personnes auraient aimé partir. »",
+      "author": "Emma Santhune",
+      "priority": "complementaire",
+      "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "angleId": null,
+      "angleQuestion": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|P01",
+      "text": "« Wesh, tu peux avoir un million d'écoutes et personne qui t'écoute quand tu réclames ton oseille. »",
+      "author": "Winnie Bouba",
+      "priority": "prioritaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|P02",
+      "text": "« Un mec peut avoir des millions de streams et demander vingt balles à sa mère. Les deux chiffres ne sont pas sur le même écran. »",
+      "author": "Winnie Bouba",
+      "priority": "prioritaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|P03",
+      "text": "« Un concert à guichets fermés, gros, ça te dit combien de gens ont payé. Pas combien de gens ont été payés. »",
+      "author": "Winnie Bouba",
+      "priority": "prioritaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|P04",
+      "text": "« Ce que j’aime chez les comptables, c’est qu’ils sont rarement impressionnés par les mêmes chiffres que moi. Ça m’énerve, mais ça m’évite de raconter des conneries. »",
+      "author": "Winnie Bouba",
+      "priority": "prioritaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|P05",
+      "text": "« Frère, les gens qui te disent qu’un artiste n’a pas de prix sont parfois les premiers à lui demander de bosser gratuitement. »",
+      "author": "Winnie Bouba",
+      "priority": "prioritaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|P06",
+      "text": "« Quand un mec me parle de passion pour justifier qu’il paie mal les gens, j’ai envie de savoir s’il est aussi passionné par son propre salaire. »",
+      "author": "Winnie Bouba",
+      "priority": "prioritaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|P07",
+      "text": "« Je trouve ça fort, les mecs qui arrivent à transformer le travail des autres en réussite personnelle et leurs propres erreurs en problème collectif. »",
+      "author": "Winnie Bouba",
+      "priority": "prioritaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R01",
+      "text": "« Frère, le respect des artistes, ce n’est pas juste un pourcentage sur une affiche. C’est aussi une date sur un virement. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R02",
+      "text": "« Frère, quand une boîte tient parce qu'elle paie les gens en retard, elle a trouvé des banquiers qui n'ont pas choisi de l'être. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R03",
+      "text": "« Quand un mec me parle de millions sans préciser si c’est des écoutes ou des euros, je le laisse finir. Il y a souvent un chiffre dont il est moins pressé de parler. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R04",
+      "text": "« Quand une boîte fait une promo, gros, je regarde qui a baissé ses prix. Des fois, ce n’est même pas celui qui a mis son logo sur l’affiche. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R05",
+      "text": "« Je suis facilement impressionné par les chiffres. Surtout quand ils sont gros et que personne autour de moi n’a l’air de les comprendre. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R06",
+      "text": "« Quand tu fais un geste commercial avec l’oseille des autres, le généreux, c’est qui exactement ? »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R07",
+      "text": "« Tu veux payer les artistes à leur juste valeur ? Magnifique. Maintenant, trouve des gens qui sont prêts à payer cette valeur. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R08",
+      "text": "« Le mec qui te promet quatre-vingts pour cent, demande-lui d’abord avec qui tu vas les partager. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R09",
+      "text": "« Si tu perds du pognon sur chaque nouveau client, gros, je ne te souhaite pas forcément de devenir célèbre. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R10",
+      "text": "« J’ai remarqué un truc : les gens sont souvent beaucoup plus généreux avec le talent des autres qu’avec leur propre argent. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R11",
+      "text": "« Le problème quand tout le monde prend sa part, c’est de savoir si le mec qui a fait le morceau est compris dans tout le monde. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R13",
+      "text": "« Il y a des mecs qui savent faire applaudir une salle entière. J’aimerais bien voir les mêmes talents quand il faut expliquer les comptes à leur comptable. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R14",
+      "text": "« Frère, si un artiste connu doit menacer de retirer ses morceaux pour toucher son pognon, imagine le petit qui n’a rien à menacer de retirer. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R15",
+      "text": "« Quand un mec me parle du nombre de gens qui le suivent, j’ai envie de savoir combien le suivraient encore s’il leur demandait de payer. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R16",
+      "text": "« Un artiste qui s’en va, c’est un nom en moins dans le catalogue. Des fois, c’était le nom pour lequel les gens s’étaient abonnés. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    },
+    {
+      "key": "Winnie Bouba|V1.3|R17",
+      "text": "« Quand une boîte fait de la générosité avec le pognon de ceux qui bossent, je regarde toujours le nom de celui qui reçoit les félicitations. »",
+      "author": "Winnie Bouba",
+      "priority": "complementaire",
+      "articleId": "culture-medias/cmd-naf-15",
+      "angleId": null,
+      "angleQuestion": "Fixer une répartition viable entre plateforme et créateurs",
+      "angleStatus": "a_regulariser"
+    }
+  ]
+}
