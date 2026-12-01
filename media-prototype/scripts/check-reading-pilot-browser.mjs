@@ -44,10 +44,12 @@ try{
   assert.equal(modalStyle.backdrop,'rgba(10, 18, 24, 0.72)');
   assert(Math.abs(modalStyle.rect.left+modalStyle.rect.width/2-modalStyle.w/2)<3&&Math.abs(modalStyle.rect.top+modalStyle.rect.height/2-modalStyle.h/2)<3,'Modale non centrée');
   assert(modalStyle.focus,'Focus hors modale');
+  assert.equal(await modal.locator('[data-reading-saved]').textContent(),'Vous avez déjà parcouru '+saved.percent+' % de cet entretien.');
+  assert.equal(await modal.locator('#pilot-return-note').textContent(),'Vous pouvez quitter l’article et reprendre votre lecture plus tard.');
   await page.keyboard.press('Escape');await modal.waitFor({state:'hidden'});
   assert.deepEqual(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),storageKey),saved,'Échap efface la position');
   await page.goto(base+pilot);await modal.waitFor({state:'visible'});
-  assert.equal(await page.locator('[data-reading-resume]').textContent(),'Reprendre là où vous en étiez');
+  assert.equal(await page.locator('[data-reading-resume]').textContent(),'Continuer ma lecture');
   await page.locator('[data-reading-resume]').click();
   await page.waitForFunction(n=>Math.abs(Number(document.querySelector('[role=progressbar]').getAttribute('aria-valuenow'))-n)<=2,old);
   await page.waitForTimeout(500);

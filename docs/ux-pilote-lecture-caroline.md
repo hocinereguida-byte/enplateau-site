@@ -13,3 +13,7 @@ Voile bleu-noir semi-transparent à 55 % sur le contenu derrière le sommaire bl
 ## V4 — Reprise dans une fenêtre modale
 
 Remplacement de l'encart statique par un dialogue HTML natif ouvert seulement en présence d'une position enregistrée et hors lien direct vers un intertitre. Panneau bleu nuit opaque centré, texte blanc, voile sombre à 72 %, boutons pleine largeur, aucun encombrement dans le flux. Le focus est contenu dans la fenêtre ; Échap ferme sans effacer la position. Reprendre et revenir au début conservent leurs effets V3. Contrôles sur deux viewports : mode modal natif, centrage, couleurs, focus, fermeture, conservation de la position et reprise au bon paragraphe. Pilote Caroline uniquement.
+
+## V5 — Libellés de reprise simplifiés
+
+Conserver la fenêtre modale V4 et son fonctionnement. Remplacer le vocabulaire technique par « Vous avez déjà parcouru X % de cet entretien. », avec « Vous avez déjà commencé cet entretien. » lorsque le pourcentage n'est pas disponible ou est nul. Action principale « Continuer ma lecture », action secondaire « Revenir au début ». Note : « Vous pouvez quitter l’article et reprendre votre lecture plus tard. » Aucun changement du manuscrit, du stockage de progression ou du périmètre pilote. Tests des libellés et du parcours de reprise conservés.

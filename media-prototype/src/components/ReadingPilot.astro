@@ -10,10 +10,10 @@ const sections=headings.filter(h=>h.depth===2);
  <div class="pilot-return-kicker">REPRISE DE LECTURE</div>
  <h2 id="pilot-return-title">On reprend la lecture ?</h2>
  <div id="pilot-return-position" data-reading-saved></div>
- <div class="pilot-return-actions"><button type="button" data-reading-resume autofocus>Reprendre là où vous en étiez</button><button type="button" data-reading-restart>Revenir au début</button></div>
- <small id="pilot-return-note">Votre position est mémorisée sur cet appareil.</small>
+ <div class="pilot-return-actions"><button type="button" data-reading-resume autofocus>Continuer ma lecture</button><button type="button" data-reading-restart>Revenir au début</button></div>
+ <small id="pilot-return-note">Vous pouvez quitter l’article et reprendre votre lecture plus tard.</small>
 </dialog>
-<section class="reading-pilot" data-reading-pilot="caroline-v1" data-reading-design="contrast-v4" data-reading-key={articleId+':'+version} data-reading-minutes={minutes} aria-label="Outils de lecture longue">
+<section class="reading-pilot" data-reading-pilot="caroline-v1" data-reading-design="contrast-v5" data-reading-key={articleId+':'+version} data-reading-minutes={minutes} aria-label="Outils de lecture longue">
  <div class="pilot-metrics">
   <span class="pilot-duration">{minutes} min de lecture</span>
   <span class="pilot-live" hidden><span data-reading-percent>0 %</span><span class="pilot-dot" aria-hidden="true"> · </span><span data-reading-remaining>{minutes} min restantes</span></span>
@@ -45,7 +45,7 @@ html:has(.pilot-return[open]){overflow:hidden}
 .reading-pilot .pilot-metrics,.reading-pilot .pilot-controls,.reading-pilot .pilot-track{z-index:2}
 .reading-pilot:has(details[open]) .pilot-metrics,.reading-pilot:has(details[open]) .pilot-controls{background:#142b39}
 .reading-pilot:has(details[open]) .analysis-toc ul{border-radius:0 0 5px 5px;box-shadow:0 12px 32px #0007}
-body:has([data-reading-design="contrast-v4"]) #press-site-header{position:relative!important;top:auto!important}
+body:has([data-reading-design="contrast-v5"]) #press-site-header{position:relative!important;top:auto!important}
 .reading-pilot{position:relative;margin:12px 0 22px;padding:8px 12px 0;border:1px solid #142b39;border-bottom:0;background:#142b39;color:#fff;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;font:500 13px/1.35 'IBM Plex Sans',Arial,sans-serif}
 .reading-pilot[data-ready]{position:sticky;top:0;z-index:90}
 .reading-pilot [hidden]{display:none!important}
@@ -89,7 +89,7 @@ document.addEventListener('DOMContentLoaded',function(){
  // A direct section link takes precedence over a previously saved reading position.
  if(stored&&!location.hash&&typeof prompt.showModal==='function'){
   pending=true;
-  savedLabel.textContent=Number.isFinite(stored.percent)?'Dernière position enregistrée : '+stored.percent+' %.':'Votre dernière position est disponible.';
+  savedLabel.textContent=Number.isFinite(stored.percent)&&stored.percent>0&&stored.percent<=100?'Vous avez déjà parcouru '+stored.percent+' % de cet entretien.':'Vous avez déjà commencé cet entretien.';
   prompt.showModal();
  }
  progress.hidden=false;root.querySelector('.pilot-live').hidden=false;root.dataset.ready='';

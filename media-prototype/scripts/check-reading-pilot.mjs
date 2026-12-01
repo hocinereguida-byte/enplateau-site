@@ -4,7 +4,7 @@ const control='industrie/ind-c4-rss-04-philippe-lardelaguere';
 const html=id=>fs.readFileSync('dist/media/articles/'+id+'/index.html','utf8');
 const a=process.argv[2]?fs.readFileSync(process.argv[2],'utf8'):html(pilot),b=process.argv[3]?fs.readFileSync(process.argv[3],'utf8'):html(control);
 assert.equal((a.match(/data-reading-pilot="caroline-v1"/g)||[]).length>=1,true);
-assert(a.includes('data-reading-design="contrast-v4"')&&a.includes('data-reading-return')&&a.includes('data-reading-backdrop')&&a.includes('Reprendre là où vous en étiez')&&a.includes('Revenir au début'));
+assert(a.includes('data-reading-design="contrast-v5"')&&a.includes('data-reading-return')&&a.includes('data-reading-backdrop')&&a.includes('Continuer ma lecture')&&a.includes('Revenir au début'));
 assert(/<dialog\b[^>]*data-reading-return/.test(a)&&a.includes('On reprend la lecture ?')&&a.includes('prompt.showModal()'));
 assert(a.includes('data-reading-key="'+pilot+':V2.5"'));
 assert(a.includes('role="progressbar"')&&a.includes('data-reading-resume')&&a.includes('data-reading-minutes='));
