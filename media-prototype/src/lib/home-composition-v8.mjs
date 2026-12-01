@@ -5,8 +5,9 @@ export function composeHomeV8(items){
  if(n>16)throw Error('Composition V8 limitée à 16 cartes');
  const formats=new Set(items.map(x=>x.format));
  const firstWindow=formats.size;
- const start=items.findIndex(x=>x.format==='punchline');
  const feature=items.findIndex(x=>x.featured);
+ const distinctStart=items.findIndex(x=>x.format==='punchline'&&x.author!==items[feature]?.author&&x.sector!==items[feature]?.sector&&x.source!==items[feature]?.source);
+ const start=distinctStart>=0?distinctStart:items.findIndex(x=>x.format==='punchline');
  const memo=new Map();
  const full=(1<<n)-1;
  function solve(mask,last,used){
