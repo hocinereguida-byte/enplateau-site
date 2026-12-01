@@ -59,12 +59,11 @@ html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12
 <p>La fiction pour explorer. L’analyse pour comprendre.</p>
 </section>
 <section class="ux7-selection" aria-labelledby="home-latest">
- <div class="ux7-section-heading"><h2 id="home-latest">À la une</h2><div><a href="/media/punchlines/">Toutes les Punchlines</a> · <a href="/media/publications/">Toutes les publications <span aria-hidden="true">↗</span></a></div></div>
+ <div class="ux7-section-heading"><h2 id="home-latest">À la une</h2><div><a href="/media/punchlines/">Toutes les Punchlines</a> · <a href="/media/punchlines/#recueils-title">Les recueils</a> · <a href="/media/publications/">Toutes les publications <span aria-hidden="true">↗</span></a></div></div>
  <div class="ux7-mosaic">
  {selection.map((a,index)=>{
    const format=publicGenreLabel(a.data);
-   const photo=false;
-   const variant=index===0?'lead':photo?'photo':'text';
+   const variant=index===0?'lead':'text';
    const slot=index===1?0:index===4?1:-1;
    const punchline=slot>=0?homePunchlines[slot]:undefined;
    return <><article class={`ux7-tile ux7-${variant}`} data-ux-format={formatOf(a.data)} data-ux7-card={variant}>
@@ -124,7 +123,7 @@ html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12
 </style>
 
 <style is:global>
-html body.ux7-home{background:#f6f3eb!important;color:#201f1e!important}
+html body.ux7-home{background:#fff!important;color:#201f1e!important}
 html body.ux7-home .ux7-main{max-width:1280px!important;width:100%!important;padding:clamp(16px,4vw,48px)!important;margin:0 auto!important;box-sizing:border-box}
 html body.ux7-home .sda-v5-intro{padding:clamp(20px,4vw,48px) 0!important;margin:0 0 24px!important;border-bottom:1px solid #201f1e!important;background:transparent!important}
 html body.ux7-home .sda-v5-intro h1{max-width:900px!important;font:700 clamp(36px,6.6vw,82px)/.99 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.055em!important;color:#201f1e!important}
