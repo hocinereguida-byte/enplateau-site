@@ -11,7 +11,7 @@ for(const p of core){
  assert(read(p).includes('name="robots"'),'Garde-fou robots absent : '+p);
 }
 const home=read('');
-assert(home.includes('name="sda-ux-revision" content="ux-v8-candidate-20261202"'),'Révision V8 absente');
+assert(home.includes('name="sda-ux-revision" content="ux-v8.1-unique-20261202"'),'Révision V8 absente');
 assert(!/data-ux7-card="photo"/.test(home),'Ancienne carte photo active');
 assert(home.includes('data-ux-format="punchline"'),'Punchline absente de la mosaïque');
 const punchlines=read('punchlines');
