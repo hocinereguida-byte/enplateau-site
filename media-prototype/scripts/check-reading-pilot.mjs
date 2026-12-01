@@ -1,0 +1,11 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';
+const pilot='culture-medias/cul-c5-u2-fin-01-caroline-guicheton';
+const control='industrie/ind-c4-rss-04-philippe-lardelaguere';
+const html=id=>fs.readFileSync('dist/media/articles/'+id+'/index.html','utf8');
+const a=process.argv[2]?fs.readFileSync(process.argv[2],'utf8'):html(pilot),b=process.argv[3]?fs.readFileSync(process.argv[3],'utf8'):html(control);
+assert.equal((a.match(/data-reading-pilot="caroline-v1"/g)||[]).length>=1,true);
+assert(a.includes('data-reading-key="'+pilot+':V2.5"'));
+assert(a.includes('role="progressbar"')&&a.includes('data-reading-resume')&&a.includes('data-reading-minutes='));
+assert(!b.includes('data-reading-key=')&&!b.includes('data-reading-pilot='));
+assert(a.includes('aria-label="Texte intégral"')&&b.includes('aria-label="Texte intégral"'));
+console.log('UX pilote : Caroline seule, lecture intégrale et outils de navigation ; Philippe témoin inchangé.');
