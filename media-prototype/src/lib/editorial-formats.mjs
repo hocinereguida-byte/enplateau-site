@@ -1,7 +1,7 @@
 // E07 : identités de présentation distinctes des genres narratifs historiques.
 export const formatLabels=Object.freeze({
- 'sur-le-terrain':'Sur le terrain',
- 'petit-entretien':'Les Petits Entretiens',
+ 'sur-le-terrain':'Reportages',
+ 'petit-entretien':'Interviews',
  'grand-entretien-approfondi':'Les Grands Entretiens',
  'regard-croise':'Le fond du problème'
 });

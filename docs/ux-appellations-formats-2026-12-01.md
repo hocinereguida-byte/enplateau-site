@@ -1,0 +1,3 @@
+# Appellations publiques des formats — 1er décembre 2026
+
+Décision direction : remplacer « Sur le terrain » par « Reportages », « Les Petits Entretiens » par « Interviews ». Au singulier, sur un article et ses cartes : Reportage, Interview. Les deux autres noms publics restent « Les Grands Entretiens » et « Le fond du problème ». Les mentions de fiction satirique et les notices demeurent explicites. Les clés `sur-le-terrain`, `petit-entretien`, les routes, les ancres, les métadonnées figées et les manuscrits ne changent pas. Les libellés publics du menu, de l'annuaire, des filtres, des articles et des pages institutionnelles ainsi que les libellés du CMS sont harmonisés. Pas de changement de la programmation de l'accueil à ce stade.

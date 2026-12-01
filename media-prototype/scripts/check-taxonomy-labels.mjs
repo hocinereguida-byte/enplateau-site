@@ -20,3 +20,14 @@ for(const [code,label] of Object.entries(labels)){
 }
 for(const url of ['/media/cycles/','/media/cycles/industrie/','/media/cycles/tourisme/'])assert(read(url).includes('data-cycle-domain='),url);
 console.log('UX taxonomies : huit intitulés officiels, menus, accueil et annuaires vérifiés.');
+
+// Les identifiants historiques sont stables ; seuls les libellés publics changent.
+for(const url of ['/media/','/media/scenes/','/media/publications/']){
+ const html=read(url);
+ for(const [code,label] of [['sur-le-terrain','Reportages'],['petit-entretien','Interviews']]){
+  assert(html.includes('href="/media/scenes/#'+code+'"><span class="press-editorial-cycle-name">'+label+'</span>'),'Menu format '+code+' '+url);
+  if(url==='/media/publications/')assert(html.includes('value="'+code+'">'+label+'</option>'),'Filtre '+code);
+  if(url==='/media/scenes/')assert(html.includes('<h2>'+label+'</h2>'),'Rubrique '+code);
+ }
+}
+console.log('Formats publics : Reportages et Interviews ; identifiants et ancres historiques conservés.');

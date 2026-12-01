@@ -604,14 +604,14 @@ export const publicCycleScope = (code: string): string =>
   editorialCycleScopes[canonicalCycleCode(code)] ?? publicCycleTechnicalLabel(code);
 
 export const publicPerspectiveLabel = (code: string): string => publicPerspectives[code]?.label ?? readings[code] ?? code;
-export const publicGenreLabel = (data: any): string => formatLabels[formatOf(data) ?? ''] || 'Fiction économique';
+export const publicGenreLabel = (data: any): string => { const format=formatOf(data); return format==='sur-le-terrain'?'Reportage':format==='petit-entretien'?'Interview':formatLabels[format??'']||'Fiction économique'; };
 
 // V6 : Perspectives éditoriales. Conserver les identifiants historiques pour la stabilité des URL.
 export const perspectives = readings;
 export const narrativeGenres: Record<string, string> = {
-  'grand-entretien': 'Les Petits Entretiens',
-  recit: 'Sur le terrain',
-  chronique: 'Sur le terrain',
+  'grand-entretien': 'Interview',
+  recit: 'Reportage',
+  chronique: 'Reportage',
 };
 export const perspectiveOf = (data: any): string =>
   data.format === 'regard-croise' ? '' : (data.perspective_principale || data.lecture_principale || '');
