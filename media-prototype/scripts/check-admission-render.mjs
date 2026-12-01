@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {parse} from 'yaml';
 import {admissions} from './admissions.mjs';
+import {reviewedGrandInterviewDialogues} from '../src/lib/grand-interview-dialogue.mjs';
 
 const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&nbsp;/g,'\u00a0').replace(/&amp;/g,'&');
 const plain=s=>decode(s.replace(/<[^>]*>/g,'')).trim();
@@ -15,6 +16,26 @@ for(const a of admissions){
  assert(story,'Corps public absent : '+id);
  const actual=[...story.matchAll(/<(p|h2)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>(m[1]==='h2'?'## ':'')+plain(m[2]));
  assert.deepEqual(actual,body.trim().split(/\n\n+/),'Texte intégral rendu différent : '+id);
+ const reviewed=reviewedGrandInterviewDialogues[id];
+ if(reviewed){
+  assert.equal(a.version,reviewed.version,'Attribution à revalider');
+  const expectedTurns=[],expectedContinuations=[];
+  for(const [offset,sequence] of Object.entries(reviewed.groups)){
+   for(let j=0;j<sequence.length;j++){
+    const symbol=sequence[j],index=Number(offset)+j;
+    if(symbol==='C')expectedContinuations.push(index);
+    else expectedTurns.push({index,name:reviewed.names[symbol],kind:symbol===reviewed.journalist?'question':'answer'});
+   }
+  }
+  const actualTurns=[...story.matchAll(/<div class="interview-turn interview-(question|answer)" data-grand-turn="(\d+)"><span class="interview-speaker">([\s\S]*?)<\/span>/g)].map(m=>({index:Number(m[2]),name:plain(m[3]),kind:m[1]}));
+  assert.deepEqual(actualTurns,expectedTurns,'Locuteurs ou style des dialogues incorrects');
+  assert.equal(actualTurns.length,reviewed.turns);
+  assert.deepEqual([...story.matchAll(/data-grand-continuation="(\d+)"/g)].map(m=>Number(m[1])),expectedContinuations,'Continuations différentes');
+  assert.equal(expectedContinuations.length,reviewed.continuations);
+  assert.equal([...story.matchAll(/data-grand-dialogue="reviewed"/g)].length,Object.keys(reviewed.groups).length);
+  assert.equal([...story.matchAll(/<span hidden aria-hidden="true" class="grand-dialogue-source-prefix">/g)].length,reviewed.turns,'Préfixes source absents ou visibles');
+  console.log('E07.5 : '+actualTurns.length+' répliques attribuées, '+expectedContinuations.length+' continuations, '+Object.keys(reviewed.groups).length+' séquences ; style Petits Entretiens.');
+ }
  assert.equal(plain(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1]??''),d.title);
  assert.equal(plain(html.match(/<p class="lead">([\s\S]*?)<\/p>/)?.[1]??''),d.summary);
  assert.equal(plain(html.match(/<p class="micro grand-interview-byline">([\s\S]*?)<\/p>/)?.[1]??''),a.sourceSignature);
