@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-import {composeHomeV8} from '../src/lib/home-composition-v8.mjs';
+import {reserveHomeSources} from '../src/lib/home-uniqueness-v81.mjs';
 const html=fs.readFileSync('dist/media/index.html','utf8');
 const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]??'';
 assert(main,'Accueil absent');
@@ -17,10 +17,41 @@ assert.equal(cards.filter(x=>x.format==='punchline').length,3);
 assert.equal(new Set(cards.filter(x=>x.format==='punchline').map(x=>x.source)).size,3);
 for(const id of ['home-title','home-latest','home-collections','home-theme','home-doors','home-authors','home-news'])assert(main.includes('id="'+id+'"'),'Section absente : '+id);
 const corpus=JSON.parse(fs.readFileSync('../content/punchlines/preprod.json','utf8')).items;
-assert.equal(new Set([...main.matchAll(/data-home-collection="([^"]+)"/g)].map(x=>x[1])).size,new Set(corpus.map(x=>x.articleId)).size);
+const contentCards=[...main.matchAll(/<(?:article|a)\b[^>]*data-home-content-kind="[^"]+"[^>]*>/g)].map(m=>{const attr=k=>m[0].match(new RegExp(k+'="([^"]*)"'))?.[1]??'';return {kind:attr('data-home-content-kind'),id:attr('data-home-content-id'),source:attr('data-home-source'),placement:attr('data-home-placement')}});
+assert(contentCards.every(c=>c.id&&c.source&&c.placement),'Carte sans identité éditoriale');
+const keys=contentCards.map(c=>c.kind+'|'+c.id);
+assert.equal(new Set(keys).size,keys.length,'Contenu répété sur l’ensemble de l’accueil');
+const sources=new Map();
+for(const c of contentCards){
+ if(!sources.has(c.source))sources.set(c.source,[]);
+ sources.get(c.source).push(c);
+}
+for(const [id,items] of sources){
+ if(items.length===1)continue;
+ assert(items.every(c=>c.placement==='theme'),'Source répétée hors dossier thématique : '+id);
+ assert.deepEqual(items.map(c=>c.kind).sort(),['article','punchline','recueil'],'Rapprochement thématique incomplet');
+}
+const theme=contentCards.filter(c=>c.placement==='theme');
+assert.equal(theme.length,3,'Dossier thématique incomplet');
+const recueilIds=contentCards.filter(c=>c.kind==='recueil'&&c.placement==='mediter').map(c=>c.id);
+const stockSources=[...new Set(corpus.map(p=>p.articleId))];
+const plan=reserveHomeSources(stockSources.map(id=>({id})),corpus);
+assert.deepEqual(recueilIds,plan.collectionIds,'Recueils de la section À méditer incorrects');
+assert.deepEqual(cards.filter(c=>c.format==='punchline').map(c=>c.id).sort(),plan.homePunchlines.map(p=>p.key).sort(),'Punchlines de la une incorrectes');
+assert.equal(theme.find(c=>c.kind==='article').id,plan.themeId);
+assert.equal(theme.find(c=>c.kind==='punchline').id,plan.thematicQuote.key);
+assert.equal(theme.find(c=>c.kind==='recueil').id,plan.themeId);
+for(const c of contentCards.filter(c=>c.kind==='article')){
+ const href='/media/articles/'+c.id+'/';
+ assert(main.includes(href),'Lien article absent : '+c.id);
+ // Une carte peut contenir deux liens vers le même article : titre et flèche.
+ const links=[...main.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>/g)].filter(m=>m[1]===href);
+ assert(links.length>=1&&links.length<=2,'Lien article répété dans une autre carte : '+c.id);
+}
+assert.equal(contentCards.length,cards.length+recueilIds.length+theme.length,'Carte non recensée');
 assert.equal([...main.matchAll(/data-home-door="([^"]+)"/g)].length,6);
 assert.equal([...main.matchAll(/data-home-author="([^"]+)"/g)].length,6);
 assert(!/<img\b/i.test(main),'Photo active');
 assert(!main.includes('Un média qui s’enrichit chaque semaine.'),'Ancien pavé générique');
-const fixture=cards.map(x=>({...x}));assert.deepEqual(composeHomeV8(fixture).map(x=>x.id),fixture.map(x=>x.id),'Ordre non stable');
-console.log('V8 : douze cartes, cinq formats, six portes et six auteurs ; contrat de composition vérifié.');
+
+console.log('V8.1 : unicité des articles, Punchlines, recueils et origines sur l’intégralité de l’accueil vérifiée.');
