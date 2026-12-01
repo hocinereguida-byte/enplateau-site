@@ -17,6 +17,7 @@ for(const a of admissions){
  const actual=[...story.matchAll(/<(p|h2)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>(m[1]==='h2'?'## ':'')+plain(m[2]));
  assert.deepEqual(actual,body.trim().split(/\n\n+/),'Texte intégral rendu différent : '+id);
  const reviewed=reviewedGrandInterviewDialogues[id];
+ assert(reviewed,'Grand Entretien admis sans attribution des locuteurs validée : '+id);
  if(reviewed){
   assert.equal(a.version,reviewed.version,'Attribution à revalider');
   const expectedTurns=[],expectedContinuations=[];
