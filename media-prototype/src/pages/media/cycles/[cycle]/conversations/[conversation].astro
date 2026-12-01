@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { formatOf as uxFormatOf } from '../../../../../lib/editorial-formats.mjs';
 import { isPublic, validClassification, urlOf, conversations, contexts, publicContextLabel, publicPerspectiveLabel, publicGenreLabel, publicationInstant, perspectiveOf, cycleCatalogue, canonicalCycleCode, publicCycleLabel } from '../../../../../lib/editorial';
 import { articleStyle } from '../../../../../lib/article-style';
 import MediaFooter from '../../../../../components/MediaFooter.astro';
@@ -54,7 +55,7 @@ const genreName=(a:any)=>publicGenreLabel(a.data);
 </header>
 {contextGroups.map(group=><section class="sda-v5-conv-context" aria-labelledby={'ctx-'+group.code}>
 <p class="sda-v5-conv-kicker">LES CAS DE FIGURE</p><h2 id={'ctx-'+group.code}>{group.label}</h2>{contexts[cycle]?.[group.code]&&contexts[cycle][group.code]!==group.label&&<p class="sda-taxonomy-subtitle">{contexts[cycle][group.code]}</p>}
-<div class="sda-v5-conv-grid">{group.articles.map(a=><article class="sda-v5-conv-card">
+<div class="sda-v5-conv-grid">{group.articles.map(a=><article class="sda-v5-conv-card" data-ux-format={uxFormatOf(a.data)}>
 <p class="sda-v5-conv-kicker">{genreName(a)} · {publicPerspectiveLabel(perspectiveOf(a.data)) || cycleName}</p>
 <h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>
 {a.data.summary&&<p>{a.data.summary}</p>}
