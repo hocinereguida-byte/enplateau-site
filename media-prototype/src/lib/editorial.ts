@@ -567,7 +567,7 @@ export const editorialCycleNames: Record<string, string> = {
   "emploi-travail": "Travail en cours",
   "ess": "La solidarité fait ses comptes",
   "action-publique": "Les affaires publiques",
-  "culture-medias": "La culture a un prix",
+  "culture-medias": "Le spectacle a un prix",
   "numerique": "Derrière les écrans",
   "recherche-innovation": "L’avenir en chantier",
   "internationalisation": "Sans frontières, ou presque"
