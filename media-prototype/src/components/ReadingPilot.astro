@@ -1,10 +1,10 @@
 ---
 interface Heading {depth:number;text:string;slug:string}
-interface Props {articleId:string;version:string;body:string;headings:Heading[]}
-const {articleId,version,body,headings}=Astro.props;
+interface Props {articleId:string;version:string;body:string;headings:Heading[];isInterview:boolean}
+const {articleId,version,body,headings,isInterview}=Astro.props;
 const words=(body.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)??[]).length;
 const minutes=Math.max(1,Math.ceil(words/200));
-const sections=headings.filter(h=>h.depth===2);
+const sections=headings.filter(h=>h.depth===2||h.depth===3);
 ---
 <dialog class="pilot-return" data-reading-return aria-labelledby="pilot-return-title" aria-describedby="pilot-return-position pilot-return-note">
  <div class="pilot-return-kicker">REPRISE DE LECTURE</div>
@@ -13,20 +13,20 @@ const sections=headings.filter(h=>h.depth===2);
  <div class="pilot-return-actions"><button type="button" data-reading-resume autofocus>Continuer ma lecture</button><button type="button" data-reading-restart>Revenir au début</button></div>
  <small id="pilot-return-note">Vous pouvez quitter l’article et reprendre votre lecture plus tard.</small>
 </dialog>
-<section class="reading-pilot" data-reading-pilot="caroline-v1" data-reading-design="contrast-v5" data-reading-key={articleId+':'+version} data-reading-minutes={minutes} aria-label="Outils de lecture longue">
+<section class="reading-pilot" data-reading-pilot="article-v6" data-reading-design="contrast-v6" data-reading-key={articleId+':'+version} data-reading-minutes={minutes} data-reading-kind={isInterview?'entretien':'article'} aria-label="Outils de lecture">
  <div class="pilot-metrics">
   <span class="pilot-duration">{minutes} min de lecture</span>
   <span class="pilot-live" hidden><span data-reading-percent>0 %</span><span class="pilot-dot" aria-hidden="true"> · </span><span data-reading-remaining>{minutes} min restantes</span></span>
  </div>
  <div class="pilot-controls">
-  <nav class="analysis-toc" aria-label="Sommaire du Grand Entretien"><details><summary>Sommaire <span>({sections.length})</span></summary><ul>{sections.map(h=><li><a href={'#'+h.slug}>{h.text}</a></li>)}</ul></details></nav>
+  <nav class="analysis-toc" aria-label="Sommaire de l’article" hidden={sections.length===0}><details><summary>Sommaire <span data-reading-sections>({sections.length})</span></summary><ul>{sections.map(h=><li class:list={[{'analysis-toc-sub':h.depth===3}]}><a href={'#'+h.slug}>{h.text}</a></li>)}</ul></details></nav>
 
  </div>
  <button class="pilot-backdrop" type="button" data-reading-backdrop hidden tabindex="-1" aria-label="Fermer le sommaire"></button>
- <div class="pilot-track" role="progressbar" aria-label="Progression dans l’entretien" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><span></span></div>
+ <div class="pilot-track" role="progressbar" aria-label="Progression de lecture" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><span></span></div>
 </section>
 <style is:global>
-/* Le site conserve son en-tête habituel au sommet. Seul le pilote dispose d'un bandeau fixe. */
+/* Articles : bandeau de lecture seul fixe ; les catalogues ne chargent pas ce composant. */
 /* Native modal: top layer, keyboard focus containment, no layout footprint. */
 .pilot-return:not([open]){display:none!important}
 .pilot-return{position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(420px,calc(100% - 32px));max-width:calc(100% - 32px);max-height:calc(100dvh - 32px);overflow:auto;padding:24px;border:1px solid #547485;border-radius:8px;box-shadow:0 18px 70px #0007;background:#142b39;color:#fff;font:500 14px/1.45 "IBM Plex Sans",Arial,sans-serif}
@@ -45,7 +45,7 @@ html:has(.pilot-return[open]){overflow:hidden}
 .reading-pilot .pilot-metrics,.reading-pilot .pilot-controls,.reading-pilot .pilot-track{z-index:2}
 .reading-pilot:has(details[open]) .pilot-metrics,.reading-pilot:has(details[open]) .pilot-controls{background:#142b39}
 .reading-pilot:has(details[open]) .analysis-toc ul{border-radius:0 0 5px 5px;box-shadow:0 12px 32px #0007}
-body:has([data-reading-design="contrast-v5"]) #press-site-header{position:relative!important;top:auto!important}
+body:has([data-reading-design="contrast-v6"]) #press-site-header{position:relative!important;top:auto!important}
 .reading-pilot{position:relative;margin:12px 0 22px;padding:8px 12px 0;border:1px solid #142b39;border-bottom:0;background:#142b39;color:#fff;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;font:500 13px/1.35 'IBM Plex Sans',Arial,sans-serif}
 .reading-pilot[data-ready]{position:sticky;top:0;z-index:90}
 .reading-pilot [hidden]{display:none!important}
@@ -67,29 +67,50 @@ body:has([data-reading-design="contrast-v5"]) #press-site-header{position:relati
 .reading-pilot .analysis-toc a:focus-visible{outline:2px solid #125267;outline-offset:-2px}
 .reading-pilot .pilot-track{grid-column:1/-1;width:calc(100% + 24px);margin-left:-12px;height:4px;overflow:hidden;background:#597483}
 .reading-pilot .pilot-track span{display:block;height:100%;width:0;background:#7de0e0}
-.reading-pilot ~ article h2{scroll-margin-top:var(--pilot-anchor-offset,76px)}
+.reading-pilot ~ article :is(h2,h3){scroll-margin-top:var(--pilot-anchor-offset,76px)}
+.reading-pilot .analysis-toc .analysis-toc-sub{padding-left:12px}
 @media(max-width:480px){.reading-pilot{gap:4px 8px;padding:5px 8px 0;margin:9px 0 18px}.reading-pilot .pilot-controls{gap:7px}.reading-pilot .pilot-duration{font-size:12px}.reading-pilot .pilot-live{font-size:11px}.reading-pilot .analysis-toc summary{font-size:12px;padding:5px 6px}.reading-pilot .pilot-track{width:calc(100% + 16px);margin-left:-8px}}
 @media print{.reading-pilot,.pilot-return{display:none!important}}
 </style>
 <script is:inline>
 document.addEventListener('DOMContentLoaded',function(){
- const root=document.querySelector('[data-reading-pilot="caroline-v1"]');
+ const root=document.querySelector('[data-reading-pilot="article-v6"]');
  if(!root)return;
  const article=document.querySelector('article[data-article-id="'+root.dataset.readingKey.split(':')[0]+'"]');
  const header=document.getElementById('press-site-header');
  const progress=root.querySelector('.pilot-track'),fill=progress.querySelector('span'),percent=root.querySelector('[data-reading-percent]'),remaining=root.querySelector('[data-reading-remaining]'),details=root.querySelector('details'),backdrop=root.querySelector('[data-reading-backdrop]');
  const prompt=document.querySelector('[data-reading-return]'),resume=prompt.querySelector('[data-reading-resume]'),restart=prompt.querySelector('[data-reading-restart]'),savedLabel=prompt.querySelector('[data-reading-saved]');
  if(!article||!header)return;
- const paragraphs=Array.from(article.querySelectorAll('p,h2'));
- const headings=Array.from(article.querySelectorAll('h2[id]'));
- const links=Array.from(root.querySelectorAll('nav a[href^="#"]'));
+ // Keep the existing GE paragraph index stable. For older renderers, also capture
+ // unwrapped reply text and leaf lists/quotes without duplicating nested paragraphs.
+ const paragraphs=article.dataset.editorialFormat==='grand-entretien-approfondi'
+  ?Array.from(article.querySelectorAll('p,h2'))
+  :Array.from(article.querySelectorAll('p,h2,h3,li,blockquote,.interview-words')).filter(el=>!el.querySelector('p,h2,h3,li,blockquote,.interview-words')&&el.getClientRects().length);
+ if(!paragraphs.length)paragraphs.push(article);
+ const nav=root.querySelector('nav.analysis-toc'),list=nav.querySelector('ul');
+ const headings=Array.from(article.querySelectorAll('h2,h3')).filter(el=>el.textContent.trim()&&el.getClientRects().length);
+ // The verified historical renderers sometimes omit ids. Add only navigation
+ // anchors in the browser, never rewrite the editorial text or speaker labels.
+ if(!list.querySelector('a')){
+  const fragment=document.createDocumentFragment();
+  headings.forEach((h,i)=>{
+   if(!h.id||document.getElementById(h.id)!==h){let id='lecture-section-'+(i+1);while(document.getElementById(id))id+='-';h.id=id;}
+   const li=document.createElement('li'),a=document.createElement('a');
+   if(h.tagName==='H3')li.className='analysis-toc-sub';
+   a.href='#'+encodeURIComponent(h.id);a.textContent=h.textContent.trim();li.append(a);fragment.append(li);
+  });
+  list.append(fragment);
+ }
+ const links=Array.from(list.querySelectorAll('a[href^="#"]'));
+ nav.hidden=links.length===0;root.querySelector('[data-reading-sections]').textContent='('+links.length+')';
  const total=Number(root.dataset.readingMinutes),key='sda-reading-position:'+root.dataset.readingKey;
  let stored=null,initialScroll=window.scrollY,hasScrolled=false,lastSaved=0,frame=0,navigating=false,pending=false;
  try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x&&Number.isInteger(x.index)&&x.index>=0&&x.index<paragraphs.length&&Number.isFinite(x.fraction)&&x.fraction>=0&&x.fraction<=1)stored=x;}catch{}
  // A direct section link takes precedence over a previously saved reading position.
  if(stored&&!location.hash&&typeof prompt.showModal==='function'){
   pending=true;
-  savedLabel.textContent=Number.isFinite(stored.percent)&&stored.percent>0&&stored.percent<=100?'Vous avez déjà parcouru '+stored.percent+' % de cet entretien.':'Vous avez déjà commencé cet entretien.';
+  const kind=root.dataset.readingKind==='entretien'?'entretien':'article';
+  savedLabel.textContent=Number.isFinite(stored.percent)&&stored.percent>0&&stored.percent<=100?'Vous avez déjà parcouru '+stored.percent+' % de cet '+kind+'.':'Vous avez déjà commencé cet '+kind+'.';
   prompt.showModal();
  }
  progress.hidden=false;root.querySelector('.pilot-live').hidden=false;root.dataset.ready='';
