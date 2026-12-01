@@ -68,9 +68,48 @@ const carolineV25 = {
     "272": "GLG"
   }
 };
+// Source : annexe E07.6 validée, 1_AbciJtIS_WOIOlMMf5WMhOen9fr6oZztUUN5a5X-X4
+const gwenaelleV23 = {
+  "version": "V2.3",
+  "fingerprint": "c25a9103",
+  "paragraphs": 244,
+  "turns": 210,
+  "continuations": 6,
+  "names": {
+    "L": "Lola Genzed",
+    "G": "Gwenaelle Libertec"
+  },
+  "journalist": "L",
+  "groups": {
+    "1": "LGLG",
+    "6": "L",
+    "9": "LGCLG",
+    "15": "LGLGLGLGLGLGCLGLG",
+    "33": "LG",
+    "36": "LGLGLGLG",
+    "45": "GLGLGLGLGLGLGLGLGLG",
+    "65": "LG",
+    "68": "LGLGLGLGLGLGLGLGLGCLGLGLGLGLGLG",
+    "100": "LGCLGLGLGLGL",
+    "113": "GLG",
+    "117": "LGLGLGLGLGLG",
+    "130": "LG",
+    "133": "GLGLGLGL",
+    "142": "GLGLGLGLGLGLG",
+    "157": "LGLGLG",
+    "164": "LGL",
+    "168": "LGLGLGLGLGC",
+    "180": "L",
+    "182": "LGLG",
+    "188": "LGLGLGLGLGLGLGLGLG",
+    "207": "LGLGLGCLGLGLGLGLGLGLGLGLGLGL",
+    "236": "GLGLGL"
+  }
+};
 export const reviewedGrandInterviewDialogues={
   'industrie/ind-c4-rss-04-philippe-lardelaguere':philippeV25,
-  'culture-medias/cul-c5-u2-fin-01-caroline-guicheton':carolineV25
+  'culture-medias/cul-c5-u2-fin-01-caroline-guicheton':carolineV25,
+  'tourisme/tou-c3-u1-tec-01-gwenaelle-libertec':gwenaelleV23
 };
 
 const fingerprint=s=>{let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;return h.toString(16).padStart(8,'0')};

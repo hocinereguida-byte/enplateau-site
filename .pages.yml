@@ -1617,6 +1617,8 @@ content:
       values:
       - name: C2
         label: "C2 — Dimensionner la capacité et la saisonnalité"
+      - name: C3
+        label: "C3 — Fixer les prix et gérer les canaux de réservation"
   - name: contexte
     label: Contexte
     type: select
@@ -1625,6 +1627,8 @@ content:
       values:
       - name: C2-U1
         label: "C2-U1 — Saison très courte — hôtel indépendant"
+      - name: C3-U1
+        label: "C3-U1 — Dépendance à une plateforme"
   - *e05_lecture_principale
   - *e05_perspective_principale
   - *e05_perspectives_secondaires

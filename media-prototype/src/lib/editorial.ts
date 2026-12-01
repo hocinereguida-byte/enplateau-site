@@ -319,6 +319,7 @@ export const conversations: Record<string, Record<string, string>> = {
   },
   tourisme: {
     C2: 'Dimensionner la capacité et la saisonnalité',
+    C3: 'Fixer les prix et gérer les canaux de réservation',
   },
   'banque-financement': {
     C2: 'Accorder et restructurer les crédits',
@@ -395,6 +396,7 @@ export const contexts: Record<string, Record<string, string>> = {
   },
   tourisme: {
     'C2-U1': 'Saison très courte — hôtel indépendant',
+    'C3-U1': 'Dépendance à une plateforme',
   },
   commerce: {
     'C3-U2': 'Boutique de vêtements — stocks invendus et financement de la nouvelle collection',
@@ -459,7 +461,8 @@ export const editorialContextNames: Record<string, Record<string,string>> = {
     "C2-U1": "Rentable, mais à court de trésorerie"
   },
   "tourisme": {
-    "C2-U1": "Toute une année en une saison"
+    "C2-U1": "Toute une année en une saison",
+    "C3-U1": "Dépendance à une plateforme"
   },
   "commerce": {
     "C3-U2": "Des invendus pour financer la suite"
