@@ -37,6 +37,16 @@ try{
   const saved=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),storageKey);assert(saved.index>0&&saved.percent>5);
   await page.goto(base+'/media/');await page.locator('a[href="'+pilot+'"]').first().click();await page.locator('[data-reading-return]').waitFor({state:'visible'});
   assert.deepEqual(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),storageKey),saved,'Position écrasée au retour');
+  const modal=page.locator('dialog[data-reading-return]');
+  assert(await modal.evaluate(el=>el.matches(':modal')),'Reprise non modale');
+  const modalStyle=await modal.evaluate(el=>({bg:getComputedStyle(el).backgroundColor,backdrop:getComputedStyle(el,'::backdrop').backgroundColor,rect:el.getBoundingClientRect().toJSON(),w:innerWidth,h:innerHeight,focus:el.contains(document.activeElement)}));
+  assert.equal(modalStyle.bg,'rgb(20, 43, 57)');
+  assert.equal(modalStyle.backdrop,'rgba(10, 18, 24, 0.72)');
+  assert(Math.abs(modalStyle.rect.left+modalStyle.rect.width/2-modalStyle.w/2)<3&&Math.abs(modalStyle.rect.top+modalStyle.rect.height/2-modalStyle.h/2)<3,'Modale non centrée');
+  assert(modalStyle.focus,'Focus hors modale');
+  await page.keyboard.press('Escape');await modal.waitFor({state:'hidden'});
+  assert.deepEqual(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),storageKey),saved,'Échap efface la position');
+  await page.goto(base+pilot);await modal.waitFor({state:'visible'});
   assert.equal(await page.locator('[data-reading-resume]').textContent(),'Reprendre là où vous en étiez');
   await page.locator('[data-reading-resume]').click();
   await page.waitForFunction(n=>Math.abs(Number(document.querySelector('[role=progressbar]').getAttribute('aria-valuenow'))-n)<=2,old);
