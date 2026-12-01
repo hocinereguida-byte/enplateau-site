@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { formatOf } from '../../lib/editorial-formats.mjs';
 import { rotatePunchlines } from '../../lib/punchline-rotation.mjs';
 import punchlineCorpus from '../../../../content/punchlines/preprod.json';
 import { isPublic, validClassification, urlOf, conversations, publicationInstant, cycleCatalogue, cycleFamilies, publicFamilyLabel, readings, publicCycleTechnicalLabel, publicConversationContextLabels, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicCycleLabel } from '../../lib/editorial';
@@ -62,19 +63,18 @@ html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12
  <div class="ux7-mosaic">
  {selection.map((a,index)=>{
    const format=publicGenreLabel(a.data);
-   const photo=!!a.data.hero_image&&a.data.affichage_accueil!=='titre'&&(index===0||index===3||a.data.affichage_accueil==='photo');
+   const photo=false;
    const variant=index===0?'lead':photo?'photo':'text';
    const slot=index===1?0:index===4?1:-1;
    const punchline=slot>=0?homePunchlines[slot]:undefined;
-   return <><article class={`ux7-tile ux7-${variant} ux7-tone-${index%4}`} data-ux7-card={variant}>
-    {photo&&<img class="ux7-photo-image" src={a.data.hero_image!} alt={String(a.data.image_alt??a.data.seo?.image_alt??'')} loading={index===0?'eager':'lazy'} decoding="async"/>}
+   return <><article class={`ux7-tile ux7-${variant}`} data-ux-format={formatOf(a.data)} data-ux7-card={variant}>
     <div class="ux7-tile-copy">
      <p class="ux7-kicker">{format} <span aria-hidden="true">/</span> {cycleLabel(a.data.cycle)}</p>
      <h3><a data-home-selection={index===0?'featured':'latest'} href={urlOf(a.id)}>{a.data.title}</a></h3>
      {index===0&&a.data.summary&&<p class="ux7-deck">{a.data.summary}</p>}
      <div class="ux7-byline">{a.data.signature_auteur&&<span>{a.data.signature_auteur}</span>}<span aria-hidden="true">↗</span></div>
     </div>
-   </article>{punchline&&<article class="ux7-tile ux7-punchline" aria-label="Punchline">
+   </article>{punchline&&<article class="ux7-tile ux7-punchline" data-ux-format="punchline" aria-label="Punchline">
     <div class="ux7-tile-copy"><p class="ux7-kicker">Punchline</p><blockquote>{punchline.text}</blockquote><div class="ux7-byline"><span>{punchline.author}</span><a href={punchline.href} aria-label="Consulter la punchline">↗</a></div></div>
    </article>}</>;
  })}
@@ -83,7 +83,7 @@ html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12
 </section>
 {previewAnalyses.length>0&&<section class="sda-v5-section" aria-labelledby="home-analyses">
 <div class="sda-v5-section-head"><div><p class="sda-v5-label">ANALYSES DE SITUATIONS RÉELLES</p><h2 id="home-analyses">Le fond du problème</h2></div><a class="sda-v5-link" href="/media/regards-croises/">Toutes les analyses <span aria-hidden="true">↗</span></a></div>
-<div class="sda-v5-articles sda-v5-analysis-grid">{previewAnalyses.map(a=><article class="sda-v5-article-card">
+<div class="sda-v5-articles sda-v5-analysis-grid">{previewAnalyses.map(a=><article class="sda-v5-article-card" data-ux-format="regard-croise">
 <p class="sda-v5-label">{cycleLabel(a.data.cycle)}</p><h3><a data-home-analysis="preview" href={urlOf(a.id)}>{a.data.title}</a></h3>
 {a.data.summary&&<p>{a.data.summary}</p>}
 <div class="sda-v5-card-footer"><span>Regard croisé</span><a href={urlOf(a.id)}>Lire ↗</a></div>
