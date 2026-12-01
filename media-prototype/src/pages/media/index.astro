@@ -2,6 +2,9 @@
 import { getCollection } from 'astro:content';
 import { formatOf } from '../../lib/editorial-formats.mjs';
 import { rotatePunchlines } from '../../lib/punchline-rotation.mjs';
+import { composeHomeV8 } from '../../lib/home-composition-v8.mjs';
+import { collectionTitles } from '../../lib/punchline-collections';
+import { authorGroups, authorStyle, authorUrl, canonicalAuthor } from '../../lib/authors';
 import punchlineCorpus from '../../../../content/punchlines/preprod.json';
 import { isPublic, validClassification, urlOf, conversations, publicationInstant, cycleCatalogue, cycleFamilies, publicFamilyLabel, readings, publicCycleTechnicalLabel, publicConversationContextLabels, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicCycleLabel } from '../../lib/editorial';
 import { articleStyle } from '../../lib/article-style';
@@ -12,16 +15,38 @@ import MediaHeader from '../../components/MediaHeader.astro';
 const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)).sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
 const {featured,latest}=selectHomeArticles(articles);
 const selection=[...(featured?[featured]:[]),...latest];
-// Réservations UX uniquement : aucune citation n'est injectée avant visa et rattachement.
-// Cette collection sera remplacée par le référentiel commun lors de son admission.
-const eligiblePunchlines=siteSettings.environment==='preview'&&!siteSettings.indexable&&punchlineCorpus.usage==='preproduction_uniquement'?punchlineCorpus.items.filter(p=>p.priority==='prioritaire'&&articles.some(a=>a.id===p.articleId)):[];
-const rotatedPunchlines=rotatePunchlines(eligiblePunchlines);
-const first=rotatedPunchlines[0];
-const second=rotatedPunchlines.find(p=>p.articleId!==first?.articleId&&p.author!==first?.author)??rotatedPunchlines.find(p=>p.articleId!==first?.articleId);
-const homePunchlines=[first,second].filter((p):p is NonNullable<typeof p>=>!!p).map(p=>({text:p.text,author:p.author,href:'/media/punchlines/#'+p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+p.key.split('|').at(-1)?.toLowerCase()}));
-// Les Regards croisés figés sous réserves restent distincts du registre des fictions définitives.
-const previewAnalyses=siteSettings.environment==='preview'&&!siteSettings.indexable
- ? articles.filter(a=>a.data.format==='regard-croise'&&a.data.statut_editorial==='prepublication'&&a.data.autorisation_publication==='preproduction_uniquement') : [];
+// Seuls les contenus autorisés en préproduction alimentent le flux expérimental.
+const preview=siteSettings.environment==='preview'&&!siteSettings.indexable;
+const articleById=new Map(articles.map(a=>[a.id,a]));
+const punchlines=preview&&punchlineCorpus.usage==='preproduction_uniquement'?punchlineCorpus.items.filter(p=>articleById.has(p.articleId)):[];
+const rotated=rotatePunchlines(punchlines.filter(p=>p.priority==='prioritaire'));
+const homePunchlines=rotated.slice(0,3);
+const punchlineHref=(p:any)=>'/media/punchlines/#'+p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+p.key.split('|').at(-1)?.toLowerCase();
+const collectionHref=(id:string)=>'/media/punchlines/?recueil='+encodeURIComponent(id)+'#pl-flow-title';
+const previewAnalyses=preview?articles.filter(a=>a.data.format==='regard-croise'&&a.data.statut_editorial==='prepublication'&&a.data.autorisation_publication==='preproduction_uniquement'):[];
+const authorName=(a:any)=>canonicalAuthor(a.data.signature_auteur??'');
+const makeArticle=(a:any,analysis=false)=>({id:a.id,format:formatOf(a.data),author:authorName(a),sector:a.data.cycle,source:a.id,featured:!analysis&&a.id===featured?.id,analysis,article:a,quote:null});
+const feed=composeHomeV8([
+ ...selection.map(a=>makeArticle(a)),
+ ...previewAnalyses.map(a=>makeArticle(a,true)),
+ ...homePunchlines.map(p=>({id:p.key,format:'punchline',author:canonicalAuthor(p.author),sector:articleById.get(p.articleId)?.data.cycle??'',source:p.articleId,featured:false,analysis:false,article:null,quote:p}))
+]);
+const formatCount=new Set(feed.map(item=>item.format)).size;
+const firstCount=Math.min(feed.length,Math.max(6,formatCount));
+const collections=[...new Set(punchlines.map(p=>p.articleId))].filter(id=>collectionTitles[id]).map(id=>({id,title:collectionTitles[id],author:punchlines.find(p=>p.articleId===id)?.author??'',count:punchlines.filter(p=>p.articleId===id).length}));
+const themeId='ess/cmd-naf-08-ess-c2-u1-blanchisserie';
+const themeArticle=articleById.get(themeId);
+const themeQuote=punchlines.find(p=>p.articleId===themeId&&p.text.includes('On peut mesurer très précisément une activité sans savoir si elle a servi à quelque chose.'));
+const themeCollection=collections.find(c=>c.id===themeId);
+const profiles=authorGroups(articles).filter(g=>authorStyle[g.slug]).map(g=>({name:g.name,slug:g.slug,description:authorStyle[g.slug].description,count:g.articles.length}));
+const doors=[
+ {name:'Là où ça se joue',description:'Par secteur économique',url:'/media/cycles/',number:'01'},
+ {name:'Les sujets qui fâchent',description:'Par grande question',url:'/media/conversations/',number:'02'},
+ {name:'Les angles morts',description:'Par point de vue',url:'/media/lectures/',number:'03'},
+ {name:'Les recueils',description:'Par pensée et par thème',url:'/media/punchlines/#recueils-title',number:'04'},
+ {name:'Les signatures',description:'Par auteur',url:'/media/auteurs/',number:'05'},
+ {name:'Les formats',description:'Par manière de lire',url:'/media/publications/',number:'06'}
+];
 const groups=Object.entries(conversations).flatMap(([cycle,entries])=>Object.entries(entries).map(([code,title])=>{
  const matching=articles.filter(a=>a.data.cycle===cycle&&a.data.conversation===code);
  return {cycle,code,title,count:matching.length,contextLabels:publicConversationContextLabels(cycle,matching),updated:matching.length ? (publicationInstant(matching[0].data.publication_date)?.getTime()??0) : 0,url:'/media/cycles/'+cycle+'/conversations/'+code+'/'};
@@ -36,7 +61,7 @@ const cycleLabel=publicCycleLabel;
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/>
 <meta name="sda-preproduction-revision" content="ux-v7-mosaique-v01-20261201"/>
 <meta name="sda-home-selection" content={homeRevision}/>
-<meta name="sda-ux-revision" content="ux-v7.3-20261201"/>
+<meta name="sda-ux-revision" content="ux-v8-candidate-20261202"/>
 <title>Scènes d’Arbitrage — Les décisions qui font l’économie</title>
 <meta name="description" content="La fiction pour explorer. L’analyse pour comprendre. Découvrez les arbitrages économiques à travers Reportages, Interviews, Décryptages et Le fond du problème."/>
 <style is:inline set:html={articleStyle}/>
@@ -51,45 +76,42 @@ html body.media-home .sda-v5-family a.sda-taxonomy-pair:focus-visible{outline:2p
 html body.media-home .sda-v6-perspective-card .sda-v6-perspective-title{font-size:clamp(17px,1.65vw,20px)!important;font-weight:650!important;line-height:1.3!important;letter-spacing:0!important;text-transform:none!important}
 html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12px/1.4 'IBM Plex Sans',Arial,sans-serif!important;margin:3px 0 9px!important}
 </style></head>
-<body class="media-home ux7-home">
+<body class="media-home ux7-home ux8-home">
 <a class="skip" href="#contenu">Aller au contenu</a><MediaHeader active="accueil"/>
 <main class="sda-v5-home ux7-main" id="contenu">
 <section class="sda-v5-intro" aria-labelledby="home-title">
 <p class="sda-v5-eyebrow">LE MÉDIA DES DÉCISIONS ÉCONOMIQUES</p>
 <h1 id="home-title">Des histoires pour comprendre ce que choisir veut dire.</h1>
-<p>La fiction pour explorer. L’analyse pour comprendre.</p>
+<p>Des fictions satiriques, des pensées signées et des analyses de situations réelles pour comprendre les décisions économiques et leurs contradictions.</p>
+<nav class="ux8-quick" aria-label="Découvrir le média"><a href="#home-latest">Découvrir ↓</a><a href="#home-doors">Explorer les sujets ↗</a><a href="#home-collections">Les recueils ↗</a></nav>
 </section>
-<section class="ux7-selection" aria-labelledby="home-latest">
- <div class="ux7-section-heading"><h2 id="home-latest">À la une</h2><div><a href="/media/punchlines/">Toutes les Punchlines</a> · <a href="/media/punchlines/#recueils-title">Les recueils</a> · <a href="/media/publications/">Toutes les publications <span aria-hidden="true">↗</span></a></div></div>
- <div class="ux7-mosaic">
- {selection.map((a,index)=>{
-   const format=publicGenreLabel(a.data);
-   const variant=index===0?'lead':'text';
-   const slot=index===1?0:index===4?1:-1;
-   const punchline=slot>=0?homePunchlines[slot]:undefined;
-   return <><article class={`ux7-tile ux7-${variant}`} data-ux-format={formatOf(a.data)} data-ux7-card={variant}>
-    <div class="ux7-tile-copy">
-     <p class="ux7-kicker">{format} <span aria-hidden="true">/</span> {cycleLabel(a.data.cycle)}</p>
-     <h3><a data-home-selection={index===0?'featured':'latest'} href={urlOf(a.id)}>{a.data.title}</a></h3>
-     {index===0&&a.data.summary&&<p class="ux7-deck">{a.data.summary}</p>}
-     <div class="ux7-byline">{a.data.signature_auteur&&<span>{a.data.signature_auteur}</span>}<span aria-hidden="true">↗</span></div>
-    </div>
-   </article>{punchline&&<article class="ux7-tile ux7-punchline" data-ux-format="punchline" aria-label="Punchline">
-    <div class="ux7-tile-copy"><p class="ux7-kicker">Punchline</p><blockquote>{punchline.text}</blockquote><div class="ux7-byline"><span>{punchline.author}</span><a href={punchline.href} aria-label="Consulter la punchline">↗</a></div></div>
-   </article>}</>;
- })}
- </div>
- {!selection.length&&<p>Les premières publications apparaîtront ici dès leur mise à disposition.</p>}
+<section class="ux7-selection ux8-section" aria-labelledby="home-latest">
+ <div class="ux7-section-heading"><h2 id="home-latest">À la une</h2><a href="/media/publications/">Toutes les publications ↗</a></div>
+ <div class="ux7-mosaic ux8-mosaic">{feed.slice(0,firstCount).map((item,i)=>item.quote?<article class="ux7-tile ux7-punchline ux8-card" data-ux-format="punchline" data-ux8-feed={item.id} data-source={item.source} data-author={item.author} data-sector={item.sector}>
+ <div class="ux7-tile-copy"><p class="ux7-kicker">Punchline</p><blockquote><a href={punchlineHref(item.quote)}>{item.quote.text}</a></blockquote><div class="ux7-byline"><a href={authorUrl(item.quote.author)}>{item.quote.author}</a><a href={punchlineHref(item.quote)} aria-label="Lire la Punchline">↗</a></div></div>
+ </article>:<article class={`ux7-tile ux8-card ${item.featured?'ux7-lead':'ux7-text'}`} data-ux-format={item.format} data-ux8-feed={item.id} data-source={item.source} data-author={item.author} data-sector={item.sector} data-ux7-card={item.analysis?undefined:item.featured?'lead':'text'}>
+ <div class="ux7-tile-copy"><p class="ux7-kicker">{item.analysis?'Regard croisé · Situations réelles':publicGenreLabel(item.article.data)} <span aria-hidden="true">/</span> {cycleLabel(item.sector)}</p>
+ <h3>{item.analysis?<a data-home-analysis="preview" href={urlOf(item.id)}>{item.article.data.title}</a>:<a data-home-selection={item.featured?'featured':'latest'} href={urlOf(item.id)}>{item.article.data.title}</a>}</h3>
+ <div class="ux7-byline">{item.author?<a href={authorUrl(item.author)}>{item.author}</a>:<span>Analyse journalistique</span>}<a href={urlOf(item.id)} aria-label="Lire l’article">↗</a></div></div>
+ </article>)}</div>
+ {feed.length>firstCount&&<details class="ux8-more"><summary>Encore {feed.length-firstCount} contenus à découvrir <span aria-hidden="true">+</span></summary><div class="ux7-mosaic ux8-mosaic">{feed.slice(firstCount).map((item,i)=>item.quote?<article class="ux7-tile ux7-punchline ux8-card" data-ux-format="punchline" data-ux8-feed={item.id} data-source={item.source} data-author={item.author} data-sector={item.sector}>
+ <div class="ux7-tile-copy"><p class="ux7-kicker">Punchline</p><blockquote><a href={punchlineHref(item.quote)}>{item.quote.text}</a></blockquote><div class="ux7-byline"><a href={authorUrl(item.quote.author)}>{item.quote.author}</a><a href={punchlineHref(item.quote)} aria-label="Lire la Punchline">↗</a></div></div>
+ </article>:<article class={`ux7-tile ux8-card ${item.featured?'ux7-lead':'ux7-text'}`} data-ux-format={item.format} data-ux8-feed={item.id} data-source={item.source} data-author={item.author} data-sector={item.sector} data-ux7-card={item.analysis?undefined:item.featured?'lead':'text'}>
+ <div class="ux7-tile-copy"><p class="ux7-kicker">{item.analysis?'Regard croisé · Situations réelles':publicGenreLabel(item.article.data)} <span aria-hidden="true">/</span> {cycleLabel(item.sector)}</p>
+ <h3>{item.analysis?<a data-home-analysis="preview" href={urlOf(item.id)}>{item.article.data.title}</a>:<a data-home-selection={item.featured?'featured':'latest'} href={urlOf(item.id)}>{item.article.data.title}</a>}</h3>
+ <div class="ux7-byline">{item.author?<a href={authorUrl(item.author)}>{item.author}</a>:<span>Analyse journalistique</span>}<a href={urlOf(item.id)} aria-label="Lire l’article">↗</a></div></div>
+ </article>)}</div></details>}
+ {!feed.length&&<p>Les premières publications apparaîtront ici dès leur mise à disposition.</p>}
+ <div class="ux8-analysis-link"><a href="/media/regards-croises/">Le fond du problème · Toutes les analyses ↗</a></div>
 </section>
-{previewAnalyses.length>0&&<section class="sda-v5-section" aria-labelledby="home-analyses">
-<div class="sda-v5-section-head"><div><p class="sda-v5-label">ANALYSES DE SITUATIONS RÉELLES</p><h2 id="home-analyses">Le fond du problème</h2></div><a class="sda-v5-link" href="/media/regards-croises/">Toutes les analyses <span aria-hidden="true">↗</span></a></div>
-<div class="sda-v5-articles sda-v5-analysis-grid">{previewAnalyses.map(a=><article class="sda-v5-article-card" data-ux-format="regard-croise">
-<p class="sda-v5-label">{cycleLabel(a.data.cycle)}</p><h3><a data-home-analysis="preview" href={urlOf(a.id)}>{a.data.title}</a></h3>
-{a.data.summary&&<p>{a.data.summary}</p>}
-<div class="sda-v5-card-footer"><span>Regard croisé</span><a href={urlOf(a.id)}>Lire ↗</a></div>
-</article>)}</div>
-</section>}
-<details class="ux7-explore"><summary>Explorer par thème <span aria-hidden="true">+</span></summary>
+{collections.length>0&&<section class="ux8-section" aria-labelledby="home-collections"><div class="ux7-section-heading"><h2 id="home-collections">À méditer</h2><a href="/media/punchlines/#recueils-title">Tous les recueils ↗</a></div><p class="ux8-section-intro">Les pensées de nos auteurs, réunies par thème.</p><div class="ux7-recueils-grid ux8-collections">{collections.map(c=><a class="ux7-recueil" data-home-collection={c.id} href={collectionHref(c.id)}><span>{c.author}</span><strong>{c.title}</strong><small>{c.count} Punchlines · Découvrir ↗</small></a>)}</div></section>}
+{themeArticle&&themeQuote&&themeCollection&&<section class="ux8-section" aria-labelledby="home-theme"><p class="ux8-eyebrow">Une question, plusieurs éclairages</p><h2 id="home-theme">Faire des économies peut-il coûter plus cher ?</h2><p class="ux8-section-intro">Une même contradiction, à découvrir par la pensée, le récit et le recueil.</p><div class="ux8-theme-grid">
+ <article class="ux7-tile ux7-punchline" data-ux-format="punchline"><div class="ux7-tile-copy"><p class="ux7-kicker">La pensée · Punchline</p><blockquote><a href={punchlineHref(themeQuote)}>{themeQuote.text}</a></blockquote><div class="ux7-byline"><span>{themeQuote.author}</span><span aria-hidden="true">↗</span></div></div></article>
+ <article class="ux7-tile" data-ux-format={formatOf(themeArticle.data)}><div class="ux7-tile-copy"><p class="ux7-kicker">L’histoire · {publicGenreLabel(themeArticle.data)}</p><h3><a href={urlOf(themeId)}>{themeArticle.data.title}</a></h3><div class="ux7-byline"><span>{themeArticle.data.signature_auteur}</span><span aria-hidden="true">↗</span></div></div></article>
+ <a class="ux7-recueil" href={collectionHref(themeId)}><span>L’approfondissement · Recueil</span><strong>{themeCollection.title}</strong><small>{themeCollection.count} Punchlines ↗</small></a>
+ </div></section>}
+<section class="ux8-section" aria-labelledby="home-doors"><h2 id="home-doors">À vous de choisir</h2><p class="ux8-section-intro">Six façons d’explorer les décisions économiques.</p><div class="ux8-door-grid">{doors.map(d=><a href={d.url} class="ux8-door" data-home-door={d.number}><span class="ux8-door-num">{d.number}</span><span><strong>{d.name}</strong><small>{d.description}</small></span><span aria-hidden="true">↗</span></a>)}</div></section>
+<details class="ux7-explore"><summary>Voir les secteurs, sujets et points de vue <span aria-hidden="true">+</span></summary>
 <section class="sda-v5-explore" aria-labelledby="home-cycles">
 <div class="sda-v5-section-head"><div><p class="sda-v5-label">SIX GRANDS UNIVERS · VINGT TERRAINS D’ARBITRAGE</p><h2 id="home-cycles">Explorer l’économie, terrain par terrain</h2></div><a class="sda-v5-link" style="color:#eee!important" href="/media/cycles/">Voir les vingt terrains ↗</a></div>
 <div class="sda-v5-families">{cycleFamilies.map(family=><section class="sda-v5-family" aria-label={publicFamilyLabel(family.id)}>
@@ -117,7 +139,8 @@ html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12
 </a>)}</div>
 </section>
 </details>
-<aside class="sda-v5-bottom"><div><h2>Un média qui s’enrichit chaque semaine.</h2><p>Retrouvez les nouvelles publications et parcourez les terrains d’arbitrage sans changer vos repères.</p></div><a class="sda-v5-link" href="/media/publications/">Explorer le catalogue ↗</a></aside>
+{profiles.length>0&&<section class="ux8-section" aria-labelledby="home-authors"><div class="ux7-section-heading"><h2 id="home-authors">Six signatures. Six regards.</h2><a href="/media/auteurs/">Tous les auteurs ↗</a></div><p class="ux8-section-intro">Des personnalités journalistiques fictives, des manières différentes de regarder l’économie.</p><div class="ux8-author-grid">{profiles.map(p=><a class="ux8-author" data-home-author={p.slug} href={authorUrl(p.name)}><span class="ux8-monogram" aria-hidden="true">{p.name.split(' ').map(w=>w[0]).join('')}.</span><strong>{p.name}</strong><span>{p.description}</span><small>{p.count} publications ↗</small></a>)}</div></section>}
+<section class="ux8-section ux8-news" aria-labelledby="home-news"><h2 id="home-news">Ne rien manquer</h2><p>Retrouvez les nouvelles publications et les pensées de nos auteurs.</p><div class="ux8-quick"><a href="/media/newsletter/">Découvrir la newsletter ↗</a><a href="/media/publications/">Dernières publications ↗</a></div></section>
 </main><MediaFooter/></body></html>
 <style is:global>
 @media(min-width:761px){html body .sda-v5-analysis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -160,4 +183,48 @@ html body.ux7-home .sda-v5-intro p{color:#4b4945!important}
 .ux7-explore>summary:focus-visible{outline:2px solid #201f1e;outline-offset:3px}
 @media(max-width:900px){.ux7-mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}.ux7-tile{grid-column:span 1}.ux7-tile.ux7-lead,.ux7-tile.ux7-photo{grid-column:span 2}}
 @media(max-width:560px){.ux7-mosaic{display:flex;flex-direction:column;gap:8px}.ux7-tile,.ux7-tile.ux7-lead{min-height:0}.ux7-tile h3{font-size:26px!important}.ux7-lead h3{font-size:32px!important}.ux7-tile-copy{min-height:160px}.ux7-photo-image{height:190px}}
+</style>
+<style is:global>
+html body.ux8-home .sda-v5-intro{padding:18px 0 22px!important;margin-bottom:22px!important}
+html body.ux8-home .sda-v5-intro h1#home-title{font-size:clamp(34px,5.3vw,64px)!important;max-width:780px!important;margin:10px 0 12px!important}
+html body.ux8-home .sda-v5-intro p{font-size:clamp(15px,1.8vw,19px)!important;line-height:1.45!important;max-width:720px}
+.ux8-quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+html body main .ux8-quick a{display:inline-flex;align-items:center;padding:10px 14px;border:1px solid #d5d8d2;border-radius:999px;color:#20211f!important;text-decoration:none!important;font:600 13px/1.35 'IBM Plex Sans',Arial,sans-serif}
+html body main .ux8-quick a:first-child{background:#20211f;color:#fff!important;border-color:#20211f}
+.ux8-section{padding:26px 0;border-top:1px solid #deded9;margin:0!important;scroll-margin-top:85px}
+.ux8-section h2{font:700 clamp(25px,3.8vw,38px)/1.08 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.04em!important;margin:0 0 10px!important;color:#20211f!important}
+.ux8-eyebrow{font:600 11px/1.4 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:#565952;margin:0 0 8px}
+.ux8-section-intro{font:400 15px/1.5 'IBM Plex Sans',Arial,sans-serif!important;color:#565952!important;margin:0 0 16px}
+.ux8-mosaic{grid-template-columns:repeat(12,minmax(0,1fr));gap:10px}
+html body main .ux8-mosaic .ux8-card{min-height:0!important;grid-column:span 4}
+html body main .ux8-mosaic .ux8-card:first-child{grid-column:span 6}
+html body main .ux8-mosaic .ux8-card:nth-child(2){grid-column:span 6}
+html body main .ux8-mosaic .ux8-card .ux7-tile-copy{min-height:0!important;padding:clamp(17px,2.4vw,25px)!important;gap:11px}
+html body main .ux8-mosaic .ux8-card :is(h3,blockquote){font-size:clamp(22px,2.35vw,35px)!important;line-height:1.14!important}
+html body main .ux8-mosaic .ux8-card .ux7-byline{font-size:13px!important}
+.ux8-card blockquote a{text-decoration:none!important}
+.ux8-more{margin-top:12px}
+.ux8-more summary{cursor:pointer;list-style:none;padding:14px 0;display:flex;justify-content:space-between;font:600 15px/1.4 'IBM Plex Sans',Arial,sans-serif;border-bottom:1px solid #deded9}
+.ux8-more summary::-webkit-details-marker{display:none}
+.ux8-more[open] summary span{transform:rotate(45deg)}
+.ux8-more .ux8-mosaic{margin-top:10px}
+.ux8-analysis-link{margin:12px 0 0;font:600 13px/1.4 'IBM Plex Sans',Arial,sans-serif}
+.ux8-theme-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+html body main .ux8-theme-grid .ux7-tile{min-height:0!important}
+html body main .ux8-theme-grid :is(h3,blockquote){font-size:clamp(22px,2.5vw,31px)!important}
+.ux8-door-grid,.ux8-author-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+html body main .ux8-door,html body main .ux8-author{background:#f2f3ef!important;color:#20211f!important;padding:17px!important;text-decoration:none!important}
+.ux8-door{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px}
+.ux8-door-num{font:600 11px 'IBM Plex Mono',monospace;color:#565952}
+.ux8-door strong,.ux8-author strong{display:block;font:650 clamp(17px,2.2vw,22px)/1.15 'Space Grotesk',Arial,sans-serif}
+.ux8-door small{display:block;margin-top:4px;font:400 13px/1.4 'IBM Plex Sans',Arial,sans-serif;color:#565952}
+.ux8-author{display:flex;flex-direction:column;gap:8px}
+.ux8-author .ux8-monogram{font:700 33px/1 'Space Grotesk',Arial,sans-serif;letter-spacing:-.05em}
+.ux8-author span:not(.ux8-monogram){font:400 13px/1.4 'IBM Plex Sans',Arial,sans-serif;color:#565952}
+.ux8-author small{margin-top:auto;font:600 12px/1.4 'IBM Plex Sans',Arial,sans-serif}
+.ux8-news{padding-bottom:10px}
+html body.ux8-home .ux7-explore{margin:0 0 18px}
+html body.ux8-home .ux7-main{padding-bottom:20px!important}
+@media(max-width:900px){.ux8-mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}html body main .ux8-mosaic .ux8-card{grid-column:span 1}html body main .ux8-mosaic .ux8-card:first-child,html body main .ux8-mosaic .ux8-card:nth-child(2){grid-column:span 1}.ux8-door-grid,.ux8-author-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){html body.ux8-home .ux7-main{padding:14px 16px 18px!important}.ux8-section{padding:20px 0}.ux8-mosaic,.ux8-theme-grid{display:grid;grid-template-columns:1fr;gap:8px}.ux8-door-grid{grid-template-columns:1fr;gap:6px}.ux8-author-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ux8-author,.ux8-door{padding:13px!important}.ux8-quick{gap:6px}.ux8-quick a{font-size:12px!important;padding:8px 10px!important}html body main .ux8-mosaic .ux8-card :is(h3,blockquote){font-size:clamp(22px,5.5vw,29px)!important}html body main .ux8-mosaic .ux8-card .ux7-tile-copy{padding:17px!important}.ux8-section .ux7-section-heading{gap:4px;margin-bottom:10px}.ux8-section .ux7-section-heading a{font-size:13px!important}}
 </style>
