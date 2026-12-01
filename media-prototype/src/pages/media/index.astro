@@ -8,6 +8,7 @@ import MediaFooter from '../../components/MediaFooter.astro';
 import MediaHeader from '../../components/MediaHeader.astro';
 const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)).sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
 const {featured,latest}=selectHomeArticles(articles);
+const selection=[...(featured?[featured]:[]),...latest];
 // Les Regards croisés figés sous réserves restent distincts du registre des fictions définitives.
 const previewAnalyses=siteSettings.environment==='preview'&&!siteSettings.indexable
  ? articles.filter(a=>a.data.format==='regard-croise'&&a.data.statut_editorial==='prepublication'&&a.data.autorisation_publication==='preproduction_uniquement') : [];
@@ -23,7 +24,7 @@ const cycleLabel=publicCycleLabel;
 <!doctype html>
 <html lang="fr"><head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/>
-<meta name="sda-preproduction-revision" content="terrains-arbitrage-v10-20261112"/>
+<meta name="sda-preproduction-revision" content="ux-v7-mosaique-v01-20261201"/>
 <meta name="sda-home-selection" content={homeRevision}/>
 <title>Scènes d’Arbitrage — Les décisions qui font l’économie</title>
 <meta name="description" content="La fiction pour explorer. L’analyse pour comprendre. Découvrez les arbitrages économiques à travers Reportages, Interviews, Décryptages et Le fond du problème."/>
@@ -39,42 +40,33 @@ html body.media-home .sda-v5-family a.sda-taxonomy-pair:focus-visible{outline:2p
 html body.media-home .sda-v6-perspective-card .sda-v6-perspective-title{font-size:clamp(17px,1.65vw,20px)!important;font-weight:650!important;line-height:1.3!important;letter-spacing:0!important;text-transform:none!important}
 html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12px/1.4 'IBM Plex Sans',Arial,sans-serif!important;margin:3px 0 9px!important}
 </style></head>
-<body class="media-home">
+<body class="media-home ux7-home">
 <a class="skip" href="#contenu">Aller au contenu</a><MediaHeader active="accueil"/>
-<main class="sda-v5-home" id="contenu">
+<main class="sda-v5-home ux7-main" id="contenu">
 <section class="sda-v5-intro" aria-labelledby="home-title">
 <p class="sda-v5-eyebrow">LE MÉDIA DES DÉCISIONS ÉCONOMIQUES</p>
 <h1 id="home-title">Des histoires pour comprendre ce que choisir veut dire.</h1>
 <p>La fiction pour explorer. L’analyse pour comprendre.</p>
 </section>
-<section class="sda-v5-hero" aria-label="Sélection de la rédaction">
-<div class="sda-v5-feature"><p class="sda-v5-label">À LA UNE · SÉLECTION ÉDITORIALE</p>
-{featured ? <>
-<h2><a data-home-selection="featured" href={urlOf(featured.id)}>{featured.data.title}</a></h2>
-{featured.data.summary&&<p>{featured.data.summary}</p>}
-<a class="sda-v5-link sda-v5-dark-cta" href={urlOf(featured.id)}>Découvrir l’article <span aria-hidden="true">↗</span></a>
-</> : <>
-<h2>Les décisions derrière les apparences.</h2><p>Les premières publications seront proposées ici dès leur mise à disposition.</p>
-<a class="sda-v5-link sda-v5-dark-cta" href="/media/cycles/">Explorer les terrains <span aria-hidden="true">↗</span></a>
-</>}
-</div>
-<aside class="sda-v5-hero-aside"><p class="sda-v5-label">POUR PROLONGER LA LECTURE</p>
-{heroConversation ? <>
-<h3>{heroConversation.title}</h3>
-<p>{cycleLabel(heroConversation.cycle)} · {heroConversation.count} publication{heroConversation.count>1?'s':''} disponible{heroConversation.count>1?'s':''}</p>
-<a class="sda-v5-link" href={heroConversation.url}>Explorer le sujet <span aria-hidden="true">↗</span></a>
-</> : <>
-<h3>Explorer par grande question</h3><p>Les grandes questions apparaissent dès leur première publication.</p>
-<a class="sda-v5-link" href="/media/cycles/">Découvrir les terrains <span aria-hidden="true">↗</span></a>
-</>}
-</aside></section>
-<section class="sda-v5-section" aria-labelledby="home-latest">
-<div class="sda-v5-section-head"><div><p class="sda-v5-label">SÉLECTION DE LA RÉDACTION</p><h2 id="home-latest">Des lectures pour commencer</h2></div><a class="sda-v5-link" href="/media/publications/">Toutes les publications <span aria-hidden="true">↗</span></a></div>
-{latest.length ? <div class="sda-v5-articles">{latest.map(a=><article class="sda-v5-article-card">
-<p class="sda-v5-label">{genreLabel(a)}</p><h3><a data-home-selection="latest" href={urlOf(a.id)}>{a.data.title}</a></h3>
-{a.data.summary&&<p>{a.data.summary}</p>}
-<div class="sda-v5-card-footer"><span>{perspectiveLabel(a)||cycleLabel(a.data.cycle)}</span><a href={urlOf(a.id)}>Lire ↗</a></div>
-</article>)}</div> : <p>Les premières publications apparaîtront ici dès leur mise en ligne.</p>}
+<section class="ux7-selection" aria-labelledby="home-latest">
+ <div class="ux7-section-heading"><h2 id="home-latest">À la une</h2><a href="/media/publications/">Toutes les publications <span aria-hidden="true">↗</span></a></div>
+ <div class="ux7-mosaic">
+ {selection.map((a,index)=>{
+   const format=publicGenreLabel(a.data);
+   const photo=!!a.data.hero_image&&a.data.affichage_accueil!=='titre'&&(index===0||index===3||a.data.affichage_accueil==='photo');
+   const variant=index===0?'lead':photo?'photo':'text';
+   return <article class={`ux7-tile ux7-${variant} ux7-tone-${index%4}`} data-ux7-card={variant}>
+    {photo&&<img class="ux7-photo-image" src={a.data.hero_image!} alt={String(a.data.image_alt??a.data.seo?.image_alt??'')} loading={index===0?'eager':'lazy'} decoding="async"/>}
+    <div class="ux7-tile-copy">
+     <p class="ux7-kicker">{format} <span aria-hidden="true">/</span> {cycleLabel(a.data.cycle)}</p>
+     <h3><a data-home-selection={index===0?'featured':'latest'} href={urlOf(a.id)}>{a.data.title}</a></h3>
+     {index===0&&a.data.summary&&<p class="ux7-deck">{a.data.summary}</p>}
+     <div class="ux7-byline">{a.data.signature_auteur&&<span>{a.data.signature_auteur}</span>}<span aria-hidden="true">↗</span></div>
+    </div>
+   </article>;
+ })}
+ </div>
+ {!selection.length&&<p>Les premières publications apparaîtront ici dès leur mise à disposition.</p>}
 </section>
 {previewAnalyses.length>0&&<section class="sda-v5-section" aria-labelledby="home-analyses">
 <div class="sda-v5-section-head"><div><p class="sda-v5-label">ANALYSES DE SITUATIONS RÉELLES</p><h2 id="home-analyses">Le fond du problème</h2></div><a class="sda-v5-link" href="/media/regards-croises/">Toutes les analyses <span aria-hidden="true">↗</span></a></div>
@@ -84,6 +76,7 @@ html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12
 <div class="sda-v5-card-footer"><span>Regard croisé</span><a href={urlOf(a.id)}>Lire ↗</a></div>
 </article>)}</div>
 </section>}
+<details class="ux7-explore"><summary>Explorer par thème <span aria-hidden="true">+</span></summary>
 <section class="sda-v5-explore" aria-labelledby="home-cycles">
 <div class="sda-v5-section-head"><div><p class="sda-v5-label">SIX GRANDS UNIVERS · VINGT TERRAINS D’ARBITRAGE</p><h2 id="home-cycles">Explorer l’économie, terrain par terrain</h2></div><a class="sda-v5-link" style="color:#eee!important" href="/media/cycles/">Voir les vingt terrains ↗</a></div>
 <div class="sda-v5-families">{cycleFamilies.map(family=><section class="sda-v5-family" aria-label={publicFamilyLabel(family.id)}>
@@ -110,8 +103,45 @@ html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12
 <span class="sda-v5-label sda-v6-perspective-title">{entry.label}</span><small class="sda-taxonomy-subtitle" data-perspective-domain={code}>{readings[code]}</small><span class="sda-v6-perspective-description">{entry.description}</span>
 </a>)}</div>
 </section>
+</details>
 <aside class="sda-v5-bottom"><div><h2>Un média qui s’enrichit chaque semaine.</h2><p>Retrouvez les nouvelles publications et parcourez les terrains d’arbitrage sans changer vos repères.</p></div><a class="sda-v5-link" href="/media/publications/">Explorer le catalogue ↗</a></aside>
 </main><MediaFooter/></body></html>
 <style is:global>
 @media(min-width:761px){html body .sda-v5-analysis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<style is:global>
+html body.ux7-home{background:#f6f3eb!important;color:#201f1e!important}
+html body.ux7-home .ux7-main{max-width:1280px!important;width:100%!important;padding:clamp(16px,4vw,48px)!important;margin:0 auto!important;box-sizing:border-box}
+html body.ux7-home .sda-v5-intro{padding:clamp(20px,4vw,48px) 0!important;margin:0 0 24px!important;border-bottom:1px solid #201f1e!important;background:transparent!important}
+html body.ux7-home .sda-v5-intro h1{max-width:900px!important;font:700 clamp(36px,6.6vw,82px)/.99 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.055em!important;color:#201f1e!important}
+html body.ux7-home .sda-v5-intro p{color:#4b4945!important}
+.ux7-section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.ux7-section-heading h2{font:700 clamp(22px,3vw,34px)/1.2 'Space Grotesk',Arial,sans-serif!important;margin:0!important;letter-spacing:-.04em}
+.ux7-section-heading a{color:#201f1e!important;font:600 14px/1.4 'IBM Plex Sans',Arial,sans-serif!important;text-underline-offset:3px}
+.ux7-mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;align-items:stretch}
+.ux7-tile{position:relative;display:flex;flex-direction:column;grid-column:span 4;min-width:0;min-height:240px;background:#272827;color:#fff;overflow:hidden}
+.ux7-tile.ux7-lead{grid-column:span 8;min-height:390px}
+.ux7-tile.ux7-photo{grid-column:span 8}
+.ux7-tile.ux7-tone-0{background:#242522;color:#fff}
+.ux7-tile.ux7-tone-1{background:#f1c74c;color:#242522}
+.ux7-tile.ux7-tone-2{background:#386458;color:#fff}
+.ux7-tile.ux7-tone-3{background:#e8dfd0;color:#242522}
+.ux7-photo-image{display:block;width:100%;height:clamp(160px,24vw,300px);object-fit:cover}
+.ux7-tile-copy{display:flex;flex:1;flex-direction:column;gap:12px;padding:clamp(16px,2.4vw,28px)}
+.ux7-kicker{font:600 11px/1.4 'IBM Plex Mono',monospace!important;text-transform:uppercase;letter-spacing:.055em;margin:0!important;color:inherit!important}
+.ux7-tile h3{margin:0!important;font:700 clamp(24px,3vw,40px)/1.08 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.04em!important;overflow-wrap:anywhere}
+.ux7-lead h3{font-size:clamp(30px,4vw,54px)!important}
+.ux7-tile h3 a{color:inherit!important;text-decoration:none!important}
+.ux7-tile h3 a:hover{text-decoration:underline!important;text-underline-offset:.14em}
+.ux7-tile h3 a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.ux7-deck{font:400 16px/1.5 'IBM Plex Sans',Arial,sans-serif!important;color:inherit!important;margin:0!important}
+.ux7-byline{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px;border-top:1px solid currentColor;font:600 13px/1.5 'IBM Plex Sans',Arial,sans-serif!important}
+.ux7-explore{border-top:1px solid #201f1e;margin-top:30px}
+.ux7-explore>summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font:700 clamp(20px,3vw,30px)/1.2 'Space Grotesk',Arial,sans-serif!important;list-style:none}
+.ux7-explore>summary::-webkit-details-marker{display:none}
+.ux7-explore[open]>summary span{transform:rotate(45deg)}
+.ux7-explore>summary:focus-visible{outline:2px solid #201f1e;outline-offset:3px}
+@media(max-width:900px){.ux7-mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}.ux7-tile{grid-column:span 1}.ux7-tile.ux7-lead,.ux7-tile.ux7-photo{grid-column:span 2}}
+@media(max-width:560px){.ux7-mosaic{display:flex;flex-direction:column;gap:8px}.ux7-tile,.ux7-tile.ux7-lead{min-height:0}.ux7-tile h3{font-size:26px!important}.ux7-lead h3{font-size:32px!important}.ux7-tile-copy{min-height:160px}.ux7-photo-image{height:190px}}
 </style>
