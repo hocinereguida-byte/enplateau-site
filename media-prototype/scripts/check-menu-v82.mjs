@@ -1,0 +1,35 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const read=p=>fs.readFileSync('dist/media/'+p+'index.html','utf8');
+for(const p of ['', 'publications/', 'punchlines/', 'conversations/', 'lectures/', 'auteurs/', 'articles/industrie/ind-c1-cst-01-brouillon/', 'recherche/']){
+ const html=read(p);
+ assert(html.includes('id="ux82-menu"'),'Menu mobile absent : '+p);
+ assert(html.includes('aria-controls="ux82-menu"'),'Commande du menu absente : '+p);
+ assert(html.includes('href="/media/recherche/"'),'Recherche transversale absente : '+p);
+ const menu=html.match(/<dialog\b[^>]*id="ux82-menu"[^>]*>([\s\S]*?)<\/dialog>/)?.[1];
+ assert(menu,'Panneau de navigation absent : '+p);
+ const panels=[...menu.matchAll(/data-ux82-panel="([^"]+)"/g)].map(m=>m[1]);
+ assert.equal(new Set(panels).size,11,'Panneaux manquants ou dupliqués');
+ for(const name of ['main','formats','sectors','angles','authors'])assert(panels.includes(name),'Panneau absent : '+name);
+ for(const m of menu.matchAll(/data-ux82-go="([^"]+)"/g))assert(panels.includes(m[1]),'Destination interne inconnue : '+m[1]);
+ assert.equal([...menu.matchAll(/class="ux82-row ux82-author-row"/g)].length,6);
+ assert(!/<img\b/i.test(menu),'Photographie dans le menu');
+ for(const m of menu.matchAll(/href="(\/media\/[^"]*)"/g)){
+  const route=m[1].split(/[?#]/)[0];
+  assert(fs.existsSync('dist'+route+'index.html'),'Lien mobile rompu : '+route);
+ }
+}
+const search=read('recherche/');
+assert(search.includes('name="robots" content="noindex,nofollow"'),'Indexation interdite');
+const items=[...search.matchAll(/data-search-entry="([^"]+)"/g)].map(m=>m[1]);
+assert.equal(new Set(items).size,items.length,'Résultats dupliqués');
+for(const type of ['article','punchline','recueil','sujet','auteur']){
+ assert(items.some(x=>x.startsWith(type+'|')),'Catégorie absente : '+type);
+ assert(search.includes('data-search-kind="'+type+'"'),'Filtre absent : '+type);
+}
+const corpus=JSON.parse(fs.readFileSync('../content/punchlines/preprod.json','utf8')).items;
+assert.equal(items.filter(x=>x.startsWith('punchline|')).length,corpus.length,'Corpus Punchlines incomplet');
+assert.equal(items.filter(x=>x.startsWith('recueil|')).length,new Set(corpus.map(x=>x.articleId)).size,'Recueils incomplets');
+assert.equal(items.filter(x=>x.startsWith('auteur|')).length,6);
+assert(!read('conversations/').includes('id="conversation-search"'),'Filtre sectoriel historique altéré');
+console.log('V8.2 : menu mobile, routes, cinq catégories de recherche et garde-fous vérifiés.');
