@@ -12,7 +12,7 @@ const perspective=p.angleStatus==='valide'&&p.angleId?perspectiveOf(article.data
 ---
 <article class:list={['pl83-card',hero&&'pl83-hero']} id={legacyAnchor(p)} data-punchline={p.key} data-permanent-id={id} data-author={p.author} data-article-id={p.articleId} data-priority={p.priority} data-sector={cycle} data-subject={article.data.cycle+'_'+subject} data-perspective={perspective} data-search-text={[p.text,p.author,collectionTitles[p.articleId],article.data.title,publicCycleLabel(cycle),conversations[article.data.cycle]?.[subject],perspective&&publicPerspectiveLabel(perspective)].filter(Boolean).join(' ')} data-share-url={href}>
  <div class="pl83-marker" aria-hidden="true"></div>
- {hero&&<p class="pl83-label">La pensée du moment</p>}
+ {hero&&<p class="pl83-label pl83-moment-label">La pensée du moment</p>}
  <blockquote class:list={[p.text.length>190?'pl83-long':p.text.length<90?'pl83-short':'']}>{p.text}</blockquote>
  <div class="pl83-byline"><a href={authorUrl(p.author)}>{p.author}</a><div class="pl83-actions">
  <button type="button" data-pl83-action="save" aria-pressed="false" aria-label="Conserver cette Punchline" title="Conserver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
