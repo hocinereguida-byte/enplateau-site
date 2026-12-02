@@ -33,7 +33,7 @@ const feed=composeHomeV8([
 ]);
 const formatCount=new Set(feed.map(item=>item.format)).size;
 const firstCount=Math.min(feed.length,Math.max(6,formatCount));
-const collectionOf=(id:string)=>({id,title:collectionTitles[id]??articleById.get(id)?.data.title??id,author:punchlines.find(p=>p.articleId===id)?.author??'',count:punchlines.filter(p=>p.articleId===id).length});
+const collectionOf=(id:string)=>({id,title:collectionTitles[id]??articleById.get(id)?.data.title??id,author:[...new Set(punchlines.filter(p=>p.articleId===id).map(p=>p.author))].length>1?[...new Set(punchlines.filter(p=>p.articleId===id).map(p=>p.author))].length+' signatures':punchlines.find(p=>p.articleId===id)?.author??'',count:punchlines.filter(p=>p.articleId===id).length});
 const collections=plan.collectionIds.map(collectionOf);
 const themeId=plan.themeId??'';
 const themeArticle=themeId?articleById.get(themeId):undefined;
