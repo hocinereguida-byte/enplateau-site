@@ -1,0 +1,29 @@
+---
+import {getPunchlineLibrary} from '../../../../lib/punchline-library';
+import {articleStyle} from '../../../../lib/article-style';
+import {authorUrl} from '../../../../lib/authors';
+import {urlOf,publicGenreLabel,publicCycleLabel} from '../../../../lib/editorial';
+import MediaHeader from '../../../../components/MediaHeader.astro';
+import MediaFooter from '../../../../components/MediaFooter.astro';
+import PunchlineCard from '../../../../components/PunchlineCardV83.astro';
+import PunchlineActions from '../../../../components/PunchlineActionsV83.astro';
+export async function getStaticPaths(){
+ const {collections}=await getPunchlineLibrary();
+ return collections.map(c=>({params:{article:c.id},props:{c}}));
+}
+const {c}=Astro.props;
+const entries=[...c.entries].sort((a,b)=>Number(b.priority==='prioritaire')-Number(a.priority==='prioritaire'));
+---
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>{c.title} — Recueil | Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/></head>
+<body><MediaHeader/><main id="contenu" class="shell pl83-collection-page"><p class="micro"><a href="/media/punchlines/#recueils-title">Les recueils</a> / {c.author}</p>
+<header class="pl83-cover"><p class="micro">RECUEIL · {publicCycleLabel(c.article.data.cycle)}</p><h1>{c.title}</h1><a href={authorUrl(c.author)}>{c.author}</a><p>{entries.length} pensées · Signature journalistique fictive</p></header>
+<section class="pl83-origin"><p class="micro">L’histoire à l’origine du recueil · {publicGenreLabel(c.article.data)}</p><h2><a href={urlOf(c.id)}>{c.article.data.title} ↗</a></h2></section>
+<section aria-label="Les pensées du recueil"><div class="pl83-collection-grid">{entries.map((p,i)=><div class:list={['pl83-wrap',i%2===1&&'pl83-white']}><PunchlineCard p={p} article={c.article}/></div>)}</div></section><nav class="pl83-next"><a class="ux7-chip" href="/media/punchlines/#recueils-title">Tous les recueils ↗</a><a class="ux7-chip" href="/media/punchlines/">Toutes les Punchlines ↗</a></nav>
+</main><MediaFooter/><PunchlineActions/>
+<style is:global>
+html body main.pl83-collection-page{max-width:1020px!important;margin:auto;padding:clamp(18px,4vw,36px)!important}
+html body main .pl83-cover{background:#f1c74c!important;color:#20211f!important;padding:clamp(20px,4vw,42px);margin:18px 0}
+html body main .pl83-cover :is(h1,p,a){color:#20211f!important}
+.pl83-cover a{font-weight:600}.pl83-cover p:last-child{font-size:13px;margin:10px 0 0}.pl83-origin{padding:10px 0 24px}.pl83-origin h2{font:650 clamp(20px,3vw,30px)/1.2 'Space Grotesk',Arial,sans-serif}
+.pl83-collection-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pl83-wrap{display:flex;min-width:0}.pl83-wrap>.pl83-card{width:100%}html body main .pl83-white>.pl83-card{background:#fff!important;border-color:#deded9!important}html body main .pl83-white>.pl83-card .pl83-marker{background:#f1c74c}.pl83-next{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}@media(max-width:600px){.pl83-collection-grid{grid-template-columns:1fr}}
+</style></body></html>
