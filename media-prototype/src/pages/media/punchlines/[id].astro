@@ -1,0 +1,18 @@
+---
+import {getPunchlineLibrary} from '../../../lib/punchline-library';
+import {punchlineId,collectionUrl} from '../../../lib/punchline-identities';
+import {articleStyle} from '../../../lib/article-style';
+import {collectionTitles} from '../../../lib/punchline-collections';
+import MediaHeader from '../../../components/MediaHeader.astro';
+import MediaFooter from '../../../components/MediaFooter.astro';
+import PunchlineCard from '../../../components/PunchlineCardV83.astro';
+import PunchlineActions from '../../../components/PunchlineActionsV83.astro';
+export async function getStaticPaths(){
+ const {entries,articles}=await getPunchlineLibrary();
+ return entries.map(p=>({params:{id:punchlineId(p)},props:{p,article:articles.get(p.articleId)}}));
+}
+const {p,article}=Astro.props;
+---
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>{p.author} — Punchline | Scènes d’Arbitrage</title><meta name="description" content={p.text}/><meta property="og:type" content="article"/><meta property="og:title" content={'Une pensée de '+p.author}/><meta property="og:description" content={p.text}/><style is:inline set:html={articleStyle}/></head>
+<body><MediaHeader/><main id="contenu" class="shell pl83-detail"><p class="micro"><a href="/media/punchlines/">Punchlines</a> / Une pensée</p><h1>Une pensée de {p.author}</h1><p class="pl83-note">Signature journalistique fictive.</p><PunchlineCard p={p} article={article} standalone={true}/><nav class="pl83-next" aria-label="Poursuivre la lecture"><a class="ux7-chip" href={collectionUrl(p.articleId)}>Lire le recueil ↗</a><a class="ux7-chip" href="/media/punchlines/">Découvrir d’autres pensées ↗</a></nav></main><MediaFooter/><PunchlineActions/>
+<style is:global>html body main.pl83-detail{max-width:760px!important;margin:auto;padding:clamp(18px,4vw,36px)!important}.pl83-next{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.pl83-note{font-size:13px;color:#565952}</style></body></html>
