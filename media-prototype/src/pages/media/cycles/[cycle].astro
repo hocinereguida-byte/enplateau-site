@@ -1,80 +1,118 @@
 ---
 import { getCollection } from 'astro:content';
 import { formatOf as uxFormatOf } from '../../../lib/editorial-formats.mjs';
-import { isPublic, validClassification, urlOf, conversations, publicPerspectiveLabel, publicGenreLabel, publicationInstant, cycleCatalogue, cycleBriefs, publicCycleLabel, publicCycleTechnicalLabel, publicCycleScope, cycleFamilies, publicFamilyLabel, publicConversationContextLabels } from '../../../lib/editorial';
+import { isPublic, validClassification, urlOf, conversations, publicPerspectiveLabel, publicGenreLabel, publicationInstant, cycleCatalogue, cycleBriefs, publicCycleLabel, publicCycleTechnicalLabel, publicCycleScope, cycleFamilies, publicFamilyLabel, publicContextLabel, perspectiveOf, canonicalCycleCode } from '../../../lib/editorial';
+import { displayedAuthor, canonicalAuthor, authorUrl, authorSlug, authorStyle } from '../../../lib/authors';
+import { getPunchlineLibrary } from '../../../lib/punchline-library';
+import { punchlineUrl, collectionUrl } from '../../../lib/punchline-identities';
+import { groupCycleArticles, alternateArticles, allowedAnalysis, isAnalysis } from '../../../lib/cycle-composition-v85.mjs';
 import { articleStyle } from '../../../lib/article-style';
 import MediaFooter from '../../../components/MediaFooter.astro';
 import MediaHeader from '../../../components/MediaHeader.astro';
+import PunchlineCard from '../../../components/PunchlineCardV83.astro';
+import PunchlineActions from '../../../components/PunchlineActionsV83.astro';
 export function getStaticPaths(){return cycleCatalogue.map(({code:cycle})=>({params:{cycle}}));}
 const {cycle}=Astro.params;
-const sourceCycle=cycle==='numerique'?'numerique-telecom':cycle;
-const items=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)&&(a.data.cycle===cycle||a.data.cycle===sourceCycle)).sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
+const items=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)&&canonicalCycleCode(a.data.cycle)===cycle&&allowedAnalysis(a)).sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
+const itemIds=new Set(items.map(a=>a.id));
 const cycleName=publicCycleLabel(cycle);
-const cycleScope=publicCycleScope(cycle);
+const technical=publicCycleTechnicalLabel(cycle);
+const scope=publicCycleScope(cycle);
 const family=cycleFamilies.find(f=>f.codes.some(code=>code===cycle));
 const familyLabel=family?publicFamilyLabel(family.id):null;
 const brief=cycleBriefs[cycle];
-const conv=Object.entries(conversations[sourceCycle]||{}).map(([code,title])=>{
- const matching=items.filter(a=>a.data.conversation===code);
- return {code,title,items:matching,contextLabels:publicConversationContextLabels(sourceCycle,matching)};
-}).filter(x=>x.items.length>0);
-const labelGenre=(a:any)=>publicGenreLabel(a.data).toLocaleUpperCase('fr-FR')+(a.data.format==='regard-croise'?' · ANALYSE JOURNALISTIQUE':' · FICTION SATIRIQUE');
+const library=await getPunchlineLibrary();
+const collections=library.collections.filter(c=>itemIds.has(c.id));
+const quotes=library.entries.filter(p=>itemIds.has(p.articleId));
+const opening=quotes.find(p=>p.priority==='prioritaire')??quotes[0];
+const authorOf=(a:any)=>canonicalAuthor(displayedAuthor(a.data)??'');
+const groups=groupCycleArticles(items);
+const signatures=[...new Set([...items.filter(a=>!isAnalysis(a)).map(authorOf),...quotes.map(p=>canonicalAuthor(p.author))])].filter(a=>authorStyle[authorSlug(a)]);
+const fictions=items.filter(a=>!isAnalysis(a));
+const perspectives=[...new Set(fictions.map(a=>perspectiveOf(a.data)).filter(Boolean))];
+const formats=[...new Set(fictions.map(a=>uxFormatOf(a.data)).filter(Boolean))];
+const formatNames={'sur-le-terrain':'Reportages','petit-entretien':'Interviews','grand-entretien-approfondi':'Décryptages'};
+const filterEnabled=fictions.length>=5&&(perspectives.length>1||formats.length>1);
+const subjectHref=(g:any)=>'/media/cycles/'+g.cycle+'/conversations/'+g.code+'/';
+const methodHref='/media/institution/notre-methode/';
 ---
-<!doctype html>
-<html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/>
-<title>{cycleName} — Scènes d’Arbitrage</title>
-<meta name="description" content={cycleScope+' — '+(brief?.ambition??'Explorer les décisions et les arbitrages économiques')}/>
-<style is:inline set:html={articleStyle}/>
-<style is:global>
-.sda-v5-cycle-intro{padding:35px 0 37px;border-bottom:1px solid #ddd8ce;display:grid;grid-template-columns:1.3fr .7fr;gap:44px;align-items:end}
-.sda-v5-cycle-intro h1{font-size:clamp(44px,5.4vw,69px)!important;line-height:1.1!important;letter-spacing:-.05em!important;margin:10px 0 17px!important}
-.sda-v5-cycle-intro .lead{font-size:17px!important;line-height:1.6!important;max-width:690px}
-.sda-v5-cycle-overview{background:#e9e4da;padding:22px;border-left:3px solid #b94e39;font:15px/1.6 'IBM Plex Sans',sans-serif;color:#5d5951}
-.sda-v5-cycle-overview p{margin:7px 0 0}
-.sda-v5-cycle-group{margin-top:42px}
-.sda-v5-cycle-group h2{font-size:clamp(29px,3vw,40px)!important;margin:9px 0 18px!important}
-.sda-v5-cycle-kicker{font:700 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#b94e39}
-.sda-v5-cycle-conversations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.sda-v5-cycle-conv{background:#fffefa;border:1px solid #ded8ce;padding:25px;display:flex;flex-direction:column;min-height:188px}
-.sda-v5-cycle-conv h3{font-size:clamp(24px,2.5vw,32px)!important;line-height:1.2;margin:10px 0 12px!important}
-.sda-v5-cycle-conv h3 a{text-decoration:none}
-.sda-v5-cycle-conv footer{margin-top:auto;color:#625e55;font-size:12px;display:flex;justify-content:space-between;padding-top:15px;border-top:1px solid #ddd8ce}
-.sda-v5-cycle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.sda-v5-cycle-article{background:#fffefa;border:1px solid #ded8ce;padding:22px;display:flex;flex-direction:column;min-height:250px}
-.sda-v5-cycle-article h3{font-size:clamp(22px,2.2vw,29px)!important;line-height:1.19!important;margin:13px 0!important}
-.sda-v5-cycle-article h3 a{text-decoration:none}
-.sda-v5-cycle-article p:not(.sda-v5-cycle-kicker){font:13px/1.55 'IBM Plex Sans',sans-serif;color:#68645d}
-.sda-v5-cycle-article footer{margin-top:auto;padding-top:12px;border-top:1px solid #ddd8ce;display:flex;justify-content:space-between;gap:8px;font:12px/1.4 'IBM Plex Sans',sans-serif}
-.sda-v5-cycle-empty{background:#fffefa;border:1px solid #ded8ce;padding:28px;color:#666159}
-.sda-v5-cycle-link{font-size:13px;text-underline-offset:4px}
-@media(max-width:950px){.sda-v5-cycle-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sda-v5-cycle-intro{grid-template-columns:1fr;gap:15px}}
-@media(max-width:650px){.sda-v5-cycle-intro{padding:18px 0 27px}.sda-v5-cycle-intro h1{font-size:clamp(39px,10vw,51px)!important}.sda-v5-cycle-conversations,.sda-v5-cycle-grid{grid-template-columns:1fr}.sda-v5-cycle-article{min-height:0}.sda-v5-cycle-conv{min-height:0}}
-.sda-v5-cycle-technical{font:500 13px/1.45 'IBM Plex Sans',Arial,sans-serif;color:#777168;margin:0 0 15px}
-</style></head>
-<body>
-<a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/>
-<main class="shell" id="contenu">
-<nav class="kicker" aria-label="Fil d’Ariane"><a href="/media/">Accueil</a> / <a href="/media/cycles/">Là où ça se joue</a> / {familyLabel&&<>{familyLabel} / </>}{cycleName}</nav>
-<header class="sda-v5-cycle-intro">
-<div><p class="sda-v5-cycle-kicker">{familyLabel??'LÀ OÙ ÇA SE JOUE'}</p>
-<h1>{cycleName}</h1><p class="sda-taxonomy-subtitle sda-taxonomy-page" data-cycle-domain={cycle}>{publicCycleTechnicalLabel(cycle)}</p><p class="sda-v5-cycle-technical">{cycleScope}</p><p class="lead">{brief?.ambition}</p>
-<p class="sda-v5-cycle-kicker">{items.length ? items.length+' PUBLICATION'+(items.length>1?'S':'')+' DISPONIBLE'+(items.length>1?'S':'') : 'EN PRÉPARATION'}</p></div>
-<div class="sda-v5-cycle-overview"><p class="sda-v5-cycle-kicker">LES ARBITRAGES</p><p>{brief?.enjeux_et_arbitrages}</p></div>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="sda-cycle-revision" content="ux-v8.5"/>
+<title>{cycleName} — Scènes d’Arbitrage</title><meta name="description" content={scope+' — '+(brief?.ambition??'Explorer les décisions économiques')}/><style is:inline set:html={articleStyle}/></head>
+<body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/>
+<main id="contenu" class="shell cy85" data-cycle-page={cycle}>
+<nav class="cy85-breadcrumb" aria-label="Fil d’Ariane"><a href="/media/">Accueil</a> / <a href="/media/cycles/">Là où ça se joue</a>{familyLabel&&<> / {familyLabel}</>}</nav>
+<header class="cy85-intro">
+ <p class="cy85-kicker">{familyLabel??'LÀ OÙ ÇA SE JOUE'}</p><h1>{cycleName}</h1>
+ <p class="sda-taxonomy-subtitle sda-taxonomy-page" data-cycle-domain={cycle}>{technical}</p>
+ <p class="cy85-lead">{brief?.ambition}</p>
+ <details class="cy85-scope"><summary>Le périmètre du secteur</summary><p>{scope}</p><p>{brief?.enjeux_et_arbitrages}</p></details>
+ {items.length>0&&<div class="cy85-metrics"><span><strong>{items.length}</strong> publication{items.length!==1?'s':''}</span><span><strong>{groups.length}</strong> sujet{groups.length!==1?'s':''}</span>{quotes.length>0&&<span><strong>{quotes.length}</strong> pensées</span>}{collections.length>0&&<span><strong>{collections.length}</strong> recueil{collections.length!==1?'s':''}</span>}</div>}
+ <nav class="cy85-quick" aria-label="Explorer ce secteur">{opening&&<a href="#cy85-opening">Découvrir ↓</a>}{groups.length>0&&<a href="#cycle-conversations">Les sujets ↓</a>}{collections.length>0&&<a href="#cy85-recueils">Les recueils ↓</a>}{signatures.length>0&&<a href="#cy85-signatures">Les signatures ↓</a>}</nav>
 </header>
-{conv.length>0&&<section class="sda-v5-cycle-group" aria-labelledby="cycle-conversations">
-<p class="sda-v5-cycle-kicker">LES QUESTIONS</p><h2 id="cycle-conversations">Les sujets qui fâchent</h2>
-<div class="sda-v5-cycle-conversations">{conv.map(c=><article class="sda-v5-cycle-conv">
-<p class="sda-v5-cycle-kicker">{c.contextLabels[0]??'À DÉCOUVRIR'}{c.contextLabels.length>1&&' · Autres cas de figure'}</p>
-<h3><a href={'/media/cycles/'+sourceCycle+'/conversations/'+c.code+'/'}>{c.title}</a></h3>
-<footer><span>{c.items.length} publication{c.items.length>1?'s':''}</span><a href={'/media/cycles/'+sourceCycle+'/conversations/'+c.code+'/'}>Explorer ↗</a></footer>
-</article>)}</div></section>}
-<section class="sda-v5-cycle-group" aria-labelledby="cycle-published">
-<p class="sda-v5-cycle-kicker">À DÉCOUVRIR</p><h2 id="cycle-published">À lire sur ce terrain</h2>
-{items.length ? <div class="sda-v5-cycle-grid">{items.map(a=><article class="sda-v5-cycle-article" data-ux-format={uxFormatOf(a.data)}>
-<p class="sda-v5-cycle-kicker">{labelGenre(a)}</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>
-{a.data.summary&&<p>{a.data.summary}</p>}
-<footer><span>{publicPerspectiveLabel(a.data.perspective_principale || a.data.lecture_principale || '') || 'Analyse documentée'}</span><a href={urlOf(a.id)}>Lire ↗</a></footer>
-</article>)}</div> : <div class="sda-v5-cycle-empty"><p>Les premières publications de ce terrain sont en préparation.</p><a class="sda-v5-cycle-link" href="/media/publications/">Découvrir les publications disponibles ↗</a></div>}
-</section>
-<section class="sda-v5-cycle-group" aria-label="Méthode"><p class="sda-v5-cycle-kicker">NOTRE MÉTHODE</p><h2>La fiction pour explorer. L’analyse pour comprendre.</h2><p class="lead">{brief?.approche_narrative}</p></section>
-</main><MediaFooter/></body></html>
+{opening&&<section class="cy85-section" id="cy85-opening" aria-labelledby="cy85-opening-title"><p class="cy85-kicker">LE SECTEUR EN QUELQUES MOTS</p><h2 id="cy85-opening-title">Une pensée pour commencer</h2><PunchlineCard p={opening} article={library.articles.get(opening.articleId)}/><a class="cy85-link" href={punchlineUrl(opening)}>Retrouver cette pensée ↗</a></section>}
+{groups.length>0&&<section class="cy85-section" aria-labelledby="cycle-conversations">
+ <p class="cy85-kicker">LES GRANDES QUESTIONS DU SECTEUR</p><h2 id="cycle-conversations">Les sujets qui fâchent</h2>
+ {groups.length>1&&<nav class="cy85-topicnav" aria-label="Accès rapide aux sujets">{groups.map((g,i)=><a href={'#cy85-topic-'+i}>{conversations[g.cycle]?.[g.code]}</a>)}</nav>}
+ {filterEnabled&&<details class="cy85-filters"><summary>Affiner les fictions <span aria-hidden="true">⌄</span></summary><div class="cy85-filter-row">{formats.length>1&&<label>Format<select id="cy85-format"><option value="">Tous les formats</option>{formats.map(f=><option value={f}>{formatNames[f]??f}</option>)}</select></label>}{perspectives.length>1&&<label>Point de vue<select id="cy85-perspective"><option value="">Toutes les perspectives</option>{perspectives.map(p=><option value={p}>{publicPerspectiveLabel(p)}</option>)}</select></label>}</div><p id="cy85-filter-status" role="status"></p></details>}
+ {groups.map((g,i)=><section class="cy85-topic" id={'cy85-topic-'+i} data-cycle-topic={g.code}>
+  <header class="cy85-topic-head"><h3><a href={subjectHref(g)}>{conversations[g.cycle]?.[g.code]}</a></h3><div class="cy85-topic-meta"><span>{g.items.length} publication{g.items.length!==1?'s':''}{g.contexts.length>1?' · '+g.contexts.length+' cas de figure':''}</span><a href={subjectHref(g)}>Explorer le sujet ↗</a></div></header>
+  {g.contexts.map(c=>{const fiction=alternateArticles(c.items.filter(a=>!isAnalysis(a)),a=>uxFormatOf(a.data),authorOf);const analyses=c.items.filter(isAnalysis);return <section class="cy85-context" data-cycle-context={c.code}>
+   <p class="cy85-kicker">CAS DE FIGURE</p><h4>{publicContextLabel(g.cycle,c.code)}</h4>
+   {fiction.length>0&&<div class="cy85-grid">{fiction.map((a,j)=><article class:list={['cy85-card',j===0&&'cy85-feature']} data-ux-format={uxFormatOf(a.data)} data-cycle-article={a.id} data-cycle-fiction="" data-format={uxFormatOf(a.data)} data-perspective={perspectiveOf(a.data)}>
+    <p class="cy85-kicker">{publicGenreLabel(a.data)} · FICTION SATIRIQUE</p><h5><a href={urlOf(a.id)}>{a.data.title}</a></h5>{j===0&&a.data.summary&&<p class="cy85-summary">{a.data.summary}</p>}
+    <footer><span>{authorOf(a)?<a href={authorStyle[authorSlug(authorOf(a))]?authorUrl(authorOf(a)):urlOf(a.id)}>{authorOf(a)}</a>:null}{perspectiveOf(a.data)&&<small>{publicPerspectiveLabel(perspectiveOf(a.data))}</small>}</span><a href={urlOf(a.id)} aria-label={'Lire : '+a.data.title}>Lire ↗</a></footer>
+   </article>)}</div>}
+   {analyses.length>0&&<div class="cy85-real"><p class="cy85-kicker">AU-DELÀ DE LA FICTION</p><h5 class="cy85-real-heading">Le fond du problème</h5>{analyses.map(a=><article class="cy85-card" data-ux-format="regard-croise" data-cycle-article={a.id} data-cycle-analysis=""><p class="cy85-kicker">REGARD CROISÉ · ANALYSE JOURNALISTIQUE</p><h5><a href={urlOf(a.id)}>{a.data.title}</a></h5><p class="cy85-summary">{a.data.summary}</p><footer><span>Analyse documentée</span><a href={urlOf(a.id)}>Lire ↗</a></footer></article>)}</div>}
+  </section>})}
+ </section>)}
+</section>}
+{collections.length>0&&<section class="cy85-section" aria-labelledby="cy85-recueils"><p class="cy85-kicker">LES PENSÉES AUTOUR DES DÉCISIONS</p><h2 id="cy85-recueils">À méditer</h2><div class="cy85-books">{collections.map(c=><a class="cy85-book" data-cycle-collection={c.id} href={collectionUrl(c.id)}><p class="cy85-kicker">{c.contributors.length>1?'RECUEIL COLLECTIF':'RECUEIL'} · {conversations[c.article.data.cycle]?.[c.article.data.conversation]}</p><strong>{c.title}</strong><p>{c.angleQuestion}</p><footer>{c.entries.length} pensées · {c.contributors.length>1?c.contributors.length+' signatures':c.contributors[0]?.author} ↗</footer></a>)}</div><a class="cy85-link" href="/media/punchlines/#recueils-title">Tous les recueils ↗</a></section>}
+{perspectives.length>1&&<section class="cy85-section" aria-labelledby="cy85-angles"><p class="cy85-kicker">CHANGER DE POINT DE VUE</p><h2 id="cy85-angles">Les angles morts</h2><div class="cy85-doors">{perspectives.map(p=><a href={'/media/lectures/'+p+'/'}><strong>{publicPerspectiveLabel(p)}</strong><small>Explorer ce regard dans le média ↗</small></a>)}</div></section>}
+{signatures.length>0&&<section class="cy85-section" aria-labelledby="cy85-signatures"><h2 id="cy85-signatures">Les signatures</h2><p>Les personnalités journalistiques fictives qui éclairent ce secteur.</p><div class="cy85-authors">{signatures.map(a=><a href={authorUrl(a)}><span aria-hidden="true">{a.split(' ').map(w=>w[0]).join('')}.</span><strong>{a}</strong><small>{authorStyle[authorSlug(a)].description}</small></a>)}</div></section>}
+{!items.length&&!quotes.length&&<p class="cy85-empty">Découvrez les questions économiques déjà explorées dans le média. <a href="/media/publications/">Toutes les publications ↗</a></p>}
+<section class="cy85-section cy85-end"><p>La fiction pour explorer. L’analyse pour comprendre. <a href={methodHref}>Notre méthode ↗</a></p><nav class="cy85-quick"><a href="/media/cycles/">Explorer d’autres secteurs ↗</a><a href="/media/newsletter/">Ne rien manquer ↗</a></nav></section>
+</main><MediaFooter/>{opening&&<PunchlineActions/>}
+<style is:global>
+html body main.cy85{max-width:1120px!important;margin:auto;padding:clamp(16px,3vw,36px)!important;background:#fff}
+html body main.cy85 [hidden]{display:none!important}
+.cy85-breadcrumb{font:500 12px/1.5 'IBM Plex Sans',Arial,sans-serif;color:#565952;margin:0 0 16px}
+.cy85-kicker{font:600 11px/1.45 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.07em;margin:0 0 8px;color:#565952}
+html body main.cy85 h1{font:700 clamp(38px,6vw,70px)/1.07 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.05em!important;margin:6px 0 10px!important}
+html body main.cy85 h2{font:700 clamp(25px,3.8vw,40px)/1.12 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.04em!important;margin:0 0 14px!important}
+.cy85-intro{padding:0 0 18px}.cy85-lead{font:400 16px/1.55 'IBM Plex Sans',Arial,sans-serif;color:#565952;max-width:740px;margin:12px 0}
+.cy85-scope{font:500 13px/1.5 'IBM Plex Sans',Arial,sans-serif;color:#565952;margin:10px 0}.cy85-scope summary{cursor:pointer;min-height:32px}.cy85-scope p{margin:5px 0}
+.cy85-metrics{display:flex;flex-wrap:wrap;gap:12px 22px;margin:14px 0;font:400 13px/1.4 'IBM Plex Sans',Arial,sans-serif;color:#565952}.cy85-metrics strong{font:700 24px/1 'Space Grotesk',Arial,sans-serif;color:#20211f}
+.cy85-quick,.cy85-topicnav{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}
+html body main.cy85 :is(.cy85-quick,.cy85-topicnav)>a{padding:10px 13px;border:1px solid #deded9;border-radius:999px;text-decoration:none;font:600 13px/1.3 'IBM Plex Sans',Arial,sans-serif;color:#20211f!important}
+html body main.cy85 .cy85-quick>a:first-child{background:#20211f;color:#fff!important;border-color:#20211f}
+.cy85-section{border-top:1px solid #deded9;padding:22px 0;margin:0!important;scroll-margin-top:80px}
+.cy85-topic{border:1px solid #deded9;margin:14px 0;padding:14px;scroll-margin-top:80px}
+.cy85-topic-head{background:#f2f3ef;padding:16px;margin:-14px -14px 14px}
+html body main.cy85 .cy85-topic h3{font:700 clamp(23px,3vw,34px)/1.14 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.035em;margin:0 0 12px!important}.cy85-topic h3 a{text-decoration:none}
+.cy85-topic-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font:500 13px/1.5 'IBM Plex Sans',Arial,sans-serif;color:#565952}
+.cy85-context{margin:0 0 18px}.cy85-context:last-child{margin-bottom:0}.cy85-context+.cy85-context{border-top:1px solid #deded9;padding-top:16px}
+html body main.cy85 .cy85-context h4{font:700 21px/1.2 'Space Grotesk',Arial,sans-serif!important;margin:4px 0 12px!important}
+.cy85-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+html body main.cy85 .cy85-card{--cy-bg:#f2f3ef;--cy-ink:#20211f;min-width:0;display:flex;flex-direction:column;gap:12px;background:var(--cy-bg)!important;color:var(--cy-ink)!important;padding:clamp(16px,2.4vw,25px)}
+html body main.cy85 .cy85-card[data-ux-format="sur-le-terrain"]{--cy-bg:#386458;--cy-ink:#fff}
+html body main.cy85 .cy85-card[data-ux-format="petit-entretien"]{--cy-bg:#e8dfd0;--cy-ink:#20211f}
+html body main.cy85 .cy85-card[data-ux-format="grand-entretien-approfondi"]{--cy-bg:#283e58;--cy-ink:#fff}
+html body main.cy85 .cy85-card[data-ux-format="regard-croise"]{--cy-bg:#242522;--cy-ink:#fff}
+html body main.cy85 .cy85-card :is(h5,p,a,small,span){color:var(--cy-ink)!important}
+html body main.cy85 .cy85-card h5{font:700 clamp(22px,2.7vw,32px)/1.15 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.03em;margin:0!important}
+.cy85-card h5 a{text-decoration:none}.cy85-card .cy85-kicker{margin:0}.cy85-card footer{display:flex;align-items:end;justify-content:space-between;gap:8px;border-top:1px solid var(--cy-ink);padding-top:10px;margin-top:auto;font:600 13px/1.4 'IBM Plex Sans',Arial,sans-serif}.cy85-card footer small{display:block;font-weight:400;margin-top:3px}.cy85-summary{font:400 14px/1.5 'IBM Plex Sans',Arial,sans-serif;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cy85-real{margin:16px 0 0}.cy85-real-heading{font:700 22px/1.2 'Space Grotesk',Arial,sans-serif!important;margin:0 0 10px!important}.cy85-real .cy85-card+.cy85-card{margin-top:8px}
+.cy85-filters{margin:10px 0}.cy85-filters summary{font-weight:600;cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between}.cy85-filter-row{display:flex;flex-wrap:wrap;gap:8px}.cy85-filter-row label{flex:1;min-width:150px;font-size:13px}.cy85-filter-row select{display:block;width:100%;margin-top:4px;padding:10px;border:1px solid #deded9;border-radius:20px;background:#f2f3ef;color:#20211f}
+.cy85-books,.cy85-authors,.cy85-doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+html body main.cy85 .cy85-book{display:flex;flex-direction:column;gap:12px;background:#f1c74c!important;color:#20211f!important;text-decoration:none;padding:18px}.cy85-book .cy85-kicker{color:#20211f;margin:0}.cy85-book strong{font:700 clamp(20px,2.6vw,30px)/1.15 'Space Grotesk',Arial,sans-serif}.cy85-book p{font-size:13px;margin:0}.cy85-book footer{margin-top:auto;border-top:1px solid #20211f;padding-top:10px;font-size:13px}
+html body main.cy85 :is(.cy85-authors,.cy85-doors)>a{display:flex;flex-direction:column;gap:6px;background:#f2f3ef;color:#20211f!important;padding:14px;text-decoration:none}.cy85-authors a>span{font:700 28px/1 'Space Grotesk',Arial,sans-serif}.cy85-authors small,.cy85-doors small{font-size:12px;color:#565952}.cy85-link{display:inline-block;margin-top:12px;font-size:13px;font-weight:600}.cy85-end p{font-size:14px;color:#565952}
+@media(max-width:600px){.cy85-grid,.cy85-books{grid-template-columns:1fr}.cy85-topic{padding:8px}.cy85-topic-head{margin:-8px -8px 12px;padding:14px}.cy85-section{padding:18px 0}.cy85-doors{grid-template-columns:1fr}.cy85-intro{padding-bottom:10px}}
+</style>
+<script>
+const format=document.querySelector<HTMLSelectElement>('#cy85-format');
+const perspective=document.querySelector<HTMLSelectElement>('#cy85-perspective');
+const status=document.querySelector('#cy85-filter-status');
+const cards=[...document.querySelectorAll<HTMLElement>('[data-cycle-fiction]')];
+function filter(){let n=0;for(const c of cards){c.hidden=Boolean((format?.value&&c.dataset.format!==format.value)||(perspective?.value&&c.dataset.perspective!==perspective.value));if(!c.hidden)n++;}if(status)status.textContent=n+' fiction'+(n!==1?'s':'')+' affichée'+(n!==1?'s':'');}
+format?.addEventListener('change',filter);perspective?.addEventListener('change',filter);
+</script></body></html>
