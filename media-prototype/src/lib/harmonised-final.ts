@@ -12,7 +12,7 @@ const specs:Record<string,Spec>={
         "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
-        "Jean Toksik",
+        "Marc Voitou",
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
