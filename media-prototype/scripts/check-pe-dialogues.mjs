@@ -4,10 +4,10 @@ const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[
 const plain=s=>decode(s.replace(/<[^>]*>/g,'')).trim();
 const cases=[
  {path:'industrie/ind-c1-cst-01-brouillon',count:190,expected:[
- ['Jean Toksik','Vous avez trouvé facilement ?'],
- ['Marc Voitou',"Oui. Votre assistante m'a offert un café."],
- ['Jean Toksik','Elle est bien, hein ? Je lui ai dit : « Fais boire les invités. Après, ils osent plus partir. »'],
- ['Marc Voitou',"Moi, tant que c'est gratuit, je peux rester des heures. J'ai déjà assisté à un mariage où je connaissais personne."],
+ ['Marc Voitou','Vous avez trouvé facilement ?'],
+ ['Jean Toksik',"Oui. Votre assistante m'a offert un café."],
+ ['Marc Voitou','Elle est bien, hein ? Je lui ai dit : « Fais boire les invités. Après, ils osent plus partir. »'],
+ ['Jean Toksik',"Moi, tant que c'est gratuit, je peux rester des heures. J'ai déjà assisté à un mariage où je connaissais personne."],
  ['Marc Voitou',"Vous allez pas me faire de cadeau, j'imagine."]
  ]},
  {path:'recherche-innovation/cmd-naf-17',count:106,expected:[
