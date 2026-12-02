@@ -46,7 +46,7 @@ const methodHref='/media/institution/notre-methode/';
  <p class="sda-taxonomy-subtitle sda-taxonomy-page" data-cycle-domain={cycle}>{technical}</p>
  <p class="cy85-lead">{brief?.ambition}</p>
  <details class="cy85-scope"><summary>Le périmètre du secteur</summary><p>{scope}</p><p>{brief?.enjeux_et_arbitrages}</p></details>
- {items.length>0&&<div class="cy85-metrics"><span><strong>{items.length}</strong> publication{items.length!==1?'s':''}</span><span><strong>{groups.length}</strong> sujet{groups.length!==1?'s':''}</span>{quotes.length>0&&<span><strong>{quotes.length}</strong> pensées</span>}{collections.length>0&&<span><strong>{collections.length}</strong> recueil{collections.length!==1?'s':''}</span>}</div>}
+ {items.length>0&&<div class="cy85-metrics"><span><strong>{items.length}</strong> publication{items.length!==1?'s':''}</span><span class="cy85-metric-sep" aria-hidden="true">·</span><span><strong>{groups.length}</strong> sujet{groups.length!==1?'s':''}</span>{quotes.length>0&&<><span class="cy85-metric-sep" aria-hidden="true">·</span><span><strong>{quotes.length}</strong> pensées</span></>}{collections.length>0&&<><span class="cy85-metric-sep" aria-hidden="true">·</span><span><strong>{collections.length}</strong> recueil{collections.length!==1?'s':''}</span></>}</div>}
  <nav class="cy85-quick" aria-label="Explorer ce secteur">{opening&&<a href="#cy85-opening">Découvrir ↓</a>}{groups.length>0&&<a href="#cycle-conversations">Les sujets ↓</a>}{collections.length>0&&<a href="#cy85-recueils">Les recueils ↓</a>}{signatures.length>0&&<a href="#cy85-signatures">Les signatures ↓</a>}</nav>
 </header>
 {opening&&<section class="cy85-section" id="cy85-opening" aria-labelledby="cy85-opening-title"><p class="cy85-kicker">LE SECTEUR EN QUELQUES MOTS</p><h2 id="cy85-opening-title">Une pensée pour commencer</h2><PunchlineCard p={opening} article={library.articles.get(opening.articleId)}/><a class="cy85-link" href={punchlineUrl(opening)}>Retrouver cette pensée ↗</a></section>}
@@ -108,6 +108,7 @@ html body main.cy85 .cy85-card h5{font:700 clamp(22px,2.7vw,32px)/1.15 'Space Gr
 html body main.cy85 .cy85-book{display:flex;flex-direction:column;gap:12px;background:#f1c74c!important;color:#20211f!important;text-decoration:none;padding:18px}.cy85-book .cy85-kicker{color:#20211f;margin:0}.cy85-book strong{font:700 clamp(20px,2.6vw,30px)/1.15 'Space Grotesk',Arial,sans-serif}.cy85-book p{font-size:13px;margin:0}.cy85-book footer{margin-top:auto;border-top:1px solid #20211f;padding-top:10px;font-size:13px}
 html body main.cy85 :is(.cy85-authors,.cy85-doors)>a{display:flex;flex-direction:column;gap:6px;background:#f2f3ef;color:#20211f!important;padding:14px;text-decoration:none}.cy85-authors a>span{font:700 28px/1 'Space Grotesk',Arial,sans-serif}.cy85-authors small,.cy85-doors small{font-size:12px;color:#565952}.cy85-link{display:inline-block;margin-top:12px;font-size:13px;font-weight:600}.cy85-end p{font-size:14px;color:#565952}
 @media(max-width:600px){.cy85-grid,.cy85-books{grid-template-columns:1fr}.cy85-topic{padding:8px}.cy85-topic-head{margin:-8px -8px 12px;padding:14px}.cy85-section{padding:18px 0}.cy85-doors{grid-template-columns:1fr}.cy85-intro{padding-bottom:10px}}
+.cy85-metric-sep{color:#565952;align-self:center;font-size:13px}
 </style>
 <script>
 const format=document.querySelector<HTMLSelectElement>('#cy85-format');

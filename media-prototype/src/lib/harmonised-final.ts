@@ -1,4 +1,5 @@
-// Sources figées du 26 novembre : empreinte intégrale et distributions revues.
+// Sources figées : empreinte intégrale et distributions revues.
+// 02/12 : Marc Voitou V7.1, ouverture relue dans la source définitive (assistante de Marc, visite de Jean) ; quatre locuteurs corrigés, texte inchangé.
 type Spec={fingerprint:string;interview:boolean;turns:number;headings:number;separators:number;groups:Record<number,string[]>};
 const specs:Record<string,Spec>={
   "industrie/ind-c1-cst-01-brouillon": {
@@ -9,10 +10,10 @@ const specs:Record<string,Spec>={
     "separators": 0,
     "groups": {
       "1": [
-        "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
+        "Jean Toksik",
         "Marc Voitou",
         "Jean Toksik",
         "Marc Voitou",
