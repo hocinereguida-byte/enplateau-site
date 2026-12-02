@@ -1,29 +1,88 @@
 ---
-import { cycleCatalogue, cycleFamilies, cycleBriefs, publicCycleLabel, publicCycleTechnicalLabel, publicFamilyLabel, publicCycleScope, canonicalCycleCode, publicationInstant, isPublic, validClassification } from '../../../lib/editorial';
+import { cycleCatalogue, cycleFamilies, cycleBriefs, publicCycleLabel, publicCycleTechnicalLabel, publicFamilyLabel, publicCycleScope, canonicalCycleCode, publicationInstant, isPublic, validClassification, publicGenreLabel, urlOf } from '../../../lib/editorial';
 import { getCollection } from 'astro:content';
 import { articleStyle } from '../../../lib/article-style';
+import { getPunchlineLibrary } from '../../../lib/punchline-library';
+import { punchlineUrl, collectionUrl } from '../../../lib/punchline-identities';
+import { rotatePunchlines } from '../../../lib/punchline-rotation.mjs';
+import { allowedAnalysis } from '../../../lib/cycle-composition-v85.mjs';
+import { authorUrl } from '../../../lib/authors';
 import MediaHeader from '../../../components/MediaHeader.astro';
 import MediaFooter from '../../../components/MediaFooter.astro';
-
-// Classement global des vingt terrains selon les publications réellement accessibles.
-// La date de publication (et non celle de correction du manuscrit) départage les ex aequo.
-const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data));
-const rankedCycles=cycleCatalogue.map(item=>{
+const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)&&allowedAnalysis(a));
+const library=await getPunchlineLibrary();
+const ranked=cycleCatalogue.map(item=>{
  const matching=articles.filter(a=>canonicalCycleCode(a.data.cycle)===item.code);
  const lastPublication=matching.reduce((latest,a)=>Math.max(latest,publicationInstant(a.data.publication_date)?.getTime()??0),0);
- const family=cycleFamilies.find(f=>f.codes.some(code=>code===item.code));
- return {...item,count:matching.length,lastPublication,familyId:family?.id??0};
+ const ids=new Set(matching.map(a=>a.id));
+ const entries=library.entries.filter(p=>ids.has(p.articleId));
+ const collections=library.collections.filter(c=>ids.has(c.id));
+ return {...item,count:matching.length,lastPublication,entries,collections,matching};
 }).sort((a,b)=>b.count-a.count||b.lastPublication-a.lastPublication||a.number-b.number);
+const families=cycleFamilies.map(f=>{
+ const terrains=ranked.filter(t=>f.codes.some(c=>c===t.code));
+ const active=terrains.filter(t=>t.count>0);
+ const pending=terrains.filter(t=>!t.count);
+ const entries=rotatePunchlines(active.flatMap(t=>t.entries).sort((a,b)=>Number(b.priority==='prioritaire')-Number(a.priority==='prioritaire')));
+ const thought=entries[0];
+ const source=thought&&active.find(t=>t.entries.some(p=>p.key===thought.key));
+ return {...f,active,pending,thought,source,count:active.reduce((n,t)=>n+t.count,0)};
+});
+const activeCount=ranked.filter(t=>t.count>0).length;
 ---
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>Là où ça se joue — Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/></head>
+<html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="sda-terrain-directory-revision" content="ux-v8.10"/><title>Là où ça se joue — Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/>
+<style is:global>
+html body main.td810{max-width:1120px!important;margin:auto;padding:clamp(16px,3vw,36px)!important;background:var(--sda-paper)!important}
+html body main.td810 .td810-intro{max-width:780px;padding:8px 0 16px}
+html body main.td810 h1{font:700 clamp(38px,6vw,65px)/1.04 var(--sda-display)!important;letter-spacing:-.05em!important;margin:8px 0 12px!important}
+html body main.td810 .td810-copy{font:400 16px/1.5 var(--sda-ui)!important;color:var(--sda-muted)!important;margin:8px 0!important;max-width:660px}
+.td810-metrics{display:flex;flex-wrap:wrap;gap:8px 20px;font:500 13px/1.4 var(--sda-ui);color:var(--sda-muted);padding:10px 0}
+.td810-metrics strong{font:700 22px/1 var(--sda-display);color:var(--sda-ink)}
+.td810-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 24px}
+html body main.td810 .td810-nav a{min-width:0;min-height:44px;padding:12px;border:1px solid var(--sda-line);text-decoration:none;color:var(--sda-ink)!important;font:600 16px/1.2 var(--sda-display);display:flex;align-items:center;justify-content:space-between;gap:8px}
+html body main.td810 .td810-nav a:hover{background:#f2f3ef}
+.td810-family{border-top:2px solid var(--sda-ink);padding:15px 0 0;margin:28px 0;scroll-margin-top:85px}
+html body main.td810 .td810-family h2{font:700 clamp(26px,4vw,39px)/1.12 var(--sda-display)!important;letter-spacing:-.035em!important;margin:5px 0 6px!important}
+.td810-family-domain{font:500 14px/1.4 var(--sda-ui);color:var(--sda-muted);margin:0 0 10px}
+.td810-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+html body main.td810 .td810-terrain{min-width:0;border-top:1px solid var(--sda-line);padding:14px 0;display:flex;flex-direction:column;gap:6px}
+html body main.td810 .td810-terrain h3{font:700 clamp(23px,3vw,30px)/1.16 var(--sda-display)!important;letter-spacing:-.03em!important;margin:0!important}
+html body main.td810 .td810-terrain h3 a{text-decoration:none}
+html body main.td810 .td810-terrain h3 a:hover{text-decoration:underline}
+html body main.td810 .td810-domain{font:500 14px/1.4 var(--sda-ui)!important;color:var(--sda-muted)!important;margin:0!important}
+.td810-meta{display:flex;flex-wrap:wrap;gap:6px 12px;font:500 13px/1.4 var(--sda-ui);color:var(--sda-muted)}
+.td810-meta a{color:inherit!important}
+.td810-terrain details{font:400 14px/1.5 var(--sda-ui);color:var(--sda-muted)}
+.td810-terrain summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px}
+.td810-terrain summary::after{content:'+';margin-left:auto}
+.td810-terrain details[open] summary::after{content:'−'}
+.td810-terrain details p{margin:4px 0 8px!important;font:400 14px/1.5 var(--sda-ui)!important}
+html body main.td810 .td810-scope{font:500 12px/1.5 var(--sda-ui)!important;color:var(--sda-muted)!important}
+html body main.td810 .td810-thought{background:var(--sda-format-thought)!important;color:var(--sda-ink)!important;padding:clamp(18px,3vw,28px);margin:14px 0;min-width:0}
+html body main.td810 .td810-thought :is(a,p,blockquote){color:var(--sda-ink)!important}
+html body main.td810 .td810-thought blockquote{font:700 clamp(24px,3.8vw,38px)/1.15 var(--sda-display)!important;letter-spacing:-.035em!important;margin:8px 0 12px!important;padding:0!important;border:0!important;overflow-wrap:anywhere}
+.td810-thought blockquote a{text-decoration:none}
+.td810-thought-links{display:flex;flex-wrap:wrap;gap:8px 20px;font:600 13px/1.4 var(--sda-ui)}
+.td810-pending{border-top:1px solid var(--sda-line);padding:8px 0;margin:8px 0}
+.td810-pending summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;font:600 14px/1.4 var(--sda-ui)}
+.td810-pending summary::after{content:'+'}
+.td810-pending[open] summary::after{content:'−'}
+.td810-end{border-top:2px solid var(--sda-ink);padding:16px 0;display:flex;flex-wrap:wrap;gap:10px 24px;font:600 15px/1.5 var(--sda-ui)}
+@media(max-width:650px){.td810-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.td810-grid{grid-template-columns:1fr}}
+</style></head>
 <body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/>
-<main id="contenu" class="shell">
-<p class="micro">EXPLORER LE MÉDIA</p><h1>Là où ça se joue</h1>
-<p class="lead">Six grands univers, vingt terrains d’arbitrage. Chacun réunit des acteurs, des métiers et des institutions dont les décisions interdépendantes façonnent la création et le partage de la valeur. Les périmètres indiqués sont des repères, non des frontières.</p>
-<section class="cycle-family-directory" aria-labelledby="cycle-ranking-title">
-<h2 id="cycle-ranking-title">Les terrains à explorer</h2>
-<div class="directory-grid">{rankedCycles.map(item=><a class="directory-tile" href={`/media/cycles/${item.code}/`}><span class="micro">{item.count ? item.count+' publication'+(item.count>1?'s':'') : 'En préparation'}</span><h3>{publicCycleLabel(item.code)}</h3><small class="sda-taxonomy-subtitle" data-cycle-domain={item.code}>{publicCycleTechnicalLabel(item.code)}</small><p class="micro">{publicFamilyLabel(item.familyId)} · {publicCycleScope(item.code)}</p><p>{cycleBriefs[item.code]?.ambition}</p><span>Explorer le terrain ↗</span></a>)}</div>
-</section>
-<p><a href="/media/publications/">Explorer les publications disponibles</a></p>
+<main id="contenu" class="shell td810">
+<header class="td810-intro"><p class="micro">EXPLORER LE MÉDIA</p><h1>Là où ça se joue</h1>
+<p class="td810-copy">Dans une usine, un hôpital, une mairie ou une salle de spectacle, les décisions ne se prennent pas toutes de la même façon. Mais elles ont toutes des conséquences.</p>
+<div class="td810-metrics"><span><strong>{families.length}</strong> univers</span><span><strong>{ranked.length}</strong> terrains</span><span><strong>{activeCount}</strong> à explorer dès maintenant</span></div></header>
+<nav class="td810-nav" aria-label="Les six univers">{families.map(f=><a href={'#univers-'+f.id}><span>{publicFamilyLabel(f.id)}</span><span aria-hidden="true">↓</span></a>)}</nav>
+{families.map(f=><section class="td810-family" id={'univers-'+f.id} data-terrain-family={f.id}>
+<p class="micro">{f.count} publication{f.count!==1?'s':''} · {f.active.length} terrain{f.active.length!==1?'s':''} à explorer</p>
+<h2>{publicFamilyLabel(f.id)}</h2><p class="td810-family-domain">{f.label}</p>
+<div class="td810-grid">{f.active.map(t=><article class="td810-terrain" data-terrain-id={t.code}><h3><a href={'/media/cycles/'+t.code+'/'}>{publicCycleLabel(t.code)} ↗</a></h3><p class="td810-domain" data-cycle-domain={t.code}>{publicCycleTechnicalLabel(t.code)}</p><div class="td810-meta"><span>{t.count} publication{t.count!==1?'s':''}</span>{t.entries.length>0&&<span>{t.entries.length} pensées</span>}{t.collections.length>0&&<span>{t.collections.length} recueil{t.collections.length!==1?'s':''}</span>}</div><details><summary>Ce qu’on y explore</summary><p>{cycleBriefs[t.code]?.ambition}</p><p class="td810-scope">{publicCycleScope(t.code)}</p></details></article>)}</div>
+{f.thought&&<aside class="td810-thought" data-terrain-punchline={f.thought.key}><p class="micro">UNE PENSÉE · {publicCycleLabel(f.source.code)}</p><blockquote><a href={punchlineUrl(f.thought)}>{f.thought.text}</a></blockquote><div class="td810-thought-links"><a href={authorUrl(f.thought.author)}>{f.thought.author}</a><a href={collectionUrl(f.thought.articleId)}>Le recueil ↗</a><a href={urlOf(f.thought.articleId)}>Le récit d’origine ↗</a></div></aside>}
+{f.pending.length>0&&<details class="td810-pending"><summary>{f.pending.length} autre{f.pending.length!==1?'s':''} terrain{f.pending.length!==1?'s':''} en préparation</summary><div class="td810-grid">{f.pending.map(t=><article class="td810-terrain" data-terrain-id={t.code}><h3><a href={'/media/cycles/'+t.code+'/'}>{publicCycleLabel(t.code)} ↗</a></h3><p class="td810-domain" data-cycle-domain={t.code}>{publicCycleTechnicalLabel(t.code)}</p><p class="td810-copy">{cycleBriefs[t.code]?.ambition}</p></article>)}</div></details>}
+</section>)}
+<nav class="td810-end" aria-label="Continuer à explorer"><a href="/media/publications/">Toutes les publications ↗</a><a href="/media/conversations/">Les sujets qui fâchent ↗</a><a href="/media/lectures/">Les angles morts ↗</a><a href="/media/punchlines/">Les Punchlines ↗</a></nav>
 </main><MediaFooter/></body></html>

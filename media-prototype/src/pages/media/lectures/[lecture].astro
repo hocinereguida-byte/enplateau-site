@@ -80,7 +80,7 @@ html body main.pv89 .pv89-analysis{border-top:3px solid var(--sda-ink);padding-t
 <main class="shell pv89" id="contenu">
 <nav class="pv89-back" aria-label="Fil d’Ariane"><a href="/media/lectures/">← Les angles morts</a><a href="/media/">Accueil</a></nav>
 <header class="pv89-intro">
-<p class="micro">LES ANGLES MORTS</p><h1>{name}</h1><p class="pv89-domain">{original}</p>
+<p class="micro">LES ANGLES MORTS</p><h1>{name}</h1><p class="pv89-domain" data-perspective-domain={lecture}>{original}</p>
 {descriptor&&<p class="lead">{descriptor}</p>}{intro&&<p class="pv89-copy">{intro}</p>}
 </header>
 <nav class="pv89-jump" aria-label="Explorer cette perspective">{items.length>0&&<a href="#pv89-articles">Les articles ↓</a>}{quotes.length>0&&<a href="#pv89-pensees">Les pensées ↓</a>}<a href="#pv89-autres">Autres angles ↓</a></nav>
@@ -90,7 +90,7 @@ html body main.pv89 .pv89-analysis{border-top:3px solid var(--sda-ink);padding-t
 <article class:list={['pv89-card',i===0?'pv89-feature':i%3===1?'pv89-paper':'pv89-compact']} data-perspective-article={a.id} data-ux-format={formatOf(a.data)}>
 <p class="micro">{publicGenreLabel(a.data)} · {publicCycleLabel(a.data.cycle)}</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>{i===0&&a.data.summary&&<p class="pv89-summary">{a.data.summary}</p>}
 <div class="pv89-byline">{authorOf(a)&&<span>{authorStyle[authorSlug(authorOf(a))]?<a href={authorUrl(authorOf(a))}>{authorOf(a)}</a>:authorOf(a)}</span>}<a href={urlOf(a.id)}>Lire ↗</a></div></article>
-{(i+1)%3===0&&interleaved[(i+1)/3-1]&&(()=>{const p=interleaved[(i+1)/3-1];return <aside class="pv89-thought" data-perspective-punchline={p.key}><p class="micro">PUNCHLINE · À MÉDITER</p><blockquote><a href={punchlineUrl(p)}>{p.text}</a></blockquote><div class="pv89-byline"><a href={authorUrl(p.author)}>{p.author}</a><a href={punchlineUrl(p)}>Prolonger ↗</a></div><a class="pv89-source" href={urlOf(p.articleId)}>Le récit d’origine ↗</a></aside>})()}
+{(i+1)%3===0&&interleaved.slice((i+1)/3-1,(i+1)/3).map(p=><aside class="pv89-thought" data-perspective-punchline={p.key}><p class="micro">PUNCHLINE · À MÉDITER</p><blockquote><a href={punchlineUrl(p)}>{p.text}</a></blockquote><div class="pv89-byline"><a href={authorUrl(p.author)}>{p.author}</a><a href={punchlineUrl(p)}>Prolonger ↗</a></div><a class="pv89-source" href={urlOf(p.articleId)}>Le récit d’origine ↗</a></aside>)}
 </>)}</div></section>}
 {quotes.length>0&&<section class="pv89-section" id="pv89-pensees" aria-labelledby="pv89-thought-title"><p class="micro">PUNCHLINES ET RECUEILS</p><h2 id="pv89-thought-title">À méditer</h2><p class="pv89-copy">Des pensées signées, issues des récits présentés sous cet angle. Les signatures sont fictives.</p>
 {remainder.length>0&&<details class="pv89-more"><summary>Découvrir {remainder.length} autre{remainder.length>1?'s':''} pensée{remainder.length>1?'s':''} ↓</summary><div class="pv89-list">{remainder.map(p=><article class="pv89-quote" data-perspective-punchline={p.key}><blockquote><a href={punchlineUrl(p)}>{p.text}</a></blockquote><a href={authorUrl(p.author)}>{p.author}</a><a class="pv89-source" href={urlOf(p.articleId)}>Le récit d’origine ↗</a></article>)}</div></details>}
