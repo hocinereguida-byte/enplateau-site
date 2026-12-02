@@ -1,3 +1,4 @@
+import subjectTitles from '../../../content/rubriques/titres-publics-conversations.json';
 import {formatOf,formatLabels} from './editorial-formats.mjs';
 import {grandInterviewAdmissions} from './editorial-admissions.mjs';
 import {siteSettings} from './site-settings';
@@ -298,7 +299,7 @@ export const cycleBriefs: Record<string, { ambition: string; enjeux_et_arbitrage
   }
 };
 
-export const conversations: Record<string, Record<string, string>> = {
+export const historicalConversations: Record<string, Record<string, string>> = {
   'services-entreprises': {
     C1: "Définir l'offre et la proposition de valeur",
   },
@@ -373,6 +374,10 @@ export const conversations: Record<string, Record<string, string>> = {
     C7: 'À quelles conditions accéder aux espaces nécessaires ?',
   },
 };
+
+// Les codes demeurent les clés matricielles et les URL historiques.
+export const conversations: Record<string, Record<string,string>> = Object.fromEntries(Object.entries(historicalConversations).map(([cycle,group])=>[cycle,Object.fromEntries(Object.entries(group).map(([code,title])=>[code,subjectTitles.conversations.find(row=>row.cycle===cycle&&row.conversation===code)?.titre_public??title]))]));
+
 
 export const contexts: Record<string, Record<string, string>> = {
   'services-entreprises': {
