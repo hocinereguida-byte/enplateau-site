@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "version": "V8.9",
+  "usage": "preproduction",
+  "introductions": {
+    "strategie-gouvernance": "Il y a les décisions que l’on prend, celles que l’on repousse et celles que l’on préfère laisser aux autres. Le pouvoir et la responsabilité ne voyagent pas toujours ensemble.",
+    "finance-investissement": "Un investissement promet de rapporter, une économie promet de coûter moins cher. Reste à savoir à qui, à quel moment et à quelles conditions.",
+    "droit-regulation": "Il y a ce que la règle impose, ce qu’elle permet et ce que chacun croit pouvoir négocier. Les décisions se jouent souvent dans l’espace entre les trois.",
+    "operations-organisation": "Une décision paraît parfois impeccable jusqu’au moment où quelqu’un doit l’appliquer. C’est là que les procédures rencontrent les personnes, les délais et les contraintes.",
+    "technologie-innovation": "Une technologie peut résoudre un problème et en faire apparaître un autre. Encore faut-il savoir ce que l’on cherche à améliorer, et ce que l’on accepte de changer.",
+    "ressources-humaines-competences": "Recruter, former, reconnaître le travail : les intentions sont souvent excellentes. Les décisions qui les accompagnent méritent parfois un deuxième regard.",
+    "energie-ressources": "Les ressources ne se multiplient pas au rythme des ambitions. Entre économies, besoins et dépendances, il faut bien décider qui change quoi.",
+    "territoires-politiques-publiques": "Une décision publique peut satisfaire tout le monde sur le papier. Sur le terrain, les besoins, les moyens et les responsabilités ne coïncident pas toujours."
+  }
+}

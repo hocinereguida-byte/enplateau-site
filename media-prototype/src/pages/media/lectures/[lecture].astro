@@ -1,54 +1,100 @@
 ---
 import { getCollection } from 'astro:content';
 import { formatOf } from '../../../lib/editorial-formats.mjs';
-import { isPublic, validClassification, urlOf, conversations, readings, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicationInstant, cycleCatalogue, publicCycleLabel } from '../../../lib/editorial';
+import { isPublic, validClassification, urlOf, readings, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicationInstant, publicCycleLabel } from '../../../lib/editorial';
+import { displayedAuthor, canonicalAuthor, authorUrl, authorSlug, authorStyle } from '../../../lib/authors';
+import { alternateArticles } from '../../../lib/cycle-composition-v85.mjs';
+import { getPunchlineLibrary } from '../../../lib/punchline-library';
+import { punchlineUrl, collectionUrl } from '../../../lib/punchline-identities';
+import { rotatePunchlines } from '../../../lib/punchline-rotation.mjs';
+import registry from '../../../../../content/programmation/angles.json';
+import introductions from '../../../../../content/rubriques/perspectives-publics-v89.json';
 import { articleStyle } from '../../../lib/article-style';
-import { photoLecture, afficherPhotoListe } from '../../../lib/photographies';
 import MediaFooter from '../../../components/MediaFooter.astro';
 import MediaHeader from '../../../components/MediaHeader.astro';
 export function getStaticPaths(){return Object.keys(readings).map(lecture=>({params:{lecture}}));}
 const {lecture}=Astro.params;
 const published=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data));
-const items=published.filter(a=>a.data.format!=='regard-croise'&&perspectiveOf(a.data)===lecture)
-  .sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
+const authorOf=(a:any)=>canonicalAuthor(displayedAuthor(a.data)??'');
+const items=alternateArticles(published.filter(a=>a.data.format!=='regard-croise'&&perspectiveOf(a.data)===lecture)
+  .sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0)),a=>formatOf(a.data),authorOf);
 const name=publicPerspectiveLabel(lecture);
-const descriptor=publicPerspectives[lecture]?.description??'Un autre regard sur les décisions économiques.';
+const descriptor=publicPerspectives[lecture]?.description??'';
 const original=readings[lecture];
+const intro=introductions.introductions[lecture];
+const library=await getPunchlineLibrary();
+const sourceIds=new Set(items.map(a=>a.id));
+const direct=(p:any)=>p.angleStatus==='valide'&&registry.angles.some(a=>a.id===p.angleId&&a.statut==='valide'&&a.perspective_principale===lecture&&Object.values(a.articles).includes(p.articleId));
+const eligible=library.entries.filter(p=>sourceIds.has(p.articleId)&&(p.angleStatus!=='valide'||direct(p)));
+const quotes=rotatePunchlines([...eligible].sort((a,b)=>Number(direct(b))-Number(direct(a))||Number(b.priority==='prioritaire')-Number(a.priority==='prioritaire')));
+const opening=quotes[0];
+const interleaved=quotes.slice(1,1+Math.min(2,Math.floor(items.length/3)));
+const remainder=quotes.slice(1+interleaved.length);
+const rec=library.collections.filter(c=>eligible.some(p=>p.articleId===c.id));
+const others=Object.keys(readings).filter(p=>p!==lecture);
 ---
 <!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="robots" content="noindex,nofollow"/>
+<meta name="robots" content="noindex,nofollow"/><meta name="sda-perspective-revision" content="ux-v8.9"/>
 <title>{name} — Les angles morts — Scènes d’Arbitrage</title>
-<meta name="description" content={descriptor}/>
+<meta name="description" content={intro||descriptor}/>
 <style is:inline set:html={articleStyle}/>
 <style is:global>
-.sda-v6-angles-intro{padding:22px 0 35px;border-bottom:1px solid #ddd8ce}
-.sda-v6-angles-intro h1{font-size:clamp(39px,5vw,62px)!important;margin:12px 0 15px!important}
-.sda-v6-angles-summary{font:15px/1.6 'IBM Plex Sans',sans-serif;color:#615c55}
-.sda-v6-angles-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:28px 0 45px}
-.sda-v6-angles-card{padding:21px;background:#fffefa;border:1px solid #ddd8ce}
-.sda-v6-angles-card h2{font:400 clamp(23px,2.5vw,30px)/1.25 Georgia,serif;margin:13px 0}
-.sda-v6-angles-card h2 a{text-decoration:none}
-.sda-v6-angles-card p:last-child{font:14px/1.5 'IBM Plex Sans',sans-serif;color:#615c55}
-.sda-v6-angles-next{padding:24px;background:#eae5dc;border-left:3px solid #b94e39;margin-bottom:42px}
-@media(max-width:700px){.sda-v6-angles-grid{grid-template-columns:1fr}}
+html body main.pv89{max-width:1120px!important;margin:auto;padding:clamp(16px,3vw,36px)!important;background:var(--sda-paper)!important}
+.pv89-back{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font:500 13px/1.5 var(--sda-ui);margin:0 0 16px}
+.pv89-back a{color:var(--sda-muted)!important;text-decoration:none}
+html body main.pv89 .pv89-intro{padding:10px 0 18px;border-bottom:1px solid var(--sda-line);max-width:800px}
+html body main.pv89 .pv89-intro h1{font:700 clamp(38px,6vw,65px)/1.04 var(--sda-display)!important;letter-spacing:-.05em!important;margin:8px 0 12px!important}
+html body main.pv89 .pv89-intro .pv89-domain{font:600 14px/1.4 var(--sda-ui)!important;color:var(--sda-muted)!important;margin:0 0 12px!important}
+html body main.pv89 .pv89-intro .lead{font:500 19px/1.4 var(--sda-ui)!important;color:var(--sda-ink)!important;margin:0 0 10px!important}
+html body main.pv89 .pv89-copy{font:400 16px/1.55 var(--sda-ui)!important;color:var(--sda-muted)!important;max-width:720px}
+.pv89-jump{display:flex;flex-wrap:wrap;gap:8px 16px;margin:12px 0 20px;font:600 14px/1.4 var(--sda-ui)}
+.pv89-jump a{padding:8px 0;min-height:44px;display:inline-flex;align-items:center}
+html body main.pv89 .pv89-section{margin:28px 0;border-top:1px solid var(--sda-line);padding-top:16px;scroll-margin-top:85px}
+html body main.pv89 .pv89-section h2{font:700 clamp(25px,3vw,36px)/1.13 var(--sda-display)!important;letter-spacing:-.035em;margin:4px 0 14px!important}
+.pv89-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+html body main.pv89 .pv89-card{display:flex;flex-direction:column;min-width:0;padding:16px!important;background:var(--tile-bg,var(--sda-paper))!important;color:var(--tile-ink,var(--sda-ink))!important;border:0!important;gap:8px}
+html body main.pv89 .pv89-card :is(h3,p,a,span){color:inherit!important}
+html body main.pv89 .pv89-card h3{font:700 clamp(23px,3vw,31px)/1.16 var(--sda-display)!important;letter-spacing:-.03em!important;margin:0!important}
+html body main.pv89 .pv89-card h3 a{text-decoration:none}
+html body main.pv89 .pv89-card h3 a:hover{text-decoration:underline}
+html body main.pv89 .pv89-card .micro{margin:0!important}
+html body main.pv89 .pv89-card .pv89-summary{font:400 16px/1.5 var(--sda-ui)!important;margin:0!important}
+html body main.pv89 .pv89-feature{grid-column:1/-1;padding:clamp(20px,4vw,36px)!important}
+html body main.pv89 .pv89-feature h3{font-size:clamp(30px,4vw,43px)!important}
+html body main.pv89 .pv89-paper{background:var(--sda-paper)!important;color:var(--sda-ink)!important;border-top:1px solid var(--sda-line)!important}
+.pv89-byline{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:8px;font:600 13px/1.4 var(--sda-ui)}
+html body main.pv89 .pv89-thought{grid-column:1/-1;background:var(--sda-format-thought)!important;color:var(--sda-ink)!important;padding:clamp(18px,3vw,28px);margin:12px 0;min-width:0}
+html body main.pv89 .pv89-thought :is(a,p,blockquote,span){color:var(--sda-ink)!important}
+html body main.pv89 .pv89-thought blockquote{font:700 clamp(24px,3.8vw,40px)/1.14 var(--sda-display)!important;letter-spacing:-.035em;margin:8px 0 14px!important;padding:0!important;border:0!important;overflow-wrap:anywhere}
+html body main.pv89 .pv89-thought blockquote a{text-decoration:none}
+.pv89-source{display:block;margin-top:8px;font:500 13px/1.4 var(--sda-ui)}
+.pv89-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+html body main.pv89 .pv89-quote{min-width:0;border-top:1px solid var(--sda-line);padding:16px 0}
+html body main.pv89 .pv89-quote blockquote{font:700 22px/1.2 var(--sda-display)!important;margin:0 0 8px!important;padding:0!important;border:0!important;overflow-wrap:anywhere}
+.pv89-more summary{cursor:pointer;min-height:44px;padding:12px 0;font:600 16px/1.5 var(--sda-ui)}
+.pv89-links a{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--sda-line);padding:12px 0;min-height:44px;text-decoration:none;color:var(--sda-ink)!important;font:600 16px/1.4 var(--sda-ui)}
+html body main.pv89 .pv89-analysis{border-top:3px solid var(--sda-ink);padding-top:18px}
+@media(max-width:650px){.pv89-grid,.pv89-list{grid-template-columns:1fr}.pv89-jump{gap:4px 14px}html body main.pv89 .pv89-paper{padding:16px 0!important}}
 </style></head>
 <body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/>
-<main class="shell" id="contenu">
-<nav class="kicker" aria-label="Fil d’Ariane"><a href="/media/">Accueil</a> / <a href="/media/lectures/">Les angles morts</a> / {name}</nav>
-<header class="sda-v6-angles-intro">
-<p class="micro">LES ANGLES MORTS</p>
-<h1>{name}</h1><p class="sda-taxonomy-subtitle sda-taxonomy-page" data-perspective-domain={lecture}>{original}</p><p class="lead">{descriptor}</p>
-<p class="sda-v6-angles-summary">Une même logique de décision, à travers plusieurs terrains d’arbitrage et des fictions satiriques différentes.</p>
+<main class="shell pv89" id="contenu">
+<nav class="pv89-back" aria-label="Fil d’Ariane"><a href="/media/lectures/">← Les angles morts</a><a href="/media/">Accueil</a></nav>
+<header class="pv89-intro">
+<p class="micro">LES ANGLES MORTS</p><h1>{name}</h1><p class="pv89-domain">{original}</p>
+{descriptor&&<p class="lead">{descriptor}</p>}{intro&&<p class="pv89-copy">{intro}</p>}
 </header>
-{items.length===0 ? <p class="sda-v6-angles-summary">Aucune fiction publiée pour cet angle pour le moment.</p> :
-<div class="sda-v6-angles-grid">{items.map((a,i)=><article class="sda-v6-angles-card" data-ux-format={formatOf(a.data)}>
-<p class="micro">{publicGenreLabel(a.data)} · {publicCycleLabel(a.data.cycle)}</p>
-<h2><a href={urlOf(a.id)}>{a.data.title}</a></h2>
-{a.data.summary&&<p>{a.data.summary}</p>}
-</article>)}</div>}
-<section class="sda-v6-angles-next" aria-labelledby="angle-analysis">
-<p class="micro">AUTRE REGISTRE</p><h2 id="angle-analysis">Le fond du problème</h2>
-<p>Des analyses journalistiques autonomes, fondées sur des faits et des sources réelles. Elles éclairent les grandes questions économiques sans être des fictions satiriques et sans se limiter à cet angle.</p>
-<a href="/media/regards-croises/">Découvrir les analyses ↗</a>
-</section>
+<nav class="pv89-jump" aria-label="Explorer cette perspective">{items.length>0&&<a href="#pv89-articles">Les articles ↓</a>}{quotes.length>0&&<a href="#pv89-pensees">Les pensées ↓</a>}<a href="#pv89-autres">Autres angles ↓</a></nav>
+{opening&&<aside class="pv89-thought" data-perspective-punchline={opening.key}><p class="micro">UNE PENSÉE POUR COMMENCER</p><blockquote><a href={punchlineUrl(opening)}>{opening.text}</a></blockquote><div class="pv89-byline"><a href={authorUrl(opening.author)}>{opening.author}</a><a href={punchlineUrl(opening)}>Prolonger ↗</a></div><a class="pv89-source" href={urlOf(opening.articleId)}>Le récit d’origine ↗</a></aside>}
+{items.length>0&&<section class="pv89-section" id="pv89-articles" aria-labelledby="pv89-articles-title"><p class="micro">FICTIONS ÉCONOMIQUES</p><h2 id="pv89-articles-title">Au cœur du sujet</h2><div class="pv89-grid">
+{items.map((a,i)=><>
+<article class:list={['pv89-card',i===0?'pv89-feature':i%3===1?'pv89-paper':'pv89-compact']} data-perspective-article={a.id} data-ux-format={formatOf(a.data)}>
+<p class="micro">{publicGenreLabel(a.data)} · {publicCycleLabel(a.data.cycle)}</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>{i===0&&a.data.summary&&<p class="pv89-summary">{a.data.summary}</p>}
+<div class="pv89-byline">{authorOf(a)&&<span>{authorStyle[authorSlug(authorOf(a))]?<a href={authorUrl(authorOf(a))}>{authorOf(a)}</a>:authorOf(a)}</span>}<a href={urlOf(a.id)}>Lire ↗</a></div></article>
+{(i+1)%3===0&&interleaved[(i+1)/3-1]&&(()=>{const p=interleaved[(i+1)/3-1];return <aside class="pv89-thought" data-perspective-punchline={p.key}><p class="micro">PUNCHLINE · À MÉDITER</p><blockquote><a href={punchlineUrl(p)}>{p.text}</a></blockquote><div class="pv89-byline"><a href={authorUrl(p.author)}>{p.author}</a><a href={punchlineUrl(p)}>Prolonger ↗</a></div><a class="pv89-source" href={urlOf(p.articleId)}>Le récit d’origine ↗</a></aside>})()}
+</>)}</div></section>}
+{quotes.length>0&&<section class="pv89-section" id="pv89-pensees" aria-labelledby="pv89-thought-title"><p class="micro">PUNCHLINES ET RECUEILS</p><h2 id="pv89-thought-title">À méditer</h2><p class="pv89-copy">Des pensées signées, issues des récits présentés sous cet angle. Les signatures sont fictives.</p>
+{remainder.length>0&&<details class="pv89-more"><summary>Découvrir {remainder.length} autre{remainder.length>1?'s':''} pensée{remainder.length>1?'s':''} ↓</summary><div class="pv89-list">{remainder.map(p=><article class="pv89-quote" data-perspective-punchline={p.key}><blockquote><a href={punchlineUrl(p)}>{p.text}</a></blockquote><a href={authorUrl(p.author)}>{p.author}</a><a class="pv89-source" href={urlOf(p.articleId)}>Le récit d’origine ↗</a></article>)}</div></details>}
+{rec.length>0&&<div class="pv89-links">{rec.map(c=><a href={collectionUrl(c.id)} data-perspective-collection={c.id}><span>{c.title}<small class="pv89-source">{c.contributors.map(a=>a.author).join(' · ')}</small></span><span aria-hidden="true">↗</span></a>)}</div>}</section>}
+<section class="pv89-section pv89-analysis"><p class="micro">AU-DELÀ DE LA SATIRE</p><h2>Le fond du problème</h2><p class="pv89-copy">Derrière les situations absurdes, de vraies questions économiques. Retrouvez nos analyses journalistiques, fondées sur des faits et des sources réelles.</p><a href="/media/regards-croises/">Découvrir les analyses ↗</a></section>
+<section class="pv89-section" id="pv89-autres"><p class="micro">CHANGER DE REGARD</p><h2>Explorer les autres angles morts</h2><div class="pv89-links">{others.map(p=><a href={'/media/lectures/'+p+'/'}><span>{publicPerspectiveLabel(p)}<small class="pv89-source">{readings[p]}</small></span><span aria-hidden="true">↗</span></a>)}</div></section>
 </main><MediaFooter/></body></html>
