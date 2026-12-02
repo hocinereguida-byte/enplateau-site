@@ -7,7 +7,8 @@ const cases=[
  ['Jean Toksik','Vous avez trouvé facilement ?'],
  ['Marc Voitou',"Oui. Votre assistante m'a offert un café."],
  ['Jean Toksik','Elle est bien, hein ? Je lui ai dit : « Fais boire les invités. Après, ils osent plus partir. »'],
- ['Jean Toksik',"Moi, tant que c'est gratuit, je peux rester des heures. J'ai déjà assisté à un mariage où je connaissais personne."]
+ ['Marc Voitou',"Moi, tant que c'est gratuit, je peux rester des heures. J'ai déjà assisté à un mariage où je connaissais personne."],
+ ['Marc Voitou',"Vous allez pas me faire de cadeau, j'imagine."]
  ]},
  {path:'recherche-innovation/cmd-naf-17',count:106,expected:[
  ['Winnie Bouba','Ah ouais. Toute la boîte était en featuring sur ton projet.'],
