@@ -19,9 +19,13 @@ export function groupCycleArticles(items){
   const g=groups.get(key);
   g.items.push(a);
   let c=g.contexts.find(c=>c.code===d.contexte);
-  if(!c){c={code:d.contexte,items:[],families:[]};g.contexts.push(c);}
+  if(!c){c={code:d.contexte,items:[],families:[],familyGroups:[]};g.contexts.push(c);}
   c.items.push(a);
-  if(d.famille_decisionnelle&&!c.families.includes(d.famille_decisionnelle))c.families.push(d.famille_decisionnelle);
+  const family=d.famille_decisionnelle||null;
+  if(family&&!c.families.includes(family))c.families.push(family);
+  let fg=c.familyGroups.find(x=>x.family===family);
+  if(!fg){fg={family,items:[]};c.familyGroups.push(fg);}
+  fg.items.push(a);
  }
  return [...groups.values()];
 }
