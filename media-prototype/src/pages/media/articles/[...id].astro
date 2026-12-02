@@ -293,7 +293,7 @@ html body main.article-page-v812{max-width:1120px!important;padding:clamp(16px,4
 html body main.article-page-v812 .reading{max-width:790px!important;margin:0 auto!important;padding:0!important;border:0!important;box-shadow:none!important;background:var(--sda-paper)!important}
 html body main.article-page-v812 .ux7-article-heading{border-top-width:4px!important;padding-top:12px!important}
 html body main.article-page-v812 .ux7-article-heading .kicker{font:500 12px/1.5 var(--sda-ui)!important;text-transform:none!important;letter-spacing:0!important;margin:0 0 12px!important;color:var(--sda-muted)!important}
-html body main.article-page-v812 .ux7-article-heading .grand-interview-byline{margin:0 0 8px!important}
+html body main.article-page-v812 .ux7-article-heading :is(.grand-interview-byline,.ar812-byline){margin:0 0 8px!important}
 html body main.article-page-v812 .ux7-article-heading h1{font:700 clamp(34px,5.5vw,58px)/1.08 var(--sda-display)!important;letter-spacing:-.045em!important;margin:8px 0 16px!important;text-wrap:pretty}
 html body main.article-page-v812 .ux7-article-heading .lead{font:400 clamp(18px,2.2vw,22px)/1.48 var(--sda-ui)!important;color:var(--sda-muted)!important;margin:0 0 14px!important}
 html body main.article-page-v812 .grand-interview-notice{font:400 13px/1.5 var(--sda-ui)!important;margin:12px 0!important;padding:8px 12px!important}
@@ -336,7 +336,7 @@ html body .ar812-contribute a{background:var(--sda-ink)!important;color:#fff!imp
 
 </style></head><body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/><main class="shell article-page-v812" id="contenu"><div class="reading">
 
-<header class="ux7-article-heading" data-reading-format={publicFormat}><p class="kicker"><a href={`/media/cycles/${canonicalCycleCode(d.cycle)}/`}>{publicCycleLabel(d.cycle)}</a> / <a href={`/media/cycles/${d.cycle}/conversations/${d.conversation}/`}>{classification}</a> / <a href={`/media/cycles/${d.cycle}/contextes/${d.contexte}/`}>{context}</a></p>{authorSignature&&<p class="micro grand-interview-byline"><a href={authorHref}>{authorSignature}</a> · {publicGenreLabel(d)}</p>}<h1>{d.title}</h1>
+<header class="ux7-article-heading" data-reading-format={publicFormat}><p class="kicker"><a href={`/media/cycles/${canonicalCycleCode(d.cycle)}/`}>{publicCycleLabel(d.cycle)}</a> / <a href={`/media/cycles/${d.cycle}/conversations/${d.conversation}/`}>{classification}</a> / <a href={`/media/cycles/${d.cycle}/contextes/${d.contexte}/`}>{context}</a></p>{isLongInterview&&authorSignature&&<p class="micro grand-interview-byline"><a href={authorHref}>{authorSignature}</a> — Décryptages</p>}{!isLongInterview&&authorSignature&&<p class="micro ar812-byline"><a href={authorHref}>{authorSignature}</a> · {publicGenreLabel(d)}</p>}<h1>{d.title}</h1>
 
 {d.summary&&<p class="lead">{d.summary}</p>}
 {isLongInterview&&summaryProfile&&<p class="small grand-interview-notice" role="note">{summaryProfile}</p>}
