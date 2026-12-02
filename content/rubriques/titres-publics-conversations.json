@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "revision": "UX V8.6",
   "date": "2026-12-02",
   "doctrine": "Identité cycle + code conversation conservée. Le titre public ne remplace ni l'intitulé matriciel ni les angles. Les intitulés maintenus restent inchangés.",
@@ -210,8 +210,8 @@
       "conversation": "C3",
       "intitule_matriciel": "Outil industriel",
       "titre_public_precedent": "Sécuriser les fournisseurs et les flux",
-      "titre_public": "Peut-on dépendre de quelqu'un sans être à sa merci ?",
-      "statut": "valide_v86",
+      "titre_public": "Outil industriel",
+      "statut": "regularise_matrice",
       "source_intitule": "registre_conversations"
     },
     {
