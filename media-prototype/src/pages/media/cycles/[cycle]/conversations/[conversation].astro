@@ -2,27 +2,37 @@
 import { getCollection } from 'astro:content';
 import { formatOf as uxFormatOf } from '../../../../../lib/editorial-formats.mjs';
 import { isPublic, validClassification, urlOf, conversations, contexts, publicContextLabel, publicPerspectiveLabel, publicGenreLabel, publicationInstant, perspectiveOf, cycleCatalogue, canonicalCycleCode, publicCycleLabel } from '../../../../../lib/editorial';
+import { getPunchlineLibrary } from '../../../../../lib/punchline-library';
+import { collectionUrl, punchlineUrl } from '../../../../../lib/punchline-identities';
+import { allowedAnalysis, isAnalysis, alternateArticles, groupCycleArticles } from '../../../../../lib/cycle-composition-v85.mjs';
+import { displayedAuthor, canonicalAuthor, authorUrl, authorSlug, authorStyle } from '../../../../../lib/authors';
 import { articleStyle } from '../../../../../lib/article-style';
 import MediaFooter from '../../../../../components/MediaFooter.astro';
 import MediaHeader from '../../../../../components/MediaHeader.astro';
 export async function getStaticPaths(){
-  const published=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data));
+  const published=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)&&allowedAnalysis(a));
   return Object.entries(conversations).flatMap(([cycle,group])=>Object.keys(group)
     .filter(conversation=>published.some(a=>a.data.cycle===cycle&&a.data.conversation===conversation))
     .map(conversation=>({params:{cycle,conversation}})));
 }
 const {cycle,conversation}=Astro.params;
 const items=(await getCollection('articles'))
-  .filter(a=>isPublic(a.data)&&validClassification(a.data)&&a.data.cycle===cycle&&a.data.conversation===conversation)
+  .filter(a=>isPublic(a.data)&&validClassification(a.data)&&allowedAnalysis(a)&&a.data.cycle===cycle&&a.data.conversation===conversation)
   .sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
 const name=conversations[cycle]?.[conversation]??conversation;
 const cycleName=publicCycleLabel(cycle);
-const contextGroups=Object.keys(contexts[cycle]||{}).map(code=>({code,label:publicContextLabel(cycle,code),articles:items.filter(a=>a.data.contexte===code)})).filter(group=>group.articles.length>0);
+const library=await getPunchlineLibrary();
+const sourceIds=new Set(items.map(a=>a.id));
+const rec=library.collections.filter(c=>sourceIds.has(c.id));
+const quotes=library.entries.filter(p=>sourceIds.has(p.articleId));
+const opening=quotes.find(p=>p.priority==='prioritaire')??quotes[0];
+const authorOf=(a:any)=>canonicalAuthor(displayedAuthor(a.data)??'');
+const contextGroups=groupCycleArticles(items).flatMap(g=>g.contexts.map(c=>({code:c.code,label:publicContextLabel(cycle,c.code),articles:alternateArticles(c.items.filter(a=>!isAnalysis(a)),a=>uxFormatOf(a.data),authorOf),analyses:c.items.filter(isAnalysis),collections:rec.filter(r=>c.items.some(a=>a.id===r.id))})));
 const genreName=(a:any)=>publicGenreLabel(a.data);
 ---
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="robots" content="noindex,nofollow"/>
+<meta name="robots" content="noindex,nofollow"/><meta name="sda-subject-detail-revision" content="ux-v8.6"/>
 <title>{name} — Scènes d’Arbitrage</title>
 <meta name="description" content={'Explorer le sujet '+name+' : des décisions économiques examinées sous différents angles.'}/>
 <style is:inline set:html={articleStyle}/>
@@ -42,28 +52,52 @@ const genreName=(a:any)=>publicGenreLabel(a.data);
 .sda-v5-conv-card footer a{float:right;text-decoration:none}
 .sda-v5-conv-back{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:24px 0;border-top:1px solid #ddd7cb;font:600 13px/1.4 'IBM Plex Sans',sans-serif}
 @media(max-width:720px){.sda-v5-conv-intro{margin:15px 0 30px}.sda-v5-conv-intro h1{font-size:42px!important}.sda-v5-conv-grid{grid-template-columns:1fr}.sda-v5-conv-card{min-height:0}.sda-v5-conv-back{display:block}.sda-v5-conv-back a{display:block;margin-bottom:15px}}
+
+html body main.su86-detail{max-width:1120px!important;padding:clamp(16px,3vw,36px)!important;margin:auto}
+html body main.su86-detail :is(h1,h2,h3,strong){hyphens:none!important;overflow-wrap:normal;word-break:normal}
+html body main.su86-detail .sda-v5-conv-intro{margin:12px 0 20px!important;padding-bottom:14px!important}
+html body main.su86-detail .sda-v5-conv-intro h1{font:700 clamp(36px,5vw,62px)/1.08 'Space Grotesk',Arial,sans-serif!important;margin:8px 0 12px!important}
+html body main.su86-detail .lead{font-size:16px!important;line-height:1.5!important}
+.su86-jump{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.su86-jump a{border:1px solid #deded9;border-radius:999px;padding:9px 13px;font-size:13px;text-decoration:none}
+html body main.su86-detail .sda-v5-conv-context{border-top:1px solid #deded9;padding-top:16px;margin:20px 0!important}
+html body main.su86-detail .sda-v5-conv-context h2{scroll-margin-top:85px;font:700 clamp(25px,3.8vw,38px)/1.15 'Space Grotesk',Arial,sans-serif!important;margin:8px 0 14px!important}
+html body main.su86-detail .sda-v5-conv-card{min-height:0!important;padding:18px!important;gap:8px}
+html body main.su86-detail .sda-v5-conv-card h3{font:700 clamp(22px,3vw,31px)/1.15 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.03em;margin:4px 0!important}
+html body main.su86-detail .sda-v5-conv-card footer{display:flex;align-items:end;justify-content:space-between;gap:12px}
+.su86-detail .sda-v5-conv-card footer small{display:block;font-size:12px}.su86-detail .sda-v5-conv-card footer a.su86-signature{float:none;display:inline}
+html body main.su86-detail :is(.su86-thought,.su86-detail-recueils) a{display:flex;flex-direction:column;gap:12px;background:#f1c74c!important;color:#20211f!important;text-decoration:none;padding:18px}
+html body main.su86-detail :is(.su86-thought,.su86-detail-recueils) :is(strong,p,span){color:#20211f!important}
+.su86-thought strong,.su86-detail-recueils strong{font:700 clamp(23px,3vw,33px)/1.17 'Space Grotesk',Arial,sans-serif;letter-spacing:-.03em}.su86-thought span,.su86-detail-recueils span{font-size:13px}
+.su86-detail-recueils,.su86-analysis{margin-top:20px}.su86-recueil-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(max-width:600px){.su86-recueil-grid{grid-template-columns:1fr}}
 </style></head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/>
-<main class="shell" id="contenu">
-<nav class="kicker" aria-label="Fil d’Ariane"><a href="/media/">Accueil</a> / <a href="/media/cycles/">Là où ça se joue</a> / <a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>{cycleName}</a> / {name}</nav>
+<main class="shell su86-detail" id="contenu">
+<nav class="kicker" aria-label="Fil d’Ariane"><a href="/media/">Accueil</a> / <a href="/media/conversations/">Les sujets qui fâchent</a> / <a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>{cycleName}</a> / {name}</nav>
 <header class="sda-v5-conv-intro">
 <p class="sda-v5-conv-kicker">{cycleName.toUpperCase()}</p>
 <h1>{name}</h1>
 <p class="lead">Une grande question économique explorée à travers des décisions, des contraintes et des perspectives différentes.</p>
-<p class="sda-v5-conv-kicker">{items.length} PUBLICATION{items.length>1?'S':''} DISPONIBLE{items.length>1?'S':''}</p>
+<p class="sda-v5-conv-kicker">{items.length} publication{items.length>1?'s':''} · {contextGroups.length} cas de figure{rec.length?' · '+rec.length+' recueil'+(rec.length>1?'s':''):''}</p>
+<nav class="su86-jump" aria-label="Explorer le sujet">{contextGroups.map(g=><a href={'#ctx-'+g.code}>{g.label} ↓</a>)}</nav>
 </header>
-{contextGroups.map(group=><section class="sda-v5-conv-context" aria-labelledby={'ctx-'+group.code}>
+{opening&&<section class="su86-thought"><a href={punchlineUrl(opening)}><p class="sda-v5-conv-kicker">UNE PENSÉE POUR COMMENCER</p><strong>{opening.text}</strong><span>{opening.author} ↗</span></a></section>}
+{contextGroups.length>1&&<h2 class="su86-context-heading">Une question, plusieurs réalités.</h2>}
+{contextGroups.map(group=><section class="sda-v5-conv-context" data-subject-context={group.code} aria-labelledby={'ctx-'+group.code}>
 <p class="sda-v5-conv-kicker">LES CAS DE FIGURE</p><h2 id={'ctx-'+group.code}>{group.label}</h2>{contexts[cycle]?.[group.code]&&contexts[cycle][group.code]!==group.label&&<p class="sda-taxonomy-subtitle">{contexts[cycle][group.code]}</p>}
-<div class="sda-v5-conv-grid">{group.articles.map(a=><article class="sda-v5-conv-card" data-ux-format={uxFormatOf(a.data)}>
+<div class="sda-v5-conv-grid">{group.articles.map((a,i)=><article class="sda-v5-conv-card" data-subject-article={a.id} data-ux-format={uxFormatOf(a.data)}>
 <p class="sda-v5-conv-kicker">{genreName(a)} · {publicPerspectiveLabel(perspectiveOf(a.data)) || cycleName}</p>
 <h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>
-{a.data.summary&&<p>{a.data.summary}</p>}
-<footer><span>{publicPerspectiveLabel(perspectiveOf(a.data)) || 'Analyse documentée'}</span><a href={urlOf(a.id)}>Lire ↗</a></footer>
-</article>)}</div></section>)}
+{i===0&&a.data.summary&&<p>{a.data.summary}</p>}
+<footer><span>{authorStyle[authorSlug(authorOf(a))]?<a class="su86-signature" href={authorUrl(authorOf(a))}>{authorOf(a)}</a>:authorOf(a)}<small>{publicPerspectiveLabel(perspectiveOf(a.data))}</small></span><a href={urlOf(a.id)}>Lire ↗</a></footer>
+</article>)}</div>
+{group.collections.length>0&&<div class="su86-detail-recueils"><h3>À méditer</h3><div class="su86-recueil-grid">{group.collections.map(c=><a data-subject-recueil={c.id} href={collectionUrl(c.id)}><p class="sda-v5-conv-kicker">RECUEIL DE PUNCHLINES</p><strong>{c.title}</strong><span>{c.entries.length} pensées · {c.contributors.length} signature{c.contributors.length>1?'s':''} ↗</span></a>)}</div></div>}
+{group.analyses.length>0&&<div class="su86-analysis"><h3>Le fond du problème</h3>{group.analyses.map(a=><article class="sda-v5-conv-card" data-subject-article={a.id} data-subject-analysis="" data-ux-format="regard-croise"><p class="sda-v5-conv-kicker">REGARD CROISÉ · ANALYSE JOURNALISTIQUE</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3><p>{a.data.summary}</p><footer><span>Analyse documentée</span><a href={urlOf(a.id)}>Lire ↗</a></footer></article>)}</div>}
+</section>)}
 <nav class="sda-v5-conv-back" aria-label="Continuer à explorer">
 <a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>← Explorer le terrain {cycleName}</a>
-<a href="/media/publications/">Toutes les publications ↗</a>
+<a href="/media/conversations/">Tous les sujets ↗</a>
 </nav>
 </main><MediaFooter/>
 </body></html>
