@@ -62,6 +62,7 @@ const methodHref='/media/institution/notre-methode/';
     <p class="cy85-kicker">{publicGenreLabel(a.data)} · FICTION SATIRIQUE</p><h5><a href={urlOf(a.id)}>{a.data.title}</a></h5>{j===0&&a.data.summary&&<p class="cy85-summary">{a.data.summary}</p>}
     <footer><span>{authorOf(a)?<a href={authorStyle[authorSlug(authorOf(a))]?authorUrl(authorOf(a)):urlOf(a.id)}>{authorOf(a)}</a>:null}{perspectiveOf(a.data)&&<small>{publicPerspectiveLabel(perspectiveOf(a.data))}</small>}</span><a href={urlOf(a.id)} aria-label={'Lire : '+a.data.title}>Lire ↗</a></footer>
    </article>)}</div>}
+   {fiction.length>4&&<button type="button" class="cy85-more" data-cycle-more hidden>Voir les autres publications</button>}
    {analyses.length>0&&<div class="cy85-real"><p class="cy85-kicker">AU-DELÀ DE LA FICTION</p><h5 class="cy85-real-heading">Le fond du problème</h5>{analyses.map(a=><article class="cy85-card" data-ux-format="regard-croise" data-cycle-article={a.id} data-cycle-analysis=""><p class="cy85-kicker">REGARD CROISÉ · ANALYSE JOURNALISTIQUE</p><h5><a href={urlOf(a.id)}>{a.data.title}</a></h5><p class="cy85-summary">{a.data.summary}</p><footer><span>Analyse documentée</span><a href={urlOf(a.id)}>Lire ↗</a></footer></article>)}</div>}
   </section>})}
  </section>)}
@@ -101,7 +102,7 @@ html body main.cy85 .cy85-card[data-ux-format="regard-croise"]{--cy-bg:#242522;-
 html body main.cy85 .cy85-card :is(h5,p,a,small,span){color:var(--cy-ink)!important}
 html body main.cy85 .cy85-card h5{font:700 clamp(22px,2.7vw,32px)/1.15 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.03em;margin:0!important}
 .cy85-card h5 a{text-decoration:none}.cy85-card .cy85-kicker{margin:0}.cy85-card footer{display:flex;align-items:end;justify-content:space-between;gap:8px;border-top:1px solid var(--cy-ink);padding-top:10px;margin-top:auto;font:600 13px/1.4 'IBM Plex Sans',Arial,sans-serif}.cy85-card footer small{display:block;font-weight:400;margin-top:3px}.cy85-summary{font:400 14px/1.5 'IBM Plex Sans',Arial,sans-serif;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.cy85-real{margin:16px 0 0}.cy85-real-heading{font:700 22px/1.2 'Space Grotesk',Arial,sans-serif!important;margin:0 0 10px!important}.cy85-real .cy85-card+.cy85-card{margin-top:8px}
+.cy85-more{display:block;width:100%;margin:12px 0;padding:12px;border:1px solid #deded9;border-radius:999px;background:#f2f3ef;color:#20211f;font:600 14px/1.3 "IBM Plex Sans",Arial,sans-serif;cursor:pointer}.cy85-real{margin:16px 0 0}.cy85-real-heading{font:700 22px/1.2 'Space Grotesk',Arial,sans-serif!important;margin:0 0 10px!important}.cy85-real .cy85-card+.cy85-card{margin-top:8px}
 .cy85-filters{margin:10px 0}.cy85-filters summary{font-weight:600;cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between}.cy85-filter-row{display:flex;flex-wrap:wrap;gap:8px}.cy85-filter-row label{flex:1;min-width:150px;font-size:13px}.cy85-filter-row select{display:block;width:100%;margin-top:4px;padding:10px;border:1px solid #deded9;border-radius:20px;background:#f2f3ef;color:#20211f}
 .cy85-books,.cy85-authors,.cy85-doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 html body main.cy85 .cy85-book{display:flex;flex-direction:column;gap:12px;background:#f1c74c!important;color:#20211f!important;text-decoration:none;padding:18px}.cy85-book .cy85-kicker{color:#20211f;margin:0}.cy85-book strong{font:700 clamp(20px,2.6vw,30px)/1.15 'Space Grotesk',Arial,sans-serif}.cy85-book p{font-size:13px;margin:0}.cy85-book footer{margin-top:auto;border-top:1px solid #20211f;padding-top:10px;font-size:13px}
@@ -113,6 +114,22 @@ const format=document.querySelector<HTMLSelectElement>('#cy85-format');
 const perspective=document.querySelector<HTMLSelectElement>('#cy85-perspective');
 const status=document.querySelector('#cy85-filter-status');
 const cards=[...document.querySelectorAll<HTMLElement>('[data-cycle-fiction]')];
-function filter(){let n=0;for(const c of cards){c.hidden=Boolean((format?.value&&c.dataset.format!==format.value)||(perspective?.value&&c.dataset.perspective!==perspective.value));if(!c.hidden)n++;}if(status)status.textContent=n+' fiction'+(n!==1?'s':'')+' affichée'+(n!==1?'s':'');}
-format?.addEventListener('change',filter);perspective?.addEventListener('change',filter);
+const contexts=[...document.querySelectorAll<HTMLElement>('[data-cycle-context]')];
+const expanded=new Set<HTMLElement>();
+function filter(){
+ let n=0;
+ const active=Boolean(format?.value||perspective?.value);
+ for(const ctx of contexts){
+  const local=cards.filter(c=>ctx.contains(c));
+  const eligible=local.filter(c=>(!format?.value||c.dataset.format===format.value)&&(!perspective?.value||c.dataset.perspective===perspective.value));
+  const shown=active||expanded.has(ctx)?eligible:eligible.slice(0,4);
+  const visible=new Set(shown);local.forEach(c=>c.hidden=!visible.has(c));n+=shown.length;
+  const more=ctx.querySelector<HTMLButtonElement>('[data-cycle-more]');
+  if(more){more.hidden=active||eligible.length<=4;more.textContent=expanded.has(ctx)?'Réduire la sélection':'Voir les '+(eligible.length-4)+' autres publications';more.setAttribute('aria-expanded',String(expanded.has(ctx)));}
+  ctx.hidden=active&&!eligible.length&&!ctx.querySelector('[data-cycle-analysis]');
+ }
+ if(status)status.textContent=n+' fiction'+(n!==1?'s':'')+' affichée'+(n!==1?'s':'');
+}
+contexts.forEach(ctx=>ctx.querySelector('[data-cycle-more]')?.addEventListener('click',()=>{if(expanded.has(ctx))expanded.delete(ctx);else expanded.add(ctx);filter();}));
+format?.addEventListener('change',filter);perspective?.addEventListener('change',filter);filter();
 </script></body></html>
