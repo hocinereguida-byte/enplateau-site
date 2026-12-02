@@ -11,14 +11,15 @@ export async function getStaticPaths(){
  const {collections}=await getPunchlineLibrary();
  return collections.map(c=>({params:{article:c.id},props:{c}}));
 }
+import {rotateCollectionAuthors} from '../../../../lib/punchline-collection-rotation.mjs';
 const {c}=Astro.props;
-const entries=[...c.entries].sort((a,b)=>Number(b.priority==='prioritaire')-Number(a.priority==='prioritaire'));
+const entries=rotateCollectionAuthors(c.entries);
 ---
 <!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>{c.title} — Recueil | Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/></head>
-<body><MediaHeader/><main id="contenu" class="shell pl83-collection-page"><p class="micro"><a href="/media/punchlines/#recueils-title">Les recueils</a> / {c.author}</p>
-<header class="pl83-cover"><p class="micro">RECUEIL · {publicCycleLabel(c.article.data.cycle)}</p><h1>{c.title}</h1><a href={authorUrl(c.author)}>{c.author}</a><p>{entries.length} pensées · Signature journalistique fictive</p></header>
-<section class="pl83-origin"><p class="micro">L’histoire à l’origine du recueil · {publicGenreLabel(c.article.data)}</p><h2><a href={urlOf(c.id)}>{c.article.data.title} ↗</a></h2></section>
-<section aria-label="Les pensées du recueil"><div class="pl83-collection-grid">{entries.map((p,i)=><div class:list={['pl83-wrap',i%2===1&&'pl83-white']}><PunchlineCard p={p} article={c.article}/></div>)}</div></section><nav class="pl83-next"><a class="ux7-chip" href="/media/punchlines/#recueils-title">Tous les recueils ↗</a><a class="ux7-chip" href="/media/punchlines/">Toutes les Punchlines ↗</a></nav>
+<body><MediaHeader/><main id="contenu" class="shell pl83-collection-page"><p class="micro"><a href="/media/punchlines/#recueils-title">Les recueils</a> / {c.title}</p>
+<header class="pl83-cover"><p class="micro">{c.contributors.length>1?"RECUEIL COLLECTIF":"RECUEIL"} · {publicCycleLabel(c.article.data.cycle)}</p><h1>{c.title}</h1><p class="pl84-angle">{c.angleQuestion}</p><p><strong>{entries.length} pensées · {c.contributors.length} {c.contributors.length>1?"signatures":"signature"}</strong></p><div class="pl84-contributors">{c.contributors.map(a=><a href={authorUrl(a.author)}>{a.author} · {a.count}</a>)}</div><p>Signatures journalistiques fictives.</p></header>
+<section class="pl83-origin"><p class="micro">L’article associé · {c.author} · {publicGenreLabel(c.article.data)}</p><h2><a href={urlOf(c.id)}>{c.article.data.title} ↗</a></h2></section>
+<section aria-label="Les pensées du recueil"><h2>{c.contributors.length>1?"Six regards, une même question.":"Les pensées du recueil"}</h2><div class="ux7-chipbar" role="group" aria-label="Filtrer par signature"><button class="ux7-chip" type="button" data-pl84-author="" aria-pressed="true">Tous</button>{c.contributors.map(a=><button class="ux7-chip" type="button" data-pl84-author={a.author} aria-pressed="false">{a.author} · {a.count}</button>)}</div><p id="pl84-count" role="status">{entries.length} pensées</p><div class="pl83-collection-grid">{entries.map((p,i)=><div class:list={['pl83-wrap',i%2===1&&'pl83-white']} data-pl84-card={p.author}><PunchlineCard p={p} article={c.article}/></div>)}</div><button id="pl84-more" type="button" class="ux7-chip" hidden>Découvrir 12 autres pensées</button></section><nav class="pl83-next"><a class="ux7-chip" href="/media/punchlines/#recueils-title">Tous les recueils ↗</a><a class="ux7-chip" href="/media/punchlines/">Toutes les Punchlines ↗</a></nav>
 </main><MediaFooter/><PunchlineActions/>
 <style is:global>
 html body main.pl83-collection-page{max-width:1020px!important;margin:auto;padding:clamp(18px,4vw,36px)!important}
@@ -26,4 +27,12 @@ html body main .pl83-cover{background:#f1c74c!important;color:#20211f!important;
 html body main .pl83-cover :is(h1,p,a){color:#20211f!important}
 .pl83-cover a{font-weight:600}.pl83-cover p:last-child{font-size:13px;margin:10px 0 0}.pl83-origin{padding:10px 0 24px}.pl83-origin h2{font:650 clamp(20px,3vw,30px)/1.2 'Space Grotesk',Arial,sans-serif}
 .pl83-collection-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pl83-wrap{display:flex;min-width:0}.pl83-wrap>.pl83-card{width:100%}html body main .pl83-white>.pl83-card{background:#fff!important;border-color:#deded9!important}html body main .pl83-white>.pl83-card .pl83-marker{background:#f1c74c}.pl83-next{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}@media(max-width:600px){.pl83-collection-grid{grid-template-columns:1fr}}
-</style></body></html>
+html body main .pl84-contributors{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.pl84-contributors a{border:1px solid #20211f;padding:8px;font-size:13px;text-decoration:none}.pl84-angle{font-size:17px;line-height:1.4}.pl83-wrap[hidden]{display:none!important}#pl84-more{margin:16px auto;display:block}#pl84-more[hidden]{display:none!important}</style>
+<script>
+const cards=[...document.querySelectorAll<HTMLElement>('[data-pl84-card]')];
+const buttons=[...document.querySelectorAll<HTMLButtonElement>('[data-pl84-author]')];
+const more=document.querySelector<HTMLButtonElement>('#pl84-more');
+const count=document.querySelector('#pl84-count');let author='',limit=12;
+function update(){const eligible=cards.filter(c=>!author||c.dataset.pl84Card===author);const shown=new Set(eligible.slice(0,limit));cards.forEach(c=>c.hidden=!shown.has(c));eligible.forEach((c,i)=>c.classList.toggle('pl83-white',i%2===1));buttons.forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.pl84Author??'')===author)));if(count)count.textContent=eligible.length+' pensées · '+shown.size+' affichées';if(more){more.hidden=shown.size>=eligible.length;more.textContent='Découvrir '+Math.min(12,eligible.length-shown.size)+' autres pensées';}}
+buttons.forEach(b=>b.addEventListener('click',()=>{author=b.dataset.pl84Author??'';limit=12;update()}));more?.addEventListener('click',()=>{limit+=12;update()});const hash=location.hash.slice(1);const index=cards.findIndex(c=>c.querySelector('article')?.id===hash);if(index>=0)limit=Math.max(12,Math.ceil((index+1)/12)*12);update();if(index>=0)requestAnimationFrame(()=>cards[index].scrollIntoView({block:'start'}));
+</script></body></html>
