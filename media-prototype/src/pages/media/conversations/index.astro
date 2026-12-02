@@ -1,137 +1,91 @@
 ---
 import { getCollection } from 'astro:content';
-import { isPublic, validClassification, publicationInstant, conversations, cycleCatalogue, canonicalCycleCode, publicCycleLabel, publicCycleScope, publicConversationContextLabels } from '../../../lib/editorial';
+import { isPublic, validClassification, publicationInstant, conversations, cycleCatalogue, canonicalCycleCode, publicCycleLabel, publicCycleTechnicalLabel, publicConversationContextLabels } from '../../../lib/editorial';
+import {formatOf} from '../../../lib/editorial-formats.mjs';
+import {allowedAnalysis} from '../../../lib/cycle-composition-v85.mjs';
+import {getPunchlineLibrary} from '../../../lib/punchline-library';
+import {punchlineUrl,collectionUrl} from '../../../lib/punchline-identities';
 import registry from '../../../../../content/rubriques/conversations.json';
 import { articleStyle } from '../../../lib/article-style';
 import MediaHeader from '../../../components/MediaHeader.astro';
 import MediaFooter from '../../../components/MediaFooter.astro';
-const publicArticles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data));
-const sujetsAvecPublications=Object.entries(conversations).flatMap(([cycle,group])=>Object.entries(group).map(([code,title])=>{
- const metadata=(registry.conversations as Record<string,{titre:string;presentation:string;questions:string;mots_cles:string}>)[cycle+'_'+code];
- const publications=publicArticles.filter(a=>a.data.cycle===cycle&&a.data.conversation===code);
- // La récence concerne la date de publication des articles, pas leur date de correction technique.
- const dernierePublication=publications.reduce((max,a)=>Math.max(max,publicationInstant(a.data.publication_date)?.getTime()??0),0);
- const contextLabels=publicConversationContextLabels(cycle,publications);
- return {cycle:canonicalCycleCode(cycle),code,title,description:metadata?.presentation||'',questions:metadata?.questions||'',keywords:metadata?.mots_cles||'',count:publications.length,dernierePublication,contextLabels,contextLabel:contextLabels[0]??'',additionalContexts:Math.max(0,contextLabels.length-1),url:`/media/cycles/${cycle}/conversations/${code}/`};
-})).filter(item=>item.count>0);
-
-/* Priorité absolue au nombre de publications, puis à la publication la plus récente.
-   Si ces deux critères sont égaux, intercaler les terrains distincts autant que possible
-   pour éviter deux illustrations de terrain identiques à la suite.
-   Le classement est déterministe même lorsque plusieurs sujets sont ex æquo. */
-const sujetsClasses=sujetsAvecPublications.sort((a,b)=>
- b.count-a.count
- || b.dernierePublication-a.dernierePublication
- || a.cycle.localeCompare(b.cycle,'fr')
- || a.code.localeCompare(b.code,'fr')
-);
-const catalogue: typeof sujetsClasses = [];
-for(let debut=0;debut<sujetsClasses.length;){
- let fin=debut+1;
- while(fin<sujetsClasses.length
-       && sujetsClasses[fin].count===sujetsClasses[debut].count
-       && sujetsClasses[fin].dernierePublication===sujetsClasses[debut].dernierePublication)fin++;
- const candidats=sujetsClasses.slice(debut,fin);
- while(candidats.length){
-  const precedent=catalogue[catalogue.length-1]?.cycle;
-  const autreTerrain=candidats.findIndex(item=>item.cycle!==precedent);
-  const [suivant]=candidats.splice(autreTerrain>=0?autreTerrain:0,1);
-  catalogue.push(suivant);
- }
- debut=fin;
-}
-const cyclesAvecConversations=cycleCatalogue.filter(c=>catalogue.some(item=>item.cycle===c.code));
+const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)&&allowedAnalysis(a));
+const library=await getPunchlineLibrary();
+const formatNames={'sur-le-terrain':'Reportages','petit-entretien':'Interviews','grand-entretien-approfondi':'Décryptages','regard-croise':'Regards croisés','punchline':'Recueils'};
+const sujets=Object.entries(conversations).flatMap(([cycle,group])=>Object.entries(group).map(([code,title])=>{
+ const publications=articles.filter(a=>a.data.cycle===cycle&&a.data.conversation===code);
+ const ids=new Set(publications.map(a=>a.id));
+ const rec=library.collections.filter(c=>ids.has(c.id));
+ const thoughts=library.entries.filter(p=>ids.has(p.articleId));
+ const quote=thoughts.find(p=>p.priority==='prioritaire')??thoughts[0];
+ const formats=[...new Set(publications.map(a=>formatOf(a.data)).filter(Boolean))];
+ if(rec.length)formats.push('punchline');
+ const metadata=(registry.conversations as Record<string,{presentation?:string}>)[cycle+'_'+code];
+ return {cycle:canonicalCycleCode(cycle),code,title,count:publications.length,description:metadata?.presentation??'',latest:publications.reduce((m,a)=>Math.max(m,publicationInstant(a.data.publication_date)?.getTime()??0),0),contexts:publicConversationContextLabels(cycle,publications),formats,rec,quote,url:'/media/cycles/'+cycle+'/conversations/'+code+'/'};
+})).filter(s=>s.count>0);
+const left=[...sujets].sort((a,b)=>b.latest-a.latest||a.cycle.localeCompare(b.cycle,'fr')||a.code.localeCompare(b.code,'fr'));
+const catalogue:typeof sujets=[];
+const preferred=left.findIndex(s=>s.cycle==='industrie'&&s.code==='C1');
+if(preferred>=0)catalogue.push(left.splice(preferred,1)[0]);
+while(left.length){const i=left.findIndex(s=>s.cycle!==catalogue.at(-1)?.cycle);catalogue.push(left.splice(Math.max(0,i),1)[0]);}
+const sectors=cycleCatalogue.filter(c=>catalogue.some(s=>s.cycle===c.code));
 ---
-<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>Les sujets qui fâchent — Scènes d’Arbitrage</title><meta name="description" content="Explorer les grandes questions économiques et les contributions qui confrontent des décisions, des intérêts et des contraintes."/><style is:inline set:html={articleStyle}/><style is:global>
-/* Les sujets qui fâchent — recherche journalistique et cartes illustrées.
-   Style local à cet annuaire : ne touche ni aux gabarits articles ni aux menus. */
-html body .conversation-directory{max-width:1100px}
-html body .conversation-directory .conversation-filters{margin:36px 0 29px!important;padding:0!important;background:transparent!important;border:0!important}
-.conversation-filter-fields{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(250px,.9fr);gap:20px;align-items:end}
-html body .conversation-directory .conversation-filters label{display:block;color:#5a534a!important;font:600 12px/1.5 'IBM Plex Sans',Arial,sans-serif!important;letter-spacing:.025em;margin:0 0 10px!important}
-.conversation-search-shell{display:flex;align-items:center;gap:11px;min-height:60px;border:1px solid #c9c1b6;background:#fffdf9;padding:0 16px;transition:border-color .16s,box-shadow .16s}
-.conversation-search-shell:focus-within{border-color:#b85d44;box-shadow:0 0 0 2px #b85d4430}
-.conversation-search-icon{color:#615d57;width:21px;height:21px;flex:0 0 21px}
-html body .conversation-directory .conversation-search-shell input{flex:1;min-width:0;width:100%;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;padding:15px 0!important;font:400 17px/1.45 'IBM Plex Sans',Arial,sans-serif!important;color:#242622!important}
-html body .conversation-directory .conversation-search-shell input::placeholder{color:#807c76;opacity:1}
-html body .conversation-directory #conversation-cycle{display:block;width:100%;min-height:60px;border:1px solid #c9c1b6!important;border-radius:0!important;background-color:#fffdf9!important;padding:14px 36px 14px 16px!important;font:500 15px/1.4 'IBM Plex Sans',Arial,sans-serif!important;color:#242622!important;text-overflow:ellipsis;cursor:pointer}
-html body .conversation-directory #conversation-cycle:focus-visible{outline:2px solid #b85d44;outline-offset:2px}
-html body .conversation-directory .conversation-controls{margin-top:17px!important;padding:12px 0 0;border-top:1px solid #ddd6cb;display:flex;align-items:center;justify-content:space-between;gap:15px}
-html body .conversation-directory #conversation-count{font:500 12px/1.5 'IBM Plex Mono',monospace!important;color:#666058!important}
-html body .conversation-directory #conversation-reset{border:0!important;background:none!important;color:#8a4f40!important;font:600 12px/1.5 'IBM Plex Sans',Arial,sans-serif!important;padding:7px 0!important;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
-html body .conversation-directory #conversation-reset:hover{color:#412c26!important}
-html body .conversation-directory #conversation-reset:focus-visible{outline:2px solid #b85d44;outline-offset:4px}
-html body .conversation-directory .conversation-results{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:0!important;max-width:1000px}
-html body .conversation-directory .conversation-result{margin:0!important;padding:23px 0!important;background:transparent!important;border:0!important;border-top:1px solid #d8d2c8!important}
-html body .conversation-directory .conversation-result:last-child{border-bottom:1px solid #d8d2c8!important}
-html body .conversation-directory .conversation-result[hidden]{display:none!important}
-html body .conversation-directory .conversation-result-link{display:grid!important;grid-template-columns:minmax(230px,33%) minmax(0,1fr) 24px!important;align-items:center!important;gap:clamp(18px,3vw,30px)!important;color:#242622!important;text-decoration:none!important}
-html body .conversation-directory .conversation-result-media{width:100%;min-width:0;overflow:hidden;background:#e8e2d8}
-html body .conversation-directory .conversation-result-photo{display:block!important;width:100%!important;height:auto!important;aspect-ratio:5/4!important;object-fit:cover!important;object-position:center!important;transition:transform .22s ease}
-html body .conversation-directory .conversation-result-no-photo{display:block;aspect-ratio:5/4;background:#e8e2d8}
-html body .conversation-directory .conversation-result-link:hover .conversation-result-photo{transform:scale(1.025)}
-html body .conversation-directory .conversation-result-copy{min-width:0;display:flex;flex-direction:column;align-items:flex-start}
-html body .conversation-directory .conversation-result .micro{font:700 11px/1.5 'IBM Plex Mono',monospace!important;letter-spacing:.085em!important;color:#a85c48!important;margin:0 0 12px!important}
-html body .conversation-directory .conversation-result h2{font:600 clamp(27px,3.2vw,39px)/1.13 Georgia,'Times New Roman',serif!important;letter-spacing:-.027em!important;margin:0 0 17px!important;color:#1e2a30!important;overflow-wrap:anywhere!important;hyphens:auto}
-html body .conversation-directory .conversation-result-description{font:400 14px/1.55 'IBM Plex Sans',Arial,sans-serif!important;color:#666058!important;margin:0 0 12px!important}
-html body .conversation-directory .conversation-result-count{display:block;margin-top:auto;font:500 12px/1.5 'IBM Plex Mono',monospace!important;color:#6b6660!important}
-html body .conversation-directory .conversation-result-arrow{align-self:start;margin-top:6px;font:400 23px/1 'IBM Plex Sans',Arial,sans-serif;color:#416075!important}
-html body .conversation-directory .conversation-result-link:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-#conversation-empty{padding:30px 0;color:#666058}
-@media(max-width:700px){
- .conversation-filter-fields{grid-template-columns:1fr;gap:18px}
- html body .conversation-directory .conversation-filters{margin:30px 0 27px!important}
- .conversation-search-shell,html body .conversation-directory #conversation-cycle{min-height:55px}
- html body .conversation-directory .conversation-result{padding:19px 0!important}
- html body .conversation-directory .conversation-result-link{grid-template-columns:minmax(118px,41%) minmax(0,1fr)!important;gap:15px!important;position:relative;align-items:start!important}
- html body .conversation-directory .conversation-result h2{font-size:clamp(23px,5.7vw,30px)!important;line-height:1.17!important;margin:0 0 13px!important}
- html body .conversation-directory .conversation-result .micro{font-size:10px!important;margin-bottom:9px!important}
- html body .conversation-directory .conversation-result-photo{aspect-ratio:4/5!important;min-height:142px!important}
- html body .conversation-directory .conversation-result-arrow{position:absolute;right:0;top:0;font-size:18px}
- html body .conversation-directory .conversation-result-copy{padding-right:11px}
- html body .conversation-directory .conversation-result-count{font-size:11px!important}
- html body .conversation-directory .conversation-controls{margin-top:13px!important}
-}
-@media(max-width:380px){
- html body .conversation-directory .conversation-result-link{grid-template-columns:minmax(112px,39%) minmax(0,1fr)!important;gap:12px!important}
- html body .conversation-directory .conversation-result h2{font-size:22px!important}
-}
-@media(prefers-reduced-motion:reduce){html body .conversation-directory .conversation-result-photo{transition:none}}
-html body main.conversation-directory .ux7-filterbar{display:block!important;margin:12px 0!important}
-html body main.conversation-directory #conversation-terrain{width:100%;max-width:520px}
-html body main.conversation-directory #conversation-terrain-label{display:block;width:100%;padding:13px 20px!important;text-align:left;white-space:normal;line-height:1.4!important}
-html body main.conversation-directory #conversation-terrain-label.ux7-facet-active{background:#20211f!important;color:#fff!important}
-html body main.conversation-directory #conversation-terrain .ux7-chipbar{flex-wrap:wrap!important;overflow-x:hidden!important}
-html body main.conversation-directory #conversation-terrain .ux7-chipbar .ux7-chip{white-space:normal!important;text-align:left;max-width:100%}
-</style></head><body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/><main id="contenu" class="shell conversation-directory"><p class="micro">LES GRANDES QUESTIONS ÉCONOMIQUES</p><h1>Les sujets qui fâchent</h1><p class="lead">Explorez les grandes questions économiques et les contributions qui les éclairent, tous secteurs confondus ou dans le secteur de votre choix.</p>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="sda-subject-revision" content="ux-v8.6"/><title>Les sujets qui fâchent — Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/></head>
+<body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/>
+<main id="contenu" class="shell conversation-directory su86">
+<header class="su86-intro"><p class="su86-kicker">LES GRANDES QUESTIONS ÉCONOMIQUES</p><h1>Les sujets qui fâchent.</h1><h2>Tout le monde veut des solutions. Encore faut-il s’entendre sur le problème.</h2><p>Des décisions qui divisent, des intérêts qui s’opposent, des choix qui engagent. Explorez les grandes contradictions de l’économie.</p></header>
 <div class="conversation-filters" role="group" aria-label="Filtrer les sujets par secteur">
- <div class="ux7-filterbar">
-  <details class="ux7-filter-details" id="conversation-terrain"><summary class="ux7-chip" id="conversation-terrain-label">Tous les secteurs ⌄</summary><div class="ux7-chipbar" role="group" aria-label="Secteurs">
-   <button type="button" class="ux7-chip" data-terrain-filter="" aria-pressed="true">Tous les secteurs</button>
-   {cyclesAvecConversations.map(item=><button type="button" class="ux7-chip" data-terrain-filter={item.code} aria-pressed="false">{item.label} · {publicCycleLabel(item.code)}</button>)}
-  </div></details>
- </div>
- <div class="ux7-countline"><span id="conversation-count" role="status" aria-live="polite">{catalogue.length} sujets à explorer</span></div>
-</div>
-<div class="conversation-results" id="conversation-results">{catalogue.map(item=><article class="conversation-result" data-cycle={item.cycle}><a class="conversation-result-link" href={item.url}>
- <div class="conversation-result-copy"><p class="micro" title={item.contextLabels.join(' · ')}>{publicCycleLabel(item.cycle)} · {item.contextLabel}{item.additionalContexts>0&&` (+${item.additionalContexts} autre${item.additionalContexts>1?'s':''} cas de figure)`}</p><h2>{item.title}</h2>{item.description&&<p class="conversation-result-description">{item.description}</p>}<span class="conversation-result-count">{item.count} publication{item.count>1?'s':''} à découvrir</span></div>
- <span class="conversation-result-arrow" aria-hidden="true">↗</span>
- </a></article>)}</div><p id="conversation-empty" hidden>Aucun sujet publié dans ce secteur.</p></main><MediaFooter/>
-<script is:inline>
-(function(){
-const count=document.getElementById('conversation-count'),empty=document.getElementById('conversation-empty'),details=document.getElementById('conversation-terrain'),label=document.getElementById('conversation-terrain-label');
-const rows=[...document.querySelectorAll('.conversation-result')],chips=[...document.querySelectorAll('[data-terrain-filter]')];
-let selected='';
-function apply(){
- let n=0;
- rows.forEach(el=>{const show=!selected||el.dataset.cycle===selected;el.hidden=!show;if(show)n++});
- count.textContent=n+' sujet'+(n>1?'s':'')+' à explorer';empty.hidden=n!==0;
- chips.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.terrainFilter===selected)));
- const chip=chips.find(b=>b.dataset.terrainFilter===selected);
- label.textContent=(selected&&chip?chip.textContent.split(' · ')[0]:'Tous les secteurs')+' ⌄';
- label.classList.toggle('ux7-facet-active',!!selected);
+<details class="ux7-filter-details" id="conversation-terrain"><summary class="ux7-chip" id="conversation-terrain-label">Tous les secteurs ⌄</summary><div class="ux7-chipbar" role="group" aria-label="Secteurs"><button type="button" class="ux7-chip" data-terrain-filter="" aria-pressed="true">Tous les secteurs</button>{sectors.map(c=><button type="button" class="ux7-chip" data-terrain-filter={c.code} aria-pressed="false">{c.label}</button>)}</div></details><div class="ux7-countline"><span id="conversation-count" role="status" aria-live="polite">{catalogue.length} sujets à explorer</span></div></div>
+<div class="su86-list" id="conversation-results">{catalogue.map((s,i)=><section class:list={['conversation-result','su86-subject',i===0&&'su86-featured']} data-cycle={s.cycle} data-subject-id={s.cycle+'_'+s.code}>
+<p class="su86-feature-label" hidden={i!==0}>LA QUESTION À LA UNE</p>
+<a class="su86-card" href={s.url}><p class="su86-kicker">{publicCycleTechnicalLabel(s.cycle)}</p><h2>{s.title}</h2><p class="su86-context">{s.contexts.length===1?s.contexts[0]:s.contexts.length+' cas de figure explorés'}</p>{s.description&&<p class="su86-desc">{s.description}</p>}<div class="su86-formats" aria-label="Formats disponibles">{s.formats.map(f=><span><i data-format={f} aria-hidden="true"></i>{formatNames[f]}</span>)}</div><footer><span>{s.count} publication{s.count>1?'s':''}{s.rec.length?' · '+s.rec.length+' recueil'+(s.rec.length>1?'s':''):''}</span><span>Explorer ↗</span></footer></a>
+<div class="su86-feature-extra" hidden={i!==0}>{s.quote&&<a class="su86-quote" href={punchlineUrl(s.quote)}><p class="su86-kicker">UNE PENSÉE POUR COMMENCER</p><strong>{s.quote.text}</strong><span>{s.quote.author} ↗</span></a>}{s.rec.length>0&&<div class="su86-recueils">{s.rec.slice(0,2).map(c=><a href={collectionUrl(c.id)}><p class="su86-kicker">À MÉDITER · RECUEIL</p><strong>{c.title}</strong><span>{c.entries.length} pensées · {c.contributors.length} signature{c.contributors.length>1?'s':''} ↗</span></a>)}</div>}</div>
+</section>)}</div>
+<p id="conversation-empty" hidden>Aucun sujet publié dans ce secteur.</p><button type="button" class="ux7-chip su86-more" id="su86-more" hidden>Découvrir d’autres sujets</button>
+<nav class="su86-end"><a href="/media/cycles/">Explorer les secteurs ↗</a><a href="/media/punchlines/">Toutes les Punchlines ↗</a></nav>
+</main><MediaFooter/>
+<style is:global>
+html body main.su86{max-width:1120px!important;margin:auto;padding:clamp(16px,3vw,36px)!important;background:#fff}
+html body main.su86 [hidden]{display:none!important}
+html body main.su86 :is(h1,h2,strong){hyphens:none!important;overflow-wrap:normal;word-break:normal}
+html body main.su86 h1{font:700 clamp(38px,6vw,68px)/1.07 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.05em;margin:8px 0 12px!important}
+html body main.su86 .su86-intro h2{font:650 clamp(24px,3vw,35px)/1.16 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.035em;margin:8px 0!important;max-width:740px}
+.su86-intro>p:last-child{max-width:700px;font:400 16px/1.5 'IBM Plex Sans',Arial,sans-serif;color:#565952;margin:12px 0}
+.su86-kicker,.su86-feature-label{font:600 11px/1.5 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.07em;margin:0;color:#565952}
+html body main.su86 .conversation-filters{margin:18px 0!important;padding:0!important;background:none!important;border:0!important}
+html body main.su86 #conversation-terrain{width:100%;max-width:520px}
+html body main.su86 #conversation-terrain-label{display:block;width:100%;text-align:left;padding:13px 20px!important}
+html body main.su86 #conversation-terrain .ux7-chipbar{flex-wrap:wrap!important;overflow:visible!important}
+html body main.su86 #conversation-terrain .ux7-chip{white-space:normal!important;text-align:left}
+.su86-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+html body main.su86 .su86-subject{display:flex;flex-direction:column;min-width:0;margin:0!important;padding:0!important;border:0!important;background:none!important}
+html body main.su86 .su86-card{display:flex;flex-direction:column;gap:12px;flex:1;background:#f2f3ef!important;color:#20211f!important;text-decoration:none;padding:18px}
+html body main.su86 .su86-card h2{font:700 clamp(22px,3vw,31px)/1.15 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.03em;color:#20211f!important;margin:0!important}
+.su86-context,.su86-desc{font:400 13px/1.4 'IBM Plex Sans',Arial,sans-serif;color:#565952;margin:0}
+.su86-formats{display:flex;flex-wrap:wrap;gap:6px 12px;margin:0}.su86-formats span{display:flex;align-items:center;gap:5px;font:500 11px/1.4 'IBM Plex Sans',Arial,sans-serif;color:#20211f}.su86-formats i{width:11px;height:11px;display:inline-block;background:#deded9;border:1px solid #20211f30}
+.su86-formats i[data-format="sur-le-terrain"]{background:#386458}.su86-formats i[data-format="petit-entretien"]{background:#e8dfd0}.su86-formats i[data-format="grand-entretien-approfondi"]{background:#283e58}.su86-formats i[data-format="regard-croise"]{background:#242522}.su86-formats i[data-format="punchline"]{background:#f1c74c}
+.su86-card footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;border-top:1px solid #deded9;padding-top:10px;margin-top:auto;font:600 13px/1.4 'IBM Plex Sans',Arial,sans-serif}
+.su86-featured{grid-column:1/-1}.su86-feature-label{padding:10px 0}.su86-featured .su86-card{border:2px solid #20211f;padding:22px!important}.su86-featured .su86-card h2{font-size:clamp(27px,4vw,43px)!important}
+.su86-feature-extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0 18px}.su86-feature-extra:empty{display:none}
+html body main.su86 .su86-feature-extra a{display:flex;flex-direction:column;gap:12px;background:#f1c74c!important;color:#20211f!important;text-decoration:none;padding:18px}
+.su86-feature-extra .su86-kicker{color:#20211f}.su86-feature-extra strong{font:650 23px/1.2 'Space Grotesk',Arial,sans-serif;letter-spacing:-.025em}.su86-feature-extra span{font-size:13px}.su86-recueils{display:grid;gap:8px}.su86-more{display:block;margin:20px auto}.su86-end{display:flex;flex-wrap:wrap;gap:16px;border-top:1px solid #deded9;padding-top:20px;margin-top:24px;font-size:14px}
+@media(max-width:600px){.su86-list,.su86-feature-extra{grid-template-columns:1fr}.su86-featured .su86-card{padding:18px!important}}
+</style>
+<script>
+const rows=[...document.querySelectorAll<HTMLElement>('[data-subject-id]')];
+const chips=[...document.querySelectorAll<HTMLButtonElement>('[data-terrain-filter]')];
+const count=document.querySelector('#conversation-count'),empty=document.querySelector<HTMLElement>('#conversation-empty'),details=document.querySelector<HTMLDetailsElement>('#conversation-terrain'),label=document.querySelector<HTMLElement>('#conversation-terrain-label'),more=document.querySelector<HTMLButtonElement>('#su86-more');
+let selected='',limit=12;
+function update(){
+ const eligible=rows.filter(r=>!selected||r.dataset.cycle===selected);
+ const shown=new Set(eligible.slice(0,limit));
+ rows.forEach(r=>{r.hidden=!shown.has(r);const featured=r===eligible[0];r.classList.toggle('su86-featured',featured);r.querySelectorAll<HTMLElement>('.su86-feature-label,.su86-feature-extra').forEach(el=>el.hidden=!featured);});
+ if(count)count.textContent=eligible.length+' sujet'+(eligible.length!==1?'s':'')+' à explorer';
+ if(empty)empty.hidden=eligible.length!==0;
+ if(more){more.hidden=eligible.length<=limit;more.textContent='Découvrir '+Math.min(12,eligible.length-limit)+' autres sujets';}
+ chips.forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.terrainFilter??'')===selected)));
+ if(label)label.textContent=(chips.find(b=>b.dataset.terrainFilter===selected)?.textContent?.trim()??'Tous les secteurs')+' ⌄';
 }
-chips.forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.terrainFilter;details.open=false;apply();label.focus()}));
-apply();
-})();
+chips.forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.terrainFilter??'';limit=12;if(details)details.open=false;update();label?.focus();}));
+more?.addEventListener('click',()=>{limit+=12;update();});update();
 </script></body></html>
