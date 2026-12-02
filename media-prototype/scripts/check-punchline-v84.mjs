@@ -1,0 +1,36 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {rotateCollectionAuthors} from '../src/lib/punchline-collection-rotation.mjs';
+import {rotatePunchlines} from '../src/lib/punchline-rotation.mjs';
+const corpus=JSON.parse(fs.readFileSync('../content/punchlines/preprod.json','utf8')).items;
+const source='industrie/ind-c1-cst-01-brouillon';
+const entries=corpus.filter(p=>p.articleId===source);
+const expected={'Jean Toksik':20,'Oscar Sansfroid':2,'Lola Genzed':2,'Thierry Chmonfils':2,'Emma Santhune':2,'Winnie Bouba':2};
+assert.equal(entries.length,30);
+assert.deepEqual(Object.fromEntries(Object.keys(expected).map(a=>[a,entries.filter(p=>p.author===a).length])),expected);
+assert(entries.every(p=>p.collectionId==='recueil-collectif-01'));
+assert.equal(entries.filter(p=>p.literaryStatus==='retenu_pour_pilote').length,10);
+const ordered=rotateCollectionAuthors(entries);
+assert.equal(ordered.length,30);
+assert.equal(new Set(ordered.map(p=>p.key)).size,30);
+assert(!ordered.some((p,i)=>i>=2&&p.author===ordered[i-1].author&&p.author===ordered[i-2].author),'Trois signatures identiques successives');
+const global=rotatePunchlines(corpus);
+assert.equal(new Set(global.map(p=>p.key)).size,corpus.length);
+assert(!global.some((p,i)=>i>0&&p.articleId===global[i-1].articleId),'Deux recueils consécutifs');
+const read=route=>fs.readFileSync('dist'+route+'index.html','utf8');
+const route='/media/punchlines/recueils/'+source+'/';
+const html=read(route);
+assert(html.includes('RECUEIL COLLECTIF'));
+assert(html.includes('30 pensées · 6 signatures'));
+assert.deepEqual([...html.matchAll(/data-punchline="([^"]+)"/g)].map(m=>m[1]),ordered.map(p=>p.key));
+for(const [a,count] of Object.entries(expected)){
+ assert(html.includes('data-pl84-author="'+a+'"'),'Filtre manquant '+a);
+ assert.equal([...html.matchAll(/data-pl84-card="([^"]+)"/g)].filter(m=>m[1]===a).length,count);
+}
+assert(html.includes('href="/media/articles/'+source+'/"'),'Article associé absent');
+assert(read('/media/articles/'+source+'/').includes('href="'+route+'"'),'Lien retour absent');
+const catalogue=read('/media/punchlines/');
+assert.equal([...catalogue.matchAll(/data-collection="([^"]+)"/g)].filter(m=>m[1]===source).length,1);
+for(const p of entries)assert(html.includes('data-punchline="'+p.key+'"'));
+assert(html.includes('id="pl84-more"'));
+console.log('V8.4 : 30 pensées, six signatures, couverture unique, alternance, filtres et liens réciproques vérifiés.');
