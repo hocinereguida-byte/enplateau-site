@@ -1,0 +1,993 @@
+{
+  "version": "1.0",
+  "revision": "UX V8.8",
+  "date": "2026-12-02",
+  "doctrine": "Couche de médiation publique. Les questions sources et statuts ne sont pas remplacés; seuls les contenus effectivement admis sont rendus. Les familles décisionnelles ne sont pas déduites des contextes.",
+  "sources": [
+    "content/rubriques/titres-publics-conversations.json",
+    "media-prototype/src/lib/editorial.ts",
+    "content/programmation/angles.json",
+    "Matrice Industrie — 83 angles — 08-11-2026",
+    "Agriculture — Matrice opérationnelle enrichie — 91 angles — V2.1",
+    "Registre maître consolidé du corpus de lancement — V1.0 + avenants"
+  ],
+  "conversations": [
+    {
+      "id": "services-entreprises_C1",
+      "cycle": "services-entreprises",
+      "conversation": "C1",
+      "intitule_source": "Définir l'offre et la proposition de valeur",
+      "titre_public": "Peut-on vendre ce qu'on ne sait pas encore faire ?",
+      "chapo_public": "Élargir son offre ouvre de nouveaux marchés, mais promettre davantage que ce que l’on sait faire peut fragiliser la relation avec ses clients. Où placer la limite entre développement et maîtrise de son métier ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "mobilites_C2",
+      "cycle": "mobilites",
+      "conversation": "C2",
+      "intitule_source": "Organiser l'offre de mobilité des voyageurs",
+      "titre_public": "Comment faire circuler ceux qui ne sont pas assez nombreux ?",
+      "chapo_public": "Organiser les déplacements suppose de concilier les besoins des voyageurs, la fréquence des services et leur coût. Comment garantir une offre utile lorsque les usages et les densités varient d’un territoire à l’autre ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "energie_C5",
+      "cycle": "energie",
+      "conversation": "C5",
+      "intitule_source": "Financement et équilibre économique des infrastructures énergétiques",
+      "titre_public": "Financement et équilibre économique des infrastructures énergétiques",
+      "chapo_public": "Les infrastructures énergétiques exigent des investissements durables et des recettes suffisantes pour fonctionner. Comment répartir leurs coûts et adapter leur financement lorsque les conditions économiques changent ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "agriculture_C1",
+      "cycle": "agriculture",
+      "conversation": "C1",
+      "intitule_source": "Que faut-il encore cultiver ?",
+      "titre_public": "Que faut-il encore cultiver ?",
+      "chapo_public": "Choisir ce que l’on cultive engage des terres, du travail et des capitaux parfois pour plusieurs années. Entre rendement, débouchés et ressources disponibles, comment décider ce qu’il faut maintenir, développer ou abandonner ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "eau-ressources_C1",
+      "cycle": "eau-ressources",
+      "conversation": "C1",
+      "intitule_source": "Partager l’eau entre usages concurrents",
+      "titre_public": "Quand l'eau manque, qui doit s'en passer ?",
+      "chapo_public": "Lorsque la ressource se raréfie, les besoins des ménages, des activités économiques et des milieux naturels entrent en concurrence. Comment répartir l’eau et l’effort d’économie sans déplacer simplement la pénurie ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "commerce_C3",
+      "cycle": "commerce",
+      "conversation": "C3",
+      "intitule_source": "Organiser les approvisionnements",
+      "titre_public": "Organiser les approvisionnements",
+      "chapo_public": "Un commerçant doit acheter avant de savoir ce qu’il vendra. Entre disponibilité des produits, stocks invendus et argent immobilisé, comment organiser ses approvisionnements sans compromettre l’activité suivante ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "tourisme_C2",
+      "cycle": "tourisme",
+      "conversation": "C2",
+      "intitule_source": "Dimensionner la capacité et la saisonnalité",
+      "titre_public": "Peut-on vivre toute l'année de quelques semaines ?",
+      "chapo_public": "Une activité touristique doit ajuster ses capacités aux variations de fréquentation tout en finançant des charges qui ne disparaissent pas hors saison. Quand ouvrir davantage, réduire l’offre ou fermer temporairement ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "tourisme_C3",
+      "cycle": "tourisme",
+      "conversation": "C3",
+      "intitule_source": "Fixer les prix et gérer les canaux de réservation",
+      "titre_public": "Peut-on vendre librement quand d'autres contrôlent les réservations ?",
+      "chapo_public": "Attirer des clients ne suffit pas : encore faut-il maîtriser les prix, les coûts de distribution et la relation commerciale. Comment arbitrer entre la visibilité des intermédiaires et l’autonomie de ses ventes ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "banque-financement_C2",
+      "cycle": "banque-financement",
+      "conversation": "C2",
+      "intitule_source": "Accorder et restructurer les crédits",
+      "titre_public": "Accorder et restructurer les crédits",
+      "chapo_public": "Accorder ou restructurer un crédit oblige à concilier les besoins de financement d’une entreprise et la capacité du prêteur à maîtriser son risque. À quelles conditions prolonger, garantir ou refuser un engagement ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "ess_C2",
+      "cycle": "ess",
+      "conversation": "C2",
+      "intitule_source": "Concilier utilité sociale et viabilité économique",
+      "titre_public": "Faut-il être rentable pour être utile ?",
+      "chapo_public": "Une activité peut rendre un service indispensable tout en perdant de l’argent. Comment préserver son utilité sociale sans fragiliser durablement l’organisation qui la porte ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "recherche-innovation_C2",
+      "cycle": "recherche-innovation",
+      "conversation": "C2",
+      "intitule_source": "Financer les projets et les incertitudes",
+      "titre_public": "Qui paie pour une idée qui pourrait ne jamais rapporter ?",
+      "chapo_public": "Investir dans l’innovation, c’est financer des résultats qui ne sont pas encore acquis. Comment décider de poursuivre, redimensionner ou arrêter un projet lorsque les preuves et les débouchés restent incertains ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "numerique-telecom_C4",
+      "cycle": "numerique-telecom",
+      "conversation": "C4",
+      "intitule_source": "Automatiser et déployer l’intelligence artificielle",
+      "titre_public": "Jusqu'où peut-on remplacer l'humain ?",
+      "chapo_public": "Automatiser une activité peut libérer du temps et réduire certains coûts. Mais quels usages confier à l’intelligence artificielle, et à quelles conditions préserver la qualité du service et la capacité d’intervention humaine ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "culture-medias_C5",
+      "cycle": "culture-medias",
+      "conversation": "C5",
+      "intitule_source": "Monétiser les usages et partager la valeur",
+      "titre_public": "Qui gagne vraiment quand le public paie ?",
+      "chapo_public": "Le succès d’une œuvre ou d’un événement ne dit pas comment ses recettes sont réparties. Comment financer la création, rémunérer les acteurs et préserver l’accès du public ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "action-publique_C7",
+      "cycle": "action-publique",
+      "conversation": "C7",
+      "intitule_source": "Évaluer les résultats et rendre compte",
+      "titre_public": "Tous les objectifs sont atteints. Et alors ?",
+      "chapo_public": "Rendre compte d’un programme public suppose de distinguer les moyens engagés, les actions réalisées et les effets obtenus. Que mesurent les indicateurs, et comment décider lorsque ces résultats divergent ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "emploi-travail_C4",
+      "cycle": "emploi-travail",
+      "conversation": "C4",
+      "intitule_source": "Accompagner les parcours d’insertion",
+      "titre_public": "Accompagner les parcours d’insertion",
+      "chapo_public": "L’insertion demande du temps, des moyens et un accompagnement adapté, alors que les financeurs attendent souvent des résultats mesurables. Comment soutenir les parcours qui nécessitent davantage de temps ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "education-formation_C5",
+      "cycle": "education-formation",
+      "conversation": "C5",
+      "intitule_source": "Concevoir les pédagogies et les outils",
+      "titre_public": "Concevoir les pédagogies et les outils",
+      "chapo_public": "Les outils et les méthodes pédagogiques doivent servir l’apprentissage plutôt que multiplier les tâches. Comment choisir ce qu’il faut conserver, transformer ou supprimer lorsque de nouvelles technologies deviennent disponibles ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "social-medicosocial_C2",
+      "cycle": "social-medicosocial",
+      "conversation": "C2",
+      "intitule_source": "Dimensionner les places et les services",
+      "titre_public": "Combien de places pour combien de besoins ?",
+      "chapo_public": "Ouvrir des places ne suffit pas si les équipes et les moyens nécessaires ne sont pas réunis. Comment adapter la capacité et les services aux besoins des personnes sans dégrader l’accompagnement ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "sante_C5",
+      "cycle": "sante",
+      "conversation": "C5",
+      "intitule_source": "Coordonner les parcours et les établissements",
+      "titre_public": "Coordonner les parcours et les établissements",
+      "chapo_public": "Le parcours d’un patient dépasse les frontières d’un établissement. Comment coordonner les moyens, les responsabilités et les interventions pour assurer la continuité des soins et de l’accompagnement ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "industrie_C1",
+      "cycle": "industrie",
+      "conversation": "C1",
+      "intitule_source": "Croissance industrielle",
+      "titre_public": "Quand l’usine grandit plus vite que ses moyens",
+      "chapo_public": "Une entreprise peut disposer de clients et de commandes sans avoir les moyens de les honorer durablement. Comment faire croître l’activité en préservant les marges, la trésorerie, l’outil de production et les compétences ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "industrie_C2",
+      "cycle": "industrie",
+      "conversation": "C2",
+      "intitule_source": "Dépendances industrielles",
+      "titre_public": "Dépendances industrielles",
+      "chapo_public": "Les dépendances industrielles peuvent assurer l’efficacité d’une activité autant qu’elles peuvent la fragiliser. Comment arbitrer entre spécialisation, autonomie et continuité de la production ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "industrie_C3",
+      "cycle": "industrie",
+      "conversation": "C3",
+      "intitule_source": "Outil industriel",
+      "titre_public": "Outil industriel",
+      "chapo_public": "L’outil industriel engage des ressources et des choix durables. Comment arbitrer entre son entretien, son adaptation et son renouvellement au regard des besoins de production ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "industrie_C4",
+      "cycle": "industrie",
+      "conversation": "C4",
+      "intitule_source": "Trajectoire industrielle",
+      "titre_public": "Faut-il tout changer pour continuer ?",
+      "chapo_public": "Maintenir une activité, transformer son modèle ou la redéployer oblige à comparer les capacités, les coûts et les possibilités offertes par les territoires. Qu’est-ce qui justifie un changement de trajectoire ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "industrie_C5",
+      "cycle": "industrie",
+      "conversation": "C5",
+      "intitule_source": "Besoins et proposition de valeur",
+      "titre_public": "Besoins et proposition de valeur",
+      "chapo_public": "Comprendre les besoins d’un client ne garantit pas que l’on dispose de l’offre capable d’y répondre. Comment faire évoluer la proposition de valeur industrielle ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "industrie_C6",
+      "cycle": "industrie",
+      "conversation": "C6",
+      "intitule_source": "Marchés et débouchés",
+      "titre_public": "Marchés et débouchés",
+      "chapo_public": "Trouver des débouchés suppose de concilier la demande, les capacités et les conditions économiques de vente. Quels marchés choisir et à quelles conditions les servir ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "industrie_C7",
+      "cycle": "industrie",
+      "conversation": "C7",
+      "intitule_source": "Implantation industrielle",
+      "titre_public": "Implantation industrielle",
+      "chapo_public": "Implanter une activité engage durablement des ressources, des compétences et des territoires. Comment choisir une localisation qui corresponde aux besoins de l’entreprise et aux conditions locales ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "internationalisation_C3",
+      "cycle": "internationalisation",
+      "conversation": "C3",
+      "intitule_source": "Sécuriser les fournisseurs et les flux",
+      "titre_public": "Peut-on dépendre de quelqu'un sans être à sa merci ?",
+      "chapo_public": "S’approvisionner à l’étranger peut améliorer les coûts et la disponibilité des composants, mais aussi concentrer les risques. Comment sécuriser les flux et arbitrer le coût de la diversification ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "immobilier_C1",
+      "cycle": "immobilier",
+      "conversation": "C1",
+      "intitule_source": "À quel moment une opération ne tient plus ?",
+      "titre_public": "Une seconde vie pour les bâtiments. Mais à quel prix ?",
+      "chapo_public": "Un projet peut être techniquement possible sans être financièrement, juridiquement ou socialement viable. Comment décider de transformer un bâtiment, de modifier le programme ou de renoncer lorsque les conditions changent ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "immobilier_C2",
+      "cycle": "immobilier",
+      "conversation": "C2",
+      "intitule_source": "Jusqu’où peut-on produire ?",
+      "titre_public": "Jusqu’où peut-on produire ?",
+      "chapo_public": "Produire des espaces suppose de concilier les besoins, les moyens de construire et les contraintes du territoire. Jusqu’où augmenter les capacités sans compromettre la faisabilité ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "immobilier_C3",
+      "cycle": "immobilier",
+      "conversation": "C3",
+      "intitule_source": "Transformer ou reconstruire ?",
+      "titre_public": "Transformer ou reconstruire ?",
+      "chapo_public": "Conserver, transformer ou reconstruire un bâtiment engage des coûts, des ressources et des usages différents. À quelles conditions choisir entre ces alternatives ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "immobilier_C4",
+      "cycle": "immobilier",
+      "conversation": "C4",
+      "intitule_source": "Qui fait réellement avancer — ou basculer — un projet ?",
+      "titre_public": "Qui fait réellement avancer — ou basculer — un projet ?",
+      "chapo_public": "Une opération immobilière mobilise de nombreux acteurs dont les intérêts et les pouvoirs ne coïncident pas toujours. Qui peut faire avancer, modifier ou interrompre le projet ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "immobilier_C5",
+      "cycle": "immobilier",
+      "conversation": "C5",
+      "intitule_source": "À quels besoins l’immobilier doit-il encore répondre ?",
+      "titre_public": "À quels besoins l’immobilier doit-il encore répondre ?",
+      "chapo_public": "Les besoins d’habitat et d’activité évoluent, parfois plus vite que le patrimoine bâti. Comment déterminer à quels usages les projets immobiliers doivent répondre ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "immobilier_C6",
+      "cycle": "immobilier",
+      "conversation": "C6",
+      "intitule_source": "Comment préserver la valeur et l’utilité du patrimoine existant ?",
+      "titre_public": "Comment préserver la valeur et l’utilité du patrimoine existant ?",
+      "chapo_public": "Entretenir, adapter ou réaffecter un patrimoine existant suppose de concilier son utilité et sa valeur dans le temps. Quels investissements permettent de les préserver ?",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "id": "immobilier_C7",
+      "cycle": "immobilier",
+      "conversation": "C7",
+      "intitule_source": "À quelles conditions accéder aux espaces nécessaires ?",
+      "titre_public": "À quelles conditions accéder aux espaces nécessaires ?",
+      "chapo_public": "Accéder aux espaces nécessaires dépend de leur disponibilité, de leur prix et des conditions d’usage. Comment concilier besoins et conditions économiques d’accès ?",
+      "statut": "reformulation_editoriale_preprod"
+    }
+  ],
+  "contextes": [
+    {
+      "cycle": "services-entreprises",
+      "contexte": "C1-U2",
+      "intitule_source": "Client demande une mission hors expertise",
+      "titre_public": "Client demande une mission hors expertise",
+      "presentation_publique": "Un client demande une prestation qui dépasse le savoir-faire actuel du prestataire. Accepter permet d’apprendre, mais expose aussi sa réputation.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "mobilites",
+      "contexte": "C2-U1",
+      "intitule_source": "Mobilité urbaine",
+      "titre_public": "Mobilité urbaine",
+      "presentation_publique": null,
+      "statut": "a_completer"
+    },
+    {
+      "cycle": "mobilites",
+      "contexte": "C2-U2",
+      "intitule_source": "Mobilité périurbaine",
+      "titre_public": "Mobilité périurbaine",
+      "presentation_publique": null,
+      "statut": "a_completer"
+    },
+    {
+      "cycle": "mobilites",
+      "contexte": "C2-U3",
+      "intitule_source": "Mobilité rurale",
+      "titre_public": "Mobilité rurale",
+      "presentation_publique": "Dans les zones peu denses, maintenir des lignes régulières coûte cher, tandis qu’un service à la demande peut laisser certains voyageurs sans solution.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "mobilites",
+      "contexte": "C2-U4",
+      "intitule_source": "Mobilité interurbaine nationale",
+      "titre_public": "Mobilité interurbaine nationale",
+      "presentation_publique": null,
+      "statut": "a_completer"
+    },
+    {
+      "cycle": "mobilites",
+      "contexte": "C2-U5",
+      "intitule_source": "Mobilité internationale",
+      "titre_public": "Mobilité internationale",
+      "presentation_publique": null,
+      "statut": "a_completer"
+    },
+    {
+      "cycle": "energie",
+      "contexte": "C5-E",
+      "intitule_source": "Préserver l’équilibre économique",
+      "titre_public": "Préserver l’équilibre économique",
+      "presentation_publique": "Le modèle de rémunération doit permettre de financer et maintenir les infrastructures malgré l’évolution de leurs usages et de leurs recettes.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "ess",
+      "contexte": "C2-U1",
+      "intitule_source": "Activité socialement utile mais déficitaire",
+      "titre_public": "Utile, mais à perte",
+      "presentation_publique": "Un service déficitaire contribue pourtant à la mission sociale et aux charges communes de l’organisation. Le fermer ne réduit pas nécessairement son déficit global.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "banque-financement",
+      "contexte": "C2-U1",
+      "intitule_source": "Entreprise rentable mais en tension de trésorerie",
+      "titre_public": "Rentable, mais à court de trésorerie",
+      "presentation_publique": "Une entreprise rentable manque de liquidités. Le prêteur doit décider comment adapter son engagement avant que la difficulté de trésorerie ne devienne un impayé.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "tourisme",
+      "contexte": "C2-U1",
+      "intitule_source": "Saison très courte — hôtel indépendant",
+      "titre_public": "Toute une année en une saison",
+      "presentation_publique": "Un hôtel indépendant doit passer la basse saison après quelques semaines de forte fréquentation. Ouvrir des chambres supplémentaires n’est pas toujours rentable.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "tourisme",
+      "contexte": "C3-U1",
+      "intitule_source": "Dépendance à une plateforme",
+      "titre_public": "Dépendance à une plateforme",
+      "presentation_publique": "Un hôtel veut vendre davantage en direct sans perdre la maîtrise de son logiciel de réservation et de ses données.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "commerce",
+      "contexte": "C3-U2",
+      "intitule_source": "Boutique de vêtements — stocks invendus et financement de la nouvelle collection",
+      "titre_public": "Des invendus pour financer la suite",
+      "presentation_publique": "Une boutique doit financer sa prochaine collection alors qu’une partie du stock précédent n’a pas été vendue.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "eau-ressources",
+      "contexte": "C1-U1",
+      "intitule_source": "Bassin agricole soumis à des restrictions d’eau",
+      "titre_public": "Quand l'eau se rationne",
+      "presentation_publique": "Des agriculteurs et le service d’eau potable dépendent de la même ressource. La baisse des prélèvements oblige à répartir les efforts.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "eau-ressources",
+      "contexte": "C1-U2",
+      "intitule_source": "Ville touristique en haute saison",
+      "titre_public": "L'été sous pression",
+      "presentation_publique": null,
+      "statut": "a_completer"
+    },
+    {
+      "cycle": "agriculture",
+      "contexte": "engagement-productif-longue-duree",
+      "intitule_source": "Engagement productif de longue durée",
+      "titre_public": "Parier sur les prochaines années",
+      "presentation_publique": null,
+      "statut": "a_completer"
+    },
+    {
+      "cycle": "agriculture",
+      "contexte": "arboriculture-sous-revue-strategique",
+      "intitule_source": "Arboriculture — exploitation rentable sous revue stratégique",
+      "titre_public": "Rentable, et alors ?",
+      "presentation_publique": "Une exploitation rentable doit choisir comment renouveler ses vergers sans immobiliser trop de capital ni interrompre trop de production.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "agriculture",
+      "contexte": "maraichage-debouches-concurrents",
+      "intitule_source": "Maraîchage — débouchés concurrents",
+      "titre_public": "À qui vendre la récolte ?",
+      "presentation_publique": "Des débouchés aux perspectives différentes se disputent une même capacité de production. Il faut répartir les cultures avant de connaître toutes les conditions de vente.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "agriculture",
+      "contexte": "cereales-recolte-excedentaire",
+      "intitule_source": "Céréales — récolte exceptionnelle",
+      "titre_public": "La récolte de trop ?",
+      "presentation_publique": "Une récolte exceptionnelle peut saturer les capacités de séchage, de collecte et de transport. Produire plus ne garantit pas de pouvoir tout valoriser.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "recherche-innovation",
+      "contexte": "C2-U1",
+      "intitule_source": "Prototype prometteur sans marché établi",
+      "titre_public": "Un prototype, mais pour qui ?",
+      "presentation_publique": "Une équipe dispose d’un prototype prometteur, mais les résultats décisifs et le marché restent incertains alors que la trésorerie diminue.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "numerique-telecom",
+      "contexte": "C4-U1",
+      "intitule_source": "Assistant IA dans un service client",
+      "titre_public": "L'IA au bout du fil",
+      "presentation_publique": "Un service client automatise ses échanges. La réduction des interventions humaines doit être confrontée aux demandes qui restent mal résolues.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "culture-medias",
+      "contexte": "C5-U1",
+      "intitule_source": "Plateforme de musique indépendante",
+      "titre_public": "La musique cherche son modèle",
+      "presentation_publique": "Une plateforme musicale veut mieux rémunérer les créateurs tout en couvrant ses propres coûts et en réglant les droits dus.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "culture-medias",
+      "contexte": "C5-U2",
+      "intitule_source": "Événement sportif à billetterie accessible",
+      "titre_public": "Événement sportif à billetterie accessible",
+      "presentation_publique": "Un événement sportif doit financer ses coûts fixes sans exclure le public qui contribue à sa valeur.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "action-publique",
+      "contexte": "C7-U1",
+      "intitule_source": "Programme affichant des indicateurs flatteurs mais peu d’effets",
+      "titre_public": "Tous les voyants au vert, et alors ?",
+      "presentation_publique": "Les indicateurs d’un programme public sont favorables, mais ses effets sur l’accès aux services demeurent incertains.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "emploi-travail",
+      "contexte": "C4-U1",
+      "intitule_source": "Personne éloignée durablement de l’emploi",
+      "titre_public": "Revenir à l'emploi, mais comment ?",
+      "presentation_publique": "Accompagner des personnes durablement éloignées de l’emploi nécessite des ressources, même lorsque les sorties vers l’emploi sont différées.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "education-formation",
+      "contexte": "C5-U1",
+      "intitule_source": "Déploiement d’un outil d’IA pédagogique",
+      "titre_public": "L'IA entre en classe",
+      "presentation_publique": "Un organisme de formation envisage d’automatiser la préparation de ses documents. La première question est de savoir lesquels restent utiles.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "social-medicosocial",
+      "contexte": "C2-U1",
+      "intitule_source": "Liste d’attente d’un établissement",
+      "titre_public": "La place qu'on attend",
+      "presentation_publique": "Un établissement a obtenu l’autorisation d’ouvrir de nouvelles places sans disposer encore des équipes nécessaires pour les faire fonctionner.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "sante",
+      "contexte": "C5-U1",
+      "intitule_source": "Sortie d’hospitalisation",
+      "titre_public": "La sortie, et après ?",
+      "presentation_publique": "Organiser une sortie d’hospitalisation nécessite de coordonner les interventions et les moyens disponibles en dehors de l’établissement.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "internationalisation",
+      "contexte": "C3-U1",
+      "intitule_source": "Fournisseur critique dans une seule région",
+      "titre_public": "Quand tout dépend d'une région",
+      "presentation_publique": "Une entreprise dépend d’un fournisseur critique. Qualifier une seconde source réduit certains risques mais entraîne des coûts supplémentaires.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "industrie",
+      "contexte": "C3-U1",
+      "intitule_source": "Fournisseur critique — qualification d’une seconde source",
+      "titre_public": "Le fournisseur qu'on ne peut pas remplacer",
+      "presentation_publique": null,
+      "statut": "a_completer"
+    },
+    {
+      "cycle": "industrie",
+      "contexte": "CST",
+      "intitule_source": "Croissance sous tension",
+      "titre_public": "La croissance déborde",
+      "presentation_publique": "Les commandes augmentent plus vite que les moyens de production. Le défi consiste à honorer la demande sans épuiser la trésorerie, les machines ni les équipes.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "industrie",
+      "contexte": "ASC",
+      "intitule_source": "Adaptation sous contrainte",
+      "titre_public": "Changer sans avoir le choix",
+      "presentation_publique": null,
+      "statut": "a_completer"
+    },
+    {
+      "cycle": "industrie",
+      "contexte": "RSS",
+      "intitule_source": "Réinvention sous crise",
+      "titre_public": "Tout revoir pour continuer",
+      "presentation_publique": "Lorsque l’activité ne peut plus continuer à l’identique, la transformation du site ou son redéploiement deviennent des options à comparer.",
+      "statut": "reformulation_editoriale_preprod"
+    },
+    {
+      "cycle": "immobilier",
+      "contexte": "zone-tendue",
+      "intitule_source": "Zone tendue",
+      "titre_public": "Quand les mètres carrés manquent",
+      "presentation_publique": null,
+      "statut": "a_completer"
+    },
+    {
+      "cycle": "immobilier",
+      "contexte": "zone-croissance",
+      "intitule_source": "Zone en croissance",
+      "titre_public": "Quand la ville grandit",
+      "presentation_publique": null,
+      "statut": "a_completer"
+    },
+    {
+      "cycle": "immobilier",
+      "contexte": "territoire-reconversion",
+      "intitule_source": "Territoire en reconversion",
+      "titre_public": "Faire du neuf avec l'ancien",
+      "presentation_publique": "Dans un territoire marqué par la reconversion, réutiliser les bâtiments peut paraître évident. La demande réelle, les coûts de transformation, les usages et les conditions de financement peuvent pourtant remettre le projet en cause.",
+      "statut": "reformulation_editoriale_preprod"
+    }
+  ],
+  "contributions": [
+    {
+      "article_id": "industrie/ind-c4-rss-04-philippe-lardelaguere",
+      "cycle": "industrie",
+      "conversation": "C4",
+      "contexte": "RSS",
+      "question_source": "Comment les possibilités offertes par un territoire influencent-elles la décision de maintenir, transformer ou redéployer une activité industrielle ?",
+      "source_question": "content/programmation/angles.json",
+      "statut_rattachement": "valide",
+      "question_publique": "Comment le territoire influence-t-il le choix de maintenir, transformer ou déplacer une usine ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Registre technique des angles"
+    },
+    {
+      "article_id": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton",
+      "cycle": "culture-medias",
+      "conversation": "C5",
+      "contexte": "C5-U2",
+      "question_source": "Construire une grille tarifaire couvrant les coûts fixes",
+      "source_question": "content/programmation/angles.json",
+      "statut_rattachement": "valide",
+      "question_publique": "Comment fixer le prix des places pour couvrir les coûts fixes ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Registre technique des angles"
+    },
+    {
+      "article_id": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+      "cycle": "tourisme",
+      "conversation": "C3",
+      "contexte": "C3-U1",
+      "question_source": "Construire un moteur de réservation directe sans dépendre d'un fournisseur unique",
+      "source_question": "content/programmation/angles.json",
+      "statut_rattachement": "valide",
+      "question_publique": "Comment vendre en direct sans devenir dépendant d’un fournisseur de logiciel ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Registre technique des angles"
+    },
+    {
+      "article_id": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux",
+      "cycle": "services-entreprises",
+      "conversation": "C1",
+      "contexte": "C1-U2",
+      "question_source": "Accepter pour apprendre ou refuser pour protéger la réputation",
+      "source_question": "content/programmation/angles.json",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Accepter une mission pour apprendre ou refuser pour protéger sa réputation ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Registre technique des angles"
+    },
+    {
+      "article_id": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+      "cycle": "mobilites",
+      "conversation": "C2",
+      "contexte": "C2-U3",
+      "question_source": "Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité",
+      "source_question": "content/programmation/angles.json",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Maintenir des lignes fixes ou organiser le transport à la demande ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Registre technique des angles"
+    },
+    {
+      "article_id": "energie/ene-c5-e02-alain-chossadouille",
+      "cycle": "energie",
+      "conversation": "C5",
+      "contexte": "C5-E",
+      "question_source": "Adaptation du modèle de rémunération",
+      "source_question": "content/programmation/angles.json",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment adapter la rémunération d’une infrastructure pour préserver son équilibre économique ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Registre technique des angles"
+    },
+    {
+      "article_id": "recherche-innovation/cmd-naf-17",
+      "cycle": "recherche-innovation",
+      "conversation": "C2",
+      "contexte": "C2-U1",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Quand poursuivre, réduire ou arrêter le financement d’une recherche incertaine ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "numerique-telecom/cmd-naf-16",
+      "cycle": "numerique-telecom",
+      "conversation": "C4",
+      "contexte": "C4-U1",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Que faut-il automatiser sans dégrader le service rendu aux clients ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "culture-medias/cmd-naf-15",
+      "cycle": "culture-medias",
+      "conversation": "C5",
+      "contexte": "C5-U1",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment partager les recettes entre plateforme et créateurs sans compromettre leur rémunération ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "action-publique/cmd-naf-14",
+      "cycle": "action-publique",
+      "conversation": "C7",
+      "contexte": "C7-U1",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment rendre compte des effets d’un programme lorsque les indicateurs d’activité sont favorables ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "emploi-travail/cmd-naf-13",
+      "cycle": "emploi-travail",
+      "conversation": "C4",
+      "contexte": "C4-U1",
+      "question_source": "Financer un accompagnement intensif malgré des sorties différées",
+      "source_question": "content/programmation/angles.json",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment financer un accompagnement intensif lorsque les résultats prennent du temps ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Registre technique des angles"
+    },
+    {
+      "article_id": "education-formation/cmd-naf-12",
+      "cycle": "education-formation",
+      "conversation": "C5",
+      "contexte": "C5-U1",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Faut-il automatiser les documents pédagogiques ou supprimer ceux qui ne servent plus ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "social-medicosocial/cmd-naf-11",
+      "cycle": "social-medicosocial",
+      "conversation": "C2",
+      "contexte": "C2-U1",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Quand ouvrir de nouvelles places si les équipes nécessaires ne sont pas disponibles ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "sante/cmd-naf-10",
+      "cycle": "sante",
+      "conversation": "C5",
+      "contexte": "C5-U1",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment coordonner les soins et les services nécessaires au retour à domicile ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "internationalisation/cmd-naf-09",
+      "cycle": "internationalisation",
+      "conversation": "C3",
+      "contexte": "C3-U1",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Quel coût accepter pour qualifier un deuxième fournisseur et réduire le risque de rupture ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+      "cycle": "ess",
+      "conversation": "C2",
+      "contexte": "C2-U1",
+      "question_source": "Maintenir le service ou recentrer l'organisation",
+      "source_question": "content/programmation/angles.json",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Maintenir un service déficitaire ou recentrer l’organisation ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Registre technique des angles"
+    },
+    {
+      "article_id": "banque-financement/ban-c2-u1-fin-01-etienne-valbrun",
+      "cycle": "banque-financement",
+      "conversation": "C2",
+      "contexte": "C2-U1",
+      "question_source": "Allonger l'échéance ou demander des garanties supplémentaires",
+      "source_question": "content/programmation/angles.json",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Allonger les échéances ou demander des garanties supplémentaires ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Registre technique des angles"
+    },
+    {
+      "article_id": "tourisme/tou-c2-u1-fin-01-marianne-delmas",
+      "cycle": "tourisme",
+      "conversation": "C2",
+      "contexte": "C2-U1",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Quand vaut-il mieux fermer une partie d’un hôtel que chercher à la remplir ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "commerce/com-c3-u2-fin-01-chronique",
+      "cycle": "commerce",
+      "conversation": "C3",
+      "contexte": "C3-U2",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment financer les nouveaux achats quand l’argent reste immobilisé dans les invendus ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "eau-ressources/eau-c1-u1-str-01-chronique",
+      "cycle": "eau-ressources",
+      "conversation": "C1",
+      "contexte": "C1-U1",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment répartir les économies d’eau entre agriculture et alimentation potable ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "industrie/ind-c1-cst-01-brouillon",
+      "cycle": "industrie",
+      "conversation": "C1",
+      "contexte": "CST",
+      "question_source": "Comment décider jusqu'où augmenter la production sans compromettre sa rentabilité ?",
+      "source_question": "Matrice Industrie — 83 angles",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Jusqu’où accepter de nouvelles commandes sans perdre de rentabilité ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Matrice Industrie — 83 angles"
+    },
+    {
+      "article_id": "industrie/ind-c1-cst-02-brouillon",
+      "cycle": "industrie",
+      "conversation": "C1",
+      "contexte": "CST",
+      "question_source": "Quels arbitrages de cadence, de stocks, de maintenance ou de qualité permettent d'absorber la demande tout en préservant la performance industrielle ?",
+      "source_question": "Matrice Industrie — 83 angles",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Quand faut-il arrêter une machine pour pouvoir mieux produire ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Matrice Industrie — 83 angles"
+    },
+    {
+      "article_id": "industrie/ind-c1-cst-03-brouillon",
+      "cycle": "industrie",
+      "conversation": "C1",
+      "contexte": "CST",
+      "question_source": "Quand faut-il repenser l'outil industriel pour franchir un nouveau cap de production ?",
+      "source_question": "Matrice Industrie — 83 angles",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Quand faut-il transformer l’outil de production plutôt que lui demander davantage ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Matrice Industrie — 83 angles"
+    },
+    {
+      "article_id": "industrie/ind-c1-cst-04-brouillon",
+      "cycle": "industrie",
+      "conversation": "C1",
+      "contexte": "CST",
+      "question_source": "Comment articuler le rythme de la demande avec les délais de recrutement, de formation et de montée en capacité ?",
+      "source_question": "Matrice Industrie — 83 angles",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment recruter et former au rythme des commandes ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Matrice Industrie — 83 angles"
+    },
+    {
+      "article_id": "industrie/ind-c1-cst-05-brouillon",
+      "cycle": "industrie",
+      "conversation": "C1",
+      "contexte": "CST",
+      "question_source": "Comment un contrat commercial majeur peut-il fragiliser la trésorerie ?",
+      "source_question": "Matrice Industrie — 83 angles",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment un contrat majeur peut-il mettre la trésorerie en difficulté ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Matrice Industrie — 83 angles"
+    },
+    {
+      "article_id": "immobilier/imm-c1-rc-06-alain",
+      "cycle": "immobilier",
+      "conversation": "C1",
+      "contexte": "territoire-reconversion",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Quand renoncer à un projet d’hôtel malgré un prix d’acquisition séduisant ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "immobilier/imm-c1-rc-02-thomas",
+      "cycle": "immobilier",
+      "conversation": "C1",
+      "contexte": "territoire-reconversion",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Quand les contraintes techniques rendent-elles une reconversion non viable ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "immobilier/imm-c1-rc-07-patrick",
+      "cycle": "immobilier",
+      "conversation": "C1",
+      "contexte": "territoire-reconversion",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Qui doit financer la relance d’une galerie commerciale et à quelles conditions ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "immobilier/imm-c1-rc-04-karim",
+      "cycle": "immobilier",
+      "conversation": "C1",
+      "contexte": "territoire-reconversion",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment arbitrer entre l’acquisition des murs et la poursuite de l’activité de leur occupant ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "immobilier/imm-c1-rc-05-caserne",
+      "cycle": "immobilier",
+      "conversation": "C1",
+      "contexte": "territoire-reconversion",
+      "question_source": null,
+      "source_question": null,
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment adapter un projet culturel aux usages et aux besoins des habitants ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Contribution éditoriale existante; aucun angle matriciel validé déduit"
+    },
+    {
+      "article_id": "agriculture/agr-c1-a02-chronique-vergers",
+      "cycle": "agriculture",
+      "conversation": "C1",
+      "contexte": "arboriculture-sous-revue-strategique",
+      "question_source": "Comment décider de conserver ou de réorienter une production pérenne lorsque ses perspectives économiques évoluent ?",
+      "source_question": "Agriculture — 91 angles V2.1",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Conserver ou renouveler une production pérenne lorsque ses perspectives changent ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Agriculture — 91 angles V2.1"
+    },
+    {
+      "article_id": "agriculture/agr-c1-b01-maraichage",
+      "cycle": "agriculture",
+      "conversation": "C1",
+      "contexte": "maraichage-debouches-concurrents",
+      "question_source": "Comment répartir ses productions lorsque les perspectives de marché divergent ?",
+      "source_question": "Agriculture — 91 angles V2.1",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment répartir les cultures quand les débouchés divergent ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Agriculture — 91 angles V2.1"
+    },
+    {
+      "article_id": "agriculture/agr-c1-b04-cereales",
+      "cycle": "agriculture",
+      "conversation": "C1",
+      "contexte": "cereales-recolte-excedentaire",
+      "question_source": "Comment arbitrer les volumes à engager lorsque toute la production ne pourra pas nécessairement être valorisée ?",
+      "source_question": "Agriculture — 91 angles V2.1",
+      "statut_rattachement": "a_valider",
+      "question_publique": "Comment décider des volumes lorsque toute la récolte ne pourra pas être valorisée ?",
+      "statut_formulation": "reformulation_editoriale_preprod",
+      "source_formulation": "Agriculture — 91 angles V2.1"
+    }
+  ]
+}
