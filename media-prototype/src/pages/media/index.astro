@@ -1,4 +1,5 @@
 ---
+import {punchlineUrl,collectionUrl} from '../../lib/punchline-identities';
 import { getCollection } from 'astro:content';
 import { formatOf } from '../../lib/editorial-formats.mjs';
 import { planHomeV81 } from '../../lib/home-uniqueness-v81.mjs';
@@ -20,8 +21,8 @@ const punchlines=preview&&punchlineCorpus.usage==='preproduction_uniquement'?pun
 const plan=planHomeV81(articles,punchlines);
 const {featured,latest,homePunchlines}=plan;
 const selection=[...(featured?[featured]:[]),...latest];
-const punchlineHref=(p:any)=>'/media/punchlines/#'+p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+p.key.split('|').at(-1)?.toLowerCase();
-const collectionHref=(id:string)=>'/media/punchlines/?recueil='+encodeURIComponent(id)+'#pl-flow-title';
+const punchlineHref=punchlineUrl;
+const collectionHref=collectionUrl;
 const previewAnalyses=preview?articles.filter(a=>a.data.format==='regard-croise'&&a.data.statut_editorial==='prepublication'&&a.data.autorisation_publication==='preproduction_uniquement'):[];
 const authorName=(a:any)=>canonicalAuthor(a.data.signature_auteur??'');
 const makeArticle=(a:any,analysis=false)=>({id:a.id,format:formatOf(a.data),author:authorName(a),sector:a.data.cycle,source:a.id,featured:!analysis&&a.id===featured?.id,analysis,article:a,quote:null});
