@@ -1,4 +1,5 @@
 ---
+import {punchlineUrl,collectionUrl} from '../../../lib/punchline-identities';
 import { getCollection } from 'astro:content';
 import { formatOf as uxFormatOf } from '../../../lib/editorial-formats.mjs';
 import { isPublic, validClassification, urlOf, publicGenreLabel, publicCycleLabel, publicationInstant } from '../../../lib/editorial';
@@ -32,7 +33,7 @@ const entries=[...group.articles].sort((a,b)=>(publicationInstant(b.data.publica
 <main class="shell" id="contenu">
 <nav class="kicker" aria-label="Fil d’Ariane"><a href="/media/">Accueil</a> / <a href="/media/auteurs/">Les auteurs</a> / {group.name}</nav>
 <header class="author-intro"><p class="micro">PERSONNALITÉ ÉDITORIALE FICTIVE</p><h1>{group.name}</h1>{profile&&<p class="lead">{profile.description}</p>}<p class="author-count">{entries.length} {entries.length===1?'publication':'publications'} · Tous les cycles</p></header>
-{collections.length>0&&<section aria-labelledby="author-recueils"><h2 id="author-recueils">Les recueils de {group.name}</h2><div class="ux7-recueils-grid">{collections.map(a=><a class="ux7-recueil" href={"/media/punchlines/?recueil="+encodeURIComponent(a.id)+"#pl-flow-title"}><span>Punchlines</span><strong>{collectionTitles[a.id]}</strong><small>Lire le recueil ↗</small></a>)}</div></section>}
+{collections.length>0&&<section aria-labelledby="author-recueils"><h2 id="author-recueils">Les recueils de {group.name}</h2><div class="ux7-recueils-grid">{collections.map(a=><a class="ux7-recueil" href={collectionUrl(a.id)}><span>Punchlines</span><strong>{collectionTitles[a.id]}</strong><small>Lire le recueil ↗</small></a>)}</div></section>}
 <section aria-labelledby="author-publications" data-author-profile={group.slug}><h2 id="author-publications">Tous les articles de {group.name}</h2>
 <div class="author-list">{entries.map(a=><article class="author-card" data-ux-format={uxFormatOf(a.data)} data-author-article={a.id}><p class="micro">{publicGenreLabel(a.data)} · {publicCycleLabel(a.data.cycle)}</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3><p class="author-summary">{a.data.summary}</p></article>)}</div></section>
 <p><a href="/media/auteurs/">Découvrir les autres auteurs</a> · <a href="/media/publications/">Toutes les publications</a></p>
