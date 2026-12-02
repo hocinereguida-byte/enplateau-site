@@ -1,0 +1,107 @@
+---
+import { cycleFamilies, publicFamilyLabel, publicCycleLabel, publicCycleTechnicalLabel, publicPerspectives, readings } from '../lib/editorial';
+import { authorStyle, authorUrl } from '../lib/authors';
+const signatures=['Oscar Sansfroid','Lola Genzed','Thierry Chmonfils','Jean Toksik','Emma Santhune','Winnie Bouba'];
+const formats=[
+ {title:'Punchlines',promise:'Découvrir une pensée',nature:'Aphorismes signés',format:'punchline',url:'/media/punchlines/'},
+ {title:'Reportages',promise:'Voir les arbitrages se jouer',nature:'Fictions satiriques',format:'sur-le-terrain',url:'/media/scenes/#sur-le-terrain'},
+ {title:'Interviews',promise:'Comprendre de l’intérieur',nature:'Entretiens fictifs',format:'petit-entretien',url:'/media/scenes/#petit-entretien'},
+ {title:'Décryptages',promise:'Comprendre les mécanismes et les enjeux',nature:'Grands entretiens fictifs d’expertise',format:'grand-entretien-approfondi',url:'/media/scenes/#grand-entretien-approfondi'},
+ {title:'Le fond du problème',promise:'Approfondir à partir de situations réelles',nature:'Regards croisés · analyses journalistiques',format:'regard-croise',url:'/media/regards-croises/'}
+];
+---
+<dialog id="ux82-menu" class="ux82-menu" aria-label="Menu de Scènes d’Arbitrage">
+ <div class="ux82-menu-top"><a href="/media/" aria-label="Scènes d’Arbitrage, accueil" class="ux82-brand">scènes d’arbitrage<span>.</span></a><a href="/media/recherche/" class="ux82-icon" aria-label="Rechercher"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 6 6"/></svg></a><button type="button" class="ux82-close" data-ux82-close>× <span>Fermer</span></button></div>
+ <div class="ux82-menu-scroll">
+ <nav data-ux82-panel="main" aria-label="Menu principal mobile">
+  <section><p class="ux82-label">01 — Découvrir</p><div class="ux82-discover">
+   <a class="ux82-tile ux82-white" href="/media/"><strong>À la une</strong><small>La sélection</small><span aria-hidden="true">↗</span></a>
+   <a class="ux82-tile" data-menu-format="punchline" href="/media/punchlines/"><strong>Punchlines</strong><small>Découvrir une pensée</small><span aria-hidden="true">↗</span></a>
+   <a class="ux82-tile" data-menu-format="punchline" href="/media/punchlines/#recueils-title"><strong>Les recueils</strong><small>Approfondir une pensée</small><span aria-hidden="true">↗</span></a>
+   <a class="ux82-tile" data-menu-format="regard-croise" href="/media/regards-croises/"><strong>Le fond du problème</strong><small>Les situations réelles</small><span aria-hidden="true">↗</span></a>
+  </div><button class="ux82-row" data-ux82-go="formats"><span><strong>Tous les formats</strong><small>Choisir sa manière de lire</small></span><span aria-hidden="true">›</span></button></section>
+  <section><p class="ux82-label">02 — Explorer</p>
+   <button class="ux82-row" data-ux82-go="sectors"><span><strong>Là où ça se joue</strong><small>Les secteurs économiques</small></span><span aria-hidden="true">›</span></button>
+   <a class="ux82-row" href="/media/conversations/"><span><strong>Les sujets qui fâchent</strong><small>Les grandes questions économiques</small></span><span aria-hidden="true">↗</span></a>
+   <button class="ux82-row" data-ux82-go="angles"><span><strong>Les angles morts</strong><small>Les points de vue sur les décisions</small></span><span aria-hidden="true">›</span></button>
+  </section>
+  <section><p class="ux82-label">03 — Rencontrer</p><button class="ux82-author-entry" data-ux82-go="authors"><span class="ux82-monograms">{signatures.map(n=><span>{n.split(' ').map(w=>w[0]).join('')}.</span>)}</span><span class="ux82-row"><span><strong>Les signatures</strong><small>Six personnalités. Six regards sur l’économie.</small></span><span aria-hidden="true">›</span></span></button></section>
+  <div class="ux82-utility"><a href="/media/institution/qui-sommes-nous/">Le média ↗</a><a href="/media/newsletter/">Newsletter ↗</a><a href="/media/publications/">Catalogue ↗</a></div>
+ </nav>
+ <section data-ux82-panel="formats" hidden aria-labelledby="ux82-formats-title"><button class="ux82-back" data-ux82-back>← Menu principal</button><h2 id="ux82-formats-title" tabindex="-1">Choisir sa manière de lire</h2><div class="ux82-format-list">{formats.map(f=><a class="ux82-tile" data-menu-format={f.format} href={f.url}><strong>{f.title}</strong><small>{f.promise}</small><small class="ux82-nature">{f.nature}</small><span aria-hidden="true">↗</span></a>)}</div><a class="ux82-row" href="/media/publications/">Toutes les publications ↗</a></section>
+ <section data-ux82-panel="sectors" hidden aria-labelledby="ux82-sectors-title"><button class="ux82-back" data-ux82-back>← Menu principal</button><h2 id="ux82-sectors-title" tabindex="-1">Là où ça se joue</h2><p class="ux82-label">Six univers · vingt secteurs</p>{cycleFamilies.map(f=><button class="ux82-row" data-ux82-go={'family-'+f.id}><span><strong>{publicFamilyLabel(f.id)}</strong><small>{f.label}</small></span><span aria-hidden="true">›</span></button>)}<a class="ux82-row" href="/media/cycles/">Tous les secteurs ↗</a></section>
+ {cycleFamilies.map(f=><section data-ux82-panel={'family-'+f.id} hidden aria-label={publicFamilyLabel(f.id)}><button class="ux82-back" data-ux82-back>← Tous les univers</button><h2 tabindex="-1">{publicFamilyLabel(f.id)}</h2><p class="ux82-label">{f.label}</p>{f.codes.map(code=><a class="ux82-row" href={'/media/cycles/'+code+'/'}><span><strong>{publicCycleLabel(code)}</strong><small>{publicCycleTechnicalLabel(code)}</small></span><span aria-hidden="true">↗</span></a>)}</section>)}
+ <section data-ux82-panel="angles" hidden aria-labelledby="ux82-angles-title"><button class="ux82-back" data-ux82-back>← Menu principal</button><h2 id="ux82-angles-title" tabindex="-1">Les angles morts</h2>{Object.entries(publicPerspectives).map(([code,entry])=><a class="ux82-row" href={'/media/lectures/'+code+'/'}><span><strong>{entry.label}</strong><small>{readings[code]}</small></span><span aria-hidden="true">↗</span></a>)}<a class="ux82-row" href="/media/lectures/">Tous les angles morts ↗</a></section>
+ <section data-ux82-panel="authors" hidden aria-labelledby="ux82-authors-title"><button class="ux82-back" data-ux82-back>← Menu principal</button><h2 id="ux82-authors-title" tabindex="-1">Les signatures</h2><p class="ux82-label">Six personnalités journalistiques fictives</p>{signatures.map(n=><a class="ux82-row ux82-author-row" href={authorUrl(n)}><span class="ux82-initials">{n.split(' ').map(w=>w[0]).join('')}.</span><span><strong>{n}</strong><small>{authorStyle[n.toLowerCase().replaceAll(' ','-')]?.description}</small></span><span aria-hidden="true">↗</span></a>)}<a class="ux82-row" href="/media/auteurs/">Tous les auteurs ↗</a></section>
+ </div>
+</dialog>
+<style is:global>
+#ux82-menu{box-sizing:border-box;position:fixed;inset:0;width:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#1b1b19;color:#f7f4ee;font-family:'IBM Plex Sans',Arial,sans-serif}
+#ux82-menu:not([open]){display:none!important}
+#ux82-menu[open]{display:flex;flex-direction:column}
+#ux82-menu::backdrop{background:#1b1b19}
+#ux82-menu *{box-sizing:border-box}
+#ux82-menu [hidden]{display:none!important}
+#ux82-menu .ux82-menu-top{flex:0 0 auto;min-height:60px;display:flex;align-items:center;gap:8px;padding:0 16px;border-bottom:1px solid #414340;background:#1b1b19}
+#ux82-menu .ux82-brand{flex:1;font:700 clamp(16px,5.2vw,23px)/1.1 'Space Grotesk','IBM Plex Sans',Arial,sans-serif;letter-spacing:-.055em;color:#fff;text-decoration:none;white-space:nowrap}
+#ux82-menu .ux82-brand span{color:#e69a83}
+#ux82-menu .ux82-icon,#ux82-menu .ux82-close{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;gap:5px;color:#fff;background:none;border:0;font:600 14px/1.3 'IBM Plex Sans',Arial,sans-serif;text-decoration:none;cursor:pointer}
+#ux82-menu .ux82-menu-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:16px 16px max(24px,env(safe-area-inset-bottom))}
+#ux82-menu section{margin:0 0 18px;padding:0}
+#ux82-menu nav>section+section{padding-top:15px;border-top:1px solid #414340}
+#ux82-menu .ux82-label{font:600 11px/1.5 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:#bdbfba;margin:0 0 10px}
+#ux82-menu h2{color:#fff;font:700 29px/1.1 'Space Grotesk','IBM Plex Sans',Arial,sans-serif;letter-spacing:-.04em;margin:12px 0 18px}
+#ux82-menu .ux82-discover{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#ux82-menu .ux82-tile{min-width:0;display:flex;flex-direction:column;gap:7px;padding:14px;text-decoration:none;background:var(--menu-bg,#353632);color:var(--menu-ink,#fff)}
+#ux82-menu .ux82-white{--menu-bg:#f2f3ef;--menu-ink:#20211f}
+#ux82-menu [data-menu-format="punchline"]{--menu-bg:#f1c74c;--menu-ink:#20211f}
+#ux82-menu [data-menu-format="sur-le-terrain"]{--menu-bg:#386458;--menu-ink:#fff}
+#ux82-menu [data-menu-format="petit-entretien"]{--menu-bg:#e8dfd0;--menu-ink:#20211f}
+#ux82-menu [data-menu-format="grand-entretien-approfondi"]{--menu-bg:#283e58;--menu-ink:#fff}
+#ux82-menu [data-menu-format="regard-croise"]{--menu-bg:#333430;--menu-ink:#fff}
+#ux82-menu .ux82-tile strong{font:700 19px/1.12 'Space Grotesk','IBM Plex Sans',Arial,sans-serif;letter-spacing:-.03em;color:inherit}
+#ux82-menu .ux82-tile small{font:400 12px/1.35 'IBM Plex Sans',Arial,sans-serif;color:inherit}
+#ux82-menu .ux82-tile>span{margin-top:auto;align-self:flex-end}
+#ux82-menu .ux82-row{width:100%;min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:none;border:0;border-bottom:1px solid #414340;padding:12px 2px;color:#fff;text-decoration:none;text-align:left;cursor:pointer;font:600 15px/1.35 'IBM Plex Sans',Arial,sans-serif}
+#ux82-menu .ux82-row strong{display:block;color:#fff;font:600 16px/1.3 'IBM Plex Sans',Arial,sans-serif}
+#ux82-menu .ux82-row small{display:block;color:#c3c4bd;font:400 13px/1.4 'IBM Plex Sans',Arial,sans-serif;margin-top:3px}
+#ux82-menu .ux82-author-entry{display:block;width:100%;padding:0;border:0;background:none;color:#fff;text-align:left;cursor:pointer}
+#ux82-menu .ux82-monograms{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+#ux82-menu .ux82-monograms>span,#ux82-menu .ux82-initials{background:#353632;padding:12px 3px;text-align:center;color:#fff;font:700 17px/1 'Space Grotesk',Arial,sans-serif}
+#ux82-menu .ux82-initials{flex:0 0 44px}
+#ux82-menu .ux82-author-row>span:nth-child(2){flex:1}
+#ux82-menu .ux82-utility{display:flex;flex-wrap:wrap;gap:16px;padding:8px 0 16px}
+#ux82-menu .ux82-utility a{color:#c3c4bd;font-size:13px;text-decoration:none}
+#ux82-menu .ux82-back{color:#c3c4bd;background:none;border:0;min-height:44px;padding:0;font:600 14px 'IBM Plex Sans',Arial,sans-serif;cursor:pointer}
+#ux82-menu .ux82-format-list{display:grid;gap:8px}
+#ux82-menu .ux82-nature{opacity:.88}
+#ux82-menu :is(a,button):focus-visible{outline:2px solid #fff;outline-offset:3px}
+#ux82-menu .ux82-tile:focus-visible{outline-offset:-4px;outline-color:currentColor}
+html.ux82-menu-open{overflow:hidden}
+</style>
+<script>
+const dialog=document.querySelector<HTMLDialogElement>('#ux82-menu');
+const toggle=document.querySelector<HTMLButtonElement>('.press-menu-toggle');
+if(dialog&&toggle){
+ const panels=[...dialog.querySelectorAll<HTMLElement>('[data-ux82-panel]')];
+ const scroll=dialog.querySelector<HTMLElement>('.ux82-menu-scroll');
+ let stack=['main'];
+ let triggers:HTMLElement[]=[];
+ let positions:number[]=[];
+ function render(focus=true){
+  const current=stack[stack.length-1];
+  for(const panel of panels)panel.hidden=panel.dataset.ux82Panel!==current;
+  if(scroll)scroll.scrollTop=0;
+  if(focus){const panel=panels.find(p=>p.dataset.ux82Panel===current);(panel?.querySelector<HTMLElement>('h2')??panel?.querySelector<HTMLElement>('a,button'))?.focus({preventScroll:true});}
+ }
+ toggle.addEventListener('click',()=>{if(dialog.open){dialog.close();return;}stack=['main'];triggers=[];positions=[];render(false);document.documentElement.classList.add('ux82-menu-open');dialog.showModal();toggle.setAttribute('aria-expanded','true');dialog.querySelector<HTMLElement>('[data-ux82-close]')?.focus();});
+ dialog.addEventListener('click',event=>{const el=(event.target as Element).closest<HTMLElement>('[data-ux82-go],[data-ux82-back],[data-ux82-close],a');if(!el)return;
+  if(el.hasAttribute('data-ux82-close')){dialog.close();return;}
+  if(el.hasAttribute('data-ux82-back')){if(stack.length>1){stack.pop();const trigger=triggers.pop(),position=positions.pop();render(false);if(scroll)scroll.scrollTop=position??0;trigger?.focus({preventScroll:true});}return;}
+  if(el.dataset.ux82Go){if(!panels.some(p=>p.dataset.ux82Panel===el.dataset.ux82Go))return;triggers.push(el);positions.push(scroll?.scrollTop??0);stack.push(el.dataset.ux82Go);render();return;}
+  if(el.tagName==='A')dialog.close();
+ });
+ dialog.addEventListener('close',()=>{document.documentElement.classList.remove('ux82-menu-open');toggle.setAttribute('aria-expanded','false');toggle.focus({preventScroll:true});});
+ matchMedia('(min-width:761px)').addEventListener('change',e=>{if(e.matches&&dialog.open)dialog.close();});
+}
+</script>
