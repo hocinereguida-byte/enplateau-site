@@ -1,0 +1,36 @@
+# Scènes d’Arbitrage — Charte UX et règles de composition V8.7
+2 décembre 2026 · Branche expérimentale ux-v7 · GO utilisateur
+
+## Principes communs
+Le site est un média d’idées économiques. Le parcours va de la pensée courte au récit, au décryptage et à l’analyse du réel, sans dévoiler la matrice de production. Fond général blanc (#FFFFFF), texte #20211F, gris de lecture #565952, filets #DEDED9. Pas de saumon structurel, pas de photographie éditoriale ni de visuel de substitution. Aucun effet de relief, ombre décorative ou encadré de sélection sur une mise à la une.
+
+### Typographie
+Space Grotesk 700 pour titres publics, sujets, articles, recueils et pensées ; IBM Plex Mono 600 pour les mentions éditoriales discrètes ; IBM Plex Sans pour métadonnées, commandes et chapôs. Utiliser uniquement les graisses locales réellement préparées (Space Grotesk 500/600/700, Plex Sans 400/500/600/700, Plex Mono 400/500/600). Ne pas modifier le corps littéraire ni les attributions de dialogue. Titres ordinaires des sujets mobiles : 26–30 px ; titre vedette : 34–43 px ; interligne resserré, pas de césure automatique. Les libellés sectoriels courts ne remplacent jamais les dénominations officielles.
+
+### Palette sémantique
+| Format | Fond | Texte |
+| --- | --- | --- |
+| Reportage | #386458 | #FFFFFF |
+| Interview | #E8DFD0 | #20211F |
+| Décryptage | #283E58 | #FFFFFF |
+| Regard croisé | #242522 | #FFFFFF |
+| Punchline / recueil | #F1C74C | #20211F |
+| Conversation | #FFFFFF | #20211F |
+Les recueils peuvent être représentés par une petite couverture jaune et un titre sur fond blanc. La couleur signale le format ; aucune attribution aléatoire par secteur ou auteur. Les repères ne reposent jamais sur la couleur seule.
+
+## Composition des pages
+- Une seule mise à la une. Aucun doublon de carte de publication, de sujet, de recueil ou de pensée au sein d’une page. Un lien de navigation n’est pas une deuxième carte.
+- Hiérarchiser par taille et espace, varier formats et signatures, éviter deux grands aplats jaunes consécutifs. Sur la page des sujets, liste blanche structurée par filets, titres et métadonnées textuelles ; après trois ou quatre sujets, insérer un contenu éditorial réellement associé, si disponible. Si aucun contenu pertinent n'existe, ne pas fabriquer de respiration. Préférer une autre signature et un autre format.
+- Au lancement, composants conditionnels ; à maturité, chargement progressif et filtres utiles. Pas de section vide, promesse fictive, compteurs inventés ou libellés internes exposés.
+- Page des sujets : filtre sectoriel unique, aucun champ de mots-clés supplémentaire ; douze sujets initialement, puis chargement par douze. Le filtre s'applique à la sélection et à ses respirations. Conservation des codes et URL. Les sujets sont des dossiers et non des formats éditoriaux.
+- Cycle : conversation générique, déclinaisons contextualisées et familles décisionnelles distinctes. Regroupement par questions et cas de figure, sans répéter les articles.
+- Regard croisé : uniquement après clôture explicite de la conversation contextualisée et validation. Industrie et Immobilier seuls autorisés dans le registre actuel. La clôture d'une déclinaison ne clôt pas les autres.
+- Recueil : une identité par angle ; signatures effectives ; article associé facultatif dans le modèle cible. Une Punchline = une création individuelle ; conservation de sa signature et de son identifiant ; rattachements secondaires uniquement validés. Parcours par article/recueil et alternance des signatures dans la limite mathématique du corpus.
+- Liens transversaux justifiés et validés, jamais déduits d'une proximité de classement.
+- Mobile : cibles tactiles de 44 px lorsque possible, focus visible, contrastes lisibles, pas de débordement horizontal. Conserver la navigation sans JavaScript lorsque possible.
+- Pas de modification des manuscrits, réserves, codes matriciels ou identifiants au titre d'une refonte graphique.
+
+## Implémentation
+Les variables de charte et la couche de consolidation sont centralisées dans src/lib/ux87-visual.ts, ajoutée en dernier à articleStyle. Les styles historiques et les styles locaux restent à migrer progressivement vers les variables communes. La page générale des sujets applique le nouveau rythme. Les gabarits existants reçoivent les règles communes sans réécriture de leurs structures spécifiques.
+Les six reformulations supplémentaires proposées restent candidates tant que le périmètre complet de leurs familles décisionnelles n'a pas été vérifié en matrice native. Aucun changement de titre n'est déduit de la seule présence d'un article.
+Recette obligatoire : build complet, contrôles d'intégrité et de liens, vérification visuelle sur mobile et desktop avant visa définitif. Aucune mise en production ni fusion avec la branche de référence.
