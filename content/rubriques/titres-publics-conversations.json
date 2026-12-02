@@ -1,0 +1,338 @@
+{
+  "version": "1.0",
+  "revision": "UX V8.6",
+  "date": "2026-12-02",
+  "doctrine": "Identité cycle + code conversation conservée. Le titre public ne remplace ni l'intitulé matriciel ni les angles. Les intitulés maintenus restent inchangés.",
+  "conversations": [
+    {
+      "id": "services-entreprises_C1",
+      "cycle": "services-entreprises",
+      "conversation": "C1",
+      "intitule_matriciel": "Définir l'offre et la proposition de valeur",
+      "titre_public_precedent": "Définir l'offre et la proposition de valeur",
+      "titre_public": "Peut-on vendre ce qu'on ne sait pas encore faire ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "mobilites_C2",
+      "cycle": "mobilites",
+      "conversation": "C2",
+      "intitule_matriciel": "Organiser l'offre de mobilité des voyageurs",
+      "titre_public_precedent": "Organiser l'offre de mobilité des voyageurs",
+      "titre_public": "Comment faire circuler ceux qui ne sont pas assez nombreux ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "energie_C5",
+      "cycle": "energie",
+      "conversation": "C5",
+      "intitule_matriciel": "Financement et équilibre économique des infrastructures énergétiques",
+      "titre_public_precedent": "Financement et équilibre économique des infrastructures énergétiques",
+      "titre_public": "Financement et équilibre économique des infrastructures énergétiques",
+      "statut": "maintenu",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "agriculture_C1",
+      "cycle": "agriculture",
+      "conversation": "C1",
+      "intitule_matriciel": "Que faut-il encore cultiver ?",
+      "titre_public_precedent": "Que faut-il encore cultiver ?",
+      "titre_public": "Que faut-il encore cultiver ?",
+      "statut": "maintenu",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "eau-ressources_C1",
+      "cycle": "eau-ressources",
+      "conversation": "C1",
+      "intitule_matriciel": "Partager l’eau entre usages concurrents",
+      "titre_public_precedent": "Partager l’eau entre usages concurrents",
+      "titre_public": "Quand l'eau manque, qui doit s'en passer ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "commerce_C3",
+      "cycle": "commerce",
+      "conversation": "C3",
+      "intitule_matriciel": "Organiser les approvisionnements",
+      "titre_public_precedent": "Organiser les approvisionnements",
+      "titre_public": "Organiser les approvisionnements",
+      "statut": "maintenu",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "tourisme_C2",
+      "cycle": "tourisme",
+      "conversation": "C2",
+      "intitule_matriciel": "Dimensionner la capacité et la saisonnalité",
+      "titre_public_precedent": "Dimensionner la capacité et la saisonnalité",
+      "titre_public": "Peut-on vivre toute l'année de quelques semaines ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "tourisme_C3",
+      "cycle": "tourisme",
+      "conversation": "C3",
+      "intitule_matriciel": "Fixer les prix et gérer les canaux de réservation",
+      "titre_public_precedent": "Fixer les prix et gérer les canaux de réservation",
+      "titre_public": "Peut-on vendre librement quand d'autres contrôlent les réservations ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "banque-financement_C2",
+      "cycle": "banque-financement",
+      "conversation": "C2",
+      "intitule_matriciel": "Accorder et restructurer les crédits",
+      "titre_public_precedent": "Accorder et restructurer les crédits",
+      "titre_public": "Accorder et restructurer les crédits",
+      "statut": "maintenu",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "ess_C2",
+      "cycle": "ess",
+      "conversation": "C2",
+      "intitule_matriciel": "Concilier utilité sociale et viabilité économique",
+      "titre_public_precedent": "Concilier utilité sociale et viabilité économique",
+      "titre_public": "Faut-il être rentable pour être utile ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "recherche-innovation_C2",
+      "cycle": "recherche-innovation",
+      "conversation": "C2",
+      "intitule_matriciel": "Financer les projets et les incertitudes",
+      "titre_public_precedent": "Financer les projets et les incertitudes",
+      "titre_public": "Qui paie pour une idée qui pourrait ne jamais rapporter ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "numerique-telecom_C4",
+      "cycle": "numerique-telecom",
+      "conversation": "C4",
+      "intitule_matriciel": "Automatiser et déployer l’intelligence artificielle",
+      "titre_public_precedent": "Automatiser et déployer l’intelligence artificielle",
+      "titre_public": "Jusqu'où peut-on remplacer l'humain ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "culture-medias_C5",
+      "cycle": "culture-medias",
+      "conversation": "C5",
+      "intitule_matriciel": "Monétiser les usages et partager la valeur",
+      "titre_public_precedent": "Monétiser les usages et partager la valeur",
+      "titre_public": "Qui gagne vraiment quand le public paie ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "action-publique_C7",
+      "cycle": "action-publique",
+      "conversation": "C7",
+      "intitule_matriciel": "Évaluer les résultats et rendre compte",
+      "titre_public_precedent": "Évaluer les résultats et rendre compte",
+      "titre_public": "Tous les objectifs sont atteints. Et alors ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "emploi-travail_C4",
+      "cycle": "emploi-travail",
+      "conversation": "C4",
+      "intitule_matriciel": "Accompagner les parcours d’insertion",
+      "titre_public_precedent": "Accompagner les parcours d’insertion",
+      "titre_public": "Accompagner les parcours d’insertion",
+      "statut": "maintenu",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "education-formation_C5",
+      "cycle": "education-formation",
+      "conversation": "C5",
+      "intitule_matriciel": "Concevoir les pédagogies et les outils",
+      "titre_public_precedent": "Concevoir les pédagogies et les outils",
+      "titre_public": "Concevoir les pédagogies et les outils",
+      "statut": "maintenu",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "social-medicosocial_C2",
+      "cycle": "social-medicosocial",
+      "conversation": "C2",
+      "intitule_matriciel": "Dimensionner les places et les services",
+      "titre_public_precedent": "Dimensionner les places et les services",
+      "titre_public": "Combien de places pour combien de besoins ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "sante_C5",
+      "cycle": "sante",
+      "conversation": "C5",
+      "intitule_matriciel": "Coordonner les parcours et les établissements",
+      "titre_public_precedent": "Coordonner les parcours et les établissements",
+      "titre_public": "Coordonner les parcours et les établissements",
+      "statut": "maintenu",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "industrie_C1",
+      "cycle": "industrie",
+      "conversation": "C1",
+      "intitule_matriciel": "Croissance industrielle",
+      "titre_public_precedent": "Quand l’usine grandit plus vite que ses moyens",
+      "titre_public": "Quand l’usine grandit plus vite que ses moyens",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "industrie_C2",
+      "cycle": "industrie",
+      "conversation": "C2",
+      "intitule_matriciel": "Dépendances industrielles",
+      "titre_public_precedent": "Dépendances industrielles",
+      "titre_public": "Dépendances industrielles",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "industrie_C3",
+      "cycle": "industrie",
+      "conversation": "C3",
+      "intitule_matriciel": "Outil industriel",
+      "titre_public_precedent": "Sécuriser les fournisseurs et les flux",
+      "titre_public": "Peut-on dépendre de quelqu'un sans être à sa merci ?",
+      "statut": "valide_v86",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "industrie_C4",
+      "cycle": "industrie",
+      "conversation": "C4",
+      "intitule_matriciel": "Trajectoire industrielle",
+      "titre_public_precedent": "Trajectoire industrielle",
+      "titre_public": "Faut-il tout changer pour continuer ?",
+      "statut": "valide_v86",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "industrie_C5",
+      "cycle": "industrie",
+      "conversation": "C5",
+      "intitule_matriciel": "Besoins et proposition de valeur",
+      "titre_public_precedent": "Besoins et proposition de valeur",
+      "titre_public": "Besoins et proposition de valeur",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "industrie_C6",
+      "cycle": "industrie",
+      "conversation": "C6",
+      "intitule_matriciel": "Marchés et débouchés",
+      "titre_public_precedent": "Marchés et débouchés",
+      "titre_public": "Marchés et débouchés",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "industrie_C7",
+      "cycle": "industrie",
+      "conversation": "C7",
+      "intitule_matriciel": "Implantation industrielle",
+      "titre_public_precedent": "Implantation industrielle",
+      "titre_public": "Implantation industrielle",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "internationalisation_C3",
+      "cycle": "internationalisation",
+      "conversation": "C3",
+      "intitule_matriciel": "Sécuriser les fournisseurs et les flux",
+      "titre_public_precedent": "Sécuriser les fournisseurs et les flux",
+      "titre_public": "Peut-on dépendre de quelqu'un sans être à sa merci ?",
+      "statut": "valide_v86",
+      "source_intitule": "referentiel_editorial_actif"
+    },
+    {
+      "id": "immobilier_C1",
+      "cycle": "immobilier",
+      "conversation": "C1",
+      "intitule_matriciel": "À quel moment une opération ne tient plus ?",
+      "titre_public_precedent": "Une seconde vie pour les bâtiments. Mais à quel prix ?",
+      "titre_public": "Une seconde vie pour les bâtiments. Mais à quel prix ?",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "immobilier_C2",
+      "cycle": "immobilier",
+      "conversation": "C2",
+      "intitule_matriciel": "Jusqu’où peut-on produire ?",
+      "titre_public_precedent": "Jusqu’où peut-on produire ?",
+      "titre_public": "Jusqu’où peut-on produire ?",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "immobilier_C3",
+      "cycle": "immobilier",
+      "conversation": "C3",
+      "intitule_matriciel": "Transformer ou reconstruire ?",
+      "titre_public_precedent": "Transformer ou reconstruire ?",
+      "titre_public": "Transformer ou reconstruire ?",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "immobilier_C4",
+      "cycle": "immobilier",
+      "conversation": "C4",
+      "intitule_matriciel": "Qui fait réellement avancer — ou basculer — un projet ?",
+      "titre_public_precedent": "Qui fait réellement avancer — ou basculer — un projet ?",
+      "titre_public": "Qui fait réellement avancer — ou basculer — un projet ?",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "immobilier_C5",
+      "cycle": "immobilier",
+      "conversation": "C5",
+      "intitule_matriciel": "À quels besoins l’immobilier doit-il encore répondre ?",
+      "titre_public_precedent": "À quels besoins l’immobilier doit-il encore répondre ?",
+      "titre_public": "À quels besoins l’immobilier doit-il encore répondre ?",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "immobilier_C6",
+      "cycle": "immobilier",
+      "conversation": "C6",
+      "intitule_matriciel": "Comment préserver la valeur et l’utilité du patrimoine existant ?",
+      "titre_public_precedent": "Comment préserver la valeur et l’utilité du patrimoine existant ?",
+      "titre_public": "Comment préserver la valeur et l’utilité du patrimoine existant ?",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    },
+    {
+      "id": "immobilier_C7",
+      "cycle": "immobilier",
+      "conversation": "C7",
+      "intitule_matriciel": "À quelles conditions accéder aux espaces nécessaires ?",
+      "titre_public_precedent": "À quelles conditions accéder aux espaces nécessaires ?",
+      "titre_public": "À quelles conditions accéder aux espaces nécessaires ?",
+      "statut": "maintenu",
+      "source_intitule": "registre_conversations"
+    }
+  ]
+}
