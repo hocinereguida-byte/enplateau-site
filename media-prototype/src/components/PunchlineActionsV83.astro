@@ -1,0 +1,20 @@
+<p class="pl83-toast" id="pl83-toast" role="status" aria-live="polite"></p>
+<style is:global>
+.pl83-toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:110;max-width:90vw;background:#20211f;color:#fff;padding:12px 18px;font:500 14px/1.4 'IBM Plex Sans',Arial,sans-serif;pointer-events:none}
+.pl83-toast:empty{display:none}
+</style>
+<script>
+const storageKey='sda-punchline-favorites-v1';
+let saved=new Set<string>();
+try{const value=JSON.parse(localStorage.getItem(storageKey)??'[]');if(Array.isArray(value))saved=new Set(value.filter(x=>typeof x==='string'));}catch{}
+const toast=document.querySelector<HTMLElement>('#pl83-toast');
+let timer:number|undefined;
+function notify(s:string){if(toast)toast.textContent=s;window.clearTimeout(timer);timer=window.setTimeout(()=>{if(toast)toast.textContent=''},2600);}
+function sync(){document.querySelectorAll<HTMLElement>('[data-permanent-id]').forEach(card=>{const state=saved.has(card.dataset.permanentId??'');card.dataset.saved=String(state);const b=card.querySelector('[data-pl83-action="save"]');b?.setAttribute('aria-pressed',String(state));b?.setAttribute('aria-label',state?'Retirer des pensées conservées':'Conserver cette Punchline');});}
+async function copy(text:string){if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(text);return;}const field=document.createElement('textarea');field.value=text;field.style.position='fixed';field.style.opacity='0';document.body.append(field);field.select();const success=document.execCommand('copy');field.remove();if(!success)throw Error('Copie indisponible');}
+document.addEventListener('click',async e=>{const b=(e.target as Element).closest<HTMLButtonElement>('[data-pl83-action]');if(!b)return;const card=b.closest<HTMLElement>('[data-permanent-id]');if(!card)return;const id=card.dataset.permanentId??'';const url=new URL(card.dataset.shareUrl??location.href,location.origin).href;const text=(card.querySelector('blockquote')?.textContent??'').trim()+' — '+card.dataset.author+', Scènes d’Arbitrage';
+ if(b.dataset.pl83Action==='save'){const was=saved.has(id);if(was)saved.delete(id);else saved.add(id);let persisted=true;try{localStorage.setItem(storageKey,JSON.stringify([...saved]));}catch{persisted=false;}sync();document.dispatchEvent(new Event('pl83-favorites'));notify(persisted?(was?'Pensée retirée':'Pensée conservée sur cet appareil'):'Favori de session uniquement');return;}
+ try{if(b.dataset.pl83Action==='share'&&navigator.share){await navigator.share({title:'Scènes d’Arbitrage — Punchline',text,url});return;}await copy(text+'\n'+url);notify(b.dataset.pl83Action==='share'?'Lien et pensée copiés':'Pensée et lien copiés');}catch(error){if((error as Error).name!=='AbortError')notify('Copie ou partage indisponible sur cet appareil.');}
+});
+sync();
+</script>
