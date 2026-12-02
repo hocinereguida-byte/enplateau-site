@@ -120,7 +120,17 @@ export const permanentIds: Record<string,string> = {
   "Winnie Bouba|V1.3|R14": "p0117",
   "Winnie Bouba|V1.3|R15": "p0118",
   "Winnie Bouba|V1.3|R16": "p0119",
-  "Winnie Bouba|V1.3|R17": "p0120"
+  "Winnie Bouba|V1.3|R17": "p0120",
+  "RC01|OS01": "p0121",
+  "RC01|OS02": "p0122",
+  "RC01|LG01": "p0123",
+  "RC01|LG02": "p0124",
+  "RC01|TC01": "p0125",
+  "RC01|TC02": "p0126",
+  "RC01|ES01": "p0127",
+  "RC01|ES02": "p0128",
+  "RC01|WB01": "p0129",
+  "RC01|WB02": "p0130"
 };
 export const punchlineId=(p:{key:string})=>{const id=permanentIds[p.key];if(!id)throw Error('Identifiant permanent manquant : '+p.key);return id;};
 export const punchlineUrl=(p:{key:string})=>'/media/punchlines/'+punchlineId(p)+'/';
