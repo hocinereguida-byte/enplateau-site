@@ -1,4 +1,5 @@
 ---
+import {punchlineUrl,collectionUrl} from '../../../lib/punchline-identities';
 import {getCollection} from 'astro:content';
 import {isPublic,validClassification,urlOf,publicGenreLabel,publicCycleLabel,publicCycleTechnicalLabel,conversations,publicPerspectiveLabel,perspectiveOf} from '../../../lib/editorial';
 import {formatOf} from '../../../lib/editorial-formats.mjs';
@@ -13,14 +14,14 @@ import subjectRegistry from '../../../../../content/rubriques/conversations.json
 const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data));
 const byId=new Map(articles.map(a=>[a.id,a]));
 const quotes=siteSettings.environment==='preview'&&!siteSettings.indexable&&corpus.usage==='preproduction_uniquement'?corpus.items.filter(p=>byId.has(p.articleId)):[];
-const quoteHref=(p:any)=>'/media/punchlines/#'+p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+p.key.split('|').at(-1).toLowerCase();
+const quoteHref=punchlineUrl;
 const groups=authorGroups(articles).filter(g=>authorStyle[g.slug]);
 const labels=[['','Tout'],['article','Articles'],['punchline','Punchlines'],['recueil','Recueils'],['sujet','Sujets'],['auteur','Auteurs']];
 type Entry={id:string;type:string;format:string;label:string;title:string;description:string;url:string;terms:string};
 const entries:Entry[]=[
  ...articles.map(a=>({id:a.id,type:'article',format:formatOf(a.data)??'',label:publicGenreLabel(a.data),title:a.data.title,description:a.data.signature_auteur??publicCycleLabel(a.data.cycle),url:urlOf(a.id),terms:[a.data.summary,a.data.signature_auteur,publicCycleLabel(a.data.cycle),publicCycleTechnicalLabel(a.data.cycle),conversations[a.data.cycle]?.[a.data.conversation],publicPerspectiveLabel(perspectiveOf(a.data)),a.data.tag_1,a.data.tag_2,a.data.tag_3,a.data.tag_4,a.data.tag_5].filter(Boolean).join(' ')})),
  ...quotes.map(p=>({id:p.key,type:'punchline',format:'punchline',label:'Punchline',title:p.text,description:p.author,url:quoteHref(p),terms:[p.author,p.angleQuestion,collectionTitles[p.articleId],byId.get(p.articleId)?.data.title,byId.get(p.articleId)?.data.summary].filter(Boolean).join(' ')})),
- ...[...new Set(quotes.map(p=>p.articleId))].map(id=>({id,type:'recueil',format:'punchline',label:'Recueil',title:collectionTitles[id]??byId.get(id)?.data.title??id,description:quotes.find(p=>p.articleId===id)?.author??'',url:'/media/punchlines/?recueil='+encodeURIComponent(id)+'#pl-flow-title',terms:[byId.get(id)?.data.title,byId.get(id)?.data.summary,...quotes.filter(p=>p.articleId===id).map(p=>p.text)].filter(Boolean).join(' ')})),
+ ...[...new Set(quotes.map(p=>p.articleId))].map(id=>({id,type:'recueil',format:'punchline',label:'Recueil',title:collectionTitles[id]??byId.get(id)?.data.title??id,description:quotes.find(p=>p.articleId===id)?.author??'',url:collectionUrl(id),terms:[byId.get(id)?.data.title,byId.get(id)?.data.summary,...quotes.filter(p=>p.articleId===id).map(p=>p.text)].filter(Boolean).join(' ')})),
  ...Object.entries(conversations).flatMap(([cycle,group])=>Object.entries(group).filter(([code])=>articles.some(a=>a.data.cycle===cycle&&a.data.conversation===code)).map(([code,title])=>{const m=(subjectRegistry.conversations as Record<string,{presentation?:string;questions?:string;mots_cles?:string}>)[cycle+'_'+code];return {id:cycle+'_'+code,type:'sujet',format:'',label:'Sujet',title:String(title),description:publicCycleLabel(cycle),url:'/media/cycles/'+cycle+'/conversations/'+code+'/',terms:[m?.presentation,m?.questions,m?.mots_cles,publicCycleTechnicalLabel(cycle)].filter(Boolean).join(' ')};})),
  ...groups.map(g=>({id:g.slug,type:'auteur',format:'',label:'Signature',title:g.name,description:authorStyle[g.slug].description,url:authorUrl(g.name),terms:g.articles.map(a=>a.data.title).join(' ')}))
 ];
