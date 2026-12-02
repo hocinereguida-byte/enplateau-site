@@ -35,7 +35,7 @@ try{
   await page.goto(base+control);assert.equal(await page.locator('[data-reading-pilot]').count(),0);assert.equal(await page.locator('#press-site-header').evaluate(el=>getComputedStyle(el).position),'sticky');
   const storageKey='sda-reading-position:culture-medias/cul-c5-u2-fin-01-caroline-guicheton:V2.5';
   const saved=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),storageKey);assert(saved.index>0&&saved.percent>5);
-  await page.goto(base+'/media/');await page.locator('a[href="'+pilot+'"]').first().click();await page.locator('[data-reading-return]').waitFor({state:'visible'});
+  await page.goto(base+control);await page.locator('a[href="'+pilot+'"]').first().click();await page.locator('[data-reading-return]').waitFor({state:'visible'});
   assert.deepEqual(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),storageKey),saved,'Position écrasée au retour');
   const modal=page.locator('dialog[data-reading-return]');
   assert(await modal.evaluate(el=>el.matches(':modal')),'Reprise non modale');
