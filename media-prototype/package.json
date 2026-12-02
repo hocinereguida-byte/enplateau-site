@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/prepare-fonts.mjs && astro dev",
-    "build": "npm run check:admissions && npm run check:classification && npm run check:cms && npm run check:frozen && npm run check:angles && node scripts/write-deployment-manifest.mjs && node scripts/prepare-fonts.mjs && astro build && node scripts/check-home-selection.mjs && node scripts/check-admission-render.mjs && node scripts/check-pe-dialogues.mjs && node scripts/check-reading-pilot.mjs && node scripts/check-taxonomy-labels.mjs && node scripts/check-punchline-rotation.mjs && node scripts/check-menu-v82.mjs && node scripts/check-punchline-v83.mjs && node scripts/check-punchline-v84.mjs && node scripts/check-cycle-v85.mjs",
+    "build": "npm run check:admissions && npm run check:classification && npm run check:cms && npm run check:frozen && npm run check:angles && node scripts/write-deployment-manifest.mjs && node scripts/prepare-fonts.mjs && astro build && node scripts/check-home-selection.mjs && node scripts/check-admission-render.mjs && node scripts/check-pe-dialogues.mjs && node scripts/check-reading-pilot.mjs && node scripts/check-taxonomy-labels.mjs && node scripts/check-punchline-rotation.mjs && node scripts/check-menu-v82.mjs && node scripts/check-punchline-v83.mjs && node scripts/check-punchline-v84.mjs && node scripts/check-cycle-v85.mjs && node scripts/check-subject-v86.mjs",
     "preview": "astro preview",
     "check:classification": "node scripts/check-classification.mjs",
     "check:cms": "node scripts/check-cms.mjs",
