@@ -6,6 +6,8 @@ import { getPunchlineLibrary } from '../../../../../lib/punchline-library';
 import { collectionUrl, punchlineUrl } from '../../../../../lib/punchline-identities';
 import { allowedAnalysis, isAnalysis, alternateArticles, groupCycleArticles } from '../../../../../lib/cycle-composition-v85.mjs';
 import { displayedAuthor, canonicalAuthor, authorUrl, authorSlug, authorStyle } from '../../../../../lib/authors';
+import {publicDossier,publicSituation,publicContribution} from '../../../../../lib/public-dossiers';
+import { publicCycleTechnicalLabel } from '../../../../../lib/editorial';
 import { articleStyle } from '../../../../../lib/article-style';
 import MediaFooter from '../../../../../components/MediaFooter.astro';
 import MediaHeader from '../../../../../components/MediaHeader.astro';
@@ -20,6 +22,10 @@ const items=(await getCollection('articles'))
   .filter(a=>isPublic(a.data)&&validClassification(a.data)&&allowedAnalysis(a)&&a.data.cycle===cycle&&a.data.conversation===conversation)
   .sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
 const name=conversations[cycle]?.[conversation]??conversation;
+const dossier=publicDossier(cycle,conversation);
+const perspectives=[...new Set(items.filter(a=>!isAnalysis(a)).map(a=>perspectiveOf(a.data)).filter(Boolean))];
+const perspectiveTarget=(p:string)=>items.find(a=>!isAnalysis(a)&&perspectiveOf(a.data)===p)?.id;
+const articleAnchor=(id:string)=>'contribution-'+id.replace(/[^a-zA-Z0-9_-]/g,'-');
 const cycleName=publicCycleLabel(cycle);
 const library=await getPunchlineLibrary();
 const sourceIds=new Set(items.map(a=>a.id));
@@ -32,9 +38,9 @@ const genreName=(a:any)=>publicGenreLabel(a.data);
 ---
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="robots" content="noindex,nofollow"/><meta name="sda-subject-detail-revision" content="ux-v8.6"/>
+<meta name="robots" content="noindex,nofollow"/><meta name="sda-subject-detail-revision" content="ux-v8.6"/><meta name="sda-dossier-revision" content="ux-v8.8"/>
 <title>{name} — Scènes d’Arbitrage</title>
-<meta name="description" content={'Explorer le sujet '+name+' : des décisions économiques examinées sous différents angles.'}/>
+<meta name="description" content={dossier?.chapo_public??name}/>
 <style is:inline set:html={articleStyle}/>
 <style is:global>
 .sda-v5-conv-kicker{font:700 10px/1.6 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#b94e39}
@@ -70,30 +76,49 @@ html body main.su86-detail :is(.su86-thought,.su86-detail-recueils) :is(strong,p
 .su86-thought strong,.su86-detail-recueils strong{font:700 clamp(23px,3vw,33px)/1.17 'Space Grotesk',Arial,sans-serif;letter-spacing:-.03em}.su86-thought span,.su86-detail-recueils span{font-size:13px}
 .su86-detail-recueils,.su86-analysis{margin-top:20px}.su86-recueil-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 @media(max-width:600px){.su86-recueil-grid{grid-template-columns:1fr}}
+
+/* V8.8 : les dossiers utilisent la charte commune, pas de nouvelles couleurs. */
+html body main.su88 .su88-breadcrumb{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font:500 13px/1.5 var(--sda-ui);margin:0 0 16px}
+html body main.su88 .su88-breadcrumb a{color:var(--sda-muted)!important;text-decoration:none}
+html body main.su88 .sda-v5-conv-intro h1{font-family:var(--sda-display)!important}
+html body main.su88 .lead,.su88-context-copy{font:400 16px/1.55 var(--sda-ui)!important;color:var(--sda-muted)!important;max-width:740px}
+.su88-perspectives{margin:24px 0}.su88-perspectives h2{margin:4px 0 12px!important;font:700 26px/1.15 var(--sda-display)!important}
+.su88-perspectives a,.su88-arbitrages a{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--sda-line);font:600 16px/1.4 var(--sda-ui);color:var(--sda-ink)!important;text-decoration:none}
+.su88-arbitrages{margin:16px 0 20px}.su88-arbitrages h3{font:700 20px/1.2 var(--sda-display)!important;margin:0 0 8px!important}.su88-arbitrages a{font-size:14px}
+html body main.su88 .sda-v5-conv-card{scroll-margin-top:88px}
+html body main.su88 .su88-feature{grid-column:1/-1}
+html body main.su88 .su88-feature h3{font-size:clamp(28px,4vw,40px)!important}
+html body main.su88 .su88-compact h3{font-size:clamp(23px,3vw,30px)!important}
+html body main.su88 .su88-compact{padding:16px!important;gap:6px}
+html body main.su88 .su88-signatures{font:500 13px/1.5 var(--sda-ui)!important;border-top:1px solid currentColor;padding-top:10px}
+html body main.su88 .su86-analysis{border-top:3px solid var(--sda-ink);padding-top:16px;margin-top:28px}
+html body main.su88 .su86-thought strong{font-family:var(--sda-display)!important}
 </style></head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/>
-<main class="shell su86-detail" id="contenu">
-<nav class="kicker" aria-label="Fil d’Ariane"><a href="/media/">Accueil</a> / <a href="/media/conversations/">Les sujets qui fâchent</a> / <a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>{cycleName}</a> / {name}</nav>
+<main class="shell su86-detail su88" id="contenu">
+<nav class="su88-breadcrumb" aria-label="Fil d’Ariane"><a href="/media/conversations/">← Les sujets qui fâchent</a><a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>{publicCycleTechnicalLabel(cycle)}</a></nav>
 <header class="sda-v5-conv-intro">
 <p class="sda-v5-conv-kicker">{cycleName.toUpperCase()}</p>
 <h1>{name}</h1>
-<p class="lead">Une grande question économique explorée à travers des décisions, des contraintes et des perspectives différentes.</p>
+{dossier?.chapo_public&&<p class="lead" data-dossier-lead>{dossier.chapo_public}</p>}
 <p class="sda-v5-conv-kicker">{items.length} publication{items.length>1?'s':''} · {contextGroups.length} cas de figure{rec.length?' · '+rec.length+' recueil'+(rec.length>1?'s':''):''}</p>
-<nav class="su86-jump" aria-label="Explorer le sujet">{contextGroups.map(g=><a href={'#ctx-'+g.code}>{g.label} ↓</a>)}</nav>
+{contextGroups.length>1&&<nav class="su86-jump" aria-label="Explorer le sujet">{contextGroups.map(g=><a href={'#ctx-'+g.code}>{g.label} ↓</a>)}</nav>}
 </header>
 {opening&&<section class="su86-thought"><a href={punchlineUrl(opening)}><p class="sda-v5-conv-kicker">UNE PENSÉE POUR COMMENCER</p><strong>{opening.text}</strong><span>{opening.author} ↗</span></a></section>}
+{perspectives.length>1&&<section class="su88-perspectives" aria-labelledby="su88-perspectives"><p class="sda-v5-conv-kicker">PLUSIEURS REGARDS SUR UNE MÊME QUESTION</p><h2 id="su88-perspectives">Les angles morts</h2><div>{perspectives.map(p=><a href={'#'+articleAnchor(perspectiveTarget(p)!) }><span>{publicPerspectiveLabel(p)}</span><span aria-hidden="true">↓</span></a>)}</div></section>}
 {contextGroups.length>1&&<h2 class="su86-context-heading">Une question, plusieurs réalités.</h2>}
 {contextGroups.map(group=><section class="sda-v5-conv-context" data-subject-context={group.code} aria-labelledby={'ctx-'+group.code}>
-<p class="sda-v5-conv-kicker">LES CAS DE FIGURE</p><h2 id={'ctx-'+group.code}>{group.label}</h2>{contexts[cycle]?.[group.code]&&contexts[cycle][group.code]!==group.label&&<p class="sda-taxonomy-subtitle">{contexts[cycle][group.code]}</p>}
-<div class="sda-v5-conv-grid">{group.articles.map((a,i)=><article class="sda-v5-conv-card" data-subject-article={a.id} data-ux-format={uxFormatOf(a.data)}>
+<p class="sda-v5-conv-kicker">LES CAS DE FIGURE</p><h2 id={'ctx-'+group.code}>{group.label}</h2>{publicSituation(cycle,group.code)?.presentation_publique&&<p class="su88-context-copy" data-dossier-context>{publicSituation(cycle,group.code)?.presentation_publique}</p>}
+{group.articles.some(a=>publicContribution(a.id)?.question_publique)&&<div class="su88-arbitrages"><h3>Les arbitrages en jeu</h3>{group.articles.filter(a=>publicContribution(a.id)?.question_publique).map(a=><a data-dossier-question={a.id} href={'#'+articleAnchor(a.id)}><span>{publicContribution(a.id)?.question_publique}</span><span aria-hidden="true">↓</span></a>)}</div>}
+<div class="sda-v5-conv-grid">{group.articles.map((a,i)=><article class:list={["sda-v5-conv-card",i===0?"su88-feature":"su88-compact"]} id={articleAnchor(a.id)} data-subject-article={a.id} data-ux-format={uxFormatOf(a.data)}>
 <p class="sda-v5-conv-kicker">{genreName(a)} · {publicPerspectiveLabel(perspectiveOf(a.data)) || cycleName}</p>
 <h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>
 {i===0&&a.data.summary&&<p>{a.data.summary}</p>}
-<footer><span>{authorStyle[authorSlug(authorOf(a))]?<a class="su86-signature" href={authorUrl(authorOf(a))}>{authorOf(a)}</a>:authorOf(a)}<small>{publicPerspectiveLabel(perspectiveOf(a.data))}</small></span><a href={urlOf(a.id)}>Lire ↗</a></footer>
+<footer><span>{authorStyle[authorSlug(authorOf(a))]?<a class="su86-signature" href={authorUrl(authorOf(a))}>{authorOf(a)}</a>:authorOf(a)}</span><a href={urlOf(a.id)}>Lire ↗</a></footer>
 </article>)}</div>
-{group.collections.length>0&&<div class="su86-detail-recueils"><h3>À méditer</h3><div class="su86-recueil-grid">{group.collections.map(c=><a data-subject-recueil={c.id} href={collectionUrl(c.id)}><p class="sda-v5-conv-kicker">RECUEIL DE PUNCHLINES</p><strong>{c.title}</strong><span>{c.entries.length} pensées · {c.contributors.length} signature{c.contributors.length>1?'s':''} ↗</span></a>)}</div></div>}
-{group.analyses.length>0&&<div class="su86-analysis"><h3>Le fond du problème</h3>{group.analyses.map(a=><article class="sda-v5-conv-card" data-subject-article={a.id} data-subject-analysis="" data-ux-format="regard-croise"><p class="sda-v5-conv-kicker">REGARD CROISÉ · ANALYSE JOURNALISTIQUE</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3><p>{a.data.summary}</p><footer><span>Analyse documentée</span><a href={urlOf(a.id)}>Lire ↗</a></footer></article>)}</div>}
+{group.collections.length>0&&<div class="su86-detail-recueils"><h3>À méditer</h3><p class="su88-context-copy">Des pensées signées autour des décisions explorées dans ce cas de figure.</p><div class="su86-recueil-grid">{group.collections.map(c=><a data-subject-recueil={c.id} href={collectionUrl(c.id)}><p class="sda-v5-conv-kicker">{c.contributors.length>1?'RECUEIL COLLECTIF':'RECUEIL DE PUNCHLINES'}</p><strong>{c.title}</strong><span>{c.entries.length} pensées · {c.contributors.length} signature{c.contributors.length>1?'s':''} ↗</span><span class="su88-signatures">{c.contributors.map(a=>a.author).join(' · ')}</span></a>)}</div></div>}
+{group.analyses.length>0&&<div class="su86-analysis"><p class="sda-v5-conv-kicker">DE LA FICTION À LA RÉALITÉ</p><h3>Le fond du problème</h3><p class="su88-context-copy">Les situations racontées sont fictives. Les mécanismes économiques qu’elles interrogent existent. Confrontons-les à des situations réelles.</p>{group.analyses.map(a=><article class="sda-v5-conv-card" data-subject-article={a.id} data-subject-analysis="" data-ux-format="regard-croise"><p class="sda-v5-conv-kicker">REGARD CROISÉ · ANALYSE JOURNALISTIQUE</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3><p>{a.data.summary}</p><footer><span>Analyse documentée</span><a href={urlOf(a.id)}>Lire ↗</a></footer></article>)}</div>}
 </section>)}
 <nav class="sda-v5-conv-back" aria-label="Continuer à explorer">
 <a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>← Explorer le terrain {cycleName}</a>
