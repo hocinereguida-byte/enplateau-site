@@ -85,7 +85,7 @@ const normalize=(s:string)=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u
 function show(){
  const q=normalize(query?.value??'');
  const eligible=cards.filter(c=>(!savedOnly||c.dataset.saved==='true')&&Object.entries(facets).every(([k,v])=>!v||c.dataset[k]===v)&&(!q||normalize(c.dataset.searchText??'').includes(q)));
- current=eligible.length===cards.length?cards:rotatePunchlines(eligible.map(card=>({articleId:card.dataset.articleId,author:card.dataset.author,priority:card.dataset.priority,card}))).map(x=>x.card);
+ current=eligible.length===cards.length?cards:rotatePunchlines(eligible.map(card=>({articleId:card.dataset.articleId,author:card.dataset.author,priority:card.dataset.priority,key:card.dataset.punchline,nearKeys:JSON.parse(card.dataset.near??"[]"),card}))).map(x=>x.card);
  const visible=new Set(current.slice(0,limit));cards.forEach(c=>{c.hidden=!visible.has(c);c.classList.remove('pl83-hero','pl83-paper');const label=c.querySelector('.pl83-moment-label');if(label)(label as HTMLElement).hidden=true;});
  current.forEach((c,i)=>{c.classList.toggle('pl83-paper',i%2===1);c.classList.toggle('pl83-hero',mode==='discover'&&!savedOnly&&eligible.length===cards.length&&i===0);});
  const originalLabel=current[0]?.querySelector<HTMLElement>('.pl83-label');if(originalLabel?.textContent?.trim()==='La pensée du moment')originalLabel.hidden=!(mode==='discover'&&!savedOnly&&eligible.length===cards.length);
