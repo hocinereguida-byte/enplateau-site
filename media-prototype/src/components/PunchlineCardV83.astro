@@ -3,7 +3,7 @@ import {authorUrl} from '../lib/authors';
 import {punchlineId,punchlineUrl,collectionUrl,legacyAnchor} from '../lib/punchline-identities';
 import {collectionTitles} from '../lib/punchline-collections';
 import {urlOf,publicCycleLabel,publicGenreLabel,publicPerspectiveLabel,perspectiveOf,canonicalCycleCode,conversations} from '../lib/editorial';
-const {p,article,collection,standalone=false,hero=false,allowLegacyAnchor=true,currentCollectionId='',currentArticleId='',currentCycle='',currentSubject='',currentPerspective='',homePlacement='',homeFeedId='',homeAuthor='',homeSector='',anchorPrefix='',contextNote=''}=Astro.props;
+const {p,article,collection,standalone=false,hero=false,allowLegacyAnchor=true,currentCollectionId='',currentArticleId='',currentCycle='',currentSubject='',currentPerspective='',homePlacement='',homeFeedId='',homeAuthor='',homeSector='',anchorPrefix='',contextNote='',showContributors=false}=Astro.props;
 const id=punchlineId(p);
 const alias=allowLegacyAnchor&&!anchorPrefix?legacyAnchor(p):undefined;
 const href=punchlineUrl(p);
@@ -39,7 +39,7 @@ const displayText=p.text.replace(/^«[ \u00a0\u202f]+/,'«\u00a0').replace(/[ \u
   {showPerspective&&<div class="pl83-perspective"><span class="pl83-context-note">{perspective?'Rattachement validé de la pensée':'Perspective de l’article source'}</span><a class="pl83-context-link" href={'/media/lectures/'+sourcePerspective+'/'}>{publicPerspectiveLabel(sourcePerspective)} <span aria-hidden="true">↗</span></a></div>}
  </section>}
  {showArticle&&<section class="pl83-context-group" data-context-step="article"><p class="pl83-label">Découvrir le récit</p><p class="pl83-context-note">{publicGenreLabel(article.data)}</p><a class="pl83-context-title" href={urlOf(p.articleId)}>{article.data.title}</a><span class="pl83-context-cta" aria-hidden="true">Lire l’article ↗</span></section>}
- {showCollection&&<section class="pl83-context-group" data-context-step="collection"><p class="pl83-label">Approfondir la réflexion</p><a class="pl83-context-title" href={collectionUrl(p.articleId)}>{collectionTitles[p.articleId]??article.data.title}</a>{collection&&<p class="pl83-context-note">{collection.entries.length} pensées · {collection.contributors.length} signature{collection.contributors.length!==1?'s':''}</p>}<span class="pl83-context-cta" aria-hidden="true">Découvrir le recueil ↗</span></section>}
+ {showCollection&&<section class="pl83-context-group" data-context-step="collection"><p class="pl83-label">Approfondir la réflexion</p><a class="pl83-context-title" href={collectionUrl(p.articleId)}>{collectionTitles[p.articleId]??article.data.title}</a>{collection&&<p class="pl83-context-note">{collection.entries.length} pensées · {collection.contributors.length} signature{collection.contributors.length!==1?'s':''}</p>}<span class="pl83-context-cta" aria-hidden="true">Découvrir le recueil ↗</span>{showContributors&&collection&&<div class="pl83-contributors"><p class="pl83-context-note">Les signatures du recueil</p><div class="pl83-contributor-list">{collection.contributors.map(c=><a href={authorUrl(c.author)}>{c.author} · {c.count}</a>)}</div></div>}</section>}
  {!standalone&&<section class="pl83-context-group pl83-context-permalink" data-context-step="permalink"><a class="pl83-context-link" href={href}>Lien permanent de la Punchline <span aria-hidden="true">↗</span></a></section>}
  </div>
  </details>
@@ -79,6 +79,9 @@ html body main .pl83-card .pl83-context-note{font:400 12px/1.4 'IBM Plex Sans',A
 html body main .pl83-card .pl83-perspective{display:flex;flex-direction:column;gap:4px}
 html body main .pl83-card .pl83-context-cta{font:500 12px/1.4 'IBM Plex Sans',Arial,sans-serif;color:#494638}
 html body main .pl83-card .pl83-context-title{overflow-wrap:anywhere;line-height:1.35}
+html body main .pl83-card .pl83-contributors{margin-top:5px;border-top:1px solid #20211f20;padding-top:8px}
+html body main .pl83-card .pl83-contributor-list{display:flex;flex-wrap:wrap;gap:4px 12px}
+html body main .pl83-card .pl83-contributor-list a{font:500 12px/1.5 'IBM Plex Sans',Arial,sans-serif;text-decoration:underline}
 html body main .pl83-card .pl83-context-permalink{padding-block:10px}
 html body main .pl83-card .pl83-context-permalink a{font-size:12px!important}
 @media(max-width:380px){html body main .pl83-card .pl83-byline{flex-wrap:wrap}html body main .pl83-card .pl83-context{padding-inline:10px}}
