@@ -10,6 +10,8 @@ import {publicDossier,publicSituation,publicContribution} from '../../../../../l
 import { publicCycleTechnicalLabel } from '../../../../../lib/editorial';
 import { articleStyle } from '../../../../../lib/article-style';
 import MediaFooter from '../../../../../components/MediaFooter.astro';
+import PunchlineCard from '../../../../../components/PunchlineCardV83.astro';
+import PunchlineActions from '../../../../../components/PunchlineActionsV83.astro';
 import MediaHeader from '../../../../../components/MediaHeader.astro';
 export async function getStaticPaths(){
   const published=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)&&allowedAnalysis(a));
@@ -105,7 +107,7 @@ html body main.su88 .su86-thought strong{font-family:var(--sda-display)!importan
 <p class="sda-v5-conv-kicker">{items.length} publication{items.length>1?'s':''} · {contextGroups.length} cas de figure{rec.length?' · '+rec.length+' recueil'+(rec.length>1?'s':''):''}</p>
 {contextGroups.length>1&&<nav class="su86-jump" aria-label="Explorer le sujet">{contextGroups.map(g=><a href={'#ctx-'+g.code}>{g.label} ↓</a>)}</nav>}
 </header>
-{opening&&<section class="su86-thought"><a href={punchlineUrl(opening)}><p class="sda-v5-conv-kicker">UNE PENSÉE POUR COMMENCER</p><strong>{opening.text}</strong><span>{opening.author} ↗</span></a></section>}
+{opening&&<div class="su86-common-opening"><PunchlineCard p={opening} article={library.articles.get(opening.articleId)} collection={rec.find(c=>c.id===opening.articleId)} currentCycle={canonicalCycleCode(cycle)} currentSubject={cycle+'_'+conversation} allowLegacyAnchor={false}/></div>}
 {perspectives.length>1&&<section class="su88-perspectives" aria-labelledby="su88-perspectives"><p class="sda-v5-conv-kicker">PLUSIEURS REGARDS SUR UNE MÊME QUESTION</p><h2 id="su88-perspectives">Les angles morts</h2><div>{perspectives.map(p=><a href={'#'+articleAnchor(perspectiveTarget(p)!) }><span>{publicPerspectiveLabel(p)}</span><span aria-hidden="true">↓</span></a>)}</div></section>}
 {contextGroups.length>1&&<h2 class="su86-context-heading">Une question, plusieurs réalités.</h2>}
 {contextGroups.map(group=><section class="sda-v5-conv-context" data-subject-context={group.code} aria-labelledby={'ctx-'+group.code}>
@@ -124,5 +126,7 @@ html body main.su88 .su86-thought strong{font-family:var(--sda-display)!importan
 <a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>← Explorer le terrain {cycleName}</a>
 <a href="/media/conversations/">Tous les sujets ↗</a>
 </nav>
-</main><MediaFooter/>
+</main><MediaFooter/><PunchlineActions/>
 </body></html>
+
+<style is:global>html body main.su86-detail .su86-common-opening{margin:18px 0;min-width:0}</style>

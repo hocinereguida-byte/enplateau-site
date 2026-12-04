@@ -9,6 +9,8 @@ import {publicDossier} from '../../../lib/public-dossiers';
 import { articleStyle } from '../../../lib/article-style';
 import MediaHeader from '../../../components/MediaHeader.astro';
 import MediaFooter from '../../../components/MediaFooter.astro';
+import PunchlineCard from '../../../components/PunchlineCardV83.astro';
+import PunchlineActions from '../../../components/PunchlineActionsV83.astro';
 const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)&&allowedAnalysis(a));
 const library=await getPunchlineLibrary();
 const formatNames={'sur-le-terrain':['reportage','reportages'],'petit-entretien':['interview','interviews'],'grand-entretien-approfondi':['décryptage','décryptages'],'regard-croise':['regard croisé','regards croisés'],'punchline':['recueil','recueils']};
@@ -42,12 +44,12 @@ const sectors=cycleCatalogue.filter(c=>catalogue.some(s=>s.cycle===c.code));
 <div class="su86-list" id="conversation-results">{catalogue.map((s,i)=><section class:list={['conversation-result','su86-subject',i===0&&'su86-featured']} data-cycle={s.cycle} data-subject-id={s.cycle+'_'+s.code}>
 <p class="su86-feature-label" hidden={i!==0}>LA QUESTION À LA UNE</p>
 <a class="su86-card" href={s.url}><p class="su86-kicker">{shortSector[s.cycle]??publicCycleTechnicalLabel(s.cycle)}</p><h2>{s.title}</h2><p class="su86-context">{s.contexts.length===1?s.contexts[0]:s.contexts.length+' cas de figure explorés'}</p>{s.description&&<p class="su86-desc">{s.description}</p>}<footer><span class="su86-formats" aria-label="Formats disponibles">{s.counts.join(" · ")}</span><span class="su87-arrow" aria-hidden="true">↗</span></footer></a>
-<div class="su86-feature-extra" hidden={i!==0}>{s.quote&&<a class="su86-quote" href={punchlineUrl(s.quote)}><p class="su86-kicker">UNE PENSÉE POUR COMMENCER</p><strong>{s.quote.text}</strong><span class="su87-byline">{s.quote.author} ↗</span></a>}{s.rec.length>0&&<div class="su86-recueils">{s.rec.slice(0,2).map(c=><a class="su87-book" href={collectionUrl(c.id)}><span class="su87-book-mark" aria-hidden="true">«</span><span class="su87-book-copy"><span class="su86-kicker">À MÉDITER · RECUEIL</span><strong>{c.title}</strong><small>{c.entries.length} pensées · {c.contributors.length} signature{c.contributors.length>1?'s':''}</small></span><span aria-hidden="true">↗</span></a>)}</div>}</div>
+<div class="su86-feature-extra" hidden={i!==0}>{s.quote&&<div class="su86-common-opening"><PunchlineCard p={s.quote} article={library.articles.get(s.quote.articleId)} collection={s.rec.find(c=>c.id===s.quote.articleId)} anchorPrefix="subject-feature-" allowLegacyAnchor={false}/></div>}{s.rec.length>0&&<div class="su86-recueils">{s.rec.slice(0,2).map(c=><a class="su87-book" href={collectionUrl(c.id)}><span class="su87-book-mark" aria-hidden="true">«</span><span class="su87-book-copy"><span class="su86-kicker">À MÉDITER · RECUEIL</span><strong>{c.title}</strong><small>{c.entries.length} pensées · {c.contributors.length} signature{c.contributors.length>1?'s':''}</small></span><span aria-hidden="true">↗</span></a>)}</div>}</div>
 </section>)}</div>
-<template id="su87-breath-pool">{catalogue.map(s=><div data-breath-subject={s.cycle+'_'+s.code}>{s.quote&&<a class="su87-breath" data-breath-format="thought" data-breath-author={s.quote.author} href={punchlineUrl(s.quote)}><p class="su86-kicker">UNE AUTRE FAÇON DE VOIR LES CHOSES · {shortSector[s.cycle]}</p><strong>{s.quote.text}</strong><span class="su87-byline">{s.quote.author} ↗</span></a>}{s.analysis&&<a class="su87-breath" data-breath-format="analysis" href={urlOf(s.analysis.id)}><p class="su86-kicker">LE FOND DU PROBLÈME · {shortSector[s.cycle]}</p><strong>{s.analysis.data.title}</strong><span class="su87-byline">Regard croisé · Lire l’analyse ↗</span></a>}</div>)}</template>
+<template id="su87-breath-pool">{catalogue.map(s=><div data-breath-subject={s.cycle+'_'+s.code}>{s.quote&&<div class="su87-breath-card su87-breath" data-breath-format="thought" data-breath-author={s.quote.author} data-breath-url={punchlineUrl(s.quote)}><PunchlineCard p={s.quote} article={library.articles.get(s.quote.articleId)} collection={s.rec.find(c=>c.id===s.quote.articleId)} anchorPrefix="subject-breath-" allowLegacyAnchor={false}/></div>}{s.analysis&&<a class="su87-breath" data-breath-format="analysis" href={urlOf(s.analysis.id)}><p class="su86-kicker">LE FOND DU PROBLÈME · {shortSector[s.cycle]}</p><strong>{s.analysis.data.title}</strong><span class="su87-byline">Regard croisé · Lire l’analyse ↗</span></a>}</div>)}</template>
 <p id="conversation-empty" hidden>Aucun sujet publié dans ce secteur.</p><button type="button" class="ux7-chip su86-more" id="su86-more" hidden>Découvrir d’autres sujets</button>
 <nav class="su86-end"><a href="/media/cycles/">Explorer les secteurs ↗</a><a href="/media/punchlines/">Toutes les Punchlines ↗</a></nav>
-</main><MediaFooter/>
+</main><MediaFooter/><PunchlineActions/>
 
 <script>
 const rows=[...document.querySelectorAll<HTMLElement>('[data-subject-id]')];
@@ -61,17 +63,19 @@ function compose(visible:HTMLElement[]){
  if(!list||!visible.length)return;
  if(visible.length>1){const heading=document.createElement('h2');heading.className='su87-section-label';heading.textContent='Les questions à explorer';visible[0].after(heading);}
  const used=new Set([...visible[0].querySelectorAll<HTMLAnchorElement>('.su86-feature-extra a')].map(a=>a.getAttribute('href')));
+ visible[0].querySelectorAll<HTMLElement>('.su86-feature-extra [data-share-url]').forEach(c=>used.add(c.dataset.shareUrl??null));
+ const breathUrl=(el:HTMLElement)=>el.dataset.breathUrl??el.getAttribute('href');
  let pending:HTMLElement[]=[];let lastFormat='',lastAuthor='',since=0;
  for(const row of visible.slice(1)){
   const source=[...(pool?.content.querySelectorAll<HTMLElement>('[data-breath-subject]')??[])].find(el=>el.dataset.breathSubject===row.dataset.subjectId);
   if(source)pending.push(...source.querySelectorAll<HTMLElement>('.su87-breath'));
   since++;
   if(since<3)continue;
-  const eligible=pending.filter(a=>!used.has(a.getAttribute('href')));
+  const eligible=pending.filter(a=>!used.has(breathUrl(a)));
   if(!eligible.length)continue;
   const candidate=eligible.find(a=>a.dataset.breathFormat!==lastFormat&&(!a.dataset.breathAuthor||a.dataset.breathAuthor!==lastAuthor))??eligible.find(a=>!a.dataset.breathAuthor||a.dataset.breathAuthor!==lastAuthor)??eligible[0];
   const slot=document.createElement('div');slot.className='su87-break-slot';slot.append(candidate.cloneNode(true));row.after(slot);
-  used.add(candidate.getAttribute('href'));lastFormat=candidate.dataset.breathFormat??'';lastAuthor=candidate.dataset.breathAuthor??'';pending=pending.filter(a=>!used.has(a.getAttribute('href')));since=0;
+  used.add(breathUrl(candidate));lastFormat=candidate.dataset.breathFormat??'';lastAuthor=candidate.dataset.breathAuthor??'';pending=pending.filter(a=>!used.has(breathUrl(a)));since=0;
  }
 }
 function update(){
@@ -79,6 +83,7 @@ function update(){
  const shown=new Set(eligible.slice(0,limit));
  rows.forEach(r=>{r.hidden=!shown.has(r);const featured=r===eligible[0];r.classList.toggle('su86-featured',featured);r.querySelectorAll<HTMLElement>('.su86-feature-label,.su86-feature-extra').forEach(el=>el.hidden=!featured);});
  compose(eligible.slice(0,limit));
+ document.dispatchEvent(new Event('pl83-cards-changed'));
  if(count)count.textContent=eligible.length+' sujet'+(eligible.length!==1?'s':'')+' à explorer';
  if(empty)empty.hidden=eligible.length!==0;
  if(more){more.hidden=eligible.length<=limit;more.textContent='Découvrir '+Math.min(12,eligible.length-limit)+' autres sujets';}
@@ -88,3 +93,5 @@ function update(){
 chips.forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.terrainFilter??'';limit=12;if(details)details.open=false;update();label?.focus();}));
 more?.addEventListener('click',()=>{limit+=12;update();});update();
 </script></body></html>
+
+<style is:global>html body main .su87-breath-card.su87-breath{background:transparent!important;padding:0!important;display:block!important;min-width:0;border:0!important}html body main .su86-common-opening{min-width:0;margin:8px 0}html body main .su87-breath-card>.pl83-card{width:100%}html body main .su86-feature-extra .pl83-card .pl83-context-group a{display:block}</style>

@@ -9,6 +9,8 @@ import { rotatePunchlines } from '../../../lib/punchline-rotation.mjs';
 import registry from '../../../../../content/programmation/angles.json';
 import MediaHeader from '../../../components/MediaHeader.astro';
 import MediaFooter from '../../../components/MediaFooter.astro';
+import PunchlineCard from '../../../components/PunchlineCardV83.astro';
+import PunchlineActions from '../../../components/PunchlineActionsV83.astro';
 const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)&&a.data.format!=='regard-croise');
 const library=await getPunchlineLibrary();
 const entries=Object.entries(publicPerspectives).map(([code,entry])=>{
@@ -56,6 +58,8 @@ html body main.ad811 .ad811-thought blockquote{font:700 clamp(24px,3.8vw,40px)/1
 <h3><a href={item.url}><span>{item.label}</span><span aria-hidden="true">↗</span></a></h3>
 <p class="ad811-domain" data-perspective-domain={item.code}>{item.technical}</p><p class="ad811-question">{item.description}</p>
 <div class="ad811-meta"><span>{item.count?item.count+' publication'+(item.count===1?'':'s'):'En préparation'}</span>{item.quotes.length>0&&<span>{item.quotes.length} pensées</span>}{item.collections>0&&<span>{item.collections} recueil{item.collections===1?'':'s'}</span>}</div></article>)}
-{breaths[i].map(({p,e})=><aside class="ad811-thought" data-angle-punchline={p.key} data-angle-source={e.code}><p class="micro">UNE PENSÉE · {e.label}</p><blockquote><a href={punchlineUrl(p)}>{p.text}</a></blockquote><div class="ad811-links"><a href={authorUrl(p.author)}>{p.author}</a><a href={collectionUrl(p.articleId)}>Le recueil ↗</a><a href={urlOf(p.articleId)}>Le récit d’origine ↗</a></div></aside>)}</div>)}
+{breaths[i].map(({p,e})=><div class="ad811-common-wide" data-angle-punchline={p.key} data-angle-source={e.code}><PunchlineCard p={p} article={library.articles.get(p.articleId)} collection={library.collections.find(c=>c.id===p.articleId)} allowLegacyAnchor={false}/></div>)}</div>)}
 <nav class="ad811-end" aria-label="Continuer à explorer"><a href="/media/punchlines/">Les Punchlines ↗</a><a href="/media/conversations/">Les sujets qui fâchent ↗</a><a href="/media/cycles/">Là où ça se joue ↗</a><a href="/media/regards-croises/">Le fond du problème ↗</a></nav>
-</main><MediaFooter/></body></html>
+</main><MediaFooter/><PunchlineActions/></body></html>
+
+<style is:global>html body main.ad811 .ad811-common-wide{grid-column:1/-1;margin:12px 0 20px;min-width:0}</style>

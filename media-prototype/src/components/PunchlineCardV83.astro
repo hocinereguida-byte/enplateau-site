@@ -3,9 +3,9 @@ import {authorUrl} from '../lib/authors';
 import {punchlineId,punchlineUrl,collectionUrl,legacyAnchor} from '../lib/punchline-identities';
 import {collectionTitles} from '../lib/punchline-collections';
 import {urlOf,publicCycleLabel,publicGenreLabel,publicPerspectiveLabel,perspectiveOf,canonicalCycleCode,conversations} from '../lib/editorial';
-const {p,article,collection,standalone=false,hero=false,allowLegacyAnchor=true,currentCollectionId='',currentArticleId='',currentCycle='',currentSubject='',currentPerspective='',homePlacement='',homeFeedId='',homeAuthor='',homeSector=''}=Astro.props;
+const {p,article,collection,standalone=false,hero=false,allowLegacyAnchor=true,currentCollectionId='',currentArticleId='',currentCycle='',currentSubject='',currentPerspective='',homePlacement='',homeFeedId='',homeAuthor='',homeSector='',anchorPrefix='',contextNote=''}=Astro.props;
 const id=punchlineId(p);
-const alias=allowLegacyAnchor?legacyAnchor(p):undefined;
+const alias=allowLegacyAnchor&&!anchorPrefix?legacyAnchor(p):undefined;
 const href=punchlineUrl(p);
 const cycle=canonicalCycleCode(article.data.cycle);
 const subject=article.data.conversation;
@@ -21,9 +21,10 @@ const showContext=showSector||showSubject||showPerspective;
 // Typographie de présentation seulement : garder la citation source pour copie et partage.
 const displayText=p.text.replace(/^«[ \u00a0\u202f]+/,'«\u00a0').replace(/[ \u00a0\u202f]+»$/,'\u00a0»');
 ---
-<article class:list={['pl83-card',hero&&'pl83-hero',homePlacement&&'ux-home-punchline',homeFeedId&&'ux8-card']} id={id} data-legacy-anchor={alias} data-punchline={p.key} data-near={JSON.stringify(p.nearKeys??[])} data-permanent-id={id} data-author={homePlacement?homeAuthor||p.author:p.author} data-article-id={p.articleId} data-priority={p.priority} data-sector={homePlacement?homeSector||cycle:cycle} data-subject={article.data.cycle+'_'+subject} data-perspective={perspective} data-search-text={[p.text,p.author,collectionTitles[p.articleId],article.data.title,publicCycleLabel(cycle),conversations[article.data.cycle]?.[subject],perspective&&publicPerspectiveLabel(perspective)].filter(Boolean).join(' ')} data-share-url={href} data-card-revision="ux-punchline-v1" data-copy-text={p.text} data-ux-format={homePlacement?'punchline':undefined} data-home-content-kind={homePlacement?'punchline':undefined} data-home-content-id={homePlacement?p.key:undefined} data-home-source={homePlacement?p.articleId:undefined} data-home-placement={homePlacement||undefined} data-ux8-feed={homeFeedId||undefined} data-source={homeFeedId?p.articleId:undefined}>
+<article class:list={['pl83-card',hero&&'pl83-hero',homePlacement&&'ux-home-punchline',homeFeedId&&'ux8-card']} id={anchorPrefix+id} data-legacy-anchor={alias} data-punchline={p.key} data-near={JSON.stringify(p.nearKeys??[])} data-permanent-id={id} data-author={homePlacement?homeAuthor||p.author:p.author} data-article-id={p.articleId} data-priority={p.priority} data-sector={homePlacement?homeSector||cycle:cycle} data-subject={article.data.cycle+'_'+subject} data-perspective={perspective} data-search-text={[p.text,p.author,collectionTitles[p.articleId],article.data.title,publicCycleLabel(cycle),conversations[article.data.cycle]?.[subject],perspective&&publicPerspectiveLabel(perspective)].filter(Boolean).join(' ')} data-share-url={href} data-card-revision="ux-punchline-v1" data-copy-text={p.text} data-ux-format={homePlacement?'punchline':undefined} data-home-content-kind={homePlacement?'punchline':undefined} data-home-content-id={homePlacement?p.key:undefined} data-home-source={homePlacement?p.articleId:undefined} data-home-placement={homePlacement||undefined} data-ux8-feed={homeFeedId||undefined} data-source={homeFeedId?p.articleId:undefined}>
  {alias&&<span id={alias} class="pl83-legacy-anchor" aria-hidden="true"></span>}
  <div class="pl83-card-heading"><div class="pl83-marker" aria-hidden="true"></div><p class="pl83-label pl83-format">PUNCHLINE</p>{hero&&<span class="pl83-moment-label">À la une</span>}</div>
+ {contextNote&&<p class="pl83-context-note pl83-classification">{contextNote}</p>}
  <blockquote class:list={[p.text.length>190?'pl83-long':p.text.length<90?'pl83-short':'']}>{displayText}</blockquote>
  <div class="pl83-byline"><a href={authorUrl(p.author)}>{p.author}</a><div class="pl83-actions">
  <button type="button" data-pl83-action="save" aria-pressed="false" aria-label="Conserver cette Punchline" title="Conserver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
