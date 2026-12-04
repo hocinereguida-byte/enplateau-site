@@ -1,7 +1,7 @@
 ---
 import {getPunchlineLibrary} from '../../../lib/punchline-library';
 import {rotatePunchlines} from '../../../lib/punchline-rotation.mjs';
-import {collectionUrl} from '../../../lib/punchline-identities';
+import {collectionUrl,legacyAnchor} from '../../../lib/punchline-identities';
 import {authorUrl,authorStyle,authorSlug} from '../../../lib/authors';
 import {publicCycleLabel,publicCycleTechnicalLabel,canonicalCycleCode,conversations,perspectiveOf,publicPerspectiveLabel} from '../../../lib/editorial';
 import {articleStyle} from '../../../lib/article-style';
@@ -11,6 +11,9 @@ import PunchlineCard from '../../../components/PunchlineCardV83.astro';
 import PunchlineActions from '../../../components/PunchlineActionsV83.astro';
 const {articles,entries,collections}=await getPunchlineLibrary();
 const sorted=rotatePunchlines(entries);
+// Les alias historiques sont locaux à une page et ne doivent jamais être ambigus.
+const legacyCounts=new Map<string,number>();
+for(const p of entries){const alias=legacyAnchor(p);legacyCounts.set(alias,(legacyCounts.get(alias)??0)+1);}
 const authors=[...new Set(entries.map(p=>p.author))];
 const sectors=[...new Set(entries.map(p=>canonicalCycleCode(articles.get(p.articleId)!.data.cycle)))].map(id=>({id,label:publicCycleTechnicalLabel(id)}));
 const subjects=[...new Map(entries.map(p=>{const a=articles.get(p.articleId)!.data;return [a.cycle+'_'+a.conversation,{id:a.cycle+'_'+a.conversation,label:conversations[a.cycle]?.[a.conversation]??a.conversation}]})).values()];
@@ -29,7 +32,7 @@ const facets=[{key:'author',label:'Signature',options:authors.map(id=>({id,label
 <div class="pl83-facets">{facets.map(f=><details class="ux7-filter-details" data-facet={f.key}><summary class="ux7-chip">{f.label} ⌄</summary><div class="ux7-chipbar" role="group" aria-label={f.label}><button type="button" class="ux7-chip" data-facet-key={f.key} data-facet-value="" aria-pressed="true" data-author-filter={f.key==='author'?'':undefined}>Tous</button>{f.options.map(o=><button type="button" class="ux7-chip" data-facet-key={f.key} data-facet-value={o.id} aria-pressed="false" data-author-filter={f.key==='author'?o.id:undefined}>{o.label}</button>)}</div></details>)}</div>
 <p class="pl83-hint">Secteurs et sujets issus des articles d’origine. Les angles morts sont proposés uniquement pour les rattachements validés.</p></div>
 <div class="ux7-countline"><span id="pl83-count" role="status" aria-live="polite">{entries.length} pensées</span><button type="button" class="ux7-chip" id="pl83-saved" aria-pressed="false">Mes pensées</button><button type="button" class="ux7-reset" id="pl83-reset" hidden>Tout effacer ×</button></div>
-<div class="pl83-grid" id="pl83-grid">{sorted.map((p,i)=><PunchlineCard p={p} article={articles.get(p.articleId)} hero={i===0}/>)}</div>
+<div class="pl83-grid" id="pl83-grid">{sorted.map((p,i)=><PunchlineCard p={p} article={articles.get(p.articleId)} hero={i===0} allowLegacyAnchor={legacyCounts.get(legacyAnchor(p))===1}/>)}</div>
 <p id="pl83-empty" hidden>Aucune pensée ne correspond à ces critères.</p>
 <div class="pl83-paging"><progress id="pl83-progress" max={Math.max(1,entries.length)} value={entries.length} aria-label="Pensées affichées"></progress><p id="pl83-progress-label"></p><button type="button" class="ux7-chip" id="pl83-more" hidden>Découvrir 12 autres pensées</button></div>
 </section>
@@ -85,7 +88,7 @@ const normalize=(s:string)=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u
 function show(){
  const q=normalize(query?.value??'');
  const eligible=cards.filter(c=>(!savedOnly||c.dataset.saved==='true')&&Object.entries(facets).every(([k,v])=>!v||c.dataset[k]===v)&&(!q||normalize(c.dataset.searchText??'').includes(q)));
- current=eligible.length===cards.length?cards:rotatePunchlines(eligible.map(card=>({articleId:card.dataset.articleId,author:card.dataset.author,priority:card.dataset.priority,card}))).map(x=>x.card);
+ current=eligible.length===cards.length?cards:rotatePunchlines(eligible.map(card=>({articleId:card.dataset.articleId,author:card.dataset.author,priority:card.dataset.priority,key:card.dataset.punchline,nearKeys:JSON.parse(card.dataset.near??"[]"),card}))).map(x=>x.card);
  const visible=new Set(current.slice(0,limit));cards.forEach(c=>{c.hidden=!visible.has(c);c.classList.remove('pl83-hero','pl83-paper');const label=c.querySelector('.pl83-moment-label');if(label)(label as HTMLElement).hidden=true;});
  current.forEach((c,i)=>{c.classList.toggle('pl83-paper',i%2===1);c.classList.toggle('pl83-hero',mode==='discover'&&!savedOnly&&eligible.length===cards.length&&i===0);});
  const originalLabel=current[0]?.querySelector<HTMLElement>('.pl83-label');if(originalLabel?.textContent?.trim()==='La pensée du moment')originalLabel.hidden=!(mode==='discover'&&!savedOnly&&eligible.length===cards.length);
@@ -111,5 +114,14 @@ document.addEventListener('pl83-favorites',()=>{if(savedOnly)show()});
 reset?.addEventListener('click',()=>{clear();document.querySelectorAll<HTMLElement>('[data-facet]').forEach(d=>{const s=d.querySelector('summary');if(s)s.textContent=(d.querySelector('[role=group]')?.getAttribute('aria-label')??'Filtre')+' ⌄';});refresh()});
 more?.addEventListener('click',()=>{const next=current[limit];limit+=12;show();next?.scrollIntoView({block:'start'});});
 document.querySelector('#pl83-surprise')?.addEventListener('click',()=>{if(!current.length)return;const start=limit<current.length?limit:0;const end=Math.min(start+12,current.length);const i=start+Math.floor(Math.random()*(end-start));limit=Math.max(limit,end);show();current[i]?.scrollIntoView({block:'start'});});
-const oldCollection=new URLSearchParams(location.search).get('recueil');const oldLink=[...document.querySelectorAll<HTMLAnchorElement>('[data-collection]')].find(a=>a.dataset.collection===oldCollection);if(oldLink){location.replace(oldLink.href);}else{const hash=location.hash.slice(1);const i=cards.findIndex(c=>c.id===hash);if(i>=0)limit=Math.max(12,Math.ceil((i+1)/12)*12);show();if(hash==='recueils-title')setMode('collections');if(i>=0)requestAnimationFrame(()=>cards[i].scrollIntoView({block:'start'}));}
+function revealHash(){
+ const hash=location.hash.slice(1);
+ if(hash==='recueils-title'){setMode('collections');return;}
+ const i=cards.findIndex(c=>c.id===hash||c.dataset.legacyAnchor===hash);
+ if(i<0){show();return;}
+ // Une adresse profonde doit rendre visible la pensée, même après un filtre ou un changement de mode.
+ setMode('discover');limit=Math.max(12,Math.ceil((i+1)/12)*12);show();
+ requestAnimationFrame(()=>cards[i].scrollIntoView({block:'start'}));
+}
+const oldCollection=new URLSearchParams(location.search).get('recueil');const oldLink=[...document.querySelectorAll<HTMLAnchorElement>('[data-collection]')].find(a=>a.dataset.collection===oldCollection);if(oldLink){location.replace(oldLink.href);}else{revealHash();window.addEventListener('hashchange',revealHash);}
 </script></body></html>

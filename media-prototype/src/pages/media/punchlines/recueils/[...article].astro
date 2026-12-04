@@ -1,5 +1,6 @@
 ---
 import {getPunchlineLibrary} from '../../../../lib/punchline-library';
+import {legacyAnchor} from '../../../../lib/punchline-identities';
 import {articleStyle} from '../../../../lib/article-style';
 import {authorUrl} from '../../../../lib/authors';
 import {urlOf,publicGenreLabel,publicCycleLabel} from '../../../../lib/editorial';
@@ -14,12 +15,14 @@ export async function getStaticPaths(){
 import {rotateCollectionAuthors} from '../../../../lib/punchline-collection-rotation.mjs';
 const {c}=Astro.props;
 const entries=rotateCollectionAuthors(c.entries);
+const legacyCounts=new Map<string,number>();
+for(const p of entries){const alias=legacyAnchor(p);legacyCounts.set(alias,(legacyCounts.get(alias)??0)+1);}
 ---
 <!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>{c.title} — Recueil | Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/></head>
 <body><MediaHeader/><main id="contenu" class="shell pl83-collection-page"><p class="micro"><a href="/media/punchlines/#recueils-title">Les recueils</a> / {c.title}</p>
 <header class="pl83-cover"><p class="micro">{c.contributors.length>1?"RECUEIL COLLECTIF":"RECUEIL"} · {publicCycleLabel(c.article.data.cycle)}</p><h1>{c.title}</h1><p class="pl84-angle">{c.angleQuestion}</p><p><strong>{entries.length} pensées · {c.contributors.length} {c.contributors.length>1?"signatures":"signature"}</strong></p><div class="pl84-contributors">{c.contributors.map(a=><a href={authorUrl(a.author)}>{a.author} · {a.count}</a>)}</div><p>Signatures journalistiques fictives.</p></header>
 <section class="pl83-origin"><p class="micro">L’article associé · {c.author} · {publicGenreLabel(c.article.data)}</p><h2><a href={urlOf(c.id)}>{c.article.data.title} ↗</a></h2></section>
-<section aria-label="Les pensées du recueil"><h2>{c.contributors.length>1?"Six regards, une même question.":"Les pensées du recueil"}</h2><div class="ux7-chipbar" role="group" aria-label="Filtrer par signature"><button class="ux7-chip" type="button" data-pl84-author="" aria-pressed="true">Tous</button>{c.contributors.map(a=><button class="ux7-chip" type="button" data-pl84-author={a.author} aria-pressed="false">{a.author} · {a.count}</button>)}</div><p id="pl84-count" role="status">{entries.length} pensées</p><div class="pl83-collection-grid">{entries.map((p,i)=><div class:list={['pl83-wrap',i%2===1&&'pl83-white']} data-pl84-card={p.author}><PunchlineCard p={p} article={c.article}/></div>)}</div><button id="pl84-more" type="button" class="ux7-chip" hidden>Découvrir 12 autres pensées</button></section><nav class="pl83-next"><a class="ux7-chip" href="/media/punchlines/#recueils-title">Tous les recueils ↗</a><a class="ux7-chip" href="/media/punchlines/">Toutes les Punchlines ↗</a></nav>
+<section aria-label="Les pensées du recueil"><h2>{c.contributors.length>1?"Plusieurs regards, une même question.":"Les pensées du recueil"}</h2><div class="ux7-chipbar" role="group" aria-label="Filtrer par signature"><button class="ux7-chip" type="button" data-pl84-author="" aria-pressed="true">Tous</button>{c.contributors.map(a=><button class="ux7-chip" type="button" data-pl84-author={a.author} aria-pressed="false">{a.author} · {a.count}</button>)}</div><p id="pl84-count" role="status">{entries.length} pensées</p><div class="pl83-collection-grid">{entries.map((p,i)=><div class:list={['pl83-wrap',i%2===1&&'pl83-white']} data-pl84-card={p.author}><PunchlineCard p={p} article={c.article} allowLegacyAnchor={legacyCounts.get(legacyAnchor(p))===1}/></div>)}</div><button id="pl84-more" type="button" class="ux7-chip" hidden>Découvrir 12 autres pensées</button></section><nav class="pl83-next"><a class="ux7-chip" href="/media/punchlines/#recueils-title">Tous les recueils ↗</a><a class="ux7-chip" href="/media/punchlines/">Toutes les Punchlines ↗</a></nav>
 </main><MediaFooter/><PunchlineActions/>
 <style is:global>
 html body main.pl83-collection-page{max-width:1020px!important;margin:auto;padding:clamp(18px,4vw,36px)!important}
@@ -34,5 +37,6 @@ const buttons=[...document.querySelectorAll<HTMLButtonElement>('[data-pl84-autho
 const more=document.querySelector<HTMLButtonElement>('#pl84-more');
 const count=document.querySelector('#pl84-count');let author='',limit=12;
 function update(){const eligible=cards.filter(c=>!author||c.dataset.pl84Card===author);const shown=new Set(eligible.slice(0,limit));cards.forEach(c=>c.hidden=!shown.has(c));eligible.forEach((c,i)=>c.classList.toggle('pl83-white',i%2===1));buttons.forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.pl84Author??'')===author)));if(count)count.textContent=eligible.length+' pensées · '+shown.size+' affichées';if(more){more.hidden=shown.size>=eligible.length;more.textContent='Découvrir '+Math.min(12,eligible.length-shown.size)+' autres pensées';}}
-buttons.forEach(b=>b.addEventListener('click',()=>{author=b.dataset.pl84Author??'';limit=12;update()}));more?.addEventListener('click',()=>{limit+=12;update()});const hash=location.hash.slice(1);const index=cards.findIndex(c=>c.querySelector('article')?.id===hash);if(index>=0)limit=Math.max(12,Math.ceil((index+1)/12)*12);update();if(index>=0)requestAnimationFrame(()=>cards[index].scrollIntoView({block:'start'}));
+buttons.forEach(b=>b.addEventListener('click',()=>{author=b.dataset.pl84Author??'';limit=12;update()}));more?.addEventListener('click',()=>{limit+=12;update()});function revealHash(){const hash=location.hash.slice(1);const index=cards.findIndex(c=>{const a=c.querySelector<HTMLElement>('article');return a?.id===hash||a?.dataset.legacyAnchor===hash;});if(index>=0){author='';limit=Math.max(12,Math.ceil((index+1)/12)*12);}update();if(index>=0)requestAnimationFrame(()=>cards[index].scrollIntoView({block:'start'}));}
+revealHash();window.addEventListener('hashchange',revealHash);
 </script></body></html>
