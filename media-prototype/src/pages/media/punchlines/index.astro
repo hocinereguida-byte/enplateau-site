@@ -47,7 +47,7 @@ const anchor=(p:any)=>Number(punchlineId(p).slice(1))<=120?legacyAnchor(p):punch
 <button type="reset">Réinitialiser</button>
 <p id="pl-count" aria-live="polite">{entries.length} Punchlines</p>
 </form>
-<div class="pl-grid" id="pl-grid">{sorted.map(p=><article class="pl-card" id={anchor(p)} data-punchline={p.key} data-permanent-id={punchlineId(p)} data-author={p.author} data-article-id={p.articleId} data-priority={p.priority}>
+<div class="pl-grid" id="pl-grid">{sorted.map(p=><article class="pl-card" id={anchor(p)} data-punchline={p.key} data-near={JSON.stringify(p.nearKeys??[])} data-permanent-id={punchlineId(p)} data-author={p.author} data-article-id={p.articleId} data-priority={p.priority}>
 <blockquote><a href={punchlineUrl(p)}>{p.text}</a></blockquote>
 <div class="pl-author"><a href={authorUrl(p.author)}>{p.author}</a></div>
 <a class="pl-source" href={collectionUrl(p.articleId)}>{collections.find(c=>c.id===p.articleId)?.title} · Découvrir le recueil ↗</a>
@@ -71,7 +71,7 @@ function filter(){
   const show=(!author?.value||card.dataset.author===author.value)&&normalize(card.textContent??'').includes(normalize(search?.value??''));
   card.hidden=!show;(show?visible:hidden).push(card);
  }
- const ordered=(!author?.value&&!search?.value)?visible:rotatePunchlines(visible.map(card=>({articleId:card.dataset.articleId,author:card.dataset.author,priority:card.dataset.priority,card}))).map(entry=>entry.card);
+ const ordered=(!author?.value&&!search?.value)?visible:rotatePunchlines(visible.map(card=>({articleId:card.dataset.articleId,author:card.dataset.author,priority:card.dataset.priority,key:card.dataset.punchline,nearKeys:JSON.parse(card.dataset.near??"[]"),card}))).map(entry=>entry.card);
  grid?.append(...ordered,...hidden);
  if(count)count.textContent=visible.length+' Punchline'+(visible.length>1?'s':'');
 }
