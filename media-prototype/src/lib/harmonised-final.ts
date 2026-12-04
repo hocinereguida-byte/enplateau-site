@@ -937,8 +937,16 @@ export function renderHarmonisedFinal(id:string,body:string):string{
   if(!b.startsWith('— ')){const byline=b==='Par Jean Toksik'||b==='Par Oscar Sansfroid';out.push('<p'+(byline?' class="interview-byline"':/^\(.*\)$/.test(b)&&spec.interview?' class="final-stage"':'')+'>'+(/^\(.*\)$/.test(b)&&spec.interview?'<em>'+esc(b)+'</em>':esc(b))+'</p>');i++;continue;}
   const roles=spec.groups[i];if(!roles)throw new Error('Groupe final non attribué '+id+' '+i);
   out.push('<div class="'+(spec.interview?'interview-dialogue':'fiction-dialogue')+'" role="group" aria-label="Dialogue" '+(spec.interview?'data-interview-verified':'data-dialogue-verified')+'="harmonised-final">');groups++;
-  for(const who of roles){
+  for(let roleIndex=0;roleIndex<roles.length;roleIndex++){
+   const who=roles[roleIndex];
    const line=blocks[i++];if(!line?.startsWith('— '))throw new Error('Réplique finale non concordante '+id);
+   // Correction d'attribution demandée le 4 décembre : un seul tour de Marc pour deux paragraphes sources consécutifs.
+   if(id==='industrie/ind-c1-cst-01-brouillon'&&i===5){
+    const following=blocks[i];
+    if(who!=='Marc Voitou'||roles[roleIndex+1]!==who||line!="— Moi, tant que c'est gratuit, je peux rester des heures. J'ai déjà assisté à un mariage où je connaissais personne."||following!=="— Vous allez pas me faire de cadeau, j'imagine.")throw new Error('Ouverture Marc Voitou non concordante');
+    out.push('<div class="interview-turn interview-answer"><span class="interview-speaker">'+esc(who)+'</span><div class="interview-words" style="display:block"><p class="final-dialogue-line" style="display:inline!important">'+esc(line.slice(2))+'</p> <p class="final-dialogue-line" style="display:inline!important">'+esc(following.slice(2))+'</p></div></div>');
+    i++;roleIndex++;turns+=2;continue;
+   }
    if(spec.interview)out.push('<div class="interview-turn interview-'+(who==='Jean Toksik'?'question':'answer')+'"><span class="interview-speaker">'+esc(who)+'</span><div class="interview-words"><p class="final-dialogue-line">'+esc(line.slice(2))+'</p></div></div>');
    else out.push('<div class="fiction-dialogue-turn"><span class="fiction-dialogue-speaker">'+esc(who)+'</span><p class="fiction-dialogue-line final-dialogue-line">'+esc(line.slice(2))+'</p></div>');
    turns++;
