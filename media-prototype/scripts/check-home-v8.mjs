@@ -45,7 +45,8 @@ for(const c of contentCards.filter(c=>c.kind==='article')){
  const href='/media/articles/'+c.id+'/';
  assert(main.includes(href),'Lien article absent : '+c.id);
  // Une carte peut contenir deux liens vers le même article : titre et flèche.
- const links=[...main.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>/g)].filter(m=>m[1]===href);
+ const cardLinksOnly=main.replace(/<details class="pl83-deeper"[^>]*>[\s\S]*?<\/details>/g,'');
+ const links=[...cardLinksOnly.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>/g)].filter(m=>m[1]===href);
  assert(links.length>=1&&links.length<=2,'Lien article répété dans une autre carte : '+c.id);
 }
 assert.equal(contentCards.length,cards.length+recueilIds.length+theme.length,'Carte non recensée');
@@ -55,3 +56,17 @@ assert(!/<img\b/i.test(main),'Photo active');
 assert(!main.includes('Un média qui s’enrichit chaque semaine.'),'Ancien pavé générique');
 
 console.log('V8.1 : unicité des articles, Punchlines, recueils et origines sur l’intégralité de l’accueil vérifiée.');
+
+ // Les quatre Punchlines de l'accueil emploient le composant commun, sans carte imbriquée.
+ const quoteCards=[...main.matchAll(/<article\b[^>]*data-card-revision="ux-punchline-v1"[^>]*>([\s\S]*?)<\/article>/g)];
+ assert.equal(quoteCards.length,4,'Trois Punchlines de la une et une du dossier thématique');
+ for(const [tag,body] of quoteCards){
+  assert(body.includes('class="pl83-label pl83-format">PUNCHLINE</p>'),'Intitulé commun absent');
+  assert.deepEqual([...body.matchAll(/data-context-step="([^"]+)"/g)].map(m=>m[1]),['context','article','collection','permalink'],'Extension accueil non conforme');
+  for(const action of ['save','copy','share'])assert(body.includes('data-pl83-action="'+action+'"'),'Action absente '+action);
+  assert(!/<article\b/.test(body),'Carte imbriquée');
+ }
+ assert(!main.includes('La pensée · Punchline'),'Ancien intitulé hybride');
+ assert.equal(new Set(quoteCards.map(m=>m[0].match(/\sid="(p\d+)"/)?.[1])).size,4,'Identifiants des Punchlines non uniques');
+ assert(html.includes('id="pl83-toast"'),'Actions partagées absentes');
+ console.log('Accueil : quatre cartes Punchline communes, extensions et actions vérifiées ; sélection et unicité conservées.');
