@@ -3,14 +3,16 @@ import {authorUrl} from '../lib/authors';
 import {punchlineId,punchlineUrl,collectionUrl,legacyAnchor} from '../lib/punchline-identities';
 import {collectionTitles} from '../lib/punchline-collections';
 import {urlOf,publicCycleLabel,publicGenreLabel,publicPerspectiveLabel,perspectiveOf,canonicalCycleCode,conversations} from '../lib/editorial';
-const {p,article,standalone=false,hero=false}=Astro.props;
+const {p,article,standalone=false,hero=false,allowLegacyAnchor=true}=Astro.props;
 const id=punchlineId(p);
+const alias=allowLegacyAnchor?legacyAnchor(p):undefined;
 const href=punchlineUrl(p);
 const cycle=canonicalCycleCode(article.data.cycle);
 const subject=article.data.conversation;
 const perspective=p.angleStatus==='valide'&&p.angleId?perspectiveOf(article.data):'';
 ---
-<article class:list={['pl83-card',hero&&'pl83-hero']} id={legacyAnchor(p)} data-punchline={p.key} data-near={JSON.stringify(p.nearKeys??[])} data-permanent-id={id} data-author={p.author} data-article-id={p.articleId} data-priority={p.priority} data-sector={cycle} data-subject={article.data.cycle+'_'+subject} data-perspective={perspective} data-search-text={[p.text,p.author,collectionTitles[p.articleId],article.data.title,publicCycleLabel(cycle),conversations[article.data.cycle]?.[subject],perspective&&publicPerspectiveLabel(perspective)].filter(Boolean).join(' ')} data-share-url={href}>
+<article class:list={['pl83-card',hero&&'pl83-hero']} id={id} data-legacy-anchor={alias} data-punchline={p.key} data-near={JSON.stringify(p.nearKeys??[])} data-permanent-id={id} data-author={p.author} data-article-id={p.articleId} data-priority={p.priority} data-sector={cycle} data-subject={article.data.cycle+'_'+subject} data-perspective={perspective} data-search-text={[p.text,p.author,collectionTitles[p.articleId],article.data.title,publicCycleLabel(cycle),conversations[article.data.cycle]?.[subject],perspective&&publicPerspectiveLabel(perspective)].filter(Boolean).join(' ')} data-share-url={href}>
+ {alias&&<span id={alias} class="pl83-legacy-anchor" aria-hidden="true"></span>}
  <div class="pl83-marker" aria-hidden="true"></div>
  {hero&&<p class="pl83-label pl83-moment-label">La pensée du moment</p>}
  <blockquote class:list={[p.text.length>190?'pl83-long':p.text.length<90?'pl83-short':'']}>{p.text}</blockquote>
@@ -24,7 +26,8 @@ const perspective=p.angleStatus==='valide'&&p.angleId?perspectiveOf(article.data
  </details>
 </article>
 <style is:global>
-html body main .pl83-card{box-sizing:border-box;display:flex;flex-direction:column;gap:12px;padding:clamp(17px,3vw,30px);min-width:0;background:#f1c74c!important;color:#20211f!important;border:1px solid #f1c74c;scroll-margin-top:80px}
+html body main .pl83-card{position:relative;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;padding:clamp(17px,3vw,30px);min-width:0;background:#f1c74c!important;color:#20211f!important;border:1px solid #f1c74c;scroll-margin-top:80px}
+html body main .pl83-card .pl83-legacy-anchor{position:absolute;top:0;left:0;width:0;height:0;scroll-margin-top:80px;pointer-events:none}
 html body main .pl83-card.pl83-paper{background:#fff!important;border-color:#deded9!important}
 html body main .pl83-card[hidden]{display:none!important}
 html body main .pl83-card .pl83-marker{width:32px;height:5px;background:#20211f}
