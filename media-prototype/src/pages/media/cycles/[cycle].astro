@@ -1,4 +1,5 @@
 ---
+import RelatedThoughts from '../../../components/RelatedThoughts.astro';
 import { getCollection } from 'astro:content';
 import { isPublic, validClassification, urlOf, conversations, publicPerspectiveLabel, publicGenreLabel, publicationInstant, cycleCatalogue, cycleBriefs, publicCycleLabel, publicCycleTechnicalLabel, publicCycleScope, cycleFamilies, publicFamilyLabel, publicConversationContextLabels } from '../../../lib/editorial';
 import { articleStyle } from '../../../lib/article-style';
@@ -76,4 +77,5 @@ const labelGenre=(a:any)=>publicGenreLabel(a.data).toLocaleUpperCase('fr-FR')+(a
 </article>)}</div> : <div class="sda-v5-cycle-empty"><p>Les premières publications de ce terrain sont en préparation.</p><a class="sda-v5-cycle-link" href="/media/publications/">Découvrir les publications disponibles ↗</a></div>}
 </section>
 <section class="sda-v5-cycle-group" aria-label="Méthode"><p class="sda-v5-cycle-kicker">NOTRE MÉTHODE</p><h2>La fiction pour explorer. L’analyse pour comprendre.</h2><p class="lead">{brief?.approche_narrative}</p></section>
+<RelatedThoughts articleIds={items.map(a=>a.id)} limit={3}/>
 </main><MediaFooter/></body></html>

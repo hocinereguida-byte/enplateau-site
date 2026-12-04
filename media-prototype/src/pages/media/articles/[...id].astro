@@ -1,4 +1,5 @@
 ---
+import RelatedThoughts from '../../../components/RelatedThoughts.astro';
 import {formatOf} from '../../../lib/editorial-formats.mjs';
 import {renderGrandInterviewDialogue} from '../../../lib/grand-interview-dialogue.mjs';
 import {complementaryArticle} from '../../../lib/angle-registry.mjs';
@@ -288,6 +289,7 @@ const shareBase=canonical;
 {complementary&&<section class="panel" aria-labelledby="angle-complement"><p class="micro">UNE MÊME QUESTION, DEUX REGARDS</p><h2 id="angle-complement">{complementary.angle.question_editoriale}</h2><p class="micro">{publicGenreLabel(complementary.article.data)}</p><h3><a href={urlOf(complementary.article.id)}>{complementary.article.data.title}</a></h3><p>{complementary.article.data.summary}</p></section>}
 {recommendations.length>0&&<aside class="recommendations" aria-label="À lire également">{recommendations.map(group=><section class="recommendation-group" aria-labelledby={`rec-${group.key}`}><h2 id={`rec-${group.key}`}>{group.title}</h2><div class="recommendation-links">{group.entries.map(a=><a href={urlOf(a.id)} class="recommendation-card"><span class="micro">{publicCycleLabel(a.data.cycle)} · {publicGenreLabel(a.data)}{a.data.format!=='regard-croise'&&' · '+publicPerspectiveLabel(perspectiveOf(a.data))}</span><strong>{a.data.title}</strong></a>)}</div></section>)}</aside>}
 <section class="panel" aria-labelledby="conversations-title"><h2 id="conversations-title">Là où ça se joue : {publicCycleLabel(d.cycle)}</h2><p><a href={`/media/cycles/${canonicalCycleCode(d.cycle)}/`}>Découvrir les sujets qui fâchent et leurs situations</a></p></section>
+<RelatedThoughts articleIds={[article.id]} limit={1}/>
 </div></main><script is:inline>document.getElementById('copy-article-link')?.addEventListener('click',async function(){try{await navigator.clipboard.writeText(location.href);this.textContent='Lien copié';}catch{this.textContent='Copiez l’adresse du navigateur';}});</script><script is:inline>
 (function(){
  const root=document.getElementById('audio-reader');

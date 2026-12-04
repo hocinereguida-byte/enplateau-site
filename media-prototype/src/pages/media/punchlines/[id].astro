@@ -1,0 +1,12 @@
+---
+import {getPunchlineLibrary} from '../../../lib/punchline-library';
+import {punchlineId,collectionUrl} from '../../../lib/punchline-identities';
+import {authorUrl} from '../../../lib/authors';
+import {urlOf} from '../../../lib/editorial';
+import {articleStyle} from '../../../lib/article-style';
+import MediaHeader from '../../../components/MediaHeader.astro';
+import MediaFooter from '../../../components/MediaFooter.astro';
+export async function getStaticPaths(){const {entries,articles,collections}=await getPunchlineLibrary();return entries.map(p=>({params:{id:punchlineId(p)},props:{p,article:articles.get(p.articleId),collection:collections.find(c=>c.id===p.articleId)}}));}
+const {p,article,collection}=Astro.props;
+---
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>{p.author} — Punchline</title><style is:inline set:html={articleStyle}/></head><body><MediaHeader/><main class="shell" id="contenu"><p><a href="/media/punchlines/">Toutes les Punchlines</a></p><h1>Une pensée de {p.author}</h1><section class="panel" data-permanent-id={punchlineId(p)} data-punchline={p.key}><blockquote>{p.text}</blockquote><p><a href={authorUrl(p.author)}>{p.author}</a></p><p>Signature journalistique fictive.</p><p><a href={collectionUrl(p.articleId)}>{collection.title} ↗</a></p><p><a href={urlOf(p.articleId)}>{article.data.title} ↗</a></p></section></main><MediaFooter/></body></html>

@@ -1,0 +1,13 @@
+---
+import {getPunchlineLibrary} from '../lib/punchline-library';
+import {rotatePunchlines} from '../lib/punchline-rotation.mjs';
+import {punchlineUrl,collectionUrl} from '../lib/punchline-identities';
+import {authorUrl} from '../lib/authors';
+const {articleIds,limit=2}=Astro.props;
+const {entries,collections}=await getPunchlineLibrary();
+const eligible=entries.filter(p=>articleIds.includes(p.articleId));
+const selected=rotatePunchlines(eligible).slice(0,limit);
+const books=collections.filter(c=>selected.some(p=>p.articleId===c.id));
+---
+{selected.length>0&&<section class="panel related-thoughts" aria-label="Pensées et recueils associés"><p class="micro">PENSÉES SIGNÉES</p><h2>À méditer</h2>{selected.map(p=><div class="related-thought"><blockquote><a href={punchlineUrl(p)}>{p.text}</a></blockquote><p><a href={authorUrl(p.author)}>{p.author}</a></p></div>)}{books.map(c=><p><a href={collectionUrl(c.id)}>{c.title} · {c.entries.length} pensées ↗</a></p>)}<p><a href="/media/punchlines/">Toutes les Punchlines ↗</a></p></section>}
+<style>.related-thoughts{margin-block:2rem}.related-thought{border-top:1px solid currentColor;padding-block:1rem}.related-thought blockquote{margin:0}.related-thought a{color:inherit}</style>

@@ -1,4 +1,5 @@
 ---
+import RelatedThoughts from '../../../components/RelatedThoughts.astro';
 import { cycleCatalogue, cycleFamilies, cycleBriefs, publicCycleLabel, publicCycleTechnicalLabel, publicFamilyLabel, publicCycleScope, canonicalCycleCode, publicationInstant, isPublic, validClassification } from '../../../lib/editorial';
 import { getCollection } from 'astro:content';
 import { photoCycle } from '../../../lib/photographies';
@@ -27,4 +28,5 @@ const rankedCycles=cycleCatalogue.map(item=>{
 <div class="directory-grid">{rankedCycles.map(item=><a class="directory-tile" href={`/media/cycles/${item.code}/`}>{photoCycle(item.code)?<img src={photoCycle(item.code)} alt="" loading="lazy"/>:<div class="photo-placeholder"><span>TERRAIN D’ARBITRAGE</span></div>}<span class="micro">{item.count ? item.count+' publication'+(item.count>1?'s':'') : 'En préparation'}</span><h3>{publicCycleLabel(item.code)}</h3><small class="sda-taxonomy-subtitle" data-cycle-domain={item.code}>{publicCycleTechnicalLabel(item.code)}</small><p class="micro">{publicFamilyLabel(item.familyId)} · {publicCycleScope(item.code)}</p><p>{cycleBriefs[item.code]?.ambition}</p><span>Explorer le terrain ↗</span></a>)}</div>
 </section>
 <p><a href="/media/publications/">Explorer les publications disponibles</a></p>
+<RelatedThoughts articleIds={articles.map(a=>a.id)} limit={2}/>
 </main><MediaFooter/></body></html>
