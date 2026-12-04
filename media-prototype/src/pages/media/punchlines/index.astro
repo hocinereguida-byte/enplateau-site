@@ -11,6 +11,7 @@ import PunchlineCard from '../../../components/PunchlineCardV83.astro';
 import PunchlineActions from '../../../components/PunchlineActionsV83.astro';
 const {articles,entries,collections}=await getPunchlineLibrary();
 const sorted=rotatePunchlines(entries);
+const collectionsByArticle=new Map(collections.map(c=>[c.id,c]));
 // Les alias historiques sont locaux à une page et ne doivent jamais être ambigus.
 const legacyCounts=new Map<string,number>();
 for(const p of entries){const alias=legacyAnchor(p);legacyCounts.set(alias,(legacyCounts.get(alias)??0)+1);}
@@ -32,7 +33,7 @@ const facets=[{key:'author',label:'Signature',options:authors.map(id=>({id,label
 <div class="pl83-facets">{facets.map(f=><details class="ux7-filter-details" data-facet={f.key}><summary class="ux7-chip">{f.label} ⌄</summary><div class="ux7-chipbar" role="group" aria-label={f.label}><button type="button" class="ux7-chip" data-facet-key={f.key} data-facet-value="" aria-pressed="true" data-author-filter={f.key==='author'?'':undefined}>Tous</button>{f.options.map(o=><button type="button" class="ux7-chip" data-facet-key={f.key} data-facet-value={o.id} aria-pressed="false" data-author-filter={f.key==='author'?o.id:undefined}>{o.label}</button>)}</div></details>)}</div>
 <p class="pl83-hint">Secteurs et sujets issus des articles d’origine. Les angles morts sont proposés uniquement pour les rattachements validés.</p></div>
 <div class="ux7-countline"><span id="pl83-count" role="status" aria-live="polite">{entries.length} pensées</span><button type="button" class="ux7-chip" id="pl83-saved" aria-pressed="false">Mes pensées</button><button type="button" class="ux7-reset" id="pl83-reset" hidden>Tout effacer ×</button></div>
-<div class="pl83-grid" id="pl83-grid">{sorted.map((p,i)=><PunchlineCard p={p} article={articles.get(p.articleId)} hero={i===0} allowLegacyAnchor={legacyCounts.get(legacyAnchor(p))===1}/>)}</div>
+<div class="pl83-grid" id="pl83-grid">{sorted.map((p,i)=><PunchlineCard p={p} article={articles.get(p.articleId)} collection={collectionsByArticle.get(p.articleId)} hero={i===0} allowLegacyAnchor={legacyCounts.get(legacyAnchor(p))===1}/>)}</div>
 <p id="pl83-empty" hidden>Aucune pensée ne correspond à ces critères.</p>
 <div class="pl83-paging"><progress id="pl83-progress" max={Math.max(1,entries.length)} value={entries.length} aria-label="Pensées affichées"></progress><p id="pl83-progress-label"></p><button type="button" class="ux7-chip" id="pl83-more" hidden>Découvrir 12 autres pensées</button></div>
 </section>
@@ -91,7 +92,7 @@ function show(){
  current=eligible.length===cards.length?cards:rotatePunchlines(eligible.map(card=>({articleId:card.dataset.articleId,author:card.dataset.author,priority:card.dataset.priority,key:card.dataset.punchline,nearKeys:JSON.parse(card.dataset.near??"[]"),card}))).map(x=>x.card);
  const visible=new Set(current.slice(0,limit));cards.forEach(c=>{c.hidden=!visible.has(c);c.classList.remove('pl83-hero','pl83-paper');const label=c.querySelector('.pl83-moment-label');if(label)(label as HTMLElement).hidden=true;});
  current.forEach((c,i)=>{c.classList.toggle('pl83-paper',i%2===1);c.classList.toggle('pl83-hero',mode==='discover'&&!savedOnly&&eligible.length===cards.length&&i===0);});
- const originalLabel=current[0]?.querySelector<HTMLElement>('.pl83-label');if(originalLabel?.textContent?.trim()==='La pensée du moment')originalLabel.hidden=!(mode==='discover'&&!savedOnly&&eligible.length===cards.length);
+ const originalLabel=current[0]?.querySelector<HTMLElement>('.pl83-moment-label');if(originalLabel)originalLabel.hidden=!(mode==='discover'&&!savedOnly&&eligible.length===cards.length);
  grid?.append(...current,...cards.filter(c=>!eligible.includes(c)));
  const shown=Math.min(limit,current.length);
  if(count)count.textContent=current.length+' pensée'+(current.length>1?'s':'');

@@ -53,3 +53,18 @@ console.log('V8.3 : '+corpus.length+' identifiants et permaliens, '+new Set(corp
  for(const p of corpus)checkAnchors(read('/media/punchlines/'+ids[p.key]+'/'),[p],ids[p.key]);
  for(const articleId of new Set(corpus.map(p=>p.articleId)))checkAnchors(read('/media/punchlines/recueils/'+articleId+'/'),corpus.filter(p=>p.articleId===articleId),articleId);
  console.log('Ancres : 674 permaliens, catalogue et 35 recueils ; alias historiques univoques préservés.');
+
+ // Contrat de présentation commun : titre unique, contexte, récit, recueil, permalien.
+ function checkCardOrder(html,expected,route){
+  const cards=[...html.matchAll(/<article\b[^>]*data-card-revision="ux-punchline-v1"[^>]*>([\s\S]*?)<\/article>/g)];
+  assert(cards.length,'Composant harmonisé absent : '+route);
+  for(const [,body] of cards){
+   assert.equal([...body.matchAll(/class="pl83-label pl83-format">PUNCHLINE<\/p>/g)].length,1,'Intitulé PUNCHLINE : '+route);
+   const steps=[...body.matchAll(/data-context-step="([^"]+)"/g)].map(m=>m[1]);
+   assert.deepEqual(steps,expected,'Ordre ou redondance de l’extension : '+route);
+  }
+ }
+ checkCardOrder(catalogue,['context','article','collection','permalink'],'catalogue');
+ for(const p of corpus)checkCardOrder(read('/media/punchlines/'+ids[p.key]+'/'),['context','article','collection'],ids[p.key]);
+ for(const articleId of new Set(corpus.map(p=>p.articleId)))checkCardOrder(read('/media/punchlines/recueils/'+articleId+'/'),['context','article','permalink'],articleId);
+ console.log('Présentation commune : intitulé PUNCHLINE et ordre contextuel vérifiés sur le catalogue, les 674 permaliens et les 35 recueils.');
