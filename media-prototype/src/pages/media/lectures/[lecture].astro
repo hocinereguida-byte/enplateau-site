@@ -1,4 +1,5 @@
 ---
+import RelatedThoughts from '../../../components/RelatedThoughts.astro';
 import { getCollection } from 'astro:content';
 import { isPublic, validClassification, urlOf, conversations, readings, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicationInstant, cycleCatalogue, publicCycleLabel } from '../../../lib/editorial';
 import { articleStyle } from '../../../lib/article-style';
@@ -51,4 +52,5 @@ const original=readings[lecture];
 <p>Des analyses journalistiques autonomes, fondées sur des faits et des sources réelles. Elles éclairent les grandes questions économiques sans être des fictions satiriques et sans se limiter à cet angle.</p>
 <a href="/media/regards-croises/">Découvrir les analyses ↗</a>
 </section>
+<RelatedThoughts articleIds={items.map(a=>a.id)} limit={3}/>
 </main><MediaFooter/></body></html>

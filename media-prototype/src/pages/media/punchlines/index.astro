@@ -1,5 +1,6 @@
 ---
-import { getCollection } from 'astro:content';
+import { getPunchlineLibrary } from '../../../lib/punchline-library';
+import {punchlineId,punchlineUrl,collectionUrl,legacyAnchor} from '../../../lib/punchline-identities';
 import { isPublic, validClassification, urlOf } from '../../../lib/editorial';
 import { authorUrl } from '../../../lib/authors';
 import { rotatePunchlines } from '../../../lib/punchline-rotation.mjs';
@@ -7,12 +8,11 @@ import { articleStyle } from '../../../lib/article-style';
 import { siteSettings } from '../../../lib/site-settings';
 import MediaHeader from '../../../components/MediaHeader.astro';
 import MediaFooter from '../../../components/MediaFooter.astro';
-import corpus from '../../../../../content/punchlines/preprod.json';
-const articles=new Map((await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)).map(a=>[a.id,a]));
-const entries=siteSettings.environment==='preview'&&!siteSettings.indexable&&corpus.usage==='preproduction_uniquement'?corpus.items.filter(p=>articles.has(p.articleId)):[];
+
+const {articles,entries,collections}=await getPunchlineLibrary();
 const authors=[...new Set(entries.map(p=>p.author))];
 const sorted=rotatePunchlines(entries);
-const anchor=(p:any)=>p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+p.key.split('|').at(-1).toLowerCase();
+const anchor=(p:any)=>Number(punchlineId(p).slice(1))<=120?legacyAnchor(p):punchlineId(p);
 ---
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>Punchlines — Scènes d’Arbitrage</title>
@@ -40,17 +40,20 @@ const anchor=(p:any)=>p.author.normalize('NFD').replace(/[\u0300-\u036f]/g,'').t
 <body class="pl-page"><a class="skip" href="#punchlines">Aller aux Punchlines</a><MediaHeader/>
 <main id="punchlines" class="pl-shell">
 <section class="pl-intro"><p><a href="/media/">Accueil</a> / Punchlines</p><h1>Punchlines</h1><p>Des pensées signées pour interroger les décisions économiques, et des histoires pour aller plus loin.</p><p>Les signatures sont des personnages journalistiques de fiction.</p></section>
+<p>{collections.length} recueils collectifs · <a href="#recueils">Explorer les recueils ↗</a></p>
 <form class="pl-filters" id="pl-filters" role="search">
 <label>Signature<select name="author" id="pl-author"><option value="">Tous les auteurs</option>{authors.map(a=><option value={a}>{a}</option>)}</select></label>
 <label>Rechercher<input id="pl-search" type="search" placeholder="Une expression, un sujet…"/></label>
 <button type="reset">Réinitialiser</button>
 <p id="pl-count" aria-live="polite">{entries.length} Punchlines</p>
 </form>
-<div class="pl-grid" id="pl-grid">{sorted.map(p=><article class="pl-card" id={anchor(p)} data-punchline={p.key} data-author={p.author} data-article-id={p.articleId} data-priority={p.priority}>
-<blockquote>{p.text}</blockquote>
+<div class="pl-grid" id="pl-grid">{sorted.map(p=><article class="pl-card" id={anchor(p)} data-punchline={p.key} data-permanent-id={punchlineId(p)} data-author={p.author} data-article-id={p.articleId} data-priority={p.priority}>
+<blockquote><a href={punchlineUrl(p)}>{p.text}</a></blockquote>
 <div class="pl-author"><a href={authorUrl(p.author)}>{p.author}</a></div>
+<a class="pl-source" href={collectionUrl(p.articleId)}>{collections.find(c=>c.id===p.articleId)?.title} · Découvrir le recueil ↗</a>
 <a class="pl-source" href={urlOf(p.articleId)}>Lire l’article d’origine : {articles.get(p.articleId)?.data.title} ↗</a>
 </article>)}</div>
+<section id="recueils" aria-label="Recueils collectifs"><h2>À méditer</h2><div class="pl-grid">{collections.map(c=><a class="pl-card" data-collection={c.id} href={collectionUrl(c.id)}><span>RECUEIL COLLECTIF</span><strong>{c.title}</strong><span>{c.entries.length} pensées · {c.contributors.length} signatures ↗</span></a>)}</div></section>
 {entries.length===0&&<p>Les premières Punchlines seront disponibles ici après validation.</p>}
 </main><MediaFooter/>
 <script>

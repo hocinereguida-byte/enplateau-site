@@ -1,0 +1,14 @@
+---
+import {getPunchlineLibrary} from '../../../../lib/punchline-library';
+import {punchlineId,punchlineUrl} from '../../../../lib/punchline-identities';
+import {rotateCollectionAuthors} from '../../../../lib/punchline-collection-rotation.mjs';
+import {authorUrl} from '../../../../lib/authors';
+import {urlOf} from '../../../../lib/editorial';
+import {articleStyle} from '../../../../lib/article-style';
+import MediaHeader from '../../../../components/MediaHeader.astro';
+import MediaFooter from '../../../../components/MediaFooter.astro';
+export async function getStaticPaths(){const {collections}=await getPunchlineLibrary();return collections.map(c=>({params:{article:c.id},props:{c}}));}
+const {c}=Astro.props;
+const entries=rotateCollectionAuthors(c.entries);
+---
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>{c.title} — Recueil</title><style is:inline set:html={articleStyle}/></head><body><MediaHeader/><main class="shell" id="contenu"><p><a href="/media/punchlines/#recueils">Tous les recueils</a></p><header><p class="micro">RECUEIL COLLECTIF</p><h1>{c.title}</h1><p>{entries.length} pensées · {c.contributors.length} signatures</p><p>Signatures journalistiques fictives.</p><p><a href={urlOf(c.id)}>{c.article.data.title} ↗</a></p></header><label>Signature <select id="book-author"><option value="">Tous les auteurs</option>{c.contributors.map(a=><option value={a.author}>{a.author} · {a.count}</option>)}</select></label><p id="book-count" aria-live="polite">{entries.length} pensées</p><section>{entries.map(p=><article class="panel" data-book-author={p.author} data-punchline={p.key} id={punchlineId(p)}><blockquote><a href={punchlineUrl(p)}>{p.text}</a></blockquote><p><a href={authorUrl(p.author)}>{p.author}</a></p></article>)}</section><p><a href="/media/punchlines/">Toutes les Punchlines ↗</a></p></main><MediaFooter/><script>const s=document.querySelector<HTMLSelectElement>('#book-author');const cards=[...document.querySelectorAll<HTMLElement>('[data-book-author]')];s?.addEventListener('change',()=>{let n=0;for(const c of cards){c.hidden=!!s.value&&c.dataset.bookAuthor!==s.value;if(!c.hidden)n++;}const count=document.querySelector('#book-count');if(count)count.textContent=n+' pensées';});</script><style is:global>[data-book-author][hidden]{display:none!important}</style></body></html>

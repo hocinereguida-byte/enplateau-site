@@ -1,4 +1,5 @@
 ---
+import RelatedThoughts from '../../../../../components/RelatedThoughts.astro';
 import { getCollection } from 'astro:content';
 import { isPublic, validClassification, urlOf, conversations, contexts, publicContextLabel, publicPerspectiveLabel, publicGenreLabel, publicationInstant, perspectiveOf, cycleCatalogue, canonicalCycleCode, publicCycleLabel } from '../../../../../lib/editorial';
 import { articleStyle } from '../../../../../lib/article-style';
@@ -64,5 +65,6 @@ const genreName=(a:any)=>publicGenreLabel(a.data);
 <a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>← Explorer le terrain {cycleName}</a>
 <a href="/media/publications/">Toutes les publications ↗</a>
 </nav>
+<RelatedThoughts articleIds={items.map(a=>a.id)} limit={3}/>
 </main><MediaFooter/>
 </body></html>
