@@ -1,0 +1,25 @@
+name: V9.0 - paquet 3E.2b provenance et associations articles
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'media-prototype/src/lib/source-article-relations.mjs'
+      - 'media-prototype/scripts/check-source-article-relations.mjs'
+      - '.github/workflows/ux-v9-paquet3e2b-sources.yml'
+permissions:
+  contents: read
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Tests unitaires ciblés 3E.2b
+        run: node --test scripts/check-source-article-relations.mjs
