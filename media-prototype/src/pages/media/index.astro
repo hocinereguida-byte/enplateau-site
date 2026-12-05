@@ -1,4 +1,5 @@
 ---
+import { siteMetadata } from '../../lib/seo';
 import {collectionUrl} from '../../lib/punchline-identities';
 import { getCollection } from 'astro:content';
 import { formatOf } from '../../lib/editorial-formats.mjs';
@@ -67,8 +68,11 @@ const cycleLabel=publicCycleLabel;
 <meta name="sda-preproduction-revision" content="ux-v7-mosaique-v01-20261201"/>
 <meta name="sda-home-selection" content={homeRevision}/>
 <meta name="sda-ux-revision" content="ux-v8.1-unique-20261202"/>
-<title>Scènes d’Arbitrage — Les décisions qui font l’économie</title>
-<meta name="description" content="La fiction pour explorer. L’analyse pour comprendre. Découvrez les arbitrages économiques à travers Reportages, Interviews, Décryptages et Le fond du problème."/>
+<title>{siteMetadata.title}</title>
+<meta name="description" content={siteMetadata.description}/>
+<meta property="og:site_name" content={siteMetadata.siteName}/>
+<meta property="og:title" content={siteMetadata.title}/>
+<meta property="og:description" content={siteMetadata.description}/>
 <style is:inline set:html={articleStyle}/>
 <style is:inline>
 /* Each public name and its official domain form a single navigation item. */

@@ -1,14 +1,15 @@
 ---
 // Pied de page commun du média en préproduction.
+import { publicIdentity } from '../lib/public-identity';
 ---
 <footer class="media-global-footer" aria-label="Informations et contacts">
  <div class="media-global-footer-inner">
-  <div><a class="media-footer-brand" href="/media/">scènes d’arbitrage<span>.</span></a><p>L’intelligence derrière les décisions.</p></div>
+  <div><a class="media-footer-brand" href="/media/">{publicIdentity.brand.toLocaleLowerCase('fr-FR')}<span>.</span></a><p>{publicIdentity.baseline}</p><p>{publicIdentity.description}</p></div>
   <nav aria-label="Le média"><strong>Le média</strong><a href="/media/institution/qui-sommes-nous/">Qui sommes-nous ?</a><a href="/media/institution/ligne-editoriale/">Notre ligne éditoriale</a><a href="/media/institution/notre-methode/">Notre méthode</a></nav>
   <nav aria-label="Échanger avec nous"><strong>Échanger avec nous</strong><a href="/media/proposer-un-eclairage/">Contribuer</a><a href="/media/contact/">Contacter la rédaction</a><a href="/media/newsletter/">Newsletter</a></nav>
   <nav aria-label="Informations légales"><strong>Informations</strong><a href="/media/mentions-legales/">Mentions légales</a><a href="/media/confidentialite/">Confidentialité</a></nav>
  </div>
- <p class="media-footer-bottom">Scènes d’Arbitrage · La fiction pour explorer. L’analyse pour comprendre. · Prototype de préproduction.</p>
+ <p class="media-footer-bottom">{publicIdentity.brand} · {publicIdentity.tagline} · Prototype de préproduction.</p>
 </footer>
 <style is:global>
 .media-global-footer{background:#1b1b19!important;color:#e5e5e1!important;padding:38px 24px 20px;margin-top:40px;border-top:1px solid #414340;font-family:'IBM Plex Sans',Arial,sans-serif}
@@ -20,7 +21,7 @@
 .media-global-footer a:hover,.media-global-footer a:focus-visible{text-decoration:underline!important}
 .media-global-footer .media-footer-brand{font:700 23px/1.2 'Space Grotesk','IBM Plex Sans',Arial,sans-serif;letter-spacing:-.05em}
 .media-global-footer-inner p{font:13px/1.65 'IBM Plex Sans',Arial,sans-serif;color:#c3c4bd;margin:10px 0}
-.media-global-footer-bottom{max-width:1140px;margin:28px auto 0;padding-top:16px;border-top:1px solid #414340;color:#bcbeb7;font:11px/1.6 'IBM Plex Mono',monospace}
+.media-footer-bottom{max-width:1140px;margin:28px auto 0;padding-top:16px;border-top:1px solid #414340;color:#bcbeb7;font:11px/1.6 'IBM Plex Mono',monospace}
 @media(max-width:800px){.media-global-footer-inner{grid-template-columns:repeat(2,minmax(0,1fr))}.media-global-footer-inner>div{grid-column:1/-1}}
 @media(max-width:480px){.media-global-footer{padding:30px 23px 18px}.media-global-footer-inner{grid-template-columns:1fr 1fr;column-gap:20px;row-gap:26px}.media-global-footer nav{font-size:13px!important}}
  .media-footer-brand span{color:#e69a83}
