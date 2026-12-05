@@ -1,0 +1,26 @@
+name: V9.0 - paquet 3D identité des recueils
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'content/punchlines/compatibilite-recueils-v90.json'
+      - 'media-prototype/src/lib/collection-registry.mjs'
+      - 'media-prototype/scripts/check-collection-registry.mjs'
+      - '.github/workflows/ux-v9-paquet3d-collections.yml'
+permissions:
+  contents: read
+jobs:
+  collections:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Contrats 3A à 3D — tests ciblés
+        run: node --test scripts/check-editorial-relations.mjs scripts/check-history-decryptage-relations.mjs scripts/check-subject-analysis-relations.mjs scripts/check-collection-registry.mjs
