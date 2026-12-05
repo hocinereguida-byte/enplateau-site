@@ -32,7 +32,11 @@ test('réserves, coexistences et statuts matriciels sans modification',()=>{
  const x=real(),p=x.all().flatMap(c=>c.thoughts);
  assert.equal(p.filter(x=>x.angleStatus==='valide').length,45);assert.equal(p.filter(x=>x.angleStatus==='a_regulariser').length,629);
  assert(['R17-ES-P02','R08-OS-R07','R17-WB-WB02'].every(id=>!p.some(x=>x.reference===id)));
- assert(['R14-OS-C05','R15-LG-P03','R07-JT-C10','R17-ES-R10'].every(id=>p.some(x=>x.reference===id)));
+ for(const [reference,ids] of Object.entries({'R07-JT-C10':['p0188','p0189'],'R14-OS-C05':['p0357','p0358'],'R15-LG-P03':['p0385','p0386'],'R17-ES-R10':['p0444','p0445']})){
+  assert.deepEqual(p.filter(x=>x.reference===reference).map(x=>x.cmsId).sort(),ids);
+ }
+ assert.equal(new Set(p.map(x=>x.reference)).size,670);
+ const changed=structuredClone(corpus);changed.items.find(x=>x.cmsId==='p0189').reference='R14-OS-C05';assert.throws(()=>real({corpus:changed}),/coexistence|références historiques/);
 });
 test('ancres historiques : identifiants permanents et alias uniques uniquement',()=>{
  const x=real();let unique=0,ambiguous=0;

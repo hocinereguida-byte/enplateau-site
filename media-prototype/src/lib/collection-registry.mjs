@@ -94,7 +94,18 @@ export function createHistoricalCollectionRegistry({mapping,corpus,exported,regi
  for(const a of articles){const x=resolver.inspectArticle(a);check(x.membership==='concordant'&&x.documentMatches&&x.formatMatches&&routes.canonicalPath(x.subjectId),'source de recueil non concordante : '+a.id);}
  check(mapping.collections.length===35&&corpus.collections.length===35&&corpus.items.length===674&&exported.items.length===674&&articleIds.length===35,'inventaire historique divergent');
  check(Object.keys(collectionTitles).length===35&&Object.keys(permanentIds).length===674,'titres ou identifiants historiques divergents');
- check(unique(corpus.collections.map(c=>c.collectionId))&&unique(corpus.items.map(p=>p.cmsId))&&unique(corpus.items.map(p=>p.text))&&unique(corpus.items.map(p=>p.reference)),'identité historique dupliquée');
+ check(unique(corpus.collections.map(c=>c.collectionId))&&unique(corpus.items.map(p=>p.cmsId))&&unique(corpus.items.map(p=>p.text))&&corpus.items.every(p=>nonEmpty(p.reference)),'identité historique dupliquée');
+ // Les quatre coexistences historiques partagent une référence de création,
+ // mais leurs clés, versions et identifiants permanents sont distincts.
+ const expectedCoexistences={'R07-JT-C10':['p0188','p0189'],'R14-OS-C05':['p0357','p0358'],'R15-LG-P03':['p0385','p0386'],'R17-ES-R10':['p0444','p0445']};
+ const byReference=new Map();
+ for(const p of corpus.items){if(!byReference.has(p.reference))byReference.set(p.reference,[]);byReference.get(p.reference).push(p);}
+ check(byReference.size===670,'nombre de références historiques divergent');
+ for(const [reference,items] of byReference){
+  const expected=expectedCoexistences[reference];
+  check(expected?same(items.map(p=>p.cmsId).sort(),expected)&&unique(items.map(p=>p.version)):items.length===1,'coexistence non autorisée : '+reference);
+ }
+ check(Object.keys(expectedCoexistences).every(k=>byReference.get(k)?.length===2),'coexistence historique absente');
  const byCollection=new Map(corpus.collections.map(c=>[c.collectionId,c])),byExport=new Map(exported.items.map(p=>[p.key,p]));
  check(byExport.size===674,'export dupliqué');
  for(const p of corpus.items){
