@@ -14,7 +14,7 @@ const escape=s=>s.replace(/&/g,'&amp;');
 for(const [code,label] of Object.entries(labels)){
  for(const url of ['/media/','/media/lectures/','/media/lectures/'+code+'/']){
   const html=read(url),m=html.match(new RegExp('data-perspective-domain="'+code+'"[^>]*>([^<]+)<'));
-  if(url==='/media/'&&html.includes('name="sda-ux-revision" content="v9-paquet5.1"')){
+  if(url==='/media/'&&(html.includes('name="sda-ux-revision" content="v9-paquet5.1"')||html.includes('name="sda-ux-revision" content="v9-paquet5.2"'))){
    const menu=html.match(new RegExp('<a class="press-perspective-link" href="/media/lectures/'+code+'/">([\\s\\S]*?)</a>'))?.[1]??'';
    assert(menu.includes('<small class="press-editorial-cycle-scope">'+escape(label)+'</small>'),'Libellé du menu absent/inexact '+code);
   }else assert(m&&m[1]===escape(label),'Libellé '+code+' absent/inexact '+url);

@@ -1,0 +1,64 @@
+name: V9.0 - paquet 5.2 stabilisation accueil sans déploiement
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'media-prototype/src/pages/media/index.astro'
+      - 'media-prototype/src/lib/home-edition-51*.mjs'
+      - 'media-prototype/src/components/HomeArticleCardV951.astro'
+      - 'media-prototype/src/components/MediaFooter.astro'
+      - 'media-prototype/src/components/PunchlineActionsV83.astro'
+      - 'media-prototype/src/components/ContextualCollectionCard.astro'
+      - 'media-prototype/scripts/check-home-v951.mjs'
+      - 'media-prototype/scripts/check-v9-paquet52-browser.mjs'
+      - '.github/workflows/ux-v9-paquet52-preview.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: 237 tests des contrats 2A à 3G
+        run: node --test --test-concurrency=1 scripts/check-subject-identity.mjs scripts/check-subject-registry.mjs scripts/check-subject-resolution.mjs scripts/check-subject-routes.mjs scripts/check-subject-selection.mjs scripts/check-editorial-relations.mjs scripts/check-history-decryptage-relations.mjs scripts/check-subject-analysis-relations.mjs scripts/check-collection-registry.mjs scripts/check-thought-membership.mjs scripts/check-source-article-relations.mjs scripts/check-matrix-thought-relations.mjs scripts/check-3e-interoperability.mjs scripts/check-transversal-compatibility.mjs scripts/check-perspective-candidates.mjs scripts/check-sector-candidates.mjs scripts/check-transversal-documentary-audit.mjs scripts/check-3f-interoperability.mjs scripts/check-content-eligibility.mjs scripts/check-editorial-catalogue.mjs scripts/check-owner-selection.mjs scripts/check-reading-selection.mjs scripts/check-thought-collection-selection.mjs scripts/check-transversal-selection.mjs scripts/check-destination-resolver.mjs scripts/check-3g-interoperability.mjs
+      - name: Compilation Astro et contrôles historiques
+        run: npm run build
+      - name: Patrimoine, routes, pages contextualisées et accueil
+        run: |
+          node scripts/check-v9-paquet3-final.mjs
+          node scripts/check-v9-paquet4-static.mjs
+          node scripts/check-v9-paquet41-static.mjs
+          node scripts/check-preview.mjs
+          node scripts/check-ux-v7-visual.mjs
+          node scripts/check-home-v8.mjs
+      - name: Reconstituer la version avant correctif
+        uses: actions/checkout@v4
+        with:
+          ref: 739ef910c8eb637c4f0af6651b8fb772f4c97b90
+          path: baseline-51
+      - name: Compiler la référence V9 paquet 5.1
+        working-directory: baseline-51/media-prototype
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
+      - name: Installation de Chromium
+        run: |
+          npm install --no-save --package-lock=false --no-audit --no-fund playwright
+          npx playwright install chromium --with-deps
+      - name: Recette accueil mobile et ordinateur
+        run: node scripts/check-v9-paquet52-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v9-paquet52-receipt
+          path: media-prototype/recette-v9/
+          if-no-files-found: warn
+          retention-days: 7

@@ -4,7 +4,7 @@ import {reserveHomeSources} from '../src/lib/home-uniqueness-v81.mjs';
 const html=fs.readFileSync('dist/media/index.html','utf8');
 const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]??'';
 assert(main,'Accueil absent');
-if(html.includes('name="sda-ux-revision" content="v9-paquet5.1"')){
+if((html.includes('name="sda-ux-revision" content="v9-paquet5.1"')||html.includes('name="sda-ux-revision" content="v9-paquet5.2"'))){
  await import('./check-home-v951.mjs');
 }else if(html.includes('name="sda-ux-revision" content="v9-paquet5"')){
  await import('./check-home-v9.mjs');

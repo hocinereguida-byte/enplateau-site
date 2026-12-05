@@ -10,6 +10,7 @@ const {data,corpus,ids,subjects,exposure}=historicalHomeFixture(),exposed=[...ex
 const plan=planHome51(data,corpus,subjects,exposed);
 const attr=(tag,k)=>tag.match(new RegExp(k+'="([^"]*)"'))?.[1]??'';
 const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
+const stable=html.includes('name="sda-ux-revision" content="v9-paquet5.2"');
 const cards=[...main.matchAll(/<(?:article|a)\b[^>]*data-home-content-kind="[^"]+"[^>]*>/g)].map(m=>({tag:m[0],kind:attr(m[0],'data-home-content-kind'),id:attr(m[0],'data-home-content-id'),source:attr(m[0],'data-home-source'),placement:attr(m[0],'data-home-placement')}));
 assert(cards.every(c=>c.id&&c.source&&c.placement));assert.equal(new Set(cards.map(c=>c.kind+'|'+c.id)).size,cards.length,'Contenu répété');
 const groups=new Map();
@@ -30,7 +31,7 @@ const books=cards.filter(c=>c.kind==='recueil');assert.deepEqual(books.map(c=>c.
 for(const c of books){assert.equal(c.id,stock.get(corpus.find(p=>p.articleId===c.source).key).collectionId);assert(c.tag.includes('href="/media/punchlines/recueils/'+c.source+'/'));assert(c.tag.includes('v951-book'));}
 const articles=[...main.matchAll(/<article\b[^>]*data-home-content-kind="article"[^>]*>([\s\S]*?)<\/article>/g)];
 assert.equal(articles.length,cards.filter(c=>c.kind==='article').length);
-for(const [tag,body] of articles){const id=attr(tag,'data-home-content-id'),a=data.find(x=>x.id===id);assert(a,id);const format=formatOf(a.data),fiction=format!=='regard-croise';assert.equal(attr(tag,'data-home-fiction'),String(fiction));assert(body.includes(fiction?'FICTION SATIRIQUE':'ANALYSE NON FICTIONNELLE'));const h=body.match(/<h3><a[^>]*>([\s\S]*?)<\/a><\/h3>/)?.[1];assert.equal(decode(h),a.data.title,id);assert(fs.existsSync('dist/media/articles/'+id+'/index.html'));}
+for(const [tag,body] of articles){const id=attr(tag,'data-home-content-id'),a=data.find(x=>x.id===id);assert(a,id);const format=formatOf(a.data),fiction=format!=='regard-croise';assert.equal(attr(tag,'data-home-fiction'),String(fiction));assert(body.includes(fiction?'FICTION SATIRIQUE':stable?'SITUATIONS RÉELLES':'ANALYSE NON FICTIONNELLE'));const h=body.match(/<h3><a[^>]*>([\s\S]*?)<\/a><\/h3>/)?.[1];assert.equal(decode(h),a.data.title,id);assert(fs.existsSync('dist/media/articles/'+id+'/index.html'));}
 assert.equal(cards.filter(c=>c.placement==='more').length,5);
 assert(main.includes('data-home-subject="'+edition.subjectId+'"'));assert(main.includes('href="/media/cycles/ess/conversations/C2/#ctx-C2-U1"'));
 assert(!/SUJET CONTEXTUALISÉ|Question générale :|sda-v5-conversation-number|data-home-door=|sda-v6-perspective-card/.test(main));
@@ -41,3 +42,16 @@ const quoteBodies=[...main.matchAll(/<article\b[^>]*data-card-revision="ux-punch
 for(const [tag,body] of quoteBodies){const key=attr(tag,'data-punchline');assert.equal(attr(tag,'data-permanent-id'),ids[key]);assert.equal(decode(attr(tag,'data-copy-text')),stock.get(key).text);assert(body.includes('class="pl83-label pl83-format">PENSÉE</p>'));assert.deepEqual([...body.matchAll(/data-context-step="([^"]+)"/g)].map(m=>m[1]),['context','article','collection','permalink']);for(const action of ['save','copy','share'])assert(body.includes('data-pl83-action="'+action+'"'));}
 assert(html.includes('id="pl83-toast"'));assert(html.includes('v951-footer'));
 console.log('5.1 : '+cards.length+' contenus distincts, '+articles.length+' articles aux titres exacts, 2 pensées et 4 recueils ; Santé, rapprochement autorisé, 6 portraits et 20 secteurs vérifiés.');
+
+if(stable){
+ const fictionCards=articles.filter(([tag])=>attr(tag,'data-home-fiction')==='true').map(([tag])=>data.find(x=>x.id===attr(tag,'data-home-content-id')));
+ const signatures=new Map(),sectors=new Map();
+ for(const a of fictionCards){const n=String(a.data.signature_auteur??'').replace(/^Jean Toksic$/i,'Jean Toksik');assert(n);signatures.set(n,(signatures.get(n)??0)+1);sectors.set(a.data.cycle,(sectors.get(a.data.cycle)??0)+1);}
+ const counts=m=>Object.fromEntries([...m.entries()].sort());
+ assert(signatures.size>=4,'Diversité des signatures insuffisante');assert(sectors.size>=5,'Diversité des secteurs insuffisante');
+ const headlineSources=headline.map(c=>data.find(x=>x.id===c.source));assert(headlineSources.every(Boolean));const headSectors=new Set(headlineSources.map(a=>a.data.cycle));assert(headSectors.size>=3);
+ for(const label of ['SITUATIONS RÉELLES','D’autres lectures','Toutes les publications','Rencontrer les six signatures','Recevoir nos publications','Le monde ne manque pas de contradictions. Votre boîte mail non plus.','Retrouvez nos histoires, nos analyses et quelques pensées qui méritent qu’on s’y arrête.'])assert(decode(main).includes(label),label);
+ assert(!/ANALYSE NON FICTIONNELLE|Encore quelques histoires|Toutes les lectures|Tous les auteurs|Découvrir la newsletter/.test(main));
+ assert(main.includes('v952-news-panel'));assert.equal([...main.matchAll(/class="v952-sector-links"/g)].length,6);
+ console.log('5.2 diversité '+JSON.stringify({fictionSignatures:counts(signatures),fictionSectors:counts(sectors),headlineSectors:[...headSectors]}));
+}
