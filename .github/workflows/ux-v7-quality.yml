@@ -2,6 +2,8 @@ name: UX V7 - recette indépendante
 on:
   push:
     branches: [ux-v7]
+  pull_request:
+    branches: [ux-v7]
   workflow_dispatch:
 permissions:
   contents: read

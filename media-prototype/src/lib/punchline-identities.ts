@@ -674,7 +674,25 @@ export const permanentIds: Record<string,string> = {
   "A674|R35-ES-ES01|p0672": "p0672",
   "A674|R35-ES-ES02|p0673": "p0673",
   "A674|R35-WB-WB01|p0674": "p0674",
-  "A674|R35-WB-WB02|p0675": "p0675"
+  "A674|R35-WB-WB02|p0675": "p0675",
+  "MOB-C2-U3-TEC-02|OS02|p0676": "p0676",
+  "MOB-C2-U3-TEC-02|LG01|p0677": "p0677",
+  "MOB-C2-U3-TEC-02|OS03|p0678": "p0678",
+  "MOB-C2-U3-TEC-02|JT01|p0679": "p0679",
+  "MOB-C2-U3-TEC-02|OS05|p0680": "p0680",
+  "MOB-C2-U3-TEC-02|ES01|p0681": "p0681",
+  "MOB-C2-U3-TEC-02|OS08|p0682": "p0682",
+  "MOB-C2-U3-TEC-02|TC01|p0683": "p0683",
+  "MOB-C2-U3-TEC-02|OS09|p0684": "p0684",
+  "MOB-C2-U3-TEC-02|WB01|p0685": "p0685",
+  "MOB-C2-U3-TEC-02|OS04|p0686": "p0686",
+  "MOB-C2-U3-TEC-02|OS01|p0687": "p0687",
+  "MOB-C2-U3-TEC-02|LG02|p0688": "p0688",
+  "MOB-C2-U3-TEC-02|OS07|p0689": "p0689",
+  "MOB-C2-U3-TEC-02|WB02|p0690": "p0690",
+  "MOB-C2-U3-TEC-02|OS06|p0691": "p0691",
+  "MOB-C2-U3-TEC-02|ES02|p0692": "p0692",
+  "MOB-C2-U3-TEC-02|OS10|p0693": "p0693"
 };
 export const punchlineId=(p:{key:string})=>{const id=permanentIds[p.key];if(!id)throw Error('Identifiant permanent manquant : '+p.key);return id;};
 export const punchlineUrl=(p:{key:string})=>'/media/punchlines/'+punchlineId(p)+'/';

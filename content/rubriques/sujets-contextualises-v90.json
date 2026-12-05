@@ -1079,6 +1079,28 @@
             "published": true,
             "autorisation_publication": "preproduction_uniquement"
           }
+        },
+        {
+          "article_id": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 3
+          },
+          "angle_id_valide": "MOB-C2-U3-TEC-02",
+          "reference_validation_angle": "https://docs.google.com/document/d/1-TRuJVGLXmVKozFozsd7Edlm5ISvc0D4_6s0hovHunI/edit",
+          "source_admission": "https://docs.google.com/document/d/1tZQGrtSvPSLwlQTqs2vsvbp8ndOVx3ZnZupWodnscPM/edit",
+          "document": {
+            "fichier": "content/articles/mobilites/mob-c2-u3-tec-02-vincent-roulemapoule.md",
+            "blob_git": "e6c00600901ba9691c58648da80245b611ad716c",
+            "source_document_url": "https://docs.google.com/document/d/1Q4hXodrnaeeY1g2N_MuN_778rRwU9rJ4NjIEoUFIsDs/edit",
+            "source_document_version": "V1.3",
+            "validation_document_url": "https://docs.google.com/document/d/1-TRuJVGLXmVKozFozsd7Edlm5ISvc0D4_6s0hovHunI/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
         }
       ],
       "cloture": {

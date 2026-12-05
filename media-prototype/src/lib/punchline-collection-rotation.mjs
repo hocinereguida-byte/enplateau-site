@@ -1,5 +1,5 @@
 // Rotation stable : privilégier l'éloignement des rapprochements audités et limiter les séries d'une même signature.
-export const proximity=(p,history)=>history.slice(-6).reduce((sum,r,i)=>sum+((p.nearKeys??[]).includes(r.key)?(i+1)*100:0),0);
+export const proximity=(p,history)=>history.slice(-6).reduce((sum,r,i)=>sum+(((p.nearKeys??[]).includes(r.key)||(r.nearKeys??[]).includes(p.key))?(i+1)*100:0),0);
 export function rotateCollectionAuthors(entries){
  const groups=new Map();for(const p of entries){if(!groups.has(p.author))groups.set(p.author,[]);groups.get(p.author).push(p);}
  for(const q of groups.values())q.sort((a,b)=>Number(b.priority==='prioritaire')-Number(a.priority==='prioritaire'));

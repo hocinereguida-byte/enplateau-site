@@ -34,5 +34,6 @@ export const collectionTitles: Record<string,string> = {
   "immobilier/imm-c1-rc-regard-01": "Ce que le passé nous laisse choisir",
   "industrie/ind-c4-rss-04-philippe-lardelaguere": "Ce que nous devons aux lieux",
   "industrie/ind-c1-cst-03-brouillon": "Ce que le savoir ne dit pas",
-  "immobilier/imm-c1-rc-07-patrick": "Ce que nous voulons faire ensemble"
+  "immobilier/imm-c1-rc-07-patrick": "Ce que nous voulons faire ensemble",
+  "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule": "Ce que nos choix doivent aux autres"
 };
