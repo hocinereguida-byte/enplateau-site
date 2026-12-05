@@ -54,6 +54,7 @@ jobs:
               grep -Fq 'Vincent Roulemapoule' "$article"
               grep -Fq 'name="robots" content="noindex,nofollow"' "$article"
               grep -Fq 'data-frozen-bibliography' "$article"
+              grep -Fq 'https://ux-v7.enplateau-site.pages.dev/media/articles/mobilites/mob-c2-u3-tec-02-vincent-roulemapoule/' "$article"
               [[ $(grep -o 'data-grand-turn="' "$article" | wc -l) -eq 490 ]]
               [[ $(grep -o 'data-grand-continuation="' "$article" | wc -l) -eq 224 ]]
               rm -f "$article"
