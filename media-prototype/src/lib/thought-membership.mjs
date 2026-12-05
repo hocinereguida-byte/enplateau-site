@@ -9,34 +9,48 @@ const version='Registre de clôture V1.0 — 2026-12-04';
 const ref=(kind,id)=>({kind,id});
 const check=(ok,message)=>{if(!ok)throw new Error('Appartenances V9.0 : '+message);};
 
-/**
- * Le registre 3D vérifie le corpus, l'export, les identités et les manuscrits.
- * Le visa 3A désigne ici la preuve historique d'appartenance au corpus actif,
- * non un nouveau visa littéraire, matriciel ou de publication.
- * Aucune arête d'article, d'angle, de sujet ou de navigation n'est construite.
+/** Projection générique du registre 3D, avec preuve et autorité explicites.
+ * 3E.3 réutilise cette même implémentation pour les fixtures ; aucun visa
+ * synthétique n'est accepté par la façade historique ci-dessous.
+ */
+export function createMembershipIndex({registry,proofFor,verifyMembership}){
+ check(registry&&typeof registry.all==='function'&&typeof proofFor==='function'&&typeof verifyMembership==='function','registre et autorité explicites requis');
+ const nodes=[],relations=[],expected=new Map();
+ for(const c of registry.all()){
+  nodes.push({...ref('collection',c.collectionId),admission:'non_evaluee',matrixStatus:'non_applicable'});
+  for(const p of c.thoughts){
+   check(registry.forThought(p.cmsId)===c&&p.collectionId===c.collectionId&&!expected.has(p.cmsId),'appartenance non concordante : '+p.cmsId);
+   nodes.push({...ref('thought',p.cmsId),admission:'non_evaluee',matrixStatus:p.angleStatus});
+   const proof=proofFor(p,c);
+   check(proof&&proof.provenance&&proof.visa,'preuve d’appartenance requise');
+   const edge={type:'pensee_recueil',from:ref('thought',p.cmsId),to:ref('collection',c.collectionId),status:'valide',provenance:proof.provenance,visa:proof.visa};
+   expected.set(p.cmsId,edge);relations.push(edge);
+  }
+ }
+ return createRelationIndex({nodes,relations,verifyValidatedRelation:(edge,from,to)=>{
+  const e=expected.get(from.id),p=registry.thought(from.id),c=registry.get(to.id);
+  return !!e&&!!p&&!!c&&edge.type==='pensee_recueil'&&from.kind==='thought'&&to.kind==='collection'&&e.to.id===to.id&&p.collectionId===to.id&&c.thoughtIds.includes(from.id)&&verifyMembership(edge,p,c)===true;
+ }});
+}
+
+/** Façade historique stricte : mêmes sources, mêmes preuves, mêmes cardinalités.
+ * Le visa d'appartenance n'est ni un nouveau visa littéraire, ni matriciel,
+ * ni une admission publique.
  */
 export function createHistoricalMembershipIndex(config){
  const corpus=config?.corpus;
  check(corpus?.sourceInventory===inventory&&corpus.sourceDecision===decision&&corpus.sourceVersion===version,'références historiques non concordantes');
  const registry=createHistoricalCollectionRegistry(config);
- const collections=registry.all(),nodes=[],relations=[];
- const expected=new Map();
- for(const c of collections){
-  nodes.push({...ref('collection',c.collectionId),admission:'non_evaluee',matrixStatus:'non_applicable'});
-  for(const p of c.thoughts){
-   check(registry.forThought(p.cmsId)===c&&p.collectionId===c.collectionId&&!expected.has(p.cmsId),'appartenance non concordante : '+p.cmsId);
-   nodes.push({...ref('thought',p.cmsId),admission:'non_evaluee',matrixStatus:p.angleStatus});
-   const repere=c.collectionId+' / '+p.reference+' / '+p.version+' / '+p.cmsId;
-   const provenance={reference:inventory,version:'Registre de travail V1.0 — 04-12-2026',repere,nature:'registre_historique',motif:'Appartenance consignée dans le corpus actif et le registre de compatibilité 3D.',par:'Registre historique des sélections collectives',date};
-   const visa={reference:decision,version,repere:'§ 1 et 3 — périmètre actif et préservation des sélections historiques ; '+repere,par:'Comité éditorial',date};
-   const edge={type:'pensee_recueil',from:ref('thought',p.cmsId),to:ref('collection',c.collectionId),status:'valide',provenance,visa};
-   expected.set(p.cmsId,edge);relations.push(edge);
-  }
- }
- check(collections.length===35&&relations.length===674,'couverture historique incomplète');
- const index=createRelationIndex({nodes,relations,verifyValidatedRelation:(edge,from,to)=>{
-  const e=expected.get(from.id),p=registry.thought(from.id),c=registry.get(to.id);
-  return !!e&&!!p&&!!c&&edge.type==='pensee_recueil'&&from.kind==='thought'&&to.kind==='collection'&&e.to.id===to.id&&p.collectionId===to.id&&c.thoughtIds.includes(from.id)&&JSON.stringify(edge.provenance)===JSON.stringify(e.provenance)&&JSON.stringify(edge.visa)===JSON.stringify(e.visa);
+ const proofFor=(p,c)=>{
+  const repere=c.collectionId+' / '+p.reference+' / '+p.version+' / '+p.cmsId;
+  const provenance={reference:inventory,version:'Registre de travail V1.0 — 04-12-2026',repere,nature:'registre_historique',motif:'Appartenance consignée dans le corpus actif et le registre de compatibilité 3D.',par:'Registre historique des sélections collectives',date};
+  const visa={reference:decision,version,repere:'§ 1 et 3 — périmètre actif et préservation des sélections historiques ; '+repere,par:'Comité éditorial',date};
+  return {provenance,visa};
+ };
+ const index=createMembershipIndex({registry,proofFor,verifyMembership:(edge,p,c)=>{
+  const e=proofFor(p,c);
+  return JSON.stringify(edge.provenance)===JSON.stringify(e.provenance)&&JSON.stringify(edge.visa)===JSON.stringify(e.visa);
  }});
+ check(registry.all().length===35&&index.all().length===674,'couverture historique incomplète');
  return index;
 }
