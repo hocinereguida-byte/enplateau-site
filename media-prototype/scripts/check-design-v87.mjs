@@ -11,7 +11,11 @@ assert(css.includes('.conversation-result.su86-subject.su86-featured{grid-column
 const html=read('dist/media/conversations/index.html');
 assert(html.includes('name="sda-design-revision" content="ux-v8.7"'));
 assert(html.includes('id="su87-breath-pool"'));
-assert(html.includes('class="su87-book"'));
+if(html.includes('name="sda-ux-revision" content="v9-paquet4.1"')){
+ const books=[...html.matchAll(/<a\b[^>]*data-v941-collection="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+ assert(books.length>0,'Recueils contextuels absents');
+ for(const [tag,id,body] of books){assert(tag.includes('href="/media/punchlines/recueils/'));assert(body.includes('v941-collection-label')&&body.includes('v941-collection-meta')&&body.includes('Découvrir le recueil'));assert(/<strong>[^<]+<\/strong>/.test(body));}
+}else assert(html.includes('class="su87-book"'));
 assert(html.includes('aria-label="Formats disponibles"'));
 assert(!html.includes('id="conversation-search"'));
 const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];

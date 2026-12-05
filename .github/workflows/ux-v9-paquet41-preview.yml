@@ -11,6 +11,7 @@ on:
       - 'media-prototype/src/pages/media/conversations/index.astro'
       - 'media-prototype/scripts/check-v9-paquet4-*.mjs'
       - 'media-prototype/scripts/check-v9-paquet41-*.mjs'
+      - 'media-prototype/scripts/check-design-v87.mjs'
       - '.github/workflows/ux-v9-paquet41-preview.yml'
 permissions:
   contents: read
