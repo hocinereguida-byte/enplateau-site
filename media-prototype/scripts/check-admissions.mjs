@@ -3,6 +3,7 @@ import {parse} from 'yaml';
 import assert from 'node:assert/strict';
 import {admissions,validateAdmissions} from './admissions.mjs';
 import {manuscriptFingerprint} from '../src/lib/home-selection.mjs';
+import {frozenBibliographies} from '../src/lib/frozen-bibliographies.mjs';
 
 const fnv=s=>{let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;return h.toString(16).padStart(8,'0')};
 const registry=JSON.parse(fs.readFileSync('../content/programmation/angles.json','utf8'));
@@ -20,10 +21,11 @@ for(const a of admissions){
  assert(Array.isArray(d.references_documentaires)&&d.references_documentaires.length===a.references,'Références incomplètes');
  for(const r of d.references_documentaires)assert(typeof r.title==='string'&&r.title.trim()&&/^https?:\/\//i.test(r.url)&&!r.url.includes(a.driveId)&&r.url!==a.visaUrl,'Référence non publique ou invalide');
  const paragraphs=body.trim().split(/\n\n+/);
- assert.equal(paragraphs.length+4,a.paragraphs,'Nombre de paragraphes publics');
+ assert.equal(a.sourceSignaturePosition==='end'?paragraphs.length+3+paragraphs.filter(p=>p.startsWith('Oscar Sansfroid — ')||p.startsWith('Vincent Roulemapoule — ')).length:paragraphs.length+4,a.paragraphs,'Nombre de paragraphes publics');
  assert.equal(paragraphs.filter(p=>p.startsWith('## ')).length,a.headings,'Intertitres');
- assert(!paragraphs.includes(a.sourceSignature)&&!paragraphs.includes(d.source_notice),'Signature ou notice dupliquée dans le corps');
- const canonical=[a.sourceSignature,d.title,d.summary,d.source_notice,...paragraphs.map(p=>p.replace(/^## /,''))].join('\n');
+ assert((a.sourceSignaturePosition==='end'?paragraphs.at(-1)===a.sourceSignature&&!paragraphs.slice(0,-1).includes(a.sourceSignature):!paragraphs.includes(a.sourceSignature))&&!paragraphs.includes(d.source_notice),'Signature ou notice dupliquée dans le corps');
+ const canonical=a.sourceSignaturePosition==='end'?[d.title,d.summary,d.source_notice,...paragraphs.flatMap(p=>{const name=['Oscar Sansfroid','Vincent Roulemapoule'].find(n=>p.startsWith(n+' — '));return name?[name,p.slice(name.length+3)]:[p.replace(/^## /,'')];})].join('\n'):[a.sourceSignature,d.title,d.summary,d.source_notice,...paragraphs.map(p=>p.replace(/^## /,''))].join('\n');
+ if(a.fullSourceFingerprint){const bibliography=frozenBibliographies[a.path.slice(0,-3)];assert(bibliography?.length===44,'Bibliographie figée absente');assert.equal(fnv(canonical+'\n'+bibliography.map(p=>p.text).join('\n')),a.fullSourceFingerprint,'Empreinte bibliographie intégrale différente');}
  assert.equal(fnv(canonical),a.publicFingerprint,'Empreinte source publique différente');
  assert.equal(manuscriptFingerprint({data:d,body}),a.homeFingerprint,'Empreinte accueil différente');
  const angle=registry.angles.find(x=>x.id===a.angleId);

@@ -49,6 +49,22 @@
         "terrain": null,
         "approfondissement": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec"
       }
+    },
+    {
+      "id": "MOB-C2-U3-TEC-02",
+      "statut": "valide",
+      "question_editoriale": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "cycle": "mobilites",
+      "conversation": "C2",
+      "contexte": "C2-U3",
+      "unite_programmation": "MOB-C2-U3",
+      "perspective_principale": "technologie-innovation",
+      "traitement_local": null,
+      "reference_validation": "https://docs.google.com/document/d/1-TRuJVGLXmVKozFozsd7Edlm5ISvc0D4_6s0hovHunI/edit",
+      "articles": {
+        "terrain": null,
+        "approfondissement": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule"
+      }
     }
   ],
   "rattachements_a_valider": [

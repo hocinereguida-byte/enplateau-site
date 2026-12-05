@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "usage": "preproduction_uniquement",
-  "sourceVersion": "Registre de clôture V1.0 — 2026-12-04",
+  "sourceVersion": "Registre de clôture V1.0 — 2026-12-04 + MOB-C2-U3-TEC-02 — recueil figé 2026-12-05",
   "items": [
     {
       "key": "Jean Toksik|V1.3|P01",
@@ -9625,6 +9625,255 @@
         "A674|R21-JT-JT01|p0508",
         "A674|R33-JT-JT01|p0648"
       ]
+    },
+    {
+      "author": "Oscar Sansfroid",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« J'ai écarté trois solutions risquées. Je n'ai pas calculé le risque qu'il y avait à n'en retenir aucune. »",
+      "key": "MOB-C2-U3-TEC-02|OS02|p0676",
+      "priority": "prioritaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": [
+        "A674|R13-JT-P06|p0319",
+        "A674|R13-JT-P03|p0317"
+      ]
+    },
+    {
+      "author": "Lola Genzed",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« En vrai, le confort, c'est aussi de pouvoir oublier qu'on dépend des autres. »",
+      "key": "MOB-C2-U3-TEC-02|LG01|p0677",
+      "priority": "prioritaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Oscar Sansfroid",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Une prévision au centime près reste une prévision. Le centime est surtout décoratif. »",
+      "key": "MOB-C2-U3-TEC-02|OS03|p0678",
+      "priority": "complementaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Jean Toksik",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Le plus confortable des pouvoirs consiste à décider soi-même jusqu'où s'étend sa responsabilité. »",
+      "key": "MOB-C2-U3-TEC-02|JT01|p0679",
+      "priority": "prioritaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Oscar Sansfroid",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Une promesse n'a pas la même valeur pour celui qui peut l'annuler que pour celui qui s'est organisé autour d'elle. »",
+      "key": "MOB-C2-U3-TEC-02|OS05|p0680",
+      "priority": "prioritaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Emma Santhune",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Ce que j'envie le plus aux gens qui ont de l'argent, c'est de pouvoir changer leurs plans sans demander un service. »",
+      "key": "MOB-C2-U3-TEC-02|ES01|p0681",
+      "priority": "complementaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Oscar Sansfroid",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Je m'étais accordé trois minutes pour rendre service. La personne en avait besoin de quatre. »",
+      "key": "MOB-C2-U3-TEC-02|OS08|p0682",
+      "priority": "complementaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Thierry Chmonfils",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Un service rendu, ça rapproche. À force de vouloir rendre exactement la pareille, on finit parfois par tenir des comptes entre amis. »",
+      "key": "MOB-C2-U3-TEC-02|TC01|p0683",
+      "priority": "prioritaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Oscar Sansfroid",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« La réussite était collective. L'échec a nécessité un organigramme. »",
+      "key": "MOB-C2-U3-TEC-02|OS09|p0684",
+      "priority": "complementaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": [
+        "Winnie Bouba|V1.3|P07",
+        "Jean Toksik|V1.3|R02"
+      ]
+    },
+    {
+      "author": "Winnie Bouba",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Frère, le jour où tes gars peuvent faire sans toi, t'as peut-être enfin fait quelque chose de grand. »",
+      "key": "MOB-C2-U3-TEC-02|WB01|p0685",
+      "priority": "prioritaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": [
+        "A674|R14-OS-C09|p0347",
+        "A674|R14-OS-C07|p0345",
+        "A674|R14-ES-ES01|p0354"
+      ]
+    },
+    {
+      "author": "Oscar Sansfroid",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Le temps que je consacre à prévoir celui que les autres pourraient me faire perdre est considérable. »",
+      "key": "MOB-C2-U3-TEC-02|OS04|p0686",
+      "priority": "complementaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Oscar Sansfroid",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Le succès est un excellent moyen de soustraire une décision à l'examen. »",
+      "key": "MOB-C2-U3-TEC-02|OS01|p0687",
+      "priority": "complementaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Lola Genzed",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« C'est pas parce que je fais toujours la même chose que j'ai renoncé à faire autrement. »",
+      "key": "MOB-C2-U3-TEC-02|LG02|p0688",
+      "priority": "complementaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": [
+        "A674|R03-OS-PH-OS02|p0303"
+      ]
+    },
+    {
+      "author": "Oscar Sansfroid",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« J'ai une assez haute idée de la liberté individuelle. Elle me paraît particulièrement importante lorsque c'est à moi qu'on demande un effort. »",
+      "key": "MOB-C2-U3-TEC-02|OS07|p0689",
+      "priority": "complementaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Winnie Bouba",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Frère, si je te respecte seulement quand tu me dis oui, c'est pas toi que je respecte. »",
+      "key": "MOB-C2-U3-TEC-02|WB02|p0690",
+      "priority": "complementaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Oscar Sansfroid",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Dans un tableau de résultats, les gens qu'on n'a pas su atteindre ne prennent aucune place. C'est très commode. »",
+      "key": "MOB-C2-U3-TEC-02|OS06|p0691",
+      "priority": "complementaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": [
+        "Emma Santhune|V1.2|R02",
+        "Emma Santhune|V1.2|P02"
+      ]
+    },
+    {
+      "author": "Emma Santhune",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« J'aimerais savoir combien d'envies on finit par ne plus avoir, simplement parce qu'on a pris l'habitude de ne pas pouvoir les satisfaire. »",
+      "key": "MOB-C2-U3-TEC-02|ES02|p0692",
+      "priority": "prioritaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
+    },
+    {
+      "author": "Oscar Sansfroid",
+      "collectionId": "recueil-mob-c2-u3-tec-02",
+      "articleId": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+      "text": "« Il m'arrive de rendre service sans en avoir préalablement étudié l'intérêt. Je n'ai pas constaté de conséquences regrettables. »",
+      "key": "MOB-C2-U3-TEC-02|OS10|p0693",
+      "priority": "prioritaire",
+      "angleId": "MOB-C2-U3-TEC-02",
+      "angleQuestion": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+      "angleStatus": "valide",
+      "literaryStatus": "fige",
+      "nearKeys": []
     }
   ]
 }

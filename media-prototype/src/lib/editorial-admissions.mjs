@@ -78,5 +78,33 @@ export const grandInterviewAdmissions = [
     "references": 16,
     "previewExposure": "public_non_indexee",
     "previewExposureAuthorization": "GO direction du 1er décembre 2026 — admission et diffusion en préproduction uniquement selon passation 11nvsoCbOfMIX2Qa-Ny-XRXdwjjyaWPZxbbbzcpy2rLk ; environnement public non indexé déjà accepté, aucune autorisation de production définitive."
-  }
+  },
+{
+  "path": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule.md",
+  "code": "MOB-C2-U3-TEC-02",
+  "cycle": "mobilites",
+  "conversation": "C2",
+  "context": "C2-U3",
+  "unit": "MOB-C2-U3",
+  "perspective": "technologie-innovation",
+  "version": "V1.3",
+  "driveId": "1Q4hXodrnaeeY1g2N_MuN_778rRwU9rJ4NjIEoUFIsDs",
+  "visaUrl": "https://docs.google.com/document/d/1-TRuJVGLXmVKozFozsd7Edlm5ISvc0D4_6s0hovHunI/edit",
+  "angleId": "MOB-C2-U3-TEC-02",
+  "question": "comment les technologies numériques peuvent-elles transformer les déplacements individuels en une offre de mobilité partagée répondant aux besoins des habitants des territoires ruraux ?",
+  "author": "Oscar Sansfroid",
+  "sourceSignature": "Oscar Sansfroid",
+  "sourceSignaturePosition": "end",
+  "date": "2026-12-05",
+  "bodySha256": "cf825b1d5266252cadc14710c0544646235a531ec89aadd8bb59e1bd866778f4",
+  "metadataSha256": "99da71a8238118d56f513f000fa801254535c167ea6ba3c82e8d2cdc3eadf4e6",
+  "publicFingerprint": "349a2a1b",
+  "fullSourceFingerprint": "866ee409",
+  "homeFingerprint": "b834ae98",
+  "paragraphs": 1311,
+  "headings": 18,
+  "references": 17,
+  "previewExposure": "public_non_indexee",
+  "previewExposureAuthorization": "GO direction du 5 décembre 2026 : mise en ligne dans les préproductions, sans autorisation de production définitive."
+}
 ];
