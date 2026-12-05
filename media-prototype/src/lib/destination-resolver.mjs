@@ -13,7 +13,8 @@ const key=r=>JSON.stringify([r.kind,r.id]);
 const ref=(kind,id)=>({kind,id});
 const same=(a,b)=>a&&b&&key(a)===key(b);
 const pathValid=p=>typeof p==='string'&&/^\/media\/(?:[A-Za-z0-9_-]+\/)+$/.test(p);
-const anchorValid=a=>typeof a==='string'&&/^[A-Za-z0-9_-]+$/.test(a);
+// Les ancres historiques peuvent inclure un point de version (p0189).
+const anchorValid=a=>typeof a==='string'&&/^[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)*$/.test(a);
 const https=s=>{try{const u=new URL(s);return typeof s==='string'&&u.protocol==='https:'&&u.hostname&&!u.username&&!u.password;}catch{return false;}};
 const eligible=r=>!!r&&(['cycle','perspective','angle'].includes(r.kind)
  ?r.eligibility.identity==='concordante'&&r.eligibility.admission==='non_applicable'&&(r.kind!=='angle'||r.eligibility.matrixStatus==='valide')

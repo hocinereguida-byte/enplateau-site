@@ -95,7 +95,7 @@ test('ancres permanentes, alias uniques et ambiguïtés non attribuées',()=>{
   const alias=legacyAnchor(p),expected=collections.fromLegacyAnchor(c.legacyUrl,alias),r=x.byPath(c.legacyUrl,alias);
   if(expected)assert.deepEqual(r.identity,thoughtRef(expected.cmsId));else{assert.equal(r.identity,null);assert.equal(r.availability,'ambigue');ambiguous++;}
  }
- assert.equal(count,674);console.log('Ancres historiques : '+ambiguous+' entrées ambiguës non attribuées.');
+ assert.deepEqual(x.byPath(collections.forThought('p0189').legacyUrl,'jean-toksik-v1.1').identity,thoughtRef('p0189'));assert.equal(count,674);console.log('Ancres historiques : '+ambiguous+' entrées ambiguës non attribuées.');
 });
 test('preuves explicites limitées à l’environnement, à l’identité et à la révision',()=>{
  const p=evidence(a0,urlOf(a0.id)),x=dest({attestations:[p],verifyAttestation:verified}),d=x.resolve(a0);
