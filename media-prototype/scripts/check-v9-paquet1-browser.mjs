@@ -63,8 +63,20 @@ try {
         assert(await dialog.locator('[data-ux82-go="formats"]').evaluate(el=>document.activeElement===el),'Focus retour');
         assert(await dialog.evaluate(el=>el.scrollWidth<=innerWidth+1),'Menu déborde');
         await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden'});
+        // 1E.2 : la fermeture native précède parfois l'événement close.
+        // Attendre les états observables, sans délai fixe ni suppression d'assertion.
+        await page.waitForFunction(()=>{
+          const d=document.getElementById('ux82-menu');
+          const t=document.querySelector('.press-menu-toggle');
+          return d instanceof HTMLDialogElement&&!d.open&&t!==null
+            &&t.getAttribute('aria-expanded')==='false'
+            &&document.activeElement===t
+            &&!document.documentElement.classList.contains('ux82-menu-open');
+        },null,{timeout:2000});
+        assert(await dialog.evaluate(el=>!el.open),'Dialogue encore ouvert');
         assert.equal(await toggle.getAttribute('aria-expanded'),'false');
         assert(await toggle.evaluate(el=>document.activeElement===el),'Focus fermeture');
+        assert(await page.evaluate(()=>!document.documentElement.classList.contains('ux82-menu-open')),'Défilement encore verrouillé');
       });
     }else{
       await check('Navigation ordinateur et focus',async()=>{
