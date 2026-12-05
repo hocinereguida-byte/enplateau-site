@@ -40,7 +40,18 @@ jobs:
           elif [ "$RECEIPT_SCOPE" = mobile ]; then
             node scripts/check-v9-paquet1-mobile.mjs
           else
-            node scripts/check-v9-paquet1-browser.mjs
+            # 1E.3 : conserver les preuves distinctes des trois suites et ne
+            # pas interrompre les diagnostics si une suite échoue.
+            status=0
+            mkdir -p recette-v9
+            for suite in browser desktop mobile; do
+              echo "::group::Recette intégrale — $suite"
+              node "scripts/check-v9-paquet1-$suite.mjs" || status=1
+              mkdir -p "recette-v9/$suite"
+              find recette-v9 -maxdepth 1 -type f -exec mv -t "recette-v9/$suite" -- {} +
+              echo "::endgroup::"
+            done
+            exit "$status"
           fi
       - uses: actions/upload-artifact@v4
         if: always()
