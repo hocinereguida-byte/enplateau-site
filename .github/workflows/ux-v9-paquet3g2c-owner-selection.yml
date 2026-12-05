@@ -1,0 +1,25 @@
+name: V9.0 - paquet 3G.2c sélection propriétaire
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'media-prototype/src/lib/owner-selection.mjs'
+      - 'media-prototype/scripts/check-owner-selection.mjs'
+      - '.github/workflows/ux-v9-paquet3g2c-owner-selection.yml'
+permissions:
+  contents: read
+jobs:
+  owner-selection:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Tests ciblés 3G.2c et non-régression 3G.2b
+        run: node --test scripts/check-owner-selection.mjs scripts/check-editorial-catalogue.mjs
