@@ -242,6 +242,10 @@ html body .sda-taxonomy-inline-link{display:inline-flex;flex-direction:column;al
 
 /* V9.0 — paquet 1B : navigation ordinateur uniquement. */
 @media(min-width:761px){
+ /* 1E.1 : le panneau Explorer est centré sur le header, pas sur la colonne droite. */
+ #press-site-header .press-nav{position:static!important}
+ #press-site-header .press-nav>.press-dropdown:has(.press-cycle-dropdown){position:static!important}
+ #press-site-header .press-nav .press-dropdown-content.press-cycle-dropdown{left:50%!important;right:auto!important;top:100%!important;width:min(980px,calc(100vw - 64px),calc(100% - 32px))!important;min-width:0!important;max-width:calc(100% - 32px)!important;transform:translateX(-50%)!important}
  #press-site-header .press-nav>.press-dropdown>summary,#press-site-header .press-nav>.press-search{min-height:44px}
  #press-site-header .v9-desktop-panel{box-sizing:border-box;max-height:min(70vh,620px);max-height:min(70dvh,620px);overflow-y:auto;overscroll-behavior:contain}
  #press-site-header .v9-desktop-panel:not(.press-cycle-dropdown){width:min(300px,calc(100vw - 32px));min-width:0}
