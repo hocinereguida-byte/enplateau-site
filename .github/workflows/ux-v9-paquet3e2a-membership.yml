@@ -1,0 +1,25 @@
+name: V9.0 - paquet 3E.2a appartenance des pensées
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'media-prototype/src/lib/thought-membership.mjs'
+      - 'media-prototype/scripts/check-thought-membership.mjs'
+      - '.github/workflows/ux-v9-paquet3e2a-membership.yml'
+permissions:
+  contents: read
+jobs:
+  membership:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Tests unitaires ciblés 3E.2a
+        run: node --test scripts/check-thought-membership.mjs
