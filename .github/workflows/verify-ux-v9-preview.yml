@@ -1,4 +1,4 @@
-# Relance ciblée de l'alias expérimental : recette 5.1.
+# Livraison ciblée de l'alias expérimental : recette 5.2.
 name: V9 expérimentale - vérification Cloudflare
 on:
   push:
@@ -28,15 +28,19 @@ jobs:
             if [[ "$commit" == "$EXPECTED_SHA" && "$branch" == "ux-v7" ]]; then
               home=$(mktemp)
               curl -fsS --max-time 15 "$PREVIEW_URL/media/?check=$EXPECTED_SHA" -o "$home"
-              grep -Fq 'sda-ux-revision" content="v9-paquet5.1"' "$home"
+              grep -Fq 'sda-ux-revision" content="v9-paquet5.2"' "$home"
               grep -Fq 'name="robots" content="noindex,nofollow"' "$home"
               grep -Fq 'data-v9-home-section="headline"' "$home"
               [[ $(grep -o 'data-ux7-card="lead"' "$home" | wc -l) -eq 1 ]]
               grep -Fq 'data-home-content-id="sante/cmd-naf-10"' "$home"
               grep -Fq 'data-v9-home-section="elsewhere"' "$home"
               grep -Fq 'Quand la réussite devient un problème.' "$home"
+              grep -Fq 'v952-news-panel' "$home"
+              grep -Fq 'Recevoir nos publications' "$home"
+              grep -Fq 'SITUATIONS RÉELLES' "$home"
+              grep -Fq 'v952-sector-links' "$home"
               rm -f "$home"
-              echo "OK $PREVIEW_URL/media/ (paquet 5.1, vedette Santé et rapprochement)"
+              echo "OK $PREVIEW_URL/media/ (paquet 5.2, accueil stabilisé)"
               for path in /media/conversations/ /media/cycles/industrie/ /media/cycles/immobilier/ /media/cycles/industrie/contextes/CST/ /media/cycles/agriculture/conversations/C1/; do
                 page=$(mktemp)
                 curl -fsS --max-time 15 "$PREVIEW_URL$path?check=$EXPECTED_SHA" -o "$page"
