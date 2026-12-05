@@ -16,7 +16,17 @@ try{
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Débordement : '+route+' '+width);
    assert.equal(await page.locator('main h1').count(),1);
    if([393,1440].includes(width))await page.screenshot({path:'recette-v9/paquet4/page-'+width+'-'+i+'.png',fullPage:true});
-   if(i===0){const filter=page.locator('#conversation-terrain');await filter.locator('summary').click();await page.locator('[data-terrain-filter="agriculture"]').click();assert.equal(await page.locator('[data-subject-id]:visible').count(),3);const href=await page.locator('[data-subject-id]:visible .su86-card').first().getAttribute('href');assert(href?.includes('#ctx-'));await page.goto(base+href);assert(await page.locator(href.slice(href.indexOf('#'))).count()===1);}
+   if(i===0){
+    const visible=page.locator('[data-subject-id]:visible');
+    const waitCount=async n=>{await page.waitForFunction(n=>[...document.querySelectorAll('[data-subject-id]')].filter(e=>e.getClientRects().length>0).length===n,n,{timeout:5000});assert.equal(await visible.count(),n);};
+    await waitCount(12);
+    await page.locator('#su86-more').click();await waitCount(24);
+    const filter=page.locator('#conversation-terrain');await filter.locator('summary').click();await page.locator('[data-terrain-filter="agriculture"]').click();await waitCount(3);
+    assert.equal(await visible.locator('xpath=self::*[@data-cycle="agriculture"]').count(),3);
+    const href=await visible.locator('.su86-card').first().getAttribute('href');assert(href?.includes('#ctx-'));
+    await filter.locator('summary').click();await page.locator('[data-terrain-filter=""]').click();await waitCount(12);
+    await page.goto(base+href);assert.equal(await page.locator(href.slice(href.indexOf('#'))).count(),1);
+   }
   }
   assert.deepEqual(errors,[]);report.push({width,pages:routes.length,errors});await page.close();
  }

@@ -92,3 +92,9 @@ more?.addEventListener('click',()=>{limit+=12;update();});update();
 <style is:global>html body main .su87-breath-card.su87-breath{background:transparent!important;padding:0!important;display:block!important;min-width:0;border:0!important}html body main .su86-common-opening{min-width:0;margin:8px 0}html body main .su87-breath-card>.pl83-card{width:100%}html body main .su86-feature-extra .pl83-card .pl83-context-group a{display:block}</style>
 
 <style is:global>html body main.su86 .v9-context-label{font:600 clamp(16px,2vw,20px)/1.35 'IBM Plex Sans',Arial,sans-serif!important;color:#386458!important;border-left:3px solid #386458;padding-left:12px;margin:12px 0!important}html body main.su86 .su86-card{border:1px solid #deded9!important;background:#fff!important;color:#20211f!important}html body main.su86 .su86-card :is(h2,p,span){color:#20211f!important}html body main.su86 .su86-featured .su86-card{border-top:5px solid #386458!important}html body main.su86 .su86-card:focus-visible{outline:3px solid #386458;outline-offset:3px}</style>
+
+<style is:global>
+/* Le display:flex !important de la grille V8.7 ne doit jamais primer sur hidden. */
+html body main.conversation-directory.su87 .conversation-result.su86-subject[hidden]{display:none!important}
+html body main.conversation-directory.su87 .conversation-result .su86-card .v9-context-label{color:#386458!important}
+</style>
