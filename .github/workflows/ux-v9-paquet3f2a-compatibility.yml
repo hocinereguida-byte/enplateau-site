@@ -1,0 +1,24 @@
+name: V9.0 - paquet 3F.2a correspondance historique
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'content/programmation/compatibilite-rattachements-transversaux-v90.json'
+      - 'media-prototype/scripts/check-transversal-compatibility.mjs'
+      - '.github/workflows/ux-v9-paquet3f2a-compatibility.yml'
+permissions:
+  contents: read
+jobs:
+  compatibility:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Tests ciblés 3F.2a
+        run: node --test scripts/check-transversal-compatibility.mjs

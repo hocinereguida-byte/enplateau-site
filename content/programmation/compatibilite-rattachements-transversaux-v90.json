@@ -1,0 +1,1938 @@
+{
+  "schema": 1,
+  "version": "V9.0-3F.2a",
+  "usage": "correspondance_technique_sans_activation",
+  "doctrine": "Reprise exacte des associations historiques de la PR 74. Aucun visa, aucune nouvelle association, aucune intégration publique. Statut candidate explicitement conservé au sens V9, le registre source ne comportant pas de statut individuel.",
+  "source": {
+    "pull_request": 74,
+    "url": "https://github.com/hocinereguida-byte/enplateau-site/pull/74",
+    "commit": "1e13853df076b01396fe3c1de74cb2118732b792",
+    "path": "content/programmation/rattachements-transversaux.json",
+    "blob_git": "5ea266cfb349c0a6eb2b2561cb6d1aaafde737b2",
+    "octets": 12599,
+    "date": "2026-12-01",
+    "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+    "doctrine_reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/docs/ux-navigation-transversale.md",
+    "doctrine_blob_git": "7c4d50a66e651a35c1d4c033ac31d1404c00edde",
+    "source_status_field": null,
+    "status_mapping": "candidate — aucune validation individuelle déduite",
+    "snapshot_utf8": "{\n  \"schema\": 1,\n  \"date\": \"2026-12-01\",\n  \"doctrine\": \"Association de navigation documentée ; ne remplace ni le cycle propriétaire ni la perspective principale ni le visa d'angle. Les Regards croisés restent transversaux.\",\n  \"articles\": [\n    {\n      \"id\": \"services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Acquisition de compétences locales et transfert de savoir-faire.\",\n        \"finance-investissement\": \"Contribution sacrifiée à court terme pour développer une offre.\"\n      },\n      \"cycles\": {\n        \"internationalisation\": \"Adaptation et pilotage d’une campagne sur le marché chinois.\"\n      }\n    },\n    {\n      \"id\": \"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\n      \"perspectives\": {\n        \"territoires-politiques-publiques\": \"Accessibilité des services dans les hameaux et arbitrage entre communes.\",\n        \"operations-organisation\": \"Dimensionnement des lignes, réservations et tournées.\"\n      },\n      \"cycles\": {\n        \"action-publique\": \"Décision intercommunale sur le niveau de service public.\"\n      }\n    },\n    {\n      \"id\": \"energie/ene-c5-e02-alain-chossadouille\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Répartition des coûts fixes et modèle de rémunération.\",\n        \"energie-ressources\": \"Baisse des consommations de chaleur et adaptation du réseau.\"\n      },\n      \"cycles\": {\n        \"immobilier\": \"Effet de l’isolation des immeubles sur les charges et le réseau de chaleur.\"\n      }\n    },\n    {\n      \"id\": \"recherche-innovation/cmd-naf-17\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Financement par étapes et préservation de la trésorerie.\",\n        \"technologie-innovation\": \"Critères expérimentaux de poursuite d’une molécule.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"numerique-telecom/cmd-naf-16\",\n      \"perspectives\": {\n        \"technologie-innovation\": \"Limites de l’automatisation et organisation du transfert humain.\",\n        \"ressources-humaines-competences\": \"Réaffectation des conseillers aux demandes complexes.\"\n      },\n      \"cycles\": {\n        \"services-entreprises\": \"Organisation d’une prestation de relation client externalisée.\"\n      }\n    },\n    {\n      \"id\": \"culture-medias/cmd-naf-15\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Révision du modèle de partage de la valeur et des promotions.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"action-publique/cmd-naf-14\",\n      \"perspectives\": {\n        \"territoires-politiques-publiques\": \"Évaluation de l’accès aux services publics et effets réels pour les habitants.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"emploi-travail/cmd-naf-13\",\n      \"perspectives\": {\n        \"territoires-politiques-publiques\": \"Utilité de l’accompagnement et effets des indicateurs de politique d’insertion.\",\n        \"strategie-gouvernance\": \"Préserver la mission malgré les incitations financières.\"\n      },\n      \"cycles\": {\n        \"ess\": \"Viabilité et mission sociale d’une association d’insertion.\"\n      }\n    },\n    {\n      \"id\": \"education-formation/cmd-naf-12\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Suppression de tâches inutiles et réallocation des heures pédagogiques.\",\n        \"technologie-innovation\": \"Comparaison de l’automatisation par IA avec la simplification du travail.\"\n      },\n      \"cycles\": {\n        \"numerique\": \"Arbitrage entre automatisation documentaire et simplification des processus.\"\n      }\n    },\n    {\n      \"id\": \"social-medicosocial/cmd-naf-11\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Pénurie de professionnels qualifiés et capacité réelle d’accueil.\",\n        \"territoires-politiques-publiques\": \"Choix entre places en établissement et accompagnement local.\"\n      },\n      \"cycles\": {\n        \"emploi-travail\": \"Recrutement de professionnels qualifiés et tension sur les effectifs.\"\n      }\n    },\n    {\n      \"id\": \"sante/cmd-naf-10\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Disponibilité des intervenants et temps de coordination.\",\n        \"territoires-politiques-publiques\": \"Coordination territoriale entre hôpital, domicile et structures d’accueil.\"\n      },\n      \"cycles\": {\n        \"social-medicosocial\": \"Aide à domicile et solutions d’accueil après hospitalisation.\"\n      }\n    },\n    {\n      \"id\": \"internationalisation/cmd-naf-09\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coûts de qualification, stocks et risques de rupture.\",\n        \"strategie-gouvernance\": \"Dépendance stratégique et diversification du fournisseur critique.\"\n      },\n      \"cycles\": {\n        \"industrie\": \"Sécurisation des composants et continuité de la fabrication.\"\n      }\n    },\n    {\n      \"id\": \"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Contribution aux charges communes et résultat après fermeture.\",\n        \"ressources-humaines-competences\": \"Maintien des postes et de l’accompagnement des salariés.\"\n      },\n      \"cycles\": {\n        \"emploi-travail\": \"Préservation des parcours de salariés en insertion.\"\n      }\n    },\n    {\n      \"id\": \"banque-financement/ban-c2-u1-fin-01-etienne-valbrun\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Délai d’instruction et traitement des demandes de crédit urgentes.\",\n        \"strategie-gouvernance\": \"Arbitrage du risque de crédit et continuité du client.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"tourisme/tou-c2-u1-fin-01-marianne-delmas\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Fermeture d’étages et réorganisation du ménage.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"commerce/com-c3-u2-fin-01-chronique\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Politique promotionnelle et fidélisation sans dépendance aux remises.\",\n        \"operations-organisation\": \"Gestion des invendus et achats de la prochaine collection.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"eau-ressources/eau-c1-u1-str-01-chronique\",\n      \"perspectives\": {\n        \"energie-ressources\": \"Répartition d’une ressource physique rare entre usages concurrents.\",\n        \"territoires-politiques-publiques\": \"Arbitrage collectif entre habitants, producteurs et services publics.\"\n      },\n      \"cycles\": {\n        \"agriculture\": \"Restrictions d’irrigation et conséquences sur les cultures.\",\n        \"action-publique\": \"Concertation municipale et allocation de l’eau potable.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-01-brouillon\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Marge des commandes et coût des ventes non rentables.\",\n        \"ressources-humaines-competences\": \"Primes commerciales et objectifs individuels de performance.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-02-brouillon\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Responsabilité du directeur dans l’autorisation d’arrêt.\",\n        \"finance-investissement\": \"Coût des rebuts et des retards comparé au coût de réparation.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-03-brouillon\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Savoir-faire des opérateurs et évolution des rôles.\",\n        \"operations-organisation\": \"Diagnostic des causes du retard avant automatisation.\"\n      },\n      \"cycles\": {\n        \"numerique\": \"Robotisation et IA confrontées au travail réel.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-04-brouillon\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Organisation du temps de formation en production.\",\n        \"strategie-gouvernance\": \"Dépendance à un expert et responsabilité du management.\"\n      },\n      \"cycles\": {\n        \"emploi-travail\": \"Recrutement, formation et autonomie des nouveaux salariés.\",\n        \"education-formation\": \"Transmission des compétences et validation des apprentissages en situation.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-05-brouillon\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Approvisionnement du métal et calendrier de production.\"\n      },\n      \"cycles\": {\n        \"banque-financement\": \"Financement du besoin de fonds de roulement lié au contrat.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-06-alain\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Choix de renoncer à un investissement malgré le prix d’achat.\"\n      },\n      \"cycles\": {\n        \"tourisme\": \"Viabilité économique de l’exploitation hôtelière envisagée.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-02-thomas\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coût de transformation et rendement des surfaces.\",\n        \"droit-regulation\": \"Autorisations nécessaires et contraintes du changement d’usage.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-07-patrick\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Charges communes, loyers et viabilité du projet.\",\n        \"operations-organisation\": \"Organisation des animations et des services collectifs.\"\n      },\n      \"cycles\": {\n        \"commerce\": \"Coopération des commerçants et conditions de fonctionnement de la galerie.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-04-karim\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Indemnisation et coût de libération des locaux.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-05-caserne\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coût du projet et arbitrage sur les investissements publics.\",\n        \"strategie-gouvernance\": \"Choix des usages et redimensionnement de la reconversion.\"\n      },\n      \"cycles\": {\n        \"culture-medias\": \"Programmation culturelle confrontée aux usages des habitants.\",\n        \"action-publique\": \"Choix municipal d’équipement et allocation des moyens.\"\n      }\n    },\n    {\n      \"id\": \"agriculture/agr-c1-a02-chronique-vergers\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Trésorerie et financement du renouvellement progressif des vergers.\",\n        \"operations-organisation\": \"Choix des surfaces et calendrier de renouvellement.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"agriculture/agr-c1-b01-maraichage\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Capacités de récolte, conditionnement et livraisons concurrentes.\",\n        \"droit-regulation\": \"Engagements de livraison et pénalités contractuelles.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"agriculture/agr-c1-b04-cereales\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coût des débouchés et conséquences d’une collecte saturée.\",\n        \"energie-ressources\": \"Conservation du grain, humidité et capacités de séchage.\"\n      },\n      \"cycles\": {\n        \"mobilites\": \"Disponibilité des camions et des créneaux de collecte.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c4-rss-04-philippe-lardelaguere\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Choix de maintenir, moderniser ou redéployer un site.\",\n        \"energie-ressources\": \"Accès à l’énergie, aux infrastructures et ressources territoriales.\"\n      },\n      \"cycles\": {\n        \"action-publique\": \"Leviers des collectivités et conditions du soutien aux sites.\"\n      }\n    },\n    {\n      \"id\": \"culture-medias/cul-c5-u2-fin-01-caroline-guicheton\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Arbitrage entre recettes, accès des publics et fidélité.\",\n        \"technologie-innovation\": \"Outils de prévision, billetterie et tarification dynamique.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Maîtrise des dépendances et capacité de changement de prestataire.\",\n        \"droit-regulation\": \"Contrats, accès aux données et conditions de réversibilité.\"\n      },\n      \"cycles\": {\n        \"numerique\": \"Architecture de réservation, interopérabilité et dépendance logicielle.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-regard-01\",\n      \"perspectives\": {},\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-regard-croise-01-brouillon\",\n      \"perspectives\": {},\n      \"cycles\": {}\n    }\n  ]\n}\n"
+  },
+  "counts": {
+    "articles": 35,
+    "article_perspective_secondaire": 60,
+    "article_cycle_associe": 23,
+    "total": 83
+  },
+  "relations": [
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux\",\"perspective\",\"ressources-humaines-competences\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/0/perspectives/ressources-humaines-competences",
+        "nature": "registre_historique",
+        "motif": "Acquisition de compétences locales et transfert de savoir-faire.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/0/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Contribution sacrifiée à court terme pour développer une offre.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux\",\"cycle\",\"internationalisation\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "internationalisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/0/cycles/internationalisation",
+        "nature": "registre_historique",
+        "motif": "Adaptation et pilotage d’une campagne sur le marché chinois.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\"perspective\",\"territoires-politiques-publiques\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/1/perspectives/territoires-politiques-publiques",
+        "nature": "registre_historique",
+        "motif": "Accessibilité des services dans les hameaux et arbitrage entre communes.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\"perspective\",\"operations-organisation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/1/perspectives/operations-organisation",
+        "nature": "registre_historique",
+        "motif": "Dimensionnement des lignes, réservations et tournées.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\"cycle\",\"action-publique\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "action-publique"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/1/cycles/action-publique",
+        "nature": "registre_historique",
+        "motif": "Décision intercommunale sur le niveau de service public.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"energie/ene-c5-e02-alain-chossadouille\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "energie/ene-c5-e02-alain-chossadouille"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/2/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Répartition des coûts fixes et modèle de rémunération.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"energie/ene-c5-e02-alain-chossadouille\",\"perspective\",\"energie-ressources\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "energie/ene-c5-e02-alain-chossadouille"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "energie-ressources"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/2/perspectives/energie-ressources",
+        "nature": "registre_historique",
+        "motif": "Baisse des consommations de chaleur et adaptation du réseau.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"energie/ene-c5-e02-alain-chossadouille\",\"cycle\",\"immobilier\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "energie/ene-c5-e02-alain-chossadouille"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "immobilier"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/2/cycles/immobilier",
+        "nature": "registre_historique",
+        "motif": "Effet de l’isolation des immeubles sur les charges et le réseau de chaleur.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"recherche-innovation/cmd-naf-17\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "recherche-innovation/cmd-naf-17"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/3/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Financement par étapes et préservation de la trésorerie.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"recherche-innovation/cmd-naf-17\",\"perspective\",\"technologie-innovation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "recherche-innovation/cmd-naf-17"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "technologie-innovation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/3/perspectives/technologie-innovation",
+        "nature": "registre_historique",
+        "motif": "Critères expérimentaux de poursuite d’une molécule.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"numerique-telecom/cmd-naf-16\",\"perspective\",\"technologie-innovation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "numerique-telecom/cmd-naf-16"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "technologie-innovation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/4/perspectives/technologie-innovation",
+        "nature": "registre_historique",
+        "motif": "Limites de l’automatisation et organisation du transfert humain.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"numerique-telecom/cmd-naf-16\",\"perspective\",\"ressources-humaines-competences\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "numerique-telecom/cmd-naf-16"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/4/perspectives/ressources-humaines-competences",
+        "nature": "registre_historique",
+        "motif": "Réaffectation des conseillers aux demandes complexes.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"numerique-telecom/cmd-naf-16\",\"cycle\",\"services-entreprises\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "numerique-telecom/cmd-naf-16"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "services-entreprises"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/4/cycles/services-entreprises",
+        "nature": "registre_historique",
+        "motif": "Organisation d’une prestation de relation client externalisée.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"culture-medias/cmd-naf-15\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "culture-medias/cmd-naf-15"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/5/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Révision du modèle de partage de la valeur et des promotions.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"action-publique/cmd-naf-14\",\"perspective\",\"territoires-politiques-publiques\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "action-publique/cmd-naf-14"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/6/perspectives/territoires-politiques-publiques",
+        "nature": "registre_historique",
+        "motif": "Évaluation de l’accès aux services publics et effets réels pour les habitants.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"emploi-travail/cmd-naf-13\",\"perspective\",\"territoires-politiques-publiques\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "emploi-travail/cmd-naf-13"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/7/perspectives/territoires-politiques-publiques",
+        "nature": "registre_historique",
+        "motif": "Utilité de l’accompagnement et effets des indicateurs de politique d’insertion.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"emploi-travail/cmd-naf-13\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "emploi-travail/cmd-naf-13"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/7/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Préserver la mission malgré les incitations financières.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"emploi-travail/cmd-naf-13\",\"cycle\",\"ess\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "emploi-travail/cmd-naf-13"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "ess"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/7/cycles/ess",
+        "nature": "registre_historique",
+        "motif": "Viabilité et mission sociale d’une association d’insertion.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"education-formation/cmd-naf-12\",\"perspective\",\"operations-organisation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "education-formation/cmd-naf-12"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/8/perspectives/operations-organisation",
+        "nature": "registre_historique",
+        "motif": "Suppression de tâches inutiles et réallocation des heures pédagogiques.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"education-formation/cmd-naf-12\",\"perspective\",\"technologie-innovation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "education-formation/cmd-naf-12"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "technologie-innovation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/8/perspectives/technologie-innovation",
+        "nature": "registre_historique",
+        "motif": "Comparaison de l’automatisation par IA avec la simplification du travail.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"education-formation/cmd-naf-12\",\"cycle\",\"numerique\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "education-formation/cmd-naf-12"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "numerique"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/8/cycles/numerique",
+        "nature": "registre_historique",
+        "motif": "Arbitrage entre automatisation documentaire et simplification des processus.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"social-medicosocial/cmd-naf-11\",\"perspective\",\"ressources-humaines-competences\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "social-medicosocial/cmd-naf-11"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/9/perspectives/ressources-humaines-competences",
+        "nature": "registre_historique",
+        "motif": "Pénurie de professionnels qualifiés et capacité réelle d’accueil.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"social-medicosocial/cmd-naf-11\",\"perspective\",\"territoires-politiques-publiques\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "social-medicosocial/cmd-naf-11"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/9/perspectives/territoires-politiques-publiques",
+        "nature": "registre_historique",
+        "motif": "Choix entre places en établissement et accompagnement local.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"social-medicosocial/cmd-naf-11\",\"cycle\",\"emploi-travail\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "social-medicosocial/cmd-naf-11"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "emploi-travail"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/9/cycles/emploi-travail",
+        "nature": "registre_historique",
+        "motif": "Recrutement de professionnels qualifiés et tension sur les effectifs.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"sante/cmd-naf-10\",\"perspective\",\"ressources-humaines-competences\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "sante/cmd-naf-10"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/10/perspectives/ressources-humaines-competences",
+        "nature": "registre_historique",
+        "motif": "Disponibilité des intervenants et temps de coordination.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"sante/cmd-naf-10\",\"perspective\",\"territoires-politiques-publiques\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "sante/cmd-naf-10"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/10/perspectives/territoires-politiques-publiques",
+        "nature": "registre_historique",
+        "motif": "Coordination territoriale entre hôpital, domicile et structures d’accueil.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"sante/cmd-naf-10\",\"cycle\",\"social-medicosocial\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "sante/cmd-naf-10"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "social-medicosocial"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/10/cycles/social-medicosocial",
+        "nature": "registre_historique",
+        "motif": "Aide à domicile et solutions d’accueil après hospitalisation.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"internationalisation/cmd-naf-09\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "internationalisation/cmd-naf-09"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/11/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Coûts de qualification, stocks et risques de rupture.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"internationalisation/cmd-naf-09\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "internationalisation/cmd-naf-09"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/11/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Dépendance stratégique et diversification du fournisseur critique.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"internationalisation/cmd-naf-09\",\"cycle\",\"industrie\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "internationalisation/cmd-naf-09"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "industrie"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/11/cycles/industrie",
+        "nature": "registre_historique",
+        "motif": "Sécurisation des composants et continuité de la fabrication.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "ess/cmd-naf-08-ess-c2-u1-blanchisserie"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/12/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Contribution aux charges communes et résultat après fermeture.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\"perspective\",\"ressources-humaines-competences\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "ess/cmd-naf-08-ess-c2-u1-blanchisserie"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/12/perspectives/ressources-humaines-competences",
+        "nature": "registre_historique",
+        "motif": "Maintien des postes et de l’accompagnement des salariés.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\"cycle\",\"emploi-travail\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "ess/cmd-naf-08-ess-c2-u1-blanchisserie"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "emploi-travail"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/12/cycles/emploi-travail",
+        "nature": "registre_historique",
+        "motif": "Préservation des parcours de salariés en insertion.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"banque-financement/ban-c2-u1-fin-01-etienne-valbrun\",\"perspective\",\"operations-organisation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "banque-financement/ban-c2-u1-fin-01-etienne-valbrun"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/13/perspectives/operations-organisation",
+        "nature": "registre_historique",
+        "motif": "Délai d’instruction et traitement des demandes de crédit urgentes.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"banque-financement/ban-c2-u1-fin-01-etienne-valbrun\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "banque-financement/ban-c2-u1-fin-01-etienne-valbrun"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/13/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Arbitrage du risque de crédit et continuité du client.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"tourisme/tou-c2-u1-fin-01-marianne-delmas\",\"perspective\",\"operations-organisation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "tourisme/tou-c2-u1-fin-01-marianne-delmas"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/14/perspectives/operations-organisation",
+        "nature": "registre_historique",
+        "motif": "Fermeture d’étages et réorganisation du ménage.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"commerce/com-c3-u2-fin-01-chronique\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "commerce/com-c3-u2-fin-01-chronique"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/15/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Politique promotionnelle et fidélisation sans dépendance aux remises.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"commerce/com-c3-u2-fin-01-chronique\",\"perspective\",\"operations-organisation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "commerce/com-c3-u2-fin-01-chronique"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/15/perspectives/operations-organisation",
+        "nature": "registre_historique",
+        "motif": "Gestion des invendus et achats de la prochaine collection.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"perspective\",\"energie-ressources\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "eau-ressources/eau-c1-u1-str-01-chronique"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "energie-ressources"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/16/perspectives/energie-ressources",
+        "nature": "registre_historique",
+        "motif": "Répartition d’une ressource physique rare entre usages concurrents.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"perspective\",\"territoires-politiques-publiques\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "eau-ressources/eau-c1-u1-str-01-chronique"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/16/perspectives/territoires-politiques-publiques",
+        "nature": "registre_historique",
+        "motif": "Arbitrage collectif entre habitants, producteurs et services publics.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"cycle\",\"agriculture\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "eau-ressources/eau-c1-u1-str-01-chronique"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "agriculture"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/16/cycles/agriculture",
+        "nature": "registre_historique",
+        "motif": "Restrictions d’irrigation et conséquences sur les cultures.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"cycle\",\"action-publique\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "eau-ressources/eau-c1-u1-str-01-chronique"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "action-publique"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/16/cycles/action-publique",
+        "nature": "registre_historique",
+        "motif": "Concertation municipale et allocation de l’eau potable.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-01-brouillon\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-01-brouillon"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/17/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Marge des commandes et coût des ventes non rentables.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-01-brouillon\",\"perspective\",\"ressources-humaines-competences\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-01-brouillon"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/17/perspectives/ressources-humaines-competences",
+        "nature": "registre_historique",
+        "motif": "Primes commerciales et objectifs individuels de performance.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-02-brouillon\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-02-brouillon"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/18/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Responsabilité du directeur dans l’autorisation d’arrêt.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-02-brouillon\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-02-brouillon"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/18/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Coût des rebuts et des retards comparé au coût de réparation.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-03-brouillon\",\"perspective\",\"ressources-humaines-competences\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-03-brouillon"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/19/perspectives/ressources-humaines-competences",
+        "nature": "registre_historique",
+        "motif": "Savoir-faire des opérateurs et évolution des rôles.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-03-brouillon\",\"perspective\",\"operations-organisation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-03-brouillon"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/19/perspectives/operations-organisation",
+        "nature": "registre_historique",
+        "motif": "Diagnostic des causes du retard avant automatisation.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-03-brouillon\",\"cycle\",\"numerique\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-03-brouillon"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "numerique"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/19/cycles/numerique",
+        "nature": "registre_historique",
+        "motif": "Robotisation et IA confrontées au travail réel.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"perspective\",\"operations-organisation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-04-brouillon"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/20/perspectives/operations-organisation",
+        "nature": "registre_historique",
+        "motif": "Organisation du temps de formation en production.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-04-brouillon"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/20/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Dépendance à un expert et responsabilité du management.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"cycle\",\"emploi-travail\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-04-brouillon"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "emploi-travail"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/20/cycles/emploi-travail",
+        "nature": "registre_historique",
+        "motif": "Recrutement, formation et autonomie des nouveaux salariés.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"cycle\",\"education-formation\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-04-brouillon"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "education-formation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/20/cycles/education-formation",
+        "nature": "registre_historique",
+        "motif": "Transmission des compétences et validation des apprentissages en situation.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-05-brouillon\",\"perspective\",\"operations-organisation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-05-brouillon"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/21/perspectives/operations-organisation",
+        "nature": "registre_historique",
+        "motif": "Approvisionnement du métal et calendrier de production.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-05-brouillon\",\"cycle\",\"banque-financement\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c1-cst-05-brouillon"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "banque-financement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/21/cycles/banque-financement",
+        "nature": "registre_historique",
+        "motif": "Financement du besoin de fonds de roulement lié au contrat.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-06-alain\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-06-alain"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/22/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Choix de renoncer à un investissement malgré le prix d’achat.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-06-alain\",\"cycle\",\"tourisme\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-06-alain"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "tourisme"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/22/cycles/tourisme",
+        "nature": "registre_historique",
+        "motif": "Viabilité économique de l’exploitation hôtelière envisagée.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-02-thomas\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-02-thomas"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/23/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Coût de transformation et rendement des surfaces.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-02-thomas\",\"perspective\",\"droit-regulation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-02-thomas"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "droit-regulation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/23/perspectives/droit-regulation",
+        "nature": "registre_historique",
+        "motif": "Autorisations nécessaires et contraintes du changement d’usage.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-07-patrick\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-07-patrick"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/24/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Charges communes, loyers et viabilité du projet.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-07-patrick\",\"perspective\",\"operations-organisation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-07-patrick"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/24/perspectives/operations-organisation",
+        "nature": "registre_historique",
+        "motif": "Organisation des animations et des services collectifs.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-07-patrick\",\"cycle\",\"commerce\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-07-patrick"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "commerce"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/24/cycles/commerce",
+        "nature": "registre_historique",
+        "motif": "Coopération des commerçants et conditions de fonctionnement de la galerie.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-04-karim\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-04-karim"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/25/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Indemnisation et coût de libération des locaux.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-05-caserne"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/26/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Coût du projet et arbitrage sur les investissements publics.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-05-caserne"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/26/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Choix des usages et redimensionnement de la reconversion.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"cycle\",\"culture-medias\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-05-caserne"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "culture-medias"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/26/cycles/culture-medias",
+        "nature": "registre_historique",
+        "motif": "Programmation culturelle confrontée aux usages des habitants.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"cycle\",\"action-publique\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "immobilier/imm-c1-rc-05-caserne"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "action-publique"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/26/cycles/action-publique",
+        "nature": "registre_historique",
+        "motif": "Choix municipal d’équipement et allocation des moyens.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-a02-chronique-vergers\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "agriculture/agr-c1-a02-chronique-vergers"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/27/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Trésorerie et financement du renouvellement progressif des vergers.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-a02-chronique-vergers\",\"perspective\",\"operations-organisation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "agriculture/agr-c1-a02-chronique-vergers"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/27/perspectives/operations-organisation",
+        "nature": "registre_historique",
+        "motif": "Choix des surfaces et calendrier de renouvellement.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b01-maraichage\",\"perspective\",\"operations-organisation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "agriculture/agr-c1-b01-maraichage"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/28/perspectives/operations-organisation",
+        "nature": "registre_historique",
+        "motif": "Capacités de récolte, conditionnement et livraisons concurrentes.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b01-maraichage\",\"perspective\",\"droit-regulation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "agriculture/agr-c1-b01-maraichage"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "droit-regulation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/28/perspectives/droit-regulation",
+        "nature": "registre_historique",
+        "motif": "Engagements de livraison et pénalités contractuelles.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b04-cereales\",\"perspective\",\"finance-investissement\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "agriculture/agr-c1-b04-cereales"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/29/perspectives/finance-investissement",
+        "nature": "registre_historique",
+        "motif": "Coût des débouchés et conséquences d’une collecte saturée.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b04-cereales\",\"perspective\",\"energie-ressources\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "agriculture/agr-c1-b04-cereales"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "energie-ressources"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/29/perspectives/energie-ressources",
+        "nature": "registre_historique",
+        "motif": "Conservation du grain, humidité et capacités de séchage.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"agriculture/agr-c1-b04-cereales\",\"cycle\",\"mobilites\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "agriculture/agr-c1-b04-cereales"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "mobilites"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/29/cycles/mobilites",
+        "nature": "registre_historique",
+        "motif": "Disponibilité des camions et des créneaux de collecte.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c4-rss-04-philippe-lardelaguere\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c4-rss-04-philippe-lardelaguere"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/30/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Choix de maintenir, moderniser ou redéployer un site.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c4-rss-04-philippe-lardelaguere\",\"perspective\",\"energie-ressources\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c4-rss-04-philippe-lardelaguere"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "energie-ressources"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/30/perspectives/energie-ressources",
+        "nature": "registre_historique",
+        "motif": "Accès à l’énergie, aux infrastructures et ressources territoriales.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c4-rss-04-philippe-lardelaguere\",\"cycle\",\"action-publique\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "industrie/ind-c4-rss-04-philippe-lardelaguere"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "action-publique"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/30/cycles/action-publique",
+        "nature": "registre_historique",
+        "motif": "Leviers des collectivités et conditions du soutien aux sites.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"culture-medias/cul-c5-u2-fin-01-caroline-guicheton\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/31/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Arbitrage entre recettes, accès des publics et fidélité.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"culture-medias/cul-c5-u2-fin-01-caroline-guicheton\",\"perspective\",\"technologie-innovation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "technologie-innovation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/31/perspectives/technologie-innovation",
+        "nature": "registre_historique",
+        "motif": "Outils de prévision, billetterie et tarification dynamique.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\"perspective\",\"strategie-gouvernance\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/32/perspectives/strategie-gouvernance",
+        "nature": "registre_historique",
+        "motif": "Maîtrise des dépendances et capacité de changement de prestataire.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\"perspective\",\"droit-regulation\"]",
+      "type": "article_perspective_secondaire",
+      "from": {
+        "kind": "article",
+        "id": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec"
+      },
+      "to": {
+        "kind": "perspective",
+        "id": "droit-regulation"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/32/perspectives/droit-regulation",
+        "nature": "registre_historique",
+        "motif": "Contrats, accès aux données et conditions de réversibilité.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    },
+    {
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\"cycle\",\"numerique\"]",
+      "type": "article_cycle_associe",
+      "from": {
+        "kind": "article",
+        "id": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec"
+      },
+      "to": {
+        "kind": "cycle",
+        "id": "numerique"
+      },
+      "status": "candidate",
+      "provenance": {
+        "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+        "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+        "repere": "/articles/32/cycles/numerique",
+        "nature": "registre_historique",
+        "motif": "Architecture de réservation, interopérabilité et dépendance logicielle.",
+        "par": "Décision direction — campagne de navigation",
+        "date": "2026-12-01"
+      },
+      "visa": null
+    }
+  ]
+}
