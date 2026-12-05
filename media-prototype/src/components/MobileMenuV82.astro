@@ -1,34 +1,39 @@
 ---
 import { cycleFamilies, publicFamilyLabel, publicCycleLabel, publicCycleTechnicalLabel, publicPerspectives, readings } from '../lib/editorial';
 import { authorStyle, authorUrl } from '../lib/authors';
+import { publicIdentity } from '../lib/public-identity';
 const signatures=['Oscar Sansfroid','Lola Genzed','Thierry Chmonfils','Jean Toksik','Emma Santhune','Winnie Bouba'];
 const formats=[
- {title:'Punchlines',promise:'Découvrir une pensée',nature:'Aphorismes signés',format:'punchline',url:'/media/punchlines/'},
  {title:'Reportages',promise:'Voir les arbitrages se jouer',nature:'Fictions satiriques',format:'sur-le-terrain',url:'/media/scenes/#sur-le-terrain'},
- {title:'Interviews',promise:'Comprendre de l’intérieur',nature:'Entretiens fictifs',format:'petit-entretien',url:'/media/scenes/#petit-entretien'},
- {title:'Décryptages',promise:'Comprendre les mécanismes et les enjeux',nature:'Grands entretiens fictifs d’expertise',format:'grand-entretien-approfondi',url:'/media/scenes/#grand-entretien-approfondi'},
- {title:'Le fond du problème',promise:'Approfondir à partir de situations réelles',nature:'Regards croisés · analyses journalistiques',format:'regard-croise',url:'/media/regards-croises/'}
+ {title:'Interviews',promise:'Comprendre de l’intérieur',nature:'Entretiens fictifs',format:'petit-entretien',url:'/media/scenes/#petit-entretien'}
 ];
 ---
-<dialog id="ux82-menu" class="ux82-menu" aria-label="Menu de Scènes d’Arbitrage">
- <div class="ux82-menu-top"><a href="/media/" aria-label="Scènes d’Arbitrage, accueil" class="ux82-brand">scènes d’arbitrage<span>.</span></a><a href="/media/recherche/" class="ux82-icon" aria-label="Rechercher"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 6 6"/></svg></a><button type="button" class="ux82-close" data-ux82-close>× <span>Fermer</span></button></div>
+<dialog id="ux82-menu" class="ux82-menu" aria-label={`Menu de ${publicIdentity.brand}`}>
+ <div class="ux82-menu-top"><a href="/media/" aria-label={`${publicIdentity.brand}, accueil`} class="ux82-brand">{publicIdentity.brand.toLocaleLowerCase('fr-FR')}<span>.</span></a><a href="/media/recherche/" class="ux82-icon" aria-label="Rechercher"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 6 6"/></svg></a><button type="button" class="ux82-close" data-ux82-close>× <span>Fermer</span></button></div>
  <div class="ux82-menu-scroll">
  <nav data-ux82-panel="main" aria-label="Menu principal mobile">
+  <p class="ux82-public-baseline">{publicIdentity.baseline}</p>
   <section><p class="ux82-label">01 — Découvrir</p><div class="ux82-discover">
    <a class="ux82-tile ux82-white" href="/media/"><strong>À la une</strong><small>La sélection</small><span aria-hidden="true">↗</span></a>
-   <a class="ux82-tile" data-menu-format="punchline" href="/media/punchlines/"><strong>Punchlines</strong><small>Découvrir une pensée</small><span aria-hidden="true">↗</span></a>
+   <a class="ux82-tile" data-menu-format="punchline" href="/media/punchlines/"><strong>Les pensées</strong><small>Découvrir une pensée</small><span aria-hidden="true">↗</span></a>
    <a class="ux82-tile" data-menu-format="punchline" href="/media/punchlines/#recueils-title"><strong>Les recueils</strong><small>Approfondir une pensée</small><span aria-hidden="true">↗</span></a>
-   <a class="ux82-tile" data-menu-format="regard-croise" href="/media/regards-croises/"><strong>Le fond du problème</strong><small>Les situations réelles</small><span aria-hidden="true">↗</span></a>
-  </div><button class="ux82-row" data-ux82-go="formats"><span><strong>Tous les formats</strong><small>Choisir sa manière de lire</small></span><span aria-hidden="true">›</span></button></section>
+   <button type="button" class="ux82-tile ux82-white ux82-stories" data-ux82-go="formats"><strong>Les histoires</strong><small>Reportages et Interviews</small><span aria-hidden="true">›</span></button>
+   <a class="ux82-tile" data-menu-format="grand-entretien-approfondi" href="/media/scenes/#grand-entretien-approfondi"><strong>Décryptages</strong><small>Comprendre les mécanismes</small><span aria-hidden="true">↗</span></a>
+   <a class="ux82-tile" data-menu-format="regard-croise" href="/media/regards-croises/"><strong>Le fond du problème</strong><small>Regards croisés · situations réelles</small><span aria-hidden="true">↗</span></a>
+  </div></section>
   <section><p class="ux82-label">02 — Explorer</p>
-   <button class="ux82-row" data-ux82-go="sectors"><span><strong>Là où ça se joue</strong><small>Les secteurs économiques</small></span><span aria-hidden="true">›</span></button>
-   <a class="ux82-row" href="/media/conversations/"><span><strong>Les sujets qui fâchent</strong><small>Les grandes questions économiques</small></span><span aria-hidden="true">↗</span></a>
-   <button class="ux82-row" data-ux82-go="angles"><span><strong>Les angles morts</strong><small>Les points de vue sur les décisions</small></span><span aria-hidden="true">›</span></button>
+   <a class="ux82-row" href="/media/conversations/"><span><strong>Les sujets qui fâchent</strong><small>Les grandes questions mises en situation</small></span><span aria-hidden="true">↗</span></a>
+   <button class="ux82-row" data-ux82-go="sectors"><span><strong>Là où ça se joue</strong><small>Six univers · vingt secteurs</small></span><span aria-hidden="true">›</span></button>
+   <button class="ux82-row" data-ux82-go="angles"><span><strong>Les angles morts</strong><small>Huit perspectives sur les décisions</small></span><span aria-hidden="true">›</span></button>
   </section>
-  <section><p class="ux82-label">03 — Rencontrer</p><button class="ux82-author-entry" data-ux82-go="authors"><span class="ux82-monograms">{signatures.map(n=><span>{n.split(' ').map(w=>w[0]).join('')}.</span>)}</span><span class="ux82-row"><span><strong>Les signatures</strong><small>Six personnalités. Six regards sur l’économie.</small></span><span aria-hidden="true">›</span></span></button></section>
-  <div class="ux82-utility"><a href="/media/institution/qui-sommes-nous/">Le média ↗</a><a href="/media/newsletter/">Newsletter ↗</a><a href="/media/publications/">Catalogue ↗</a></div>
+  <section><p class="ux82-label">03 — Rencontrer</p><button class="ux82-author-entry" data-ux82-go="authors"><span class="ux82-monograms">{signatures.map(n=><span>{n.split(' ').map(w=>w[0]).join('')}.</span>)}</span><span class="ux82-row"><span><strong>Les signatures</strong><small>Six personnalités. Six regards sur les décisions.</small></span><span aria-hidden="true">›</span></span></button>
+   <a class="ux82-row" href="/media/institution/qui-sommes-nous/"><span><strong>Le média</strong></span><span aria-hidden="true">↗</span></a>
+   <a class="ux82-row" href="/media/institution/ligne-editoriale/"><span><strong>Notre démarche éditoriale</strong></span><span aria-hidden="true">↗</span></a>
+   <a class="ux82-row" href="/media/institution/notre-methode/"><span><strong>Notre méthode</strong></span><span aria-hidden="true">↗</span></a>
+  </section>
+  <div class="ux82-utility"><a href="/media/publications/">Toutes les publications ↗</a><a href="/media/newsletter/">Newsletter ↗</a><a href="/media/proposer-un-eclairage/">Contribuer ↗</a><a href="/media/contact/">Contact ↗</a></div>
  </nav>
- <section data-ux82-panel="formats" hidden aria-labelledby="ux82-formats-title"><button class="ux82-back" data-ux82-back>← Menu principal</button><h2 id="ux82-formats-title" tabindex="-1">Choisir sa manière de lire</h2><div class="ux82-format-list">{formats.map(f=><a class="ux82-tile" data-menu-format={f.format} href={f.url}><strong>{f.title}</strong><small>{f.promise}</small><small class="ux82-nature">{f.nature}</small><span aria-hidden="true">↗</span></a>)}</div><a class="ux82-row" href="/media/publications/">Toutes les publications ↗</a></section>
+ <section data-ux82-panel="formats" hidden aria-labelledby="ux82-formats-title"><button class="ux82-back" data-ux82-back>← Menu principal</button><h2 id="ux82-formats-title" tabindex="-1">Les histoires</h2><div class="ux82-format-list">{formats.map(f=><a class="ux82-tile" data-menu-format={f.format} href={f.url}><strong>{f.title}</strong><small>{f.promise}</small><small class="ux82-nature">{f.nature}</small><span aria-hidden="true">↗</span></a>)}</div><a class="ux82-row" href="/media/publications/">Toutes les publications ↗</a></section>
  <section data-ux82-panel="sectors" hidden aria-labelledby="ux82-sectors-title"><button class="ux82-back" data-ux82-back>← Menu principal</button><h2 id="ux82-sectors-title" tabindex="-1">Là où ça se joue</h2><p class="ux82-label">Six univers · vingt secteurs</p>{cycleFamilies.map(f=><button class="ux82-row" data-ux82-go={'family-'+f.id}><span><strong>{publicFamilyLabel(f.id)}</strong><small>{f.label}</small></span><span aria-hidden="true">›</span></button>)}<a class="ux82-row" href="/media/cycles/">Tous les secteurs ↗</a></section>
  {cycleFamilies.map(f=><section data-ux82-panel={'family-'+f.id} hidden aria-label={publicFamilyLabel(f.id)}><button class="ux82-back" data-ux82-back>← Tous les univers</button><h2 tabindex="-1">{publicFamilyLabel(f.id)}</h2><p class="ux82-label">{f.label}</p>{f.codes.map(code=><a class="ux82-row" href={'/media/cycles/'+code+'/'}><span><strong>{publicCycleLabel(code)}</strong><small>{publicCycleTechnicalLabel(code)}</small></span><span aria-hidden="true">↗</span></a>)}</section>)}
  <section data-ux82-panel="angles" hidden aria-labelledby="ux82-angles-title"><button class="ux82-back" data-ux82-back>← Menu principal</button><h2 id="ux82-angles-title" tabindex="-1">Les angles morts</h2>{Object.entries(publicPerspectives).map(([code,entry])=><a class="ux82-row" href={'/media/lectures/'+code+'/'}><span><strong>{entry.label}</strong><small>{readings[code]}</small></span><span aria-hidden="true">↗</span></a>)}<a class="ux82-row" href="/media/lectures/">Tous les angles morts ↗</a></section>
@@ -75,6 +80,11 @@ const formats=[
 #ux82-menu .ux82-back{color:#c3c4bd;background:none;border:0;min-height:44px;padding:0;font:600 14px 'IBM Plex Sans',Arial,sans-serif;cursor:pointer}
 #ux82-menu .ux82-format-list{display:grid;gap:8px}
 #ux82-menu .ux82-nature{opacity:.88}
+/* V9.0 — paquet 1C : identité et accès aux histoires dans le menu mobile. */
+#ux82-menu .ux82-public-baseline{margin:0 0 16px;color:#c3c4bd;font:500 13px/1.45 'IBM Plex Sans',Arial,sans-serif}
+#ux82-menu .ux82-stories{width:100%;border:0;text-align:left;cursor:pointer;font:inherit}
+#ux82-menu .ux82-utility a{display:inline-flex;align-items:center;min-height:44px}
+
 #ux82-menu :is(a,button):focus-visible{outline:2px solid #fff;outline-offset:3px}
 #ux82-menu .ux82-tile:focus-visible{outline-offset:-4px;outline-color:currentColor}
 html.ux82-menu-open{overflow:hidden}
