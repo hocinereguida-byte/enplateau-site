@@ -1,0 +1,16 @@
+---
+import {formatOf} from '../lib/editorial-formats.mjs';
+import {publicGenreLabel,publicCycleTechnicalLabel,urlOf} from '../lib/editorial';
+import {displayedAuthor,canonicalAuthor,authorUrl} from '../lib/authors';
+import {homeEdition51} from '../lib/home-edition-51-config.mjs';
+const {a,placement='une',featured=false,compact=false,selected=false}=Astro.props;
+const format=formatOf(a.data),analysis=format==='regard-croise';
+const author=canonicalAuthor(displayedAuthor(a.data)??'');
+const sector=homeEdition51.sectorShort[a.data.cycle==='numerique-telecom'?'numerique':a.data.cycle]??publicCycleTechnicalLabel(a.data.cycle);
+---
+<article class:list={['v951-article',featured&&'v951-lead',compact&&'v951-compact']} data-ux-format={format} data-home-content-kind="article" data-home-content-id={a.id} data-home-source={a.id} data-home-placement={placement} data-ux7-card={selected?featured?'lead':'text':undefined} data-home-fiction={analysis?'false':'true'}>
+ <p class="v951-kicker">{analysis?'REGARD CROISÉ':publicGenreLabel(a.data)} · {sector} · {analysis?'ANALYSE NON FICTIONNELLE':'FICTION SATIRIQUE'}</p>
+ <h3><a data-home-analysis={analysis?'preview':undefined} data-home-selection={selected?featured?'featured':'latest':undefined} href={urlOf(a.id)}>{a.data.title}</a></h3>
+ {featured&&a.data.summary&&<p class="v951-deck">{a.data.summary}</p>}
+ <div class="v951-byline">{author?<a href={authorUrl(author)}>{author}</a>:<span>Analyse journalistique</span>}<a href={urlOf(a.id)} aria-label={'Lire : '+a.data.title}>↗</a></div>
+</article>

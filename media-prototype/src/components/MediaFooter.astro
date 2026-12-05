@@ -1,10 +1,11 @@
 ---
 // Pied de page commun du média en préproduction.
 import { publicIdentity } from '../lib/public-identity';
+const {compact=false}=Astro.props;
 ---
-<footer class="media-global-footer" aria-label="Informations et contacts">
+<footer class:list={['media-global-footer',compact&&'v951-footer']} aria-label="Informations et contacts">
  <div class="media-global-footer-inner">
-  <div><a class="media-footer-brand" href="/media/">{publicIdentity.brand.toLocaleLowerCase('fr-FR')}<span>.</span></a><p>{publicIdentity.baseline}</p><p>{publicIdentity.description}</p></div>
+  <div><a class="media-footer-brand" href="/media/">{publicIdentity.brand.toLocaleLowerCase('fr-FR')}<span>.</span></a><p>{publicIdentity.baseline}</p>{!compact&&<p>{publicIdentity.description}</p>}</div>
   <nav aria-label="Le média"><strong>Le média</strong><a href="/media/institution/qui-sommes-nous/">Qui sommes-nous ?</a><a href="/media/institution/ligne-editoriale/">Notre ligne éditoriale</a><a href="/media/institution/notre-methode/">Notre méthode</a></nav>
   <nav aria-label="Échanger avec nous"><strong>Échanger avec nous</strong><a href="/media/proposer-un-eclairage/">Contribuer</a><a href="/media/contact/">Contacter la rédaction</a><a href="/media/newsletter/">Newsletter</a></nav>
   <nav aria-label="Informations légales"><strong>Informations</strong><a href="/media/mentions-legales/">Mentions légales</a><a href="/media/confidentialite/">Confidentialité</a></nav>
@@ -26,3 +27,5 @@ import { publicIdentity } from '../lib/public-identity';
 @media(max-width:480px){.media-global-footer{padding:30px 23px 18px}.media-global-footer-inner{grid-template-columns:1fr 1fr;column-gap:20px;row-gap:26px}.media-global-footer nav{font-size:13px!important}}
  .media-footer-brand span{color:#e69a83}
 </style>
+
+<style is:global>html body .media-global-footer.v951-footer{padding:18px 16px 12px!important;margin-top:12px!important}html body .v951-footer .media-global-footer-inner{gap:10px!important}html body .v951-footer .media-footer-bottom{margin-top:12px!important;padding-top:9px!important}html body .v951-footer nav{gap:4px!important;font-size:12px!important}html body .v951-footer nav strong{margin:0!important}html body .v951-footer .media-global-footer-inner p{margin:5px 0!important}@media(max-width:480px){html body .v951-footer .media-global-footer-inner{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important}}</style>

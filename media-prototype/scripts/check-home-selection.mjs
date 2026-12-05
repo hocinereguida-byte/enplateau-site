@@ -3,6 +3,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import { planHomeV81 } from '../src/lib/home-uniqueness-v81.mjs';
 import {historicalHomeFixture} from './fixtures/home-v9.mjs';
+import {planHome51} from '../src/lib/home-edition-51.mjs';
 import { finalManuscripts } from '../src/lib/home-final-manuscripts.mjs';
 import { matchesFinal,homeRevision } from '../src/lib/home-selection.mjs';
 
@@ -29,7 +30,8 @@ for(const entry of finalManuscripts){
 }
 const corpus=JSON.parse(fs.readFileSync('../content/punchlines/preprod.json','utf8')).items;
 const html=fs.readFileSync(process.argv[2]??'dist/media/index.html','utf8');
-const plan=html.includes('name="sda-ux-revision" content="v9-paquet5"')?historicalHomeFixture(articles).plan:planHomeV81(articles,corpus);
+const fixture=historicalHomeFixture(articles);
+const plan=html.includes('name="sda-ux-revision" content="v9-paquet5.1"')?planHome51(articles,corpus,fixture.subjects,[...fixture.exposure.values()]):html.includes('name="sda-ux-revision" content="v9-paquet5"')?fixture.plan:planHomeV81(articles,corpus);
 const {featured,latest}=plan;
 const selected=[featured,...latest].filter(Boolean);
 assert(html.includes('name="sda-home-selection" content="'+homeRevision+'"'),'Révision accueil absente');

@@ -1,14 +1,15 @@
 ---
 import {collectionUrl} from '../lib/punchline-identities';
-const {c,placement='context',homePlacement=''}=Astro.props;
+const {c,placement='context',homePlacement='',literary=false}=Astro.props;
 const n=c.entries.length,m=c.contributors.length;
 const marker=placement==='sector'?{'data-cycle-collection':c.id}:placement==='conversation'?{'data-subject-recueil':c.id}:placement==='context'?{'data-context-collection':c.collectionId}:{};
 ---
-<a class:list={['v941-collection',placement==='sector'?'cy85-book':placement==='context'?'v9-book':undefined]} {...marker} data-v941-collection={c.collectionId} data-home-content-kind={homePlacement?'recueil':undefined} data-home-content-id={homePlacement?c.collectionId:undefined} data-home-source={homePlacement?c.id:undefined} data-home-placement={homePlacement||undefined} href={collectionUrl(c.id)}>
- <span class="v941-collection-label">{m>1?'RECUEIL COLLECTIF':'RECUEIL DE PENSÉES'}</span>
+<a class:list={['v941-collection',literary&&'v951-book',placement==='sector'?'cy85-book':placement==='context'?'v9-book':undefined]} {...marker} data-v941-collection={c.collectionId} data-home-content-kind={homePlacement?'recueil':undefined} data-home-content-id={homePlacement?c.collectionId:undefined} data-home-source={homePlacement?c.id:undefined} data-home-placement={homePlacement||undefined} href={collectionUrl(c.id)}>
+ {literary&&<span class="v951-book-mark" aria-hidden="true">s.a.</span>}
+ <span class="v941-collection-label">{literary?'RECUEIL':m>1?'RECUEIL COLLECTIF':'RECUEIL DE PENSÉES'}</span>
  <strong>{c.title}</strong>
  <span class="v941-collection-meta">{n} pensée{n!==1?'s':''} · {m} signature{m!==1?'s':''}</span>
- <span class="v941-collection-cta">Découvrir le recueil ↗</span>
+ <span class="v941-collection-cta">{literary?'Découvrir ↗':'Découvrir le recueil ↗'}</span>
 </a>
 <style is:global>
 html body main a.v941-collection{display:flex!important;flex-direction:column;gap:6px!important;align-items:flex-start!important;justify-content:flex-start!important;min-width:0;background:#fff!important;color:#20211f!important;border:1px solid #deded9!important;border-left:4px solid #f1c74c!important;border-radius:0!important;padding:14px 16px!important;text-decoration:none!important;box-shadow:none!important}

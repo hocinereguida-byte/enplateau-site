@@ -3,9 +3,6 @@ on:
   push:
     branches: [ux-v9-paquet-1a-identite-publique]
     paths:
-      - 'media-prototype/src/pages/media/index.astro'
-      - 'media-prototype/src/lib/home-edition-*.mjs'
-      - 'media-prototype/scripts/check-home-v9.mjs'
       - 'media-prototype/scripts/check-v9-paquet5-browser.mjs'
       - '.github/workflows/ux-v9-paquet5-preview.yml'
 permissions:

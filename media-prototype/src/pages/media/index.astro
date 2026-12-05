@@ -1,265 +1,126 @@
 ---
-import { siteMetadata } from '../../lib/seo';
-import {collectionUrl} from '../../lib/punchline-identities';
+import {siteMetadata} from '../../lib/seo';
 import {publicIdentity} from '../../lib/public-identity';
 import {getContextualPageModel} from '../../lib/contextual-page-model';
-import {homeEdition} from '../../lib/home-edition-config.mjs';
-import {planHomeV9,partitionHome} from '../../lib/home-edition-v9.mjs';
-import ContextualCollectionCard from '../../components/ContextualCollectionCard.astro';
-import { getCollection } from 'astro:content';
-import { formatOf } from '../../lib/editorial-formats.mjs';
-import { planHomeV81 } from '../../lib/home-uniqueness-v81.mjs';
-import { composeHomeV8 } from '../../lib/home-composition-v8.mjs';
-import { collectionTitles } from '../../lib/punchline-collections';
-import { authorGroups, authorStyle, authorUrl, canonicalAuthor } from '../../lib/authors';
-import punchlineCorpus from '../../../../content/punchlines/preprod.json';
-import { isPublic, validClassification, urlOf, conversations, publicationInstant, cycleCatalogue, cycleFamilies, publicFamilyLabel, readings, publicCycleTechnicalLabel, publicConversationContextLabels, publicPerspectives, publicPerspectiveLabel, publicGenreLabel, perspectiveOf, publicCycleLabel } from '../../lib/editorial';
-import { articleStyle } from '../../lib/article-style';
-import { homeRevision } from '../../lib/home-selection.mjs';
-import { siteSettings } from '../../lib/site-settings';
-import MediaFooter from '../../components/MediaFooter.astro';
+import {homeEdition51 as edition} from '../../lib/home-edition-51-config.mjs';
+import {planHome51} from '../../lib/home-edition-51.mjs';
+import {authorGroups,authorUrl} from '../../lib/authors';
+import {cycleFamilies,publicFamilyLabel,publicCycleTechnicalLabel,publicCycleLabel} from '../../lib/editorial';
+import {articleStyle} from '../../lib/article-style';
+import {homeRevision} from '../../lib/home-selection.mjs';
+import {siteSettings} from '../../lib/site-settings';
 import MediaHeader from '../../components/MediaHeader.astro';
+import MediaFooter from '../../components/MediaFooter.astro';
 import PunchlineCard from '../../components/PunchlineCardV83.astro';
 import PunchlineActions from '../../components/PunchlineActionsV83.astro';
-import {getPunchlineLibrary} from '../../lib/punchline-library';
-const model=await getContextualPageModel();
-const articles=[...model.articles].sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
-const articleById=new Map(articles.map(a=>[a.id,a]));
-const plan=planHomeV9(articles,model.library.entries,model.subjects,[...model.exposure.values()]);
-const fullCollectionsByArticle=new Map(model.library.collections.map(c=>[c.id,c]));
-const {featured,latest,homePunchlines}=plan;
-const selection=[...(featured?[featured]:[]),...latest];
-const preview=siteSettings.environment==='preview'&&!siteSettings.indexable;
-const previewAnalyses=preview?articles.filter(a=>a.data.format==='regard-croise'&&a.data.statut_editorial==='prepublication'&&a.data.autorisation_publication==='preproduction_uniquement'):[];
-const authorName=(a:any)=>canonicalAuthor(a.data.signature_auteur??'');
-const makeArticle=(a:any,analysis=false)=>({id:a.id,format:formatOf(a.data),author:authorName(a),sector:a.data.cycle,source:a.id,featured:!analysis&&a.id===featured?.id,analysis,article:a,quote:null});
-const feed=composeHomeV8([...selection.map(a=>makeArticle(a)),...previewAnalyses.map(a=>makeArticle(a,true)),...homePunchlines.map(p=>({id:p.key,format:'punchline',author:canonicalAuthor(p.author),sector:articleById.get(p.articleId)?.data.cycle??'',source:p.articleId,featured:false,analysis:false,article:null,quote:p}))]);
-const sections=partitionHome(feed);
-const collections=plan.collectionIds.map(id=>fullCollectionsByArticle.get(id)).filter(Boolean);
-const themeId=plan.themeId??'',themeArticle=themeId?articleById.get(themeId):undefined,themeQuote=plan.thematicQuote,themeCollection=fullCollectionsByArticle.get(themeId);
-const themeSubject=plan.subject;
-const elsewhere=cycleCatalogue.find(c=>c.code===homeEdition.elsewhereCycle&&c.code!==themeSubject?.publicCycle)??cycleCatalogue.find(c=>c.code!==themeSubject?.publicCycle);
-const profiles=authorGroups(articles).filter(g=>authorStyle[g.slug]).map(g=>({name:g.name,slug:g.slug,description:authorStyle[g.slug].description,count:g.articles.length}));
-const doors=[
- {name:'Là où ça se joue',description:'Par secteur économique',url:'/media/cycles/',number:'01'},
- {name:'Les sujets qui fâchent',description:'Par grande question',url:'/media/conversations/',number:'02'},
- {name:'Les angles morts',description:'Par point de vue',url:'/media/lectures/',number:'03'},
- {name:'Les recueils',description:'Par pensée et par thème',url:'/media/punchlines/#recueils-title',number:'04'},
- {name:'Les signatures',description:'Par auteur',url:'/media/auteurs/',number:'05'},
- {name:'Les formats',description:'Par manière de lire',url:'/media/publications/',number:'06'}
-];
-const genreLabel=(a:any)=>`${publicGenreLabel(a.data)} · ${publicCycleLabel(a.data.cycle)}`.toLocaleUpperCase('fr-FR');
-const perspectiveLabel=(a:any)=>publicPerspectiveLabel(perspectiveOf(a.data));
-const cycleLabel=publicCycleLabel;
+import ContextualCollectionCard from '../../components/ContextualCollectionCard.astro';
+import HomeArticleCard from '../../components/HomeArticleCardV951.astro';
+const model=await getContextualPageModel(),articles=model.articles;
+const byId=new Map(articles.map(a=>[a.id,a])),byCollection=new Map(model.library.collections.map(c=>[c.id,c]));
+const plan=planHome51(articles,model.library.entries,model.subjects,[...model.exposure.values()]);
+const analyses=siteSettings.environment==='preview'&&!siteSettings.indexable?articles.filter(a=>a.data.format==='regard-croise'&&a.data.statut_editorial==='prepublication'&&a.data.autorisation_publication==='preproduction_uniquement'):[];
+const profiles=authorGroups(articles).filter(g=>edition.profiles[g.slug]).map(g=>({...g,description:edition.profiles[g.slug]}));
+const subject=plan.subject,themeCollection=plan.themeId?byCollection.get(plan.themeId):null;
+const books=plan.collectionIds.map(id=>byCollection.get(id)).filter(Boolean);
+const p=plan.headlineThought,t=plan.thematicQuote;
+const more=[...plan.more.map(a=>({a,selected:true})),...analyses.slice(1).map(a=>({a,selected:false}))];
 ---
-<!doctype html>
-<html lang="fr"><head>
+<!doctype html><html lang="fr"><head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/>
-<meta name="sda-preproduction-revision" content="ux-v7-mosaique-v01-20261201"/>
-<meta name="sda-home-selection" content={homeRevision}/>
-<meta name="sda-ux-revision" content="v9-paquet5"/>
-<title>{siteMetadata.title}</title>
-<meta name="description" content={siteMetadata.description}/>
-<meta property="og:site_name" content={siteMetadata.siteName}/>
-<meta property="og:title" content={siteMetadata.title}/>
-<meta property="og:description" content={siteMetadata.description}/>
+<meta name="sda-preproduction-revision" content="ux-v7-mosaique-v01-20261201"/><meta name="sda-home-selection" content={homeRevision}/><meta name="sda-ux-revision" content="v9-paquet5.1"/>
+<title>{siteMetadata.title}</title><meta name="description" content={siteMetadata.description}/><meta property="og:site_name" content={siteMetadata.siteName}/><meta property="og:title" content={siteMetadata.title}/><meta property="og:description" content={siteMetadata.description}/>
 <style is:inline set:html={articleStyle}/>
-<style is:inline>
-/* Each public name and its official domain form a single navigation item. */
-html body.media-home .sda-v5-family a.sda-taxonomy-pair{display:block!important;padding:9px 0!important;margin:0!important;text-decoration:none!important}
-html body.media-home .sda-v5-family a.sda-taxonomy-pair+a.sda-taxonomy-pair{margin-top:5px!important}
-html body.media-home .sda-v5-family .sda-taxonomy-public-name{display:block!important;font:650 18px/1.3 'IBM Plex Sans',Arial,sans-serif!important;color:#f5f2ec!important;letter-spacing:0!important;text-transform:none!important}
-html body.media-home .sda-v5-family a.sda-taxonomy-pair .sda-taxonomy-subtitle{display:block!important;font:400 13px/1.4 'IBM Plex Sans',Arial,sans-serif!important;color:#c3bfb7!important;margin:2px 0 0!important;letter-spacing:0!important;text-transform:none!important}
-html body.media-home .sda-v5-family a.sda-taxonomy-pair:hover .sda-taxonomy-public-name{text-decoration:underline;text-underline-offset:3px}
-html body.media-home .sda-v5-family a.sda-taxonomy-pair:focus-visible{outline:2px solid #d6a28d;outline-offset:3px}
-html body.media-home .sda-v6-perspective-card .sda-v6-perspective-title{font-size:clamp(17px,1.65vw,20px)!important;font-weight:650!important;line-height:1.3!important;letter-spacing:0!important;text-transform:none!important}
-html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12px/1.4 'IBM Plex Sans',Arial,sans-serif!important;margin:3px 0 9px!important}
-</style></head>
-<body class="media-home ux7-home ux8-home">
-<a class="skip" href="#contenu">Aller au contenu</a><MediaHeader active="accueil"/>
-<main class="sda-v5-home ux7-main" id="contenu">
-<section class="sda-v5-intro" aria-labelledby="home-title" data-v9-home-section="identity">
-<p class="sda-v5-eyebrow">SCÈNES D’ARBITRAGE</p>
-<h1 id="home-title">{publicIdentity.baseline}</h1>
-<p class="v95-tagline">{publicIdentity.tagline}</p>
-<p>{publicIdentity.description}</p>
+</head><body class="media-home v951-home"><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader active="accueil"/>
+<main class="v951-main" id="contenu">
+<section class="v951-intro" aria-labelledby="home-title" data-v9-home-section="identity">
+<h1 id="home-title">{publicIdentity.baseline}</h1><p class="v951-tagline">{publicIdentity.tagline}</p><p>{publicIdentity.description}</p>
 </section>
-<section class="ux7-selection ux8-section" aria-labelledby="home-latest" data-v9-home-section="headline">
-<div class="ux7-section-heading"><h2 id="home-latest">À la une</h2><a href="/media/publications/">Toutes les publications ↗</a></div>
-<div class="ux7-mosaic ux8-mosaic">{sections.headline.map((item,i)=>item.quote?<PunchlineCard compact p={item.quote} article={articleById.get(item.source)} collection={fullCollectionsByArticle.get(item.source)} homePlacement="une" homeFeedId={item.id} homeAuthor={item.author} homeSector={item.sector} allowLegacyAnchor={false}/>:<article class={`ux7-tile ux8-card ${item.featured?'ux7-lead':'ux7-text'}`} data-ux-format={item.format} data-home-content-kind="article" data-home-content-id={item.id} data-home-source={item.source} data-home-placement="une" data-ux8-feed={item.id} data-source={item.source} data-author={item.author} data-sector={item.sector} data-ux7-card={item.analysis?undefined:item.featured?'lead':'text'}>
- <div class="ux7-tile-copy"><p class="ux7-kicker">{item.analysis?'Regard croisé · Situations réelles':publicGenreLabel(item.article.data)} <span aria-hidden="true">/</span> {cycleLabel(item.sector)}</p>
- <h3>{item.analysis?<a data-home-analysis="preview" href={urlOf(item.id)}>{item.article.data.title}</a>:<a data-home-selection={item.featured?'featured':'latest'} href={urlOf(item.id)}>{item.article.data.title}</a>}</h3>
- {item.featured&&item.article.data.summary&&<p class="ux7-deck">{item.article.data.summary}</p>}<div class="ux7-byline">{item.author?<a href={authorUrl(item.author)}>{item.author}</a>:<span>Analyse journalistique</span>}<a href={urlOf(item.id)} aria-label="Lire l’article">↗</a></div></div>
- </article>)}</div>
-{!feed.length&&<p>Les premières publications apparaîtront ici dès leur mise à disposition.</p>}
-<div class="ux8-analysis-link"><a href="/media/regards-croises/">Le fond du problème · Toutes les analyses ↗</a></div>
+<section class="v951-section" aria-labelledby="home-latest" data-v9-home-section="headline">
+<div class="v951-heading"><h2 id="home-latest">À la une</h2><a href="/media/publications/">Toutes les publications ↗</a></div>
+<div class="ux7-mosaic ux8-mosaic">
+{plan.featured&&<HomeArticleCard a={plan.featured} featured selected/>}
+{p&&<PunchlineCard compact p={p} article={byId.get(p.articleId)} collection={byCollection.get(p.articleId)} homePlacement="une" homeFeedId={p.key} homeAuthor={p.author} homeSector={byId.get(p.articleId)?.data.cycle} allowLegacyAnchor={false}/>}
+{plan.headlineFiction.filter(a=>a!==plan.featured).map(a=><HomeArticleCard a={a} selected/>)}
+{analyses[0]&&<HomeArticleCard a={analyses[0]}/>}
+</div><a class="v951-small-link" href="/media/regards-croises/">Le fond du problème · Toutes les analyses ↗</a>
 </section>
-{themeSubject&&<section class="ux8-section" id="home-theme" aria-labelledby="home-conversations" data-v9-home-section="subject">
-<div class="ux7-section-heading"><h2 id="home-conversations">Un sujet qui fâche</h2><a href="/media/conversations/">Tous les sujets ↗</a></div>
-<div class="v95-subject-grid">
-<article class="sda-v5-conversation-card v95-subject" data-home-subject={themeSubject.id}>
-<span class="sda-v5-conversation-number" aria-hidden="true">01</span><div class="sda-v5-conversation-copy"><p class="sda-v5-label">{cycleLabel(themeSubject.cycle)} · SUJET CONTEXTUALISÉ</p><h3><a href={themeSubject.url}>{themeSubject.contextLabel}</a></h3><p class="v95-question">Question générale : {themeSubject.title}</p>{themeSubject.description&&<p>{themeSubject.description}</p>}<a class="v95-subject-link" href={themeSubject.url}>Explorer la situation ↗</a></div></article>
-{themeArticle&&<article class="ux7-tile" data-ux-format={formatOf(themeArticle.data)} data-home-content-kind="article" data-home-content-id={themeId} data-home-source={themeId} data-home-placement="theme"><div class="ux7-tile-copy"><p class="ux7-kicker">{publicGenreLabel(themeArticle.data)} · FICTION SATIRIQUE</p><h3><a href={urlOf(themeId)}>{themeArticle.data.title}</a></h3><div class="ux7-byline"><span>{themeArticle.data.signature_auteur}</span><span aria-hidden="true">↗</span></div></div></article>}
-</div></section>}
-{(collections.length>0||themeQuote||sections.meditation.length>0)&&<section class="ux8-section" aria-labelledby="home-collections" data-v9-home-section="meditate"><div class="ux7-section-heading"><h2 id="home-collections">À méditer</h2><a href="/media/punchlines/#recueils-title">Tous les recueils ↗</a></div>
-<div class="v95-meditation">{sections.meditation.map(item=><PunchlineCard compact p={item.quote} article={articleById.get(item.source)} collection={fullCollectionsByArticle.get(item.source)} homePlacement="mediter" homeFeedId={item.id} homeAuthor={item.author} homeSector={item.sector} allowLegacyAnchor={false}/>)}{themeQuote&&themeArticle&&<PunchlineCard compact p={themeQuote} article={themeArticle} collection={themeCollection} homePlacement="theme" homeAuthor={themeQuote.author} homeSector={themeArticle.data.cycle} allowLegacyAnchor={false}/>}</div>
-<div class="v95-collections">{themeCollection&&<ContextualCollectionCard c={themeCollection} placement="home" homePlacement="theme"/>}{collections.map(c=><ContextualCollectionCard c={c} placement="home" homePlacement="mediter"/>)}</div></section>}
-<section class="ux8-section" aria-labelledby="home-doors" data-v9-home-section="elsewhere"><h2 id="home-doors">Et ailleurs ?</h2>{elsewhere&&<p class="v95-elsewhere"><a href={'/media/cycles/'+elsewhere.code+'/'}>Explorer un autre secteur : {cycleLabel(elsewhere.code)} ↗</a></p>}<p class="ux8-section-intro">Six portes d’entrée pour explorer le média.</p><div class="ux8-door-grid">{doors.map(d=><a href={d.url} class="ux8-door" data-home-door={d.number}><span class="ux8-door-num">{d.number}</span><span><strong>{d.name}</strong><small>{d.description}</small></span><span aria-hidden="true">↗</span></a>)}</div></section>
-
-<section class="sda-v5-explore v95-sector-section" aria-labelledby="home-cycles" data-v9-home-section="sectors">
-<div class="sda-v5-section-head"><div><p class="sda-v5-label">SIX GRANDS UNIVERS · VINGT TERRAINS D’ARBITRAGE</p><h2 id="home-cycles">Explorer l’économie, terrain par terrain</h2></div><a class="sda-v5-link" href="/media/cycles/">Voir les vingt terrains ↗</a></div>
-<div class="sda-v5-families">{cycleFamilies.map(family=><section class="sda-v5-family" aria-label={publicFamilyLabel(family.id)}>
-<small>{family.codes.length} TERRAINS</small>
-<h3>{publicFamilyLabel(family.id)}</h3>
-{family.codes.map(code=><a class="sda-taxonomy-pair" data-home-sector={code} href={'/media/cycles/'+code+'/'}><span class="sda-taxonomy-public-name">{cycleLabel(code)}</span><small class="sda-taxonomy-subtitle">{publicCycleTechnicalLabel(code)}</small></a>)}
-</section>)}</div>
+{subject&&plan.themeArticle&&<section class="v951-section" id="home-theme" aria-labelledby="home-conversations" data-v9-home-section="subject">
+<div class="v951-heading"><h2 id="home-conversations">Un sujet qui fâche</h2><a href="/media/conversations/">Tous les sujets ↗</a></div>
+<div class="v951-subject" data-home-subject={subject.id}><div class="v951-subject-copy"><p class="v951-kicker">{subject.cycle==='ess'?'ÉCONOMIE SOCIALE ET SOLIDAIRE':publicCycleTechnicalLabel(subject.cycle)}</p><h3>{subject.contextLabel}</h3><p class="v951-question">{subject.title}</p>{subject.description&&<p>{subject.description}</p>}<a href={subject.url}>Découvrir le sujet ↗</a></div><div class="v951-subject-story"><p class="v951-kicker">À LIRE SUR CE SUJET</p><HomeArticleCard a={plan.themeArticle} placement="theme" compact/></div></div>
+</section>}
+{(t||themeCollection||books.length>0)&&<section class="v951-section" aria-labelledby="home-collections" data-v9-home-section="meditate"><div class="v951-heading"><h2 id="home-collections">À méditer</h2><a href="/media/punchlines/#recueils-title">Tous les recueils ↗</a></div>
+{t&&<PunchlineCard compact p={t} article={plan.themeArticle} collection={themeCollection} homePlacement="theme" homeAuthor={t.author} homeSector={plan.themeArticle?.data.cycle} allowLegacyAnchor={false}/>}
+<div class="v951-books">{themeCollection&&<ContextualCollectionCard c={themeCollection} placement="home" homePlacement="theme" literary/>}{books.map(c=><ContextualCollectionCard c={c} placement="home" homePlacement="mediter" literary/>)}</div>
+</section>}
+{plan.cross.length===2&&<section class="v951-section" aria-labelledby="home-elsewhere" data-v9-home-section="elsewhere"><h2 id="home-elsewhere">Et ailleurs ?</h2><div class="v951-cross"><p class="v951-kicker">UNE MÊME CONTRADICTION, D’AUTRES RÉALITÉS</p><h3>{edition.elsewhere.title}</h3><div class="v951-cross-grid">{plan.cross.map(a=><HomeArticleCard a={a} placement="elsewhere" compact/>)}</div><p class="v951-note">Deux lectures choisies par la rédaction pour explorer cette contradiction.</p></div></section>}
+{more.length>0&&<section class="v951-section" aria-labelledby="home-more" data-v9-home-section="more"><div class="v951-heading"><h2 id="home-more">Encore quelques histoires</h2><a href="/media/publications/">Toutes les lectures ↗</a></div><div class="v951-more-list">{more.map(({a,selected})=><HomeArticleCard a={a} placement="more" compact selected={selected}/>)}</div></section>}
+<section class="v951-section" aria-labelledby="home-cycles" data-v9-home-section="sectors"><h2 id="home-cycles">Là où ça se joue</h2><p class="v951-note">Vingt secteurs. Six univers. Des décisions qui nous concernent tous.</p>
+<div class="v951-families">{cycleFamilies.map(f=><div class="v951-family" data-home-family={f.id}><h3>{publicFamilyLabel(f.id)}</h3><p>{f.codes.map((code,i)=><>{i>0&&', '}<a data-home-sector={code} title={publicCycleLabel(code)} href={'/media/cycles/'+code+'/'}>{edition.sectorShort[code]??publicCycleTechnicalLabel(code)}</a></>)}</p></div>)}</div><a class="v951-small-link" href="/media/cycles/">Explorer les vingt secteurs ↗</a>
 </section>
-<details class="ux7-explore"><summary>Explorer les huit perspectives <span aria-hidden="true">+</span></summary>
-<section class="sda-v5-section" aria-labelledby="home-angles">
-<div class="sda-v5-section-head"><div><p class="sda-v5-label">HUIT POINTS DE VUE</p><h2 id="home-angles">Les angles morts</h2></div><a class="sda-v5-link" href="/media/lectures/">Explorer les huit regards ↗</a></div>
-<p class="sda-v6-perspective-intro">Stratégie, finance, droit, opérations, technologie, ressources humaines, énergie et territoires : huit manières de comprendre ce qu’une décision laisse dans l’ombre.</p>
-<div class="sda-v6-perspective-grid">{Object.entries(publicPerspectives).map(([code,entry],index)=><a class="sda-v6-perspective-card" href={'/media/lectures/'+code+'/'}>
-<span class="sda-v6-perspective-top" aria-hidden="true"><span>{String(index+1).padStart(2,'0')}</span><span class="sda-v6-perspective-arrow">↗</span></span>
-<span class="sda-v5-label sda-v6-perspective-title">{entry.label}</span><small class="sda-taxonomy-subtitle" data-perspective-domain={code}>{readings[code]}</small><span class="sda-v6-perspective-description">{entry.description}</span>
-</a>)}</div>
-</section>
-</details>
-{profiles.length>0&&<section class="ux8-section" aria-labelledby="home-authors" data-v9-home-section="authors"><div class="ux7-section-heading"><h2 id="home-authors">Six signatures. Six regards.</h2><a href="/media/auteurs/">Tous les auteurs ↗</a></div><p class="ux8-section-intro">Des personnalités journalistiques fictives, des manières différentes de regarder l’économie.</p><div class="ux8-author-grid">{profiles.map(p=><a class="ux8-author" data-home-author={p.slug} href={authorUrl(p.name)}><span class="ux8-monogram" aria-hidden="true">{p.name.split(' ').map(w=>w[0]).join('')}.</span><strong>{p.name}</strong><span>{p.description}</span><small>{p.count} publications ↗</small></a>)}</div></section>}
-<section class="ux8-section ux8-news" aria-labelledby="home-news" data-v9-home-section="news"><h2 id="home-news">Ne rien manquer</h2><div class="ux8-quick"><a href="/media/newsletter/">Découvrir la newsletter ↗</a><a href="/media/publications/">Dernières publications ↗</a></div>
-{sections.more.length>0&&<details class="ux8-more"><summary>Encore {sections.more.length} lectures à découvrir <span aria-hidden="true">+</span></summary><div class="ux7-mosaic ux8-mosaic">{sections.more.map((item,i)=>item.quote?<PunchlineCard compact p={item.quote} article={articleById.get(item.source)} collection={fullCollectionsByArticle.get(item.source)} homePlacement="more" homeFeedId={item.id} homeAuthor={item.author} homeSector={item.sector} allowLegacyAnchor={false}/>:<article class={`ux7-tile ux8-card ${item.featured?'ux7-lead':'ux7-text'}`} data-ux-format={item.format} data-home-content-kind="article" data-home-content-id={item.id} data-home-source={item.source} data-home-placement="more" data-ux8-feed={item.id} data-source={item.source} data-author={item.author} data-sector={item.sector} data-ux7-card={item.analysis?undefined:item.featured?'lead':'text'}>
- <div class="ux7-tile-copy"><p class="ux7-kicker">{item.analysis?'Regard croisé · Situations réelles':publicGenreLabel(item.article.data)} <span aria-hidden="true">/</span> {cycleLabel(item.sector)}</p>
- <h3>{item.analysis?<a data-home-analysis="preview" href={urlOf(item.id)}>{item.article.data.title}</a>:<a data-home-selection={item.featured?'featured':'latest'} href={urlOf(item.id)}>{item.article.data.title}</a>}</h3>
- {item.featured&&item.article.data.summary&&<p class="ux7-deck">{item.article.data.summary}</p>}<div class="ux7-byline">{item.author?<a href={authorUrl(item.author)}>{item.author}</a>:<span>Analyse journalistique</span>}<a href={urlOf(item.id)} aria-label="Lire l’article">↗</a></div></div>
- </article>)}</div></details>}</section>
-</main><MediaFooter/><PunchlineActions/></body></html>
+<section class="v951-section" aria-labelledby="home-authors" data-v9-home-section="authors"><div class="v951-heading"><h2 id="home-authors">Six signatures. Six regards.</h2><a href="/media/auteurs/">Tous les auteurs ↗</a></div><p class="v951-note">Six personnalités journalistiques fictives. Elles ne regardent pas le monde de la même façon. Heureusement.</p><div class="v951-authors">{profiles.map(p=><a class="v951-author" data-home-author={p.slug} href={authorUrl(p.name)}><span aria-hidden="true" class="v951-monogram">{p.name.split(' ').map(w=>w[0]).join('')}.</span><strong>{p.name}</strong><span>{p.description}</span></a>)}</div></section>
+<section class="v951-section v951-news" aria-labelledby="home-news" data-v9-home-section="news"><h2 id="home-news">Ne rien manquer</h2><a href="/media/newsletter/">Découvrir la newsletter ↗</a></section>
+</main><MediaFooter compact/><PunchlineActions/></body></html>
 <style is:global>
-@media(min-width:761px){html body .sda-v5-analysis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-
-<style is:global>
-html body.ux7-home{background:#fff!important;color:#201f1e!important}
-html body.ux7-home .ux7-main{max-width:1280px!important;width:100%!important;padding:clamp(16px,4vw,48px)!important;margin:0 auto!important;box-sizing:border-box}
-html body.ux7-home .sda-v5-intro{padding:clamp(20px,4vw,48px) 0!important;margin:0 0 24px!important;border-bottom:1px solid #201f1e!important;background:transparent!important}
-html body.ux7-home .sda-v5-intro h1{max-width:900px!important;font:700 clamp(36px,6.6vw,82px)/.99 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.055em!important;color:#201f1e!important}
-html body.ux7-home .sda-v5-intro p{color:#4b4945!important}
-.ux7-section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 14px}
-.ux7-section-heading h2{font:700 clamp(22px,3vw,34px)/1.2 'Space Grotesk',Arial,sans-serif!important;margin:0!important;letter-spacing:-.04em}
-.ux7-section-heading a{color:#201f1e!important;font:600 14px/1.4 'IBM Plex Sans',Arial,sans-serif!important;text-underline-offset:3px}
-.ux7-mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;align-items:stretch}
-.ux7-tile{position:relative;display:flex;flex-direction:column;grid-column:span 4;min-width:0;min-height:240px;background:#272827;color:#fff;overflow:hidden}
-.ux7-tile.ux7-lead{grid-column:span 8;min-height:390px}
-.ux7-tile.ux7-photo{grid-column:span 8}
-.ux7-tile.ux7-tone-0{background:#242522;color:#fff}
-.ux7-tile.ux7-tone-1{background:#f1c74c;color:#242522}
-.ux7-tile.ux7-tone-2{background:#386458;color:#fff}
-.ux7-tile.ux7-tone-3{background:#e8dfd0;color:#242522}
-.ux7-photo-image{display:block;width:100%;height:clamp(160px,24vw,300px);object-fit:cover}
-.ux7-tile-copy{display:flex;flex:1;flex-direction:column;gap:12px;padding:clamp(16px,2.4vw,28px)}
-.ux7-kicker{font:600 11px/1.4 'IBM Plex Mono',monospace!important;text-transform:uppercase;letter-spacing:.055em;margin:0!important;color:inherit!important}
-.ux7-tile h3{margin:0!important;font:700 clamp(24px,3vw,40px)/1.08 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.04em!important;overflow-wrap:anywhere}
-.ux7-lead h3{font-size:clamp(30px,4vw,54px)!important}
-.ux7-tile h3 a{color:inherit!important;text-decoration:none!important}
-.ux7-tile h3 a:hover{text-decoration:underline!important;text-underline-offset:.14em}
-.ux7-tile h3 a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
-.ux7-deck{font:400 16px/1.5 'IBM Plex Sans',Arial,sans-serif!important;color:inherit!important;margin:0!important}
-.ux7-byline{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px;border-top:1px solid currentColor;font:600 13px/1.5 'IBM Plex Sans',Arial,sans-serif!important}
-.ux7-punchline{background:#242522;color:#fff;grid-column:span 4}
-.ux7-punchline blockquote{margin:0!important;padding:0!important;border:0!important;color:inherit!important;font:650 clamp(25px,3vw,39px)/1.13 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.035em;overflow-wrap:anywhere}
-.ux7-punchline a{color:inherit!important}
-.ux7-explore{border-top:1px solid #201f1e;margin-top:30px}
-.ux7-explore>summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font:700 clamp(20px,3vw,30px)/1.2 'Space Grotesk',Arial,sans-serif!important;list-style:none}
-.ux7-explore>summary::-webkit-details-marker{display:none}
-.ux7-explore[open]>summary span{transform:rotate(45deg)}
-.ux7-explore>summary:focus-visible{outline:2px solid #201f1e;outline-offset:3px}
-@media(max-width:900px){.ux7-mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}.ux7-tile{grid-column:span 1}.ux7-tile.ux7-lead,.ux7-tile.ux7-photo{grid-column:span 2}}
-@media(max-width:560px){.ux7-mosaic{display:flex;flex-direction:column;gap:8px}.ux7-tile,.ux7-tile.ux7-lead{min-height:0}.ux7-tile h3{font-size:26px!important}.ux7-lead h3{font-size:32px!important}.ux7-tile-copy{min-height:160px}.ux7-photo-image{height:190px}}
-</style>
-<style is:global>
-html body.ux8-home .sda-v5-intro{padding:18px 0 22px!important;margin-bottom:22px!important}
-html body.ux8-home .sda-v5-intro h1#home-title{font-size:clamp(34px,5.3vw,64px)!important;max-width:780px!important;margin:10px 0 12px!important}
-html body.ux8-home .sda-v5-intro p{font-size:clamp(15px,1.8vw,19px)!important;line-height:1.45!important;max-width:720px}
-.ux8-quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-html body main .ux8-quick a{display:inline-flex;align-items:center;padding:10px 14px;border:1px solid #d5d8d2;border-radius:999px;color:#20211f!important;text-decoration:none!important;font:600 13px/1.35 'IBM Plex Sans',Arial,sans-serif}
-html body main .ux8-quick a:first-child{background:#20211f;color:#fff!important;border-color:#20211f}
-.ux8-section{padding:26px 0;border-top:1px solid #deded9;margin:0!important;scroll-margin-top:85px}
-.ux8-section h2{font:700 clamp(25px,3.8vw,38px)/1.08 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.04em!important;margin:0 0 10px!important;color:#20211f!important}
-.ux8-eyebrow{font:600 11px/1.4 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:#565952;margin:0 0 8px}
-.ux8-section-intro{font:400 15px/1.5 'IBM Plex Sans',Arial,sans-serif!important;color:#565952!important;margin:0 0 16px}
-.ux8-mosaic{grid-template-columns:repeat(12,minmax(0,1fr));gap:10px}
-html body main .ux8-mosaic .ux8-card{min-height:0!important;grid-column:span 4}
-html body main .ux8-mosaic .ux8-card:first-child{grid-column:span 6}
-html body main .ux8-mosaic .ux8-card:nth-child(2){grid-column:span 6}
-html body main .ux8-mosaic .ux8-card .ux7-tile-copy{min-height:0!important;padding:clamp(17px,2.4vw,25px)!important;gap:11px}
-html body main .ux8-mosaic .ux8-card :is(h3,blockquote){font-size:clamp(22px,2.35vw,35px)!important;line-height:1.14!important}
-html body main .ux8-mosaic .ux8-card .ux7-byline{font-size:13px!important}
-.ux8-card blockquote a{text-decoration:none!important}
-.ux8-more{margin-top:12px}
-.ux8-more summary{cursor:pointer;list-style:none;padding:14px 0;display:flex;justify-content:space-between;font:600 15px/1.4 'IBM Plex Sans',Arial,sans-serif;border-bottom:1px solid #deded9}
-.ux8-more summary::-webkit-details-marker{display:none}
-.ux8-more[open] summary span{transform:rotate(45deg)}
-.ux8-more .ux8-mosaic{margin-top:10px}
-.ux8-analysis-link{margin:12px 0 0;font:600 13px/1.4 'IBM Plex Sans',Arial,sans-serif}
-.ux8-theme-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-html body main .ux8-theme-grid .ux7-tile{min-height:0!important}
-html body main .ux8-theme-grid :is(h3,blockquote){font-size:clamp(22px,2.5vw,31px)!important}
-.ux8-door-grid,.ux8-author-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-html body main .ux8-door,html body main .ux8-author{background:#f2f3ef!important;color:#20211f!important;padding:17px!important;text-decoration:none!important}
-.ux8-door{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px}
-.ux8-door-num{font:600 11px 'IBM Plex Mono',monospace;color:#565952}
-.ux8-door strong,.ux8-author strong{display:block;font:650 clamp(17px,2.2vw,22px)/1.15 'Space Grotesk',Arial,sans-serif}
-.ux8-door small{display:block;margin-top:4px;font:400 13px/1.4 'IBM Plex Sans',Arial,sans-serif;color:#565952}
-.ux8-author{display:flex;flex-direction:column;gap:8px}
-.ux8-author .ux8-monogram{font:700 33px/1 'Space Grotesk',Arial,sans-serif;letter-spacing:-.05em}
-.ux8-author span:not(.ux8-monogram){font:400 13px/1.4 'IBM Plex Sans',Arial,sans-serif;color:#565952}
-.ux8-author small{margin-top:auto;font:600 12px/1.4 'IBM Plex Sans',Arial,sans-serif}
-.ux8-news{padding-bottom:10px}
-html body.ux8-home .ux7-explore{margin:0 0 18px}
-html body.ux8-home .ux7-main{padding-bottom:20px!important}
-@media(max-width:900px){.ux8-mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}html body main .ux8-mosaic .ux8-card{grid-column:span 1}html body main .ux8-mosaic .ux8-card:first-child,html body main .ux8-mosaic .ux8-card:nth-child(2){grid-column:span 1}.ux8-door-grid,.ux8-author-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){html body.ux8-home .ux7-main{padding:14px 16px 18px!important}.ux8-section{padding:20px 0}.ux8-mosaic,.ux8-theme-grid{display:grid;grid-template-columns:1fr;gap:8px}.ux8-door-grid{grid-template-columns:1fr;gap:6px}.ux8-author-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ux8-author,.ux8-door{padding:13px!important}.ux8-quick{gap:6px}.ux8-quick a{font-size:12px!important;padding:8px 10px!important}html body main .ux8-mosaic .ux8-card :is(h3,blockquote){font-size:clamp(22px,5.5vw,29px)!important}html body main .ux8-mosaic .ux8-card .ux7-tile-copy{padding:17px!important}.ux8-section .ux7-section-heading{gap:4px;margin-bottom:10px}.ux8-section .ux7-section-heading a{font-size:13px!important}}
-</style>
-
-<style is:global>
-/* Le composant commun conserve sa hiérarchie ; la mosaïque fixe uniquement son emplacement. */
-html body main .ux-home-punchline{min-height:0!important;align-self:stretch}
-html body main .ux8-theme-grid .ux-home-punchline{min-width:0}
-html body main .ux-home-punchline .pl83-byline{flex-wrap:wrap}
-html body main .ux-home-punchline .pl83-context{max-width:100%;box-sizing:border-box}
-html body main .ux-home-punchline blockquote{text-decoration:none!important}
-</style>
-
-<style is:global>
-html body.ux8-home .sda-v5-intro{padding:10px 0 17px!important;margin-bottom:0!important;border:0!important}
-html body.ux8-home .sda-v5-intro h1#home-title{font-size:clamp(34px,5vw,64px)!important;margin:6px 0!important;max-width:950px!important}
-html body.ux8-home .sda-v5-intro .v95-tagline{font-weight:650!important;margin:8px 0!important}
-html body.ux8-home .sda-v5-intro p:last-child{margin:6px 0!important}
-html body main .ux7-selection .ux8-mosaic{grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
-html body main .ux7-selection .ux8-mosaic .ux8-card.ux7-lead{grid-column:span 8!important;grid-row:span 2;min-height:290px!important}
-html body main .ux7-selection .ux8-mosaic .ux8-card:not(.ux7-lead){grid-column:span 4!important}
-html body main .ux7-selection .ux7-lead h3{font-size:clamp(30px,4.2vw,52px)!important}
-html body main .ux7-selection .ux7-lead .ux7-deck{font-size:16px!important;line-height:1.45!important}
-html body main .ux7-selection .ux8-card:not(.ux7-lead) :is(h3,blockquote){font-size:clamp(20px,2.1vw,30px)!important}
-html body main .ux-home-punchline.v941-thought{max-width:none!important}
-.v95-subject-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:12px}
-html body main .v95-subject-grid .v95-subject{display:block!important;background:#fff!important;color:#20211f!important;border:1px solid #deded9!important;border-left:4px solid #386458!important;padding:18px!important}
-html body main .v95-subject-grid .sda-v5-conversation-number{font:500 13px 'IBM Plex Mono',monospace!important}
-html body main .v95-subject-grid .v95-subject h3{font:700 clamp(25px,3vw,39px)/1.1 'Space Grotesk',sans-serif!important;margin:8px 0!important}
-html body main .v95-subject-grid .v95-subject :is(p,a,h3){color:#20211f!important}
-html body main .v95-subject-grid .v95-subject .v95-question{font-weight:600!important;margin:8px 0!important}
-html body main .v95-subject-grid .ux7-tile{min-height:0!important}
-.v95-meditation,.v95-collections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.v95-collections{margin-top:12px}
-.v95-elsewhere{margin:8px 0 12px!important;font-weight:600}
-html body main .v95-sector-section{background:#fff!important;color:#20211f!important;border-top:1px solid #deded9!important;padding:24px 0!important;margin:0!important}
-html body main .v95-sector-section .sda-v5-families{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important}
-html body main .v95-sector-section .sda-v5-family{background:#fff!important;border:1px solid #deded9!important;padding:12px!important;min-width:0}
-html body main .v95-sector-section :is(h2,h3,a,.sda-taxonomy-public-name){color:#20211f!important}
-html body.media-home main .v95-sector-section .sda-v5-family .sda-taxonomy-public-name{color:#20211f!important}
-html body.media-home main .v95-sector-section .sda-v5-family .sda-taxonomy-subtitle{color:#565952!important}
-html body main .v95-sector-section .sda-v5-label,html body main .v95-sector-section small{color:#565952!important}
-html body main .ux8-author{background:#fff!important;border:1px solid #deded9!important}
-html body main .ux8-section{padding:20px 0!important}
-html body main a:focus-visible,html body main summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
-@media(max-width:900px){html body main .ux7-selection .ux8-mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}html body main .ux7-selection .ux8-mosaic .ux8-card.ux7-lead{grid-column:1/-1!important;grid-row:auto;min-height:0!important}html body main .ux7-selection .ux8-mosaic .ux8-card:not(.ux7-lead){grid-column:span 1!important}html body main .v95-sector-section .sda-v5-families{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
-@media(max-width:560px){html body main .ux7-selection .ux8-mosaic,.v95-subject-grid,.v95-meditation,.v95-collections{grid-template-columns:1fr!important;gap:8px!important}html body main .ux7-selection .ux7-lead h3{font-size:clamp(28px,7vw,35px)!important}html body main .ux7-selection .ux7-lead .ux7-deck{font-size:14px!important}html body main .ux7-selection .ux8-card:not(.ux7-lead) :is(h3,blockquote){font-size:23px!important}html body main .v95-sector-section .sda-v5-families{grid-template-columns:1fr!important;gap:8px!important}html body main .v95-sector-section .sda-v5-family{padding:12px!important}html body main .ux8-section{padding:16px 0!important}}
+html body.v951-home{background:#fff!important;color:#20211f!important}
+html body.v951-home main.v951-main{box-sizing:border-box;width:min(100%,1200px)!important;margin:0 auto!important;padding:clamp(14px,3vw,34px)!important;color:#20211f!important;background:#fff!important}
+html body main.v951-main :is(section,article,div){min-width:0}
+html body main.v951-main .v951-intro{margin:0!important;padding:8px 0 16px!important;background:#fff!important;border:0!important}
+html body main.v951-main h1#home-title{font:700 clamp(34px,5.1vw,64px)/1.02 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.05em!important;margin:0 0 8px!important;max-width:920px;color:#20211f!important}
+html body main.v951-main .v951-intro p{font:400 clamp(14px,1.5vw,17px)/1.4 'IBM Plex Sans',Arial,sans-serif!important;max-width:760px;margin:6px 0!important;color:#333630!important}
+html body main.v951-main .v951-intro .v951-tagline{font-weight:650!important}
+html body main.v951-main .v951-section{padding:18px 0!important;margin:0!important;border-top:1px solid #deded9!important;background:#fff!important}
+html body main.v951-main h2{font:700 clamp(24px,3vw,34px)/1.1 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.035em!important;margin:0 0 10px!important;color:#20211f!important}
+.v951-heading{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+html body main.v951-main .v951-heading h2{margin:0!important}
+html body main.v951-main :is(.v951-heading a,.v951-small-link,.v951-subject-copy>a,.v951-news>a){font:600 13px/1.4 'IBM Plex Sans',Arial,sans-serif!important;color:#20211f!important;text-decoration:underline;text-underline-offset:3px}
+.v951-small-link{display:inline-block;margin-top:8px}
+html body main.v951-main .ux7-mosaic.ux8-mosaic{display:grid!important;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px!important;align-items:stretch}
+html body main.v951-main .ux8-mosaic>*{grid-column:span 4;min-width:0}
+html body main.v951-main .ux8-mosaic>.v951-lead{grid-column:span 8;grid-row:span 2}
+html body main.v951-main .v951-article{box-sizing:border-box;display:flex!important;flex-direction:column;justify-content:flex-start;gap:8px!important;margin:0!important;padding:14px!important;background:var(--v951-paper,#386458)!important;color:var(--v951-ink,#fff)!important;border:0!important;border-radius:0!important;min-height:0!important}
+.v951-article[data-ux-format="petit-entretien"]{--v951-paper:#e8dfd0;--v951-ink:#20211f}.v951-article[data-ux-format="grand-entretien-approfondi"]{--v951-paper:#283e58}.v951-article[data-ux-format="regard-croise"]{--v951-paper:#242522}
+html body main.v951-main .v951-article :is(p,h3,a,span,div){color:var(--v951-ink,#fff)!important}
+html body main.v951-main .v951-kicker{font:600 10px/1.35 'IBM Plex Mono',monospace!important;letter-spacing:.045em;text-transform:uppercase;margin:0!important}
+html body main.v951-main .v951-article h3{font:700 clamp(20px,2.1vw,29px)/1.14 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.027em!important;margin:0!important;overflow-wrap:anywhere}
+html body main.v951-main .v951-article h3 a{text-decoration:none!important}
+html body main.v951-main .v951-article h3 a:hover{text-decoration:underline!important}
+html body main.v951-main .v951-article.v951-lead{padding:clamp(16px,2.5vw,26px)!important}
+html body main.v951-main .v951-article.v951-lead h3{font-size:clamp(29px,4vw,47px)!important}
+html body main.v951-main .v951-deck{font:400 15px/1.4 'IBM Plex Sans',Arial,sans-serif!important;margin:0!important}
+.v951-byline{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:auto;padding-top:7px;border-top:1px solid currentColor;font:600 12px/1.35 'IBM Plex Sans',Arial,sans-serif}
+html body main.v951-main .pl83-card.v941-thought{background:#f1c74c!important;border:0!important;border-left:4px solid #20211f!important;max-width:none!important;margin:0!important;padding:12px 14px!important;gap:5px!important;min-height:0!important}
+html body main.v951-main .pl83-card.v941-thought blockquote{font:650 clamp(20px,2.3vw,28px)/1.22 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.025em}
+html body main.v951-main .pl83-card.v941-thought .pl83-byline{flex-wrap:wrap}
+html body main.v951-main .pl83-card.v941-thought .pl83-actions button{width:44px;height:44px}
+.v951-subject,.v951-cross{border:1px solid #deded9;border-left:4px solid #386458;padding:14px;display:grid;gap:10px}
+.v951-subject{grid-template-columns:1.15fr 1fr}
+html body main.v951-main :is(.v951-subject-copy,.v951-cross)>h3{font:700 clamp(24px,3vw,36px)/1.1 'Space Grotesk',sans-serif!important;margin:4px 0!important;letter-spacing:-.035em;color:#20211f!important}
+html body main.v951-main .v951-subject-copy p{font:400 14px/1.4 'IBM Plex Sans',Arial,sans-serif!important;margin:5px 0!important}
+html body main.v951-main .v951-subject-copy .v951-question{font-weight:650!important}
+.v951-subject-story{display:grid;gap:6px}
+.v951-cross-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+html body main.v951-main .v951-compact{gap:5px!important;padding:10px 12px!important}
+html body main.v951-main .v951-compact h3{font-size:clamp(18px,2vw,24px)!important}
+html body main.v951-main .v951-note{font:400 13px/1.4 'IBM Plex Sans',Arial,sans-serif!important;margin:4px 0 8px!important;color:#565952!important}
+.v951-books{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}
+html body main.v951-main a.v951-book{background:#f1c74c!important;border:0!important;border-left:5px solid #20211f!important;padding:10px 12px!important;gap:4px!important}
+html body main.v951-main a.v951-book .v951-book-mark{font:700 25px/1 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.08em}
+html body main.v951-main a.v951-book strong{font:650 clamp(17px,2vw,23px)/1.13 'Space Grotesk',Arial,sans-serif!important}
+html body main.v951-main a.v951-book :is(.v941-collection-meta,.v941-collection-cta){font-size:11px!important}
+.v951-more-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+html body main.v951-main .v951-more-list .v951-article{background:#fff!important;color:#20211f!important;border-left:5px solid var(--v951-paper,#386458)!important;border-bottom:1px solid #deded9!important;padding:9px 10px!important}
+html body main.v951-main .v951-more-list .v951-article :is(p,h3,a,span,div){color:#20211f!important}
+html body main.v951-main .v951-more-list .v951-byline{border:0;padding:0}
+.v951-families,.v951-authors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.v951-family,.v951-author{border:1px solid #deded9;padding:10px;display:block;min-width:0}
+html body main.v951-main .v951-family h3{font:650 17px/1.2 'Space Grotesk',Arial,sans-serif!important;color:#20211f!important;margin:0 0 4px!important}
+html body main.v951-main .v951-family p{font:400 13px/1.45 'IBM Plex Sans',Arial,sans-serif!important;color:#565952!important;margin:0!important}
+html body main.v951-main .v951-family a{color:#333630!important;text-decoration:underline;text-underline-offset:2px}
+html body main.v951-main .v951-author{display:flex!important;flex-direction:column;gap:4px;background:#fff!important;color:#20211f!important;text-decoration:none!important}
+html body main.v951-main .v951-author strong{font:650 17px/1.15 'Space Grotesk',sans-serif!important;color:#20211f!important}
+html body main.v951-main .v951-author span{font:400 13px/1.35 'IBM Plex Sans',sans-serif!important;color:#333630!important}
+html body main.v951-main .v951-author .v951-monogram{font:700 28px/1 'Space Grotesk',sans-serif!important;letter-spacing:-.055em;color:#386458!important}
+html body main.v951-main a:focus-visible,html body main.v951-main summary:focus-visible,html body main.v951-main button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:900px){html body main.v951-main .ux7-mosaic.ux8-mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}html body main.v951-main .ux8-mosaic>*{grid-column:span 1}html body main.v951-main .ux8-mosaic>.v951-lead{grid-column:1/-1;grid-row:auto}.v951-families,.v951-authors{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){html body main.v951-main .v951-section{padding:13px 0!important}.v951-heading{gap:4px;margin-bottom:7px}html body main.v951-main .v951-heading a{font-size:12px!important}html body main.v951-main .ux8-mosaic>.v941-thought{grid-column:1/-1}html body main.v951-main .v951-article:not(.v951-lead) h3{font-size:18px!important}html body main.v951-main .v951-article{padding:10px!important;gap:6px!important}.v951-subject{grid-template-columns:1fr;padding:10px;gap:8px}.v951-cross{padding:10px;gap:7px}.v951-books{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.v951-more-list{grid-template-columns:1fr;gap:4px}.v951-families,.v951-authors{gap:6px}.v951-family,.v951-author{padding:8px}.v951-cross-grid{gap:6px}.v951-byline{font-size:11px}}
 </style>

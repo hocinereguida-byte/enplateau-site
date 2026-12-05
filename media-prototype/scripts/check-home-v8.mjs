@@ -4,7 +4,9 @@ import {reserveHomeSources} from '../src/lib/home-uniqueness-v81.mjs';
 const html=fs.readFileSync('dist/media/index.html','utf8');
 const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]??'';
 assert(main,'Accueil absent');
-if(html.includes('name="sda-ux-revision" content="v9-paquet5"')){
+if(html.includes('name="sda-ux-revision" content="v9-paquet5.1"')){
+ await import('./check-home-v951.mjs');
+}else if(html.includes('name="sda-ux-revision" content="v9-paquet5"')){
  await import('./check-home-v9.mjs');
 }else{
 const cards=[...main.matchAll(/<article\b[^>]*data-ux8-feed="[^"]+"[^>]*>/g)].map(m=>{const attr=k=>m[0].match(new RegExp(k+'="([^"]*)"'))?.[1]??'';return {id:attr('data-ux8-feed'),format:attr('data-ux-format'),author:attr('data-author'),sector:attr('data-sector'),source:attr('data-source'),featured:m[0].includes('data-ux7-card="lead"')}});

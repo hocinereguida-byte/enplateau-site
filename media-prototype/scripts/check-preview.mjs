@@ -668,8 +668,9 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
   if(!html.includes('--sda-structure-font:')||!html.includes('font-family:var(--sda-structure-font)!important')||!html.includes('.reading header h1')||!html.includes('.article-literary *')||!html.includes('/media/articles/'))errors.push('UX typographie : protection ou règle absente '+page);
   if(!html.includes('press-wordmark')||!html.includes('font-family:'))errors.push('UX typographie : identité du média absente '+page);
  }
- if(!home.includes('flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:9px')||!home.includes('margin-top:0;text-align:left;font-size:13px'))errors.push('UX typographie : liens de sections mobiles non empilés.');
- for(const id of ['home-title','home-latest','home-cycles','home-conversations','home-angles'])if(!home.includes('id="'+id+'"'))errors.push('UX typographie : titre structurel manquant '+id);
+ const compact51=home.includes('name="sda-ux-revision" content="v9-paquet5.1"');
+ if(!compact51&&(!home.includes('flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:9px')||!home.includes('margin-top:0;text-align:left;font-size:13px')))errors.push('UX typographie : liens de sections mobiles non empilés.');
+ for(const id of ['home-title','home-latest','home-cycles','home-conversations',...(compact51?['home-more','home-elsewhere']:['home-angles'])])if(!home.includes('id="'+id+'"'))errors.push('UX typographie : titre structurel manquant '+id);
  }
 
 
@@ -714,9 +715,16 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  const conversationCount=(home.match(/class="sda-v5-conversation-card(?: v95-subject)?"/g)||[]).length;
  const numberCount=(home.match(/class="sda-v5-conversation-number"/g)||[]).length;
  const perspectiveCount=(home.match(/class="sda-v6-perspective-card"/g)||[]).length;
- if(conversationCount!==numberCount||conversationCount>6||conversationCount===0)errors.push('UX contemporain : numérotation des conversations incorrecte.');
- if(perspectiveCount!==8||(home.match(/class="sda-v6-perspective-top"/g)||[]).length!==8||(home.match(/data-perspective-domain="[^"]+"/g)||[]).length!==8)errors.push('UX contemporain : huit perspectives attendues.');
- if(!home.includes('grid-template-columns:repeat(2,minmax(0,1fr));gap:8px')||!home.includes('--sda-structure-weight:500'))errors.push('UX contemporain : niveaux typographiques ou grille mobile absents.');
+ const compact51=home.includes('name="sda-ux-revision" content="v9-paquet5.1"');
+ if(compact51){
+  if((home.match(/data-home-subject="[^"]+"/g)||[]).length!==1||numberCount!==0||perspectiveCount!==0)errors.push('UX 5.1 : sujet unique sans numérotation et perspectives dans le menu.');
+  if((home.match(/class="press-perspective-link"/g)||[]).length!==8)errors.push('UX 5.1 : accès aux huit perspectives absent du menu.');
+ }else{
+  if(conversationCount!==numberCount||conversationCount>6||conversationCount===0)errors.push('UX contemporain : numérotation des conversations incorrecte.');
+  if(perspectiveCount!==8||(home.match(/class="sda-v6-perspective-top"/g)||[]).length!==8||(home.match(/data-perspective-domain="[^"]+"/g)||[]).length!==8)errors.push('UX contemporain : huit perspectives attendues.');
+  if(!home.includes('grid-template-columns:repeat(2,minmax(0,1fr));gap:8px'))errors.push('UX contemporain : grille mobile absente.');
+ }
+ if(!home.includes('--sda-structure-weight:500'))errors.push('UX contemporain : niveaux typographiques absents.');
  for(const name of ['Tout est sous contrôle','Les comptes sont bons','Dans les clous','Sur le papier, ça marche','La solution cherche son problème','L’humain, bien entendu','On a de la marge','Tout le monde a été consulté'])if(!home.includes(name))errors.push('UX contemporain : libellé de perspective absent '+name);
  }
 
