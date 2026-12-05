@@ -1,0 +1,25 @@
+name: V9.0 - paquet 3E.2c relations matricielles
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'media-prototype/src/lib/matrix-thought-relations.mjs'
+      - 'media-prototype/scripts/check-matrix-thought-relations.mjs'
+      - '.github/workflows/ux-v9-paquet3e2c-matrix.yml'
+permissions:
+  contents: read
+jobs:
+  matrix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Tests unitaires ciblés 3E.2c
+        run: node --test scripts/check-matrix-thought-relations.mjs

@@ -29,6 +29,7 @@ export const relationTypes=freeze({
  article_cycle_associe:spec('transversale','article','cycle','cycle_associe','article_associe'),
  article_angle_secondaire:spec('transversale','article','angle','angle_secondaire','article_associe',{fromFormats:fiction}),
  pensee_angle_secondaire:spec('transversale','thought','angle','angle_secondaire','pensee_associee'),
+ recueil_angle_secondaire:spec('transversale','collection','angle','angle_secondaire','recueil_associe'),
  pensee_perspective_secondaire:spec('transversale','thought','perspective','perspective_associee','pensee_associee'),
  pensee_cycle_associe:spec('transversale','thought','cycle','cycle_associe','pensee_associee'),
  article_article_transversal:spec('transversale','article','article','rapprochement','rapprochement',{symmetric:true}),
