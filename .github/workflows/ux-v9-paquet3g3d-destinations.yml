@@ -1,0 +1,25 @@
+name: V9.0 - paquet 3G.3d résolution des destinations
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'media-prototype/src/lib/destination-resolver.mjs'
+      - 'media-prototype/scripts/check-destination-resolver.mjs'
+      - '.github/workflows/ux-v9-paquet3g3d-destinations.yml'
+permissions:
+  contents: read
+jobs:
+  destinations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Tests ciblés 3G.3d et non-régression 2D, 3D
+        run: node --test --test-concurrency=1 scripts/check-destination-resolver.mjs scripts/check-subject-routes.mjs scripts/check-collection-registry.mjs
