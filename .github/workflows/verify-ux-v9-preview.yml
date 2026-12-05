@@ -28,7 +28,7 @@ jobs:
               for path in /media/conversations/ /media/cycles/industrie/ /media/cycles/immobilier/ /media/cycles/industrie/contextes/CST/ /media/cycles/agriculture/conversations/C1/; do
                 page=$(mktemp)
                 curl -fsS --max-time 15 "$PREVIEW_URL$path?check=$EXPECTED_SHA" -o "$page"
-                grep -Fq 'sda-contextual-revision" content="v9-paquet4"' "$page"
+                grep -Fq 'sda-ux-revision" content="v9-paquet4.1"' "$page"
                 grep -Fq 'name="robots" content="noindex,nofollow"' "$page"
                 rm -f "$page"
                 echo "OK $PREVIEW_URL$path"
