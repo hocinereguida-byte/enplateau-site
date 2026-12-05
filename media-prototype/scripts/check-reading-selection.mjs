@@ -95,8 +95,8 @@ test('83 candidates : aucun rapprochement ajouté et qualifications intactes',()
 const url=x=>'https://example.invalid/'+x;
 const angleId='FIX-C1-U1-01';
 const data={cycle:'fixture',conversation:'C1',contexte:'U1',unite_programmation:'FIX-C1-U1',perspective_principale:'finance-investissement',reference_angle:angleId,angle:'Question synthétique',published:true};
-const make=(id,format)=>({id:'fixture/'+id,data:{...data,format:format==='sur-le-terrain'?'chronique':'entretien',traitement_editorial:format,code_editorial:'FIX-'+id,source_document_url:url(id),source_document_version:'TEST-1',validation_document_url:url(id+'-visa')}});
-const story=make('histoire','sur-le-terrain'),deep=make('decryptage','grand-entretien-approfondi');
+const makePairArticle=(id,format)=>({id:'fixture/'+id,data:{...data,format:format==='sur-le-terrain'?'chronique':'entretien',traitement_editorial:format,code_editorial:'FIX-'+id,source_document_url:url(id),source_document_version:'TEST-1',validation_document_url:url(id+'-visa')}});
+const story=makePairArticle('histoire','sur-le-terrain'),deep=makePairArticle('decryptage','grand-entretien-approfondi');
 const angle={...data,id:angleId,statut:'valide',question_editoriale:data.angle,traitement_local:'sur-le-terrain',reference_validation:url('angle-visa'),articles:{terrain:story.id,approfondissement:deep.id}};
 const fixture={schema:1,angles:[angle],rattachements_a_valider:[]};
 const doc=a=>Object.fromEntries(['source_document_url','source_document_version','validation_document_url'].map(k=>[k,a.data[k]]));
