@@ -30,13 +30,15 @@ jobs:
         run: |
           npm install --no-save --package-lock=false --no-audit --no-fund playwright
           npx playwright install chromium --with-deps
-      - name: Recette V9.0 — ciblée ordinateur ou intégrale
+      - name: Recette V9.0 — ciblée ordinateur, mobile ou intégrale
         if: ${{ !cancelled() && hashFiles('media-prototype/dist/media/index.html') != '' }}
         env:
-          RECEIPT_SCOPE: ${{ contains(github.event.head_commit.message, 'paquet 1E.1') && 'desktop' || 'all' }}
+          RECEIPT_SCOPE: ${{ contains(github.event.head_commit.message, 'paquet 1E.1') && 'desktop' || contains(github.event.head_commit.message, 'paquet 1E.2') && 'mobile' || 'all' }}
         run: |
           if [ "$RECEIPT_SCOPE" = desktop ]; then
             node scripts/check-v9-paquet1-desktop.mjs
+          elif [ "$RECEIPT_SCOPE" = mobile ]; then
+            node scripts/check-v9-paquet1-mobile.mjs
           else
             node scripts/check-v9-paquet1-browser.mjs
           fi
