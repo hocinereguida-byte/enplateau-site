@@ -711,7 +711,7 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
 
  if(!/--sda-display-font\s*:\s*['"]?Space Grotesk\b/i.test(css))errors.push('UX contemporain : variable de police d’affichage absente.');
  if(!wordmarkRules.some(rule=>/text-transform\s*:\s*lowercase\b/i.test(rule)&&/font-family\s*:\s*['"]?Space Grotesk\b/i.test(rule)))errors.push('UX contemporain : logotype Space Grotesk en minuscules absent.');
- const conversationCount=(home.match(/class="sda-v5-conversation-card"/g)||[]).length;
+ const conversationCount=(home.match(/class="sda-v5-conversation-card(?: v95-subject)?"/g)||[]).length;
  const numberCount=(home.match(/class="sda-v5-conversation-number"/g)||[]).length;
  const perspectiveCount=(home.match(/class="sda-v6-perspective-card"/g)||[]).length;
  if(conversationCount!==numberCount||conversationCount>6||conversationCount===0)errors.push('UX contemporain : numérotation des conversations incorrecte.');

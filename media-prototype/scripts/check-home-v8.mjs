@@ -4,6 +4,9 @@ import {reserveHomeSources} from '../src/lib/home-uniqueness-v81.mjs';
 const html=fs.readFileSync('dist/media/index.html','utf8');
 const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]??'';
 assert(main,'Accueil absent');
+if(html.includes('name="sda-ux-revision" content="v9-paquet5"')){
+ await import('./check-home-v9.mjs');
+}else{
 const cards=[...main.matchAll(/<article\b[^>]*data-ux8-feed="[^"]+"[^>]*>/g)].map(m=>{const attr=k=>m[0].match(new RegExp(k+'="([^"]*)"'))?.[1]??'';return {id:attr('data-ux8-feed'),format:attr('data-ux-format'),author:attr('data-author'),sector:attr('data-sector'),source:attr('data-source'),featured:m[0].includes('data-ux7-card="lead"')}});
 assert.equal(cards.length,12,'Douze cartes dans la une');
 assert.equal(new Set(cards.map(x=>x.id)).size,cards.length,'Doublon dans la une');
@@ -70,3 +73,5 @@ console.log('V8.1 : unicité des articles, Punchlines, recueils et origines sur 
  assert.equal(new Set(quoteCards.map(m=>m[0].match(/\sid="(p\d+)"/)?.[1])).size,4,'Identifiants des Punchlines non uniques');
  assert(html.includes('id="pl83-toast"'),'Actions partagées absentes');
  console.log('Accueil : quatre cartes Punchline communes, extensions et actions vérifiées ; sélection et unicité conservées.');
+
+}

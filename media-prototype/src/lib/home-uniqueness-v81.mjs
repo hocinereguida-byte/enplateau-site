@@ -1,17 +1,18 @@
 import { selectHomeArticles } from './home-selection.mjs';
 import { rotatePunchlines } from './punchline-rotation.mjs';
+import {homeEdition} from './home-edition-config.mjs';
 
 // V8.1 : un contenu et une famille d'origine par accueil.
 // Exception : le dossier thématique réunit volontairement trois formats d'une même source.
-export const thematicSource='ess/cmd-naf-08-ess-c2-u1-blanchisserie';
-export const thematicQuoteKey='Oscar Sansfroid|V1.2|R09';
+export const thematicSource=homeEdition.sourceId;
+export const thematicQuoteKey=homeEdition.preferredThoughtKey;
 
-export function reserveHomeSources(articles,punchlines){
+export function reserveHomeSources(articles,punchlines,{source=thematicSource,quoteKey=thematicQuoteKey,allowAlternative=false}={}){
  const eligibleIds=new Set(articles.map(a=>a.id));
  const validQuotes=punchlines.filter(p=>eligibleIds.has(p.articleId));
  const sourceIds=[...new Set(validQuotes.map(p=>p.articleId))];
- const thematicQuote=validQuotes.find(p=>p.articleId===thematicSource&&p.key===thematicQuoteKey);
- const themeId=thematicQuote?thematicSource:null;
+ const thematicQuote=validQuotes.find(p=>p.articleId===source&&p.key===quoteKey)??(allowAlternative?validQuotes.find(p=>p.articleId===source):undefined);
+ const themeId=thematicQuote?source:null;
  const reserved=new Set(themeId?[themeId]:[]);
  const remaining=sourceIds.filter(id=>!reserved.has(id));
  // Garder jusqu'à trois places pour les Punchlines de la une ; 2 recueils avec le stock actuel.
@@ -29,10 +30,10 @@ export function reserveHomeSources(articles,punchlines){
  return {themeId,thematicQuote,collectionIds,homePunchlines,reserved};
 }
 
-export function planHomeV81(articles,punchlines){
+export function planHomeV81(articles,punchlines,options){
  // Ne réserver que des origines réellement admissibles, sans modifier le registre de figeage.
  const {eligible}=selectHomeArticles(articles);
- const reservations=reserveHomeSources(eligible,punchlines);
+ const reservations=reserveHomeSources(eligible,punchlines,options);
  const {featured,latest}=selectHomeArticles(eligible.filter(a=>!reservations.reserved.has(a.id)));
  return {...reservations,featured,latest,eligible};
 }

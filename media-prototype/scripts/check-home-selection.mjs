@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { planHomeV81 } from '../src/lib/home-uniqueness-v81.mjs';
+import {historicalHomeFixture} from './fixtures/home-v9.mjs';
 import { finalManuscripts } from '../src/lib/home-final-manuscripts.mjs';
 import { matchesFinal,homeRevision } from '../src/lib/home-selection.mjs';
 
@@ -27,10 +28,10 @@ for(const entry of finalManuscripts){
  articles.push(article);
 }
 const corpus=JSON.parse(fs.readFileSync('../content/punchlines/preprod.json','utf8')).items;
-const plan=planHomeV81(articles,corpus);
+const html=fs.readFileSync(process.argv[2]??'dist/media/index.html','utf8');
+const plan=html.includes('name="sda-ux-revision" content="v9-paquet5"')?historicalHomeFixture(articles).plan:planHomeV81(articles,corpus);
 const {featured,latest}=plan;
 const selected=[featured,...latest].filter(Boolean);
-const html=fs.readFileSync(process.argv[2]??'dist/media/index.html','utf8');
 assert(html.includes('name="sda-home-selection" content="'+homeRevision+'"'),'Révision accueil absente');
 const rendered=[...html.matchAll(/<a\b[^>]*data-home-selection="(featured|latest)"[^>]*href="\/media\/articles\/([^"]+)\/"[^>]*>/g)].map(m=>({type:m[1],id:m[2]}));
 const expected=selected.map((a,i)=>({type:i===0?'featured':'latest',id:a.id}));
