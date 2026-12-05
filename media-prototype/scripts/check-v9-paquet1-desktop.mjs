@@ -30,13 +30,24 @@ try {
           assert.equal(await panel.count(),1);
           await panel.waitFor({state:'visible'});
           const box=await panel.boundingBox();
-          const rect=await panel.evaluate(el=>({clientWidth:el.clientWidth,scrollWidth:el.scrollWidth,viewport:innerWidth,offsetParent:el.offsetParent?.id||el.offsetParent?.className||null}));
+          const rect=await panel.evaluate(el=>{
+            const header=document.getElementById('press-site-header').getBoundingClientRect();
+            const groups=el.querySelector('.press-cycle-groups');
+            return {clientWidth:el.clientWidth,scrollWidth:el.scrollWidth,viewport:innerWidth,offsetParent:el.offsetParent?.id||el.offsetParent?.className||null,headerCenter:header.left+header.width/2,navPosition:getComputedStyle(document.getElementById('press-main-navigation')).position,columns:groups?getComputedStyle(groups).gridTemplateColumns:null};
+          });
           measurements.push({route,name,box,...rect});
           if(route==='/media/')await page.screenshot({path:'recette-v9/menu-'+width+'-'+i+'.png'});
           assert(box&&box.x>=-1&&box.x+box.width<=width+1,'Menu déborde '+JSON.stringify(box));
           assert(rect.scrollWidth<=rect.clientWidth+1,'Débordement interne '+JSON.stringify(rect));
           assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Débordement de page');
           if(i===1){
+            const expectedWidth=Math.min(980,width-64);
+            assert(Math.abs(box.width-expectedWidth)<=2,'Largeur Explorer incorrecte : '+box.width+' attendue '+expectedWidth);
+            assert(Math.abs(box.x+box.width/2-rect.headerCenter)<=2,'Explorer non centré sur le header '+JSON.stringify({box,rect}));
+            assert.equal(rect.offsetParent,'press-site-header','Référentiel de positionnement Explorer incorrect');
+            assert.equal(rect.navPosition,'static','Barre de navigation encore positionnée');
+            const columns=rect.columns?.split(/\s+/).map(parseFloat)??[];
+            assert(columns.length===3&&columns.every(w=>w>=180),'Colonnes sectorielles trop étroites '+rect.columns);
             const family=panel.locator('.press-cycle-family').first();
             await family.locator('summary').click();
             assert(await family.evaluate(el=>el.open),'Famille non ouverte');
