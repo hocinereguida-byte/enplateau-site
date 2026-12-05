@@ -19,8 +19,17 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
+      - name: Recette 2F — 39 tests des contrats 2A à 2E
+        if: ${{ contains(github.event.head_commit.message, '[SDA-2F]') }}
+        run: |
+          set -o pipefail
+          mkdir -p recette-v9/model
+          node --test scripts/check-subject-identity.mjs scripts/check-subject-registry.mjs scripts/check-subject-resolution.mjs scripts/check-subject-routes.mjs scripts/check-subject-selection.mjs | tee recette-v9/model/tests-tap.txt
       - name: Compilation et contrôles historiques
         run: npm run build
+      - name: Recette 2F — intégrité et routes compilées
+        if: ${{ !cancelled() && contains(github.event.head_commit.message, '[SDA-2F]') && hashFiles('media-prototype/dist/media/index.html') != '' }}
+        run: node scripts/check-v9-paquet2-final.mjs
       - name: Recette statique complémentaire
         if: ${{ !cancelled() && hashFiles('media-prototype/dist/media/index.html') != '' }}
         run: |
