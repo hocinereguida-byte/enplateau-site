@@ -4,6 +4,7 @@ import {test} from 'node:test';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {relationId,defineRelation} from '../src/lib/editorial-relations.mjs';
+import {ownerCycleFromPublicAlias} from '../src/lib/subject-identity.mjs';
 const read=p=>fs.readFileSync(new URL('../../'+p,import.meta.url),'utf8');
 const d=JSON.parse(read('content/programmation/compatibilite-rattachements-transversaux-v90.json'));
 const source=JSON.parse(d.source.snapshot_utf8);
@@ -26,16 +27,23 @@ test('83 correspondances exactes : 60 perspectives et 23 cycles',()=>{
  assert.equal(rows.length,83);assert.equal(d.relations.length,83);
  assert.deepEqual(d.counts,{articles:35,article_perspective_secondaire:60,article_cycle_associe:23,total:83});
  for(const type of ['article_perspective_secondaire','article_cycle_associe'])assert.equal(d.relations.filter(r=>r.type===type).length,d.counts[type]);
- assert.deepEqual(d.relations.map(r=>({type:r.type,from:r.from,to:r.to,motif:r.provenance.motif,repere:r.provenance.repere})),rows);
+ assert.deepEqual(d.relations.map(r=>({type:r.type,from:r.from,to:r.sourceTarget,motif:r.provenance.motif,repere:r.provenance.repere})),rows);
 });
 test('identités permanentes 3A, aucun doublon ni substitution de cible',()=>{
  const ids=new Set();
  for(const r of d.relations){
   assert.equal(r.id,relationId(r.type,r.from,r.to));
   assert(!ids.has(r.id));ids.add(r.id);
-  assert.deepEqual(defineRelation(r),{...r,family:'transversale'});
+  const {sourceTarget,...canonical}=r;
+  assert.equal(r.to.kind,sourceTarget.kind);
+  assert.equal(r.to.id,sourceTarget.kind==='cycle'?ownerCycleFromPublicAlias(sourceTarget.id):sourceTarget.id);
+  assert.deepEqual(defineRelation(canonical),{...canonical,family:'transversale'});
  }
  assert.equal(ids.size,83);
+ const aliases=d.relations.filter(r=>r.to.id!==r.sourceTarget.id);
+ assert.equal(aliases.length,3);
+ assert(aliases.every(r=>r.sourceTarget.id==='numerique'&&r.to.id==='numerique-telecom'&&r.to.kind==='cycle'));
+ assert.deepEqual(d.source.alias_mapping,{numerique:'numerique-telecom',authority:'media-prototype/src/lib/subject-identity.mjs#ownerCycleFromPublicAlias'});
 });
 test('35 articles V9 concordants, deux regards croisés sans association',()=>{
  const ids=subjects.sujets.flatMap(s=>[...s.contributions.map(c=>c.article_id),...(s.cloture.analysis_id?[s.cloture.analysis_id]:[])]);

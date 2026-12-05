@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "V9.0-3F.2a",
   "usage": "correspondance_technique_sans_activation",
-  "doctrine": "Reprise exacte des associations historiques de la PR 74. Aucun visa, aucune nouvelle association, aucune intégration publique. Statut candidate explicitement conservé au sens V9, le registre source ne comportant pas de statut individuel.",
+  "doctrine": "Reprise exacte des associations historiques de la PR 74. Aucun visa, aucune nouvelle association, aucune intégration publique. Statut candidate explicitement conservé au sens V9, le registre source ne comportant pas de statut individuel. Les identifiants historiques des destinations sont conservés dans sourceTarget ; to porte l'identité canonique 2A/3A. L'alias public numerique correspond uniquement à numerique-telecom.",
   "source": {
     "pull_request": 74,
     "url": "https://github.com/hocinereguida-byte/enplateau-site/pull/74",
@@ -16,7 +16,11 @@
     "doctrine_blob_git": "7c4d50a66e651a35c1d4c033ac31d1404c00edde",
     "source_status_field": null,
     "status_mapping": "candidate — aucune validation individuelle déduite",
-    "snapshot_utf8": "{\n  \"schema\": 1,\n  \"date\": \"2026-12-01\",\n  \"doctrine\": \"Association de navigation documentée ; ne remplace ni le cycle propriétaire ni la perspective principale ni le visa d'angle. Les Regards croisés restent transversaux.\",\n  \"articles\": [\n    {\n      \"id\": \"services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Acquisition de compétences locales et transfert de savoir-faire.\",\n        \"finance-investissement\": \"Contribution sacrifiée à court terme pour développer une offre.\"\n      },\n      \"cycles\": {\n        \"internationalisation\": \"Adaptation et pilotage d’une campagne sur le marché chinois.\"\n      }\n    },\n    {\n      \"id\": \"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\n      \"perspectives\": {\n        \"territoires-politiques-publiques\": \"Accessibilité des services dans les hameaux et arbitrage entre communes.\",\n        \"operations-organisation\": \"Dimensionnement des lignes, réservations et tournées.\"\n      },\n      \"cycles\": {\n        \"action-publique\": \"Décision intercommunale sur le niveau de service public.\"\n      }\n    },\n    {\n      \"id\": \"energie/ene-c5-e02-alain-chossadouille\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Répartition des coûts fixes et modèle de rémunération.\",\n        \"energie-ressources\": \"Baisse des consommations de chaleur et adaptation du réseau.\"\n      },\n      \"cycles\": {\n        \"immobilier\": \"Effet de l’isolation des immeubles sur les charges et le réseau de chaleur.\"\n      }\n    },\n    {\n      \"id\": \"recherche-innovation/cmd-naf-17\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Financement par étapes et préservation de la trésorerie.\",\n        \"technologie-innovation\": \"Critères expérimentaux de poursuite d’une molécule.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"numerique-telecom/cmd-naf-16\",\n      \"perspectives\": {\n        \"technologie-innovation\": \"Limites de l’automatisation et organisation du transfert humain.\",\n        \"ressources-humaines-competences\": \"Réaffectation des conseillers aux demandes complexes.\"\n      },\n      \"cycles\": {\n        \"services-entreprises\": \"Organisation d’une prestation de relation client externalisée.\"\n      }\n    },\n    {\n      \"id\": \"culture-medias/cmd-naf-15\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Révision du modèle de partage de la valeur et des promotions.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"action-publique/cmd-naf-14\",\n      \"perspectives\": {\n        \"territoires-politiques-publiques\": \"Évaluation de l’accès aux services publics et effets réels pour les habitants.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"emploi-travail/cmd-naf-13\",\n      \"perspectives\": {\n        \"territoires-politiques-publiques\": \"Utilité de l’accompagnement et effets des indicateurs de politique d’insertion.\",\n        \"strategie-gouvernance\": \"Préserver la mission malgré les incitations financières.\"\n      },\n      \"cycles\": {\n        \"ess\": \"Viabilité et mission sociale d’une association d’insertion.\"\n      }\n    },\n    {\n      \"id\": \"education-formation/cmd-naf-12\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Suppression de tâches inutiles et réallocation des heures pédagogiques.\",\n        \"technologie-innovation\": \"Comparaison de l’automatisation par IA avec la simplification du travail.\"\n      },\n      \"cycles\": {\n        \"numerique\": \"Arbitrage entre automatisation documentaire et simplification des processus.\"\n      }\n    },\n    {\n      \"id\": \"social-medicosocial/cmd-naf-11\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Pénurie de professionnels qualifiés et capacité réelle d’accueil.\",\n        \"territoires-politiques-publiques\": \"Choix entre places en établissement et accompagnement local.\"\n      },\n      \"cycles\": {\n        \"emploi-travail\": \"Recrutement de professionnels qualifiés et tension sur les effectifs.\"\n      }\n    },\n    {\n      \"id\": \"sante/cmd-naf-10\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Disponibilité des intervenants et temps de coordination.\",\n        \"territoires-politiques-publiques\": \"Coordination territoriale entre hôpital, domicile et structures d’accueil.\"\n      },\n      \"cycles\": {\n        \"social-medicosocial\": \"Aide à domicile et solutions d’accueil après hospitalisation.\"\n      }\n    },\n    {\n      \"id\": \"internationalisation/cmd-naf-09\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coûts de qualification, stocks et risques de rupture.\",\n        \"strategie-gouvernance\": \"Dépendance stratégique et diversification du fournisseur critique.\"\n      },\n      \"cycles\": {\n        \"industrie\": \"Sécurisation des composants et continuité de la fabrication.\"\n      }\n    },\n    {\n      \"id\": \"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Contribution aux charges communes et résultat après fermeture.\",\n        \"ressources-humaines-competences\": \"Maintien des postes et de l’accompagnement des salariés.\"\n      },\n      \"cycles\": {\n        \"emploi-travail\": \"Préservation des parcours de salariés en insertion.\"\n      }\n    },\n    {\n      \"id\": \"banque-financement/ban-c2-u1-fin-01-etienne-valbrun\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Délai d’instruction et traitement des demandes de crédit urgentes.\",\n        \"strategie-gouvernance\": \"Arbitrage du risque de crédit et continuité du client.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"tourisme/tou-c2-u1-fin-01-marianne-delmas\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Fermeture d’étages et réorganisation du ménage.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"commerce/com-c3-u2-fin-01-chronique\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Politique promotionnelle et fidélisation sans dépendance aux remises.\",\n        \"operations-organisation\": \"Gestion des invendus et achats de la prochaine collection.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"eau-ressources/eau-c1-u1-str-01-chronique\",\n      \"perspectives\": {\n        \"energie-ressources\": \"Répartition d’une ressource physique rare entre usages concurrents.\",\n        \"territoires-politiques-publiques\": \"Arbitrage collectif entre habitants, producteurs et services publics.\"\n      },\n      \"cycles\": {\n        \"agriculture\": \"Restrictions d’irrigation et conséquences sur les cultures.\",\n        \"action-publique\": \"Concertation municipale et allocation de l’eau potable.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-01-brouillon\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Marge des commandes et coût des ventes non rentables.\",\n        \"ressources-humaines-competences\": \"Primes commerciales et objectifs individuels de performance.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-02-brouillon\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Responsabilité du directeur dans l’autorisation d’arrêt.\",\n        \"finance-investissement\": \"Coût des rebuts et des retards comparé au coût de réparation.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-03-brouillon\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Savoir-faire des opérateurs et évolution des rôles.\",\n        \"operations-organisation\": \"Diagnostic des causes du retard avant automatisation.\"\n      },\n      \"cycles\": {\n        \"numerique\": \"Robotisation et IA confrontées au travail réel.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-04-brouillon\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Organisation du temps de formation en production.\",\n        \"strategie-gouvernance\": \"Dépendance à un expert et responsabilité du management.\"\n      },\n      \"cycles\": {\n        \"emploi-travail\": \"Recrutement, formation et autonomie des nouveaux salariés.\",\n        \"education-formation\": \"Transmission des compétences et validation des apprentissages en situation.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-05-brouillon\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Approvisionnement du métal et calendrier de production.\"\n      },\n      \"cycles\": {\n        \"banque-financement\": \"Financement du besoin de fonds de roulement lié au contrat.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-06-alain\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Choix de renoncer à un investissement malgré le prix d’achat.\"\n      },\n      \"cycles\": {\n        \"tourisme\": \"Viabilité économique de l’exploitation hôtelière envisagée.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-02-thomas\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coût de transformation et rendement des surfaces.\",\n        \"droit-regulation\": \"Autorisations nécessaires et contraintes du changement d’usage.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-07-patrick\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Charges communes, loyers et viabilité du projet.\",\n        \"operations-organisation\": \"Organisation des animations et des services collectifs.\"\n      },\n      \"cycles\": {\n        \"commerce\": \"Coopération des commerçants et conditions de fonctionnement de la galerie.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-04-karim\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Indemnisation et coût de libération des locaux.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-05-caserne\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coût du projet et arbitrage sur les investissements publics.\",\n        \"strategie-gouvernance\": \"Choix des usages et redimensionnement de la reconversion.\"\n      },\n      \"cycles\": {\n        \"culture-medias\": \"Programmation culturelle confrontée aux usages des habitants.\",\n        \"action-publique\": \"Choix municipal d’équipement et allocation des moyens.\"\n      }\n    },\n    {\n      \"id\": \"agriculture/agr-c1-a02-chronique-vergers\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Trésorerie et financement du renouvellement progressif des vergers.\",\n        \"operations-organisation\": \"Choix des surfaces et calendrier de renouvellement.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"agriculture/agr-c1-b01-maraichage\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Capacités de récolte, conditionnement et livraisons concurrentes.\",\n        \"droit-regulation\": \"Engagements de livraison et pénalités contractuelles.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"agriculture/agr-c1-b04-cereales\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coût des débouchés et conséquences d’une collecte saturée.\",\n        \"energie-ressources\": \"Conservation du grain, humidité et capacités de séchage.\"\n      },\n      \"cycles\": {\n        \"mobilites\": \"Disponibilité des camions et des créneaux de collecte.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c4-rss-04-philippe-lardelaguere\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Choix de maintenir, moderniser ou redéployer un site.\",\n        \"energie-ressources\": \"Accès à l’énergie, aux infrastructures et ressources territoriales.\"\n      },\n      \"cycles\": {\n        \"action-publique\": \"Leviers des collectivités et conditions du soutien aux sites.\"\n      }\n    },\n    {\n      \"id\": \"culture-medias/cul-c5-u2-fin-01-caroline-guicheton\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Arbitrage entre recettes, accès des publics et fidélité.\",\n        \"technologie-innovation\": \"Outils de prévision, billetterie et tarification dynamique.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Maîtrise des dépendances et capacité de changement de prestataire.\",\n        \"droit-regulation\": \"Contrats, accès aux données et conditions de réversibilité.\"\n      },\n      \"cycles\": {\n        \"numerique\": \"Architecture de réservation, interopérabilité et dépendance logicielle.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-regard-01\",\n      \"perspectives\": {},\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-regard-croise-01-brouillon\",\n      \"perspectives\": {},\n      \"cycles\": {}\n    }\n  ]\n}\n"
+    "snapshot_utf8": "{\n  \"schema\": 1,\n  \"date\": \"2026-12-01\",\n  \"doctrine\": \"Association de navigation documentée ; ne remplace ni le cycle propriétaire ni la perspective principale ni le visa d'angle. Les Regards croisés restent transversaux.\",\n  \"articles\": [\n    {\n      \"id\": \"services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Acquisition de compétences locales et transfert de savoir-faire.\",\n        \"finance-investissement\": \"Contribution sacrifiée à court terme pour développer une offre.\"\n      },\n      \"cycles\": {\n        \"internationalisation\": \"Adaptation et pilotage d’une campagne sur le marché chinois.\"\n      }\n    },\n    {\n      \"id\": \"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\n      \"perspectives\": {\n        \"territoires-politiques-publiques\": \"Accessibilité des services dans les hameaux et arbitrage entre communes.\",\n        \"operations-organisation\": \"Dimensionnement des lignes, réservations et tournées.\"\n      },\n      \"cycles\": {\n        \"action-publique\": \"Décision intercommunale sur le niveau de service public.\"\n      }\n    },\n    {\n      \"id\": \"energie/ene-c5-e02-alain-chossadouille\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Répartition des coûts fixes et modèle de rémunération.\",\n        \"energie-ressources\": \"Baisse des consommations de chaleur et adaptation du réseau.\"\n      },\n      \"cycles\": {\n        \"immobilier\": \"Effet de l’isolation des immeubles sur les charges et le réseau de chaleur.\"\n      }\n    },\n    {\n      \"id\": \"recherche-innovation/cmd-naf-17\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Financement par étapes et préservation de la trésorerie.\",\n        \"technologie-innovation\": \"Critères expérimentaux de poursuite d’une molécule.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"numerique-telecom/cmd-naf-16\",\n      \"perspectives\": {\n        \"technologie-innovation\": \"Limites de l’automatisation et organisation du transfert humain.\",\n        \"ressources-humaines-competences\": \"Réaffectation des conseillers aux demandes complexes.\"\n      },\n      \"cycles\": {\n        \"services-entreprises\": \"Organisation d’une prestation de relation client externalisée.\"\n      }\n    },\n    {\n      \"id\": \"culture-medias/cmd-naf-15\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Révision du modèle de partage de la valeur et des promotions.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"action-publique/cmd-naf-14\",\n      \"perspectives\": {\n        \"territoires-politiques-publiques\": \"Évaluation de l’accès aux services publics et effets réels pour les habitants.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"emploi-travail/cmd-naf-13\",\n      \"perspectives\": {\n        \"territoires-politiques-publiques\": \"Utilité de l’accompagnement et effets des indicateurs de politique d’insertion.\",\n        \"strategie-gouvernance\": \"Préserver la mission malgré les incitations financières.\"\n      },\n      \"cycles\": {\n        \"ess\": \"Viabilité et mission sociale d’une association d’insertion.\"\n      }\n    },\n    {\n      \"id\": \"education-formation/cmd-naf-12\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Suppression de tâches inutiles et réallocation des heures pédagogiques.\",\n        \"technologie-innovation\": \"Comparaison de l’automatisation par IA avec la simplification du travail.\"\n      },\n      \"cycles\": {\n        \"numerique\": \"Arbitrage entre automatisation documentaire et simplification des processus.\"\n      }\n    },\n    {\n      \"id\": \"social-medicosocial/cmd-naf-11\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Pénurie de professionnels qualifiés et capacité réelle d’accueil.\",\n        \"territoires-politiques-publiques\": \"Choix entre places en établissement et accompagnement local.\"\n      },\n      \"cycles\": {\n        \"emploi-travail\": \"Recrutement de professionnels qualifiés et tension sur les effectifs.\"\n      }\n    },\n    {\n      \"id\": \"sante/cmd-naf-10\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Disponibilité des intervenants et temps de coordination.\",\n        \"territoires-politiques-publiques\": \"Coordination territoriale entre hôpital, domicile et structures d’accueil.\"\n      },\n      \"cycles\": {\n        \"social-medicosocial\": \"Aide à domicile et solutions d’accueil après hospitalisation.\"\n      }\n    },\n    {\n      \"id\": \"internationalisation/cmd-naf-09\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coûts de qualification, stocks et risques de rupture.\",\n        \"strategie-gouvernance\": \"Dépendance stratégique et diversification du fournisseur critique.\"\n      },\n      \"cycles\": {\n        \"industrie\": \"Sécurisation des composants et continuité de la fabrication.\"\n      }\n    },\n    {\n      \"id\": \"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Contribution aux charges communes et résultat après fermeture.\",\n        \"ressources-humaines-competences\": \"Maintien des postes et de l’accompagnement des salariés.\"\n      },\n      \"cycles\": {\n        \"emploi-travail\": \"Préservation des parcours de salariés en insertion.\"\n      }\n    },\n    {\n      \"id\": \"banque-financement/ban-c2-u1-fin-01-etienne-valbrun\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Délai d’instruction et traitement des demandes de crédit urgentes.\",\n        \"strategie-gouvernance\": \"Arbitrage du risque de crédit et continuité du client.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"tourisme/tou-c2-u1-fin-01-marianne-delmas\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Fermeture d’étages et réorganisation du ménage.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"commerce/com-c3-u2-fin-01-chronique\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Politique promotionnelle et fidélisation sans dépendance aux remises.\",\n        \"operations-organisation\": \"Gestion des invendus et achats de la prochaine collection.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"eau-ressources/eau-c1-u1-str-01-chronique\",\n      \"perspectives\": {\n        \"energie-ressources\": \"Répartition d’une ressource physique rare entre usages concurrents.\",\n        \"territoires-politiques-publiques\": \"Arbitrage collectif entre habitants, producteurs et services publics.\"\n      },\n      \"cycles\": {\n        \"agriculture\": \"Restrictions d’irrigation et conséquences sur les cultures.\",\n        \"action-publique\": \"Concertation municipale et allocation de l’eau potable.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-01-brouillon\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Marge des commandes et coût des ventes non rentables.\",\n        \"ressources-humaines-competences\": \"Primes commerciales et objectifs individuels de performance.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-02-brouillon\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Responsabilité du directeur dans l’autorisation d’arrêt.\",\n        \"finance-investissement\": \"Coût des rebuts et des retards comparé au coût de réparation.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-03-brouillon\",\n      \"perspectives\": {\n        \"ressources-humaines-competences\": \"Savoir-faire des opérateurs et évolution des rôles.\",\n        \"operations-organisation\": \"Diagnostic des causes du retard avant automatisation.\"\n      },\n      \"cycles\": {\n        \"numerique\": \"Robotisation et IA confrontées au travail réel.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-04-brouillon\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Organisation du temps de formation en production.\",\n        \"strategie-gouvernance\": \"Dépendance à un expert et responsabilité du management.\"\n      },\n      \"cycles\": {\n        \"emploi-travail\": \"Recrutement, formation et autonomie des nouveaux salariés.\",\n        \"education-formation\": \"Transmission des compétences et validation des apprentissages en situation.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-05-brouillon\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Approvisionnement du métal et calendrier de production.\"\n      },\n      \"cycles\": {\n        \"banque-financement\": \"Financement du besoin de fonds de roulement lié au contrat.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-06-alain\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Choix de renoncer à un investissement malgré le prix d’achat.\"\n      },\n      \"cycles\": {\n        \"tourisme\": \"Viabilité économique de l’exploitation hôtelière envisagée.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-02-thomas\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coût de transformation et rendement des surfaces.\",\n        \"droit-regulation\": \"Autorisations nécessaires et contraintes du changement d’usage.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-07-patrick\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Charges communes, loyers et viabilité du projet.\",\n        \"operations-organisation\": \"Organisation des animations et des services collectifs.\"\n      },\n      \"cycles\": {\n        \"commerce\": \"Coopération des commerçants et conditions de fonctionnement de la galerie.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-04-karim\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Indemnisation et coût de libération des locaux.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-05-caserne\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coût du projet et arbitrage sur les investissements publics.\",\n        \"strategie-gouvernance\": \"Choix des usages et redimensionnement de la reconversion.\"\n      },\n      \"cycles\": {\n        \"culture-medias\": \"Programmation culturelle confrontée aux usages des habitants.\",\n        \"action-publique\": \"Choix municipal d’équipement et allocation des moyens.\"\n      }\n    },\n    {\n      \"id\": \"agriculture/agr-c1-a02-chronique-vergers\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Trésorerie et financement du renouvellement progressif des vergers.\",\n        \"operations-organisation\": \"Choix des surfaces et calendrier de renouvellement.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"agriculture/agr-c1-b01-maraichage\",\n      \"perspectives\": {\n        \"operations-organisation\": \"Capacités de récolte, conditionnement et livraisons concurrentes.\",\n        \"droit-regulation\": \"Engagements de livraison et pénalités contractuelles.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"agriculture/agr-c1-b04-cereales\",\n      \"perspectives\": {\n        \"finance-investissement\": \"Coût des débouchés et conséquences d’une collecte saturée.\",\n        \"energie-ressources\": \"Conservation du grain, humidité et capacités de séchage.\"\n      },\n      \"cycles\": {\n        \"mobilites\": \"Disponibilité des camions et des créneaux de collecte.\"\n      }\n    },\n    {\n      \"id\": \"industrie/ind-c4-rss-04-philippe-lardelaguere\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Choix de maintenir, moderniser ou redéployer un site.\",\n        \"energie-ressources\": \"Accès à l’énergie, aux infrastructures et ressources territoriales.\"\n      },\n      \"cycles\": {\n        \"action-publique\": \"Leviers des collectivités et conditions du soutien aux sites.\"\n      }\n    },\n    {\n      \"id\": \"culture-medias/cul-c5-u2-fin-01-caroline-guicheton\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Arbitrage entre recettes, accès des publics et fidélité.\",\n        \"technologie-innovation\": \"Outils de prévision, billetterie et tarification dynamique.\"\n      },\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\n      \"perspectives\": {\n        \"strategie-gouvernance\": \"Maîtrise des dépendances et capacité de changement de prestataire.\",\n        \"droit-regulation\": \"Contrats, accès aux données et conditions de réversibilité.\"\n      },\n      \"cycles\": {\n        \"numerique\": \"Architecture de réservation, interopérabilité et dépendance logicielle.\"\n      }\n    },\n    {\n      \"id\": \"immobilier/imm-c1-rc-regard-01\",\n      \"perspectives\": {},\n      \"cycles\": {}\n    },\n    {\n      \"id\": \"industrie/ind-c1-cst-regard-croise-01-brouillon\",\n      \"perspectives\": {},\n      \"cycles\": {}\n    }\n  ]\n}\n",
+    "alias_mapping": {
+      "numerique": "numerique-telecom",
+      "authority": "media-prototype/src/lib/subject-identity.mjs#ownerCycleFromPublicAlias"
+    }
   },
   "counts": {
     "articles": 35,
@@ -46,7 +50,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux\",\"perspective\",\"finance-investissement\"]",
@@ -69,7 +77,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux\",\"cycle\",\"internationalisation\"]",
@@ -92,7 +104,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "internationalisation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\"perspective\",\"territoires-politiques-publiques\"]",
@@ -115,7 +131,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\"perspective\",\"operations-organisation\"]",
@@ -138,7 +158,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\"cycle\",\"action-publique\"]",
@@ -161,7 +185,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "action-publique"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"energie/ene-c5-e02-alain-chossadouille\",\"perspective\",\"finance-investissement\"]",
@@ -184,7 +212,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"energie/ene-c5-e02-alain-chossadouille\",\"perspective\",\"energie-ressources\"]",
@@ -207,7 +239,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "energie-ressources"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"energie/ene-c5-e02-alain-chossadouille\",\"cycle\",\"immobilier\"]",
@@ -230,7 +266,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "immobilier"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"recherche-innovation/cmd-naf-17\",\"perspective\",\"finance-investissement\"]",
@@ -253,7 +293,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"recherche-innovation/cmd-naf-17\",\"perspective\",\"technologie-innovation\"]",
@@ -276,7 +320,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "technologie-innovation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"numerique-telecom/cmd-naf-16\",\"perspective\",\"technologie-innovation\"]",
@@ -299,7 +347,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "technologie-innovation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"numerique-telecom/cmd-naf-16\",\"perspective\",\"ressources-humaines-competences\"]",
@@ -322,7 +374,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"numerique-telecom/cmd-naf-16\",\"cycle\",\"services-entreprises\"]",
@@ -345,7 +401,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "services-entreprises"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"culture-medias/cmd-naf-15\",\"perspective\",\"strategie-gouvernance\"]",
@@ -368,7 +428,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"action-publique/cmd-naf-14\",\"perspective\",\"territoires-politiques-publiques\"]",
@@ -391,7 +455,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"emploi-travail/cmd-naf-13\",\"perspective\",\"territoires-politiques-publiques\"]",
@@ -414,7 +482,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"emploi-travail/cmd-naf-13\",\"perspective\",\"strategie-gouvernance\"]",
@@ -437,7 +509,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"emploi-travail/cmd-naf-13\",\"cycle\",\"ess\"]",
@@ -460,7 +536,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "ess"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"education-formation/cmd-naf-12\",\"perspective\",\"operations-organisation\"]",
@@ -483,7 +563,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"education-formation/cmd-naf-12\",\"perspective\",\"technologie-innovation\"]",
@@ -506,10 +590,14 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "technologie-innovation"
+      }
     },
     {
-      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"education-formation/cmd-naf-12\",\"cycle\",\"numerique\"]",
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"education-formation/cmd-naf-12\",\"cycle\",\"numerique-telecom\"]",
       "type": "article_cycle_associe",
       "from": {
         "kind": "article",
@@ -517,7 +605,7 @@
       },
       "to": {
         "kind": "cycle",
-        "id": "numerique"
+        "id": "numerique-telecom"
       },
       "status": "candidate",
       "provenance": {
@@ -529,7 +617,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "numerique"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"social-medicosocial/cmd-naf-11\",\"perspective\",\"ressources-humaines-competences\"]",
@@ -552,7 +644,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"social-medicosocial/cmd-naf-11\",\"perspective\",\"territoires-politiques-publiques\"]",
@@ -575,7 +671,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"social-medicosocial/cmd-naf-11\",\"cycle\",\"emploi-travail\"]",
@@ -598,7 +698,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "emploi-travail"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"sante/cmd-naf-10\",\"perspective\",\"ressources-humaines-competences\"]",
@@ -621,7 +725,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"sante/cmd-naf-10\",\"perspective\",\"territoires-politiques-publiques\"]",
@@ -644,7 +752,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"sante/cmd-naf-10\",\"cycle\",\"social-medicosocial\"]",
@@ -667,7 +779,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "social-medicosocial"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"internationalisation/cmd-naf-09\",\"perspective\",\"finance-investissement\"]",
@@ -690,7 +806,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"internationalisation/cmd-naf-09\",\"perspective\",\"strategie-gouvernance\"]",
@@ -713,7 +833,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"internationalisation/cmd-naf-09\",\"cycle\",\"industrie\"]",
@@ -736,7 +860,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "industrie"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\"perspective\",\"finance-investissement\"]",
@@ -759,7 +887,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\"perspective\",\"ressources-humaines-competences\"]",
@@ -782,7 +914,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\"cycle\",\"emploi-travail\"]",
@@ -805,7 +941,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "emploi-travail"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"banque-financement/ban-c2-u1-fin-01-etienne-valbrun\",\"perspective\",\"operations-organisation\"]",
@@ -828,7 +968,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"banque-financement/ban-c2-u1-fin-01-etienne-valbrun\",\"perspective\",\"strategie-gouvernance\"]",
@@ -851,7 +995,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"tourisme/tou-c2-u1-fin-01-marianne-delmas\",\"perspective\",\"operations-organisation\"]",
@@ -874,7 +1022,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"commerce/com-c3-u2-fin-01-chronique\",\"perspective\",\"strategie-gouvernance\"]",
@@ -897,7 +1049,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"commerce/com-c3-u2-fin-01-chronique\",\"perspective\",\"operations-organisation\"]",
@@ -920,7 +1076,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"perspective\",\"energie-ressources\"]",
@@ -943,7 +1103,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "energie-ressources"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"perspective\",\"territoires-politiques-publiques\"]",
@@ -966,7 +1130,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "territoires-politiques-publiques"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"cycle\",\"agriculture\"]",
@@ -989,7 +1157,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "agriculture"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"cycle\",\"action-publique\"]",
@@ -1012,7 +1184,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "action-publique"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-01-brouillon\",\"perspective\",\"finance-investissement\"]",
@@ -1035,7 +1211,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-01-brouillon\",\"perspective\",\"ressources-humaines-competences\"]",
@@ -1058,7 +1238,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-02-brouillon\",\"perspective\",\"strategie-gouvernance\"]",
@@ -1081,7 +1265,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-02-brouillon\",\"perspective\",\"finance-investissement\"]",
@@ -1104,7 +1292,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-03-brouillon\",\"perspective\",\"ressources-humaines-competences\"]",
@@ -1127,7 +1319,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "ressources-humaines-competences"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-03-brouillon\",\"perspective\",\"operations-organisation\"]",
@@ -1150,10 +1346,14 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      }
     },
     {
-      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-03-brouillon\",\"cycle\",\"numerique\"]",
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-03-brouillon\",\"cycle\",\"numerique-telecom\"]",
       "type": "article_cycle_associe",
       "from": {
         "kind": "article",
@@ -1161,7 +1361,7 @@
       },
       "to": {
         "kind": "cycle",
-        "id": "numerique"
+        "id": "numerique-telecom"
       },
       "status": "candidate",
       "provenance": {
@@ -1173,7 +1373,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "numerique"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"perspective\",\"operations-organisation\"]",
@@ -1196,7 +1400,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"perspective\",\"strategie-gouvernance\"]",
@@ -1219,7 +1427,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"cycle\",\"emploi-travail\"]",
@@ -1242,7 +1454,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "emploi-travail"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"cycle\",\"education-formation\"]",
@@ -1265,7 +1481,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "education-formation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-05-brouillon\",\"perspective\",\"operations-organisation\"]",
@@ -1288,7 +1508,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-05-brouillon\",\"cycle\",\"banque-financement\"]",
@@ -1311,7 +1535,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "banque-financement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-06-alain\",\"perspective\",\"strategie-gouvernance\"]",
@@ -1334,7 +1562,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-06-alain\",\"cycle\",\"tourisme\"]",
@@ -1357,7 +1589,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "tourisme"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-02-thomas\",\"perspective\",\"finance-investissement\"]",
@@ -1380,7 +1616,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-02-thomas\",\"perspective\",\"droit-regulation\"]",
@@ -1403,7 +1643,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "droit-regulation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-07-patrick\",\"perspective\",\"finance-investissement\"]",
@@ -1426,7 +1670,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-07-patrick\",\"perspective\",\"operations-organisation\"]",
@@ -1449,7 +1697,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-07-patrick\",\"cycle\",\"commerce\"]",
@@ -1472,7 +1724,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "commerce"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-04-karim\",\"perspective\",\"finance-investissement\"]",
@@ -1495,7 +1751,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"perspective\",\"finance-investissement\"]",
@@ -1518,7 +1778,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"perspective\",\"strategie-gouvernance\"]",
@@ -1541,7 +1805,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"cycle\",\"culture-medias\"]",
@@ -1564,7 +1832,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "culture-medias"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"cycle\",\"action-publique\"]",
@@ -1587,7 +1859,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "action-publique"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-a02-chronique-vergers\",\"perspective\",\"finance-investissement\"]",
@@ -1610,7 +1886,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-a02-chronique-vergers\",\"perspective\",\"operations-organisation\"]",
@@ -1633,7 +1913,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b01-maraichage\",\"perspective\",\"operations-organisation\"]",
@@ -1656,7 +1940,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "operations-organisation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b01-maraichage\",\"perspective\",\"droit-regulation\"]",
@@ -1679,7 +1967,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "droit-regulation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b04-cereales\",\"perspective\",\"finance-investissement\"]",
@@ -1702,7 +1994,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "finance-investissement"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b04-cereales\",\"perspective\",\"energie-ressources\"]",
@@ -1725,7 +2021,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "energie-ressources"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"agriculture/agr-c1-b04-cereales\",\"cycle\",\"mobilites\"]",
@@ -1748,7 +2048,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "mobilites"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c4-rss-04-philippe-lardelaguere\",\"perspective\",\"strategie-gouvernance\"]",
@@ -1771,7 +2075,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c4-rss-04-philippe-lardelaguere\",\"perspective\",\"energie-ressources\"]",
@@ -1794,7 +2102,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "energie-ressources"
+      }
     },
     {
       "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c4-rss-04-philippe-lardelaguere\",\"cycle\",\"action-publique\"]",
@@ -1817,7 +2129,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "action-publique"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"culture-medias/cul-c5-u2-fin-01-caroline-guicheton\",\"perspective\",\"strategie-gouvernance\"]",
@@ -1840,7 +2156,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"culture-medias/cul-c5-u2-fin-01-caroline-guicheton\",\"perspective\",\"technologie-innovation\"]",
@@ -1863,7 +2183,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "technologie-innovation"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\"perspective\",\"strategie-gouvernance\"]",
@@ -1886,7 +2210,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "strategie-gouvernance"
+      }
     },
     {
       "id": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\"perspective\",\"droit-regulation\"]",
@@ -1909,10 +2237,14 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "perspective",
+        "id": "droit-regulation"
+      }
     },
     {
-      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\"cycle\",\"numerique\"]",
+      "id": "rel:v1:[\"article_cycle_associe\",\"article\",\"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\"cycle\",\"numerique-telecom\"]",
       "type": "article_cycle_associe",
       "from": {
         "kind": "article",
@@ -1920,7 +2252,7 @@
       },
       "to": {
         "kind": "cycle",
-        "id": "numerique"
+        "id": "numerique-telecom"
       },
       "status": "candidate",
       "provenance": {
@@ -1932,7 +2264,11 @@
         "par": "Décision direction — campagne de navigation",
         "date": "2026-12-01"
       },
-      "visa": null
+      "visa": null,
+      "sourceTarget": {
+        "kind": "cycle",
+        "id": "numerique"
+      }
     }
   ]
 }
