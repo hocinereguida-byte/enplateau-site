@@ -1,3 +1,4 @@
+import {admissionCounts,admissionMob} from './corpus-admission.mjs';
 // V9.0 — 3E.2a : projection des seules appartenances historiques pensée–recueil.
 import {createRelationIndex} from './editorial-relations.mjs';
 import {createHistoricalCollectionRegistry} from './collection-registry.mjs';
@@ -43,6 +44,7 @@ export function createHistoricalMembershipIndex(config){
  const registry=createHistoricalCollectionRegistry(config);
  const proofFor=(p,c)=>{
   const repere=c.collectionId+' / '+p.reference+' / '+p.version+' / '+p.cmsId;
+  if(c.collectionId===admissionMob.collectionId){const base={reference:admissionMob.source,version:'Recueil définitif figé — 05-12-2026',repere,par:'Direction éditoriale — figeage consigné',date:admissionMob.date};return {provenance:{reference:base.reference,version:base.version,repere:base.repere,nature:'registre_historique',motif:'Appartenance explicite à l’inventaire définitif des 18 pensées.',par:base.par,date:base.date},visa:base};}
   const provenance={reference:inventory,version:'Registre de travail V1.0 — 04-12-2026',repere,nature:'registre_historique',motif:'Appartenance consignée dans le corpus actif et le registre de compatibilité 3D.',par:'Registre historique des sélections collectives',date};
   const visa={reference:decision,version,repere:'§ 1 et 3 — périmètre actif et préservation des sélections historiques ; '+repere,par:'Comité éditorial',date};
   return {provenance,visa};
@@ -51,6 +53,6 @@ export function createHistoricalMembershipIndex(config){
   const e=proofFor(p,c);
   return JSON.stringify(edge.provenance)===JSON.stringify(e.provenance)&&JSON.stringify(edge.visa)===JSON.stringify(e.visa);
  }});
- check(registry.all().length===35&&index.all().length===674,'couverture historique incomplète');
+ check(registry.all().length===admissionCounts(corpus).collections&&index.all().length===admissionCounts(corpus).thoughts,'couverture historique incomplète');
  return index;
 }

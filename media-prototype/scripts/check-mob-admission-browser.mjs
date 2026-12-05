@@ -1,0 +1,48 @@
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+import {chromium} from 'playwright';
+const base='http://127.0.0.1:4321';
+const publicBase='https://ux-v7.enplateau-site.pages.dev';
+const id='mobilites/mob-c2-u3-tec-02-vincent-roulemapoule';
+const article='/media/articles/'+id+'/';
+const collection='/media/punchlines/recueils/'+id+'/';
+const server=spawn(process.execPath,['node_modules/astro/astro.js','preview','--host','127.0.0.1','--port','4321'],{stdio:'ignore'});
+let browser;
+try{
+ let ready=false;
+ for(let i=0;i<60&&!ready;i++){try{ready=(await fetch(base+'/media/')).ok;}catch{}if(!ready)await new Promise(r=>setTimeout(r,250));}
+ assert(ready,'Serveur local indisponible');
+ browser=await chromium.launch();
+ for(const width of [320,393,768,1440]){
+  const page=await browser.newPage({viewport:{width,height:900}}),errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  const open=async path=>{assert((await page.goto(base+path)).ok(),path);await page.evaluate(()=>document.fonts.ready);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement '+path+' '+width);};
+  await open('/media/');
+  assert.equal(await page.locator('meta[name="sda-ux-revision"]').getAttribute('content'),'v9-paquet5.2');
+  assert.equal(await page.locator('main [data-ux7-card="lead"]').count(),1);
+  assert.equal(await page.locator('main [data-home-sector]').count(),20);
+  await open(article);
+  assert.equal(await page.locator('h1').innerText(),'Des voitures partout. Et des gens qui ne peuvent pas se déplacer.');
+  assert.equal(await page.locator('article [data-grand-turn]').count(),490);
+  assert.equal(await page.locator('article [data-grand-continuation]').count(),224);
+  assert.equal(await page.locator('article h2').count(),18);
+  assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),publicBase+article);
+  assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'),'noindex,nofollow');
+  const bibliography=page.locator('section[aria-labelledby="ge-sources"] details');
+  await bibliography.locator('summary').click();
+  assert.equal(await page.locator('[data-frozen-bibliography] > :is(p,h3)').count(),43);
+  assert(await page.locator('[data-frozen-bibliography]').isVisible());
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Bibliographie débordante');
+  assert(await page.locator('a[href="'+collection+'"]').count()>0,'Recueil inaccessible');
+  await open(collection);
+  assert((await page.locator('main').innerText()).includes('18 pensées · 6 signatures'));
+  assert(await page.locator('a[href="'+article+'"]').count()>0,'Retour au Décryptage absent');
+  assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),publicBase+collection);
+  for(const path of ['/media/cycles/mobilites/','/media/cycles/mobilites/conversations/C2/','/media/cycles/mobilites/contextes/C2-U3/','/media/lectures/technologie-innovation/','/media/auteurs/oscar-sansfroid/']){
+   await open(path);assert(await page.locator('a[href="'+article+'"]').count()>0,'Article absent '+path);
+  }
+  assert.deepEqual(errors,[],'Erreurs navigateur '+width);
+  console.log('MOB : '+width+' px — accueil 5.2, article, 490 prises de parole, 224 continuations, 18 H2, bibliographie, recueil et parcours conformes.');
+  await page.close();
+ }
+}finally{await browser?.close();server.kill();}

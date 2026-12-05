@@ -2,6 +2,8 @@ name: UX V7 - recette indépendante
 on:
   push:
     branches: [ux-v7]
+  pull_request:
+    branches: [ux-v7]
   workflow_dispatch:
 permissions:
   contents: read
@@ -38,6 +40,11 @@ jobs:
           assert(html.includes('name="robots" content="noindex,nofollow"'),'Préproduction indexable');
           console.log('UX V7 : sept articles, sélection et garde-fous contrôlés.');
           JS
+      - name: Recette navigateur — nouvelle préproduction de référence
+        run: |
+          npm install --no-save --package-lock=false --no-audit --no-fund playwright
+          npx playwright install chromium --with-deps
+          node scripts/check-mob-admission-browser.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: ux-v7-preview

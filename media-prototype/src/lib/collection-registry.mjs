@@ -1,3 +1,4 @@
+import {admissionCounts,admissionMob} from './corpus-admission.mjs';
 // V9.0 — 3D : identité stable des recueils, sans relation éditoriale nouvelle.
 import {createRelationIndex,relationId} from './editorial-relations.mjs';
 import {createSubjectResolver} from './subject-resolution.mjs';
@@ -88,26 +89,28 @@ export function createCollectionRegistry({collections,thoughts,articleIds,signat
 export function createHistoricalCollectionRegistry({mapping,corpus,exported,registry,angles,compatibility,articles,collectionTitles,permanentIds,legacyCollectionUrl,permanentId,legacyThoughtUrl,legacyAnchor}){
  check(mapping?.schema===1&&mapping.version==='V9.0-3D'&&Array.isArray(mapping.redirections_actives)&&mapping.redirections_actives.length===0,'contrat historique invalide');
  check(corpus?.schema===2&&corpus.usage==='preproduction_uniquement'&&exported?.schema===1&&exported.usage===corpus.usage&&exported.sourceVersion===corpus.sourceVersion,'sources de corpus divergentes');
+ const counts=admissionCounts(corpus);
+ check(same(corpus.admissions??[],exported.admissions??[]),'admissions exportées divergentes');
  const resolver=createSubjectResolver(registry,angles),routes=createSubjectRouteContract(registry,angles,compatibility);
  const articleIds=registry.sujets.flatMap(s=>[...s.contributions.map(c=>c.article_id),...(s.cloture.analysis_id?[s.cloture.analysis_id]:[])]);
  check(Array.isArray(articles)&&articles.length===articleIds.length&&unique(articles.map(a=>a.id))&&articles.every(a=>articleIds.includes(a.id)),'inventaire des manuscrits divergent');
  for(const a of articles){const x=resolver.inspectArticle(a);check(x.membership==='concordant'&&x.documentMatches&&x.formatMatches&&routes.canonicalPath(x.subjectId),'source de recueil non concordante : '+a.id);}
- check(mapping.collections.length===35&&corpus.collections.length===35&&corpus.items.length===674&&exported.items.length===674&&articleIds.length===35,'inventaire historique divergent');
- check(Object.keys(collectionTitles).length===35&&Object.keys(permanentIds).length===674,'titres ou identifiants historiques divergents');
+ check(mapping.collections.length===counts.collections&&corpus.collections.length===counts.collections&&corpus.items.length===counts.thoughts&&exported.items.length===counts.thoughts&&articleIds.length===counts.articles,'inventaire historique divergent');
+ check(Object.keys(collectionTitles).length===counts.collections&&Object.keys(permanentIds).length===counts.thoughts,'titres ou identifiants historiques divergents');
  check(unique(corpus.collections.map(c=>c.collectionId))&&unique(corpus.items.map(p=>p.cmsId))&&unique(corpus.items.map(p=>p.text))&&corpus.items.every(p=>nonEmpty(p.reference)),'identité historique dupliquée');
  // Les quatre coexistences historiques partagent une référence de création,
  // mais leurs clés, versions et identifiants permanents sont distincts.
  const expectedCoexistences={'R07-JT-C10':['p0188','p0189'],'R14-OS-C05':['p0357','p0358'],'R15-LG-P03':['p0385','p0386'],'R17-ES-R10':['p0444','p0445']};
  const byReference=new Map();
  for(const p of corpus.items){if(!byReference.has(p.reference))byReference.set(p.reference,[]);byReference.get(p.reference).push(p);}
- check(byReference.size===670,'nombre de références historiques divergent');
+ check(byReference.size===counts.references,'nombre de références historiques divergent');
  for(const [reference,items] of byReference){
   const expected=expectedCoexistences[reference];
   check(expected?same(items.map(p=>p.cmsId).sort(),expected)&&unique(items.map(p=>p.version)):items.length===1,'coexistence non autorisée : '+reference);
  }
  check(Object.keys(expectedCoexistences).every(k=>byReference.get(k)?.length===2),'coexistence historique absente');
  const byCollection=new Map(corpus.collections.map(c=>[c.collectionId,c])),byExport=new Map(exported.items.map(p=>[p.key,p]));
- check(byExport.size===674,'export dupliqué');
+ check(byExport.size===counts.thoughts,'export dupliqué');
  for(const p of corpus.items){
   const e=byExport.get(p.key);check(e&&Object.keys(e).every(k=>same(e[k],p[k]))&&['key','text','author','articleId','collectionId','angleStatus','angleId','literaryStatus','priority','nearKeys'].every(k=>Object.hasOwn(e,k)&&same(e[k],p[k])),'export divergent : '+p.key);
   check(permanentIds[p.key]===p.cmsId,'identifiant historique divergent');
@@ -118,10 +121,10 @@ export function createHistoricalCollectionRegistry({mapping,corpus,exported,regi
   const p=corpus.items.filter(x=>x.collectionId===c.collectionId);
   check(p.length===c.activeCount&&same(row.thoughtIds,p.map(x=>x.cmsId)),'inventaire historique de recueil divergent');
  }
- check(corpus.collections.reduce((n,c)=>n+c.historicalCount,0)===677&&corpus.collections.reduce((n,c)=>n+c.activeCount,0)===674,'historique des réserves divergent');
+ check(corpus.collections.reduce((n,c)=>n+c.historicalCount,0)===counts.historical&&corpus.collections.reduce((n,c)=>n+c.activeCount,0)===counts.thoughts,'historique des réserves divergent');
  check(excluded.every(id=>!corpus.items.some(p=>p.reference===id))&&coexistences.every(id=>corpus.items.some(p=>p.reference===id)),'arbitrage historique divergent');
- check(corpus.items.filter(p=>p.angleStatus==='valide').length===45&&corpus.items.filter(p=>p.angleStatus==='a_regulariser').length===629,'statuts matriciels divergents');
+ check(corpus.items.filter(p=>p.angleStatus==='valide').length===counts.validThoughts&&corpus.items.filter(p=>p.angleStatus==='a_regulariser').length===629,'statuts matriciels divergents');
  const index=createCollectionRegistry({collections:mapping.collections,thoughts:corpus.items,articleIds,signatures:signaturesExpected,legacyCollectionUrl,permanentId,legacyThoughtUrl,legacyAnchor});
- check(index.all().length===35&&articleIds.every(id=>index.fromLegacyArticle(id)),'couverture historique incomplète');
+ check(index.all().length===counts.collections&&articleIds.every(id=>index.fromLegacyArticle(id)),'couverture historique incomplète');
  return index;
 }

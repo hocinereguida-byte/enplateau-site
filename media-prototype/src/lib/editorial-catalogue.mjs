@@ -1,3 +1,4 @@
+import {admissionCounts,admissionMob} from './corpus-admission.mjs';
 // V9.0 — 3G.2b : catalogue d'identités typées, sans sélection propriétaire,
 // création de relations, résolution de destinations actives ou exposition publique.
 import {createRelationIndex} from './editorial-relations.mjs';
@@ -129,7 +130,8 @@ export function createEditorialCatalogue({registry,angles,compatibility,articles
 export function createHistoricalEditorialCatalogue(config){
  const collections=createHistoricalCollectionRegistry(config);
  const x=createEditorialCatalogue({...config,collections,corpusUsage:config.corpus.usage});
- const expected={article:35,subject:25,thought:674,collection:35,cycle:20,perspective:8,angle:3};
+ const counts=admissionCounts(config.corpus);
+ const expected={article:counts.articles,subject:25,thought:counts.thoughts,collection:counts.collections,cycle:20,perspective:8,angle:counts.angles};
  for(const [kind,count] of Object.entries(expected))check(x.all(kind).length===count,'couverture historique divergente : '+kind);
  return x;
 }

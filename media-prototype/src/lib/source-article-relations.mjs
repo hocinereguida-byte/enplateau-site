@@ -1,3 +1,4 @@
+import {admissionCounts,admissionMob} from './corpus-admission.mjs';
 // V9.0 — 3E.2b : provenance article et associations qualifiées, séparées.
 import {createRelationIndex,defineRelation,relationId} from './editorial-relations.mjs';
 import {createHistoricalCollectionRegistry} from './collection-registry.mjs';
@@ -89,6 +90,6 @@ export function createHistoricalSourceArticleIndex(config,{decisions=[],verifyRe
   check(membership.get('pensee_recueil',ref('thought',p.cmsId),ref('collection',c.collectionId))?.status==='valide','appartenance 3E.2a non confirmée');
  }
  const index=createSourceArticleIndex({registry,articles:config.articles,decisions,verifyRelationVisa});
- check(index.allSources().filter(x=>x.kind==='thought').length===674&&index.allSources().filter(x=>x.kind==='collection').length===35,'couverture de provenance historique divergente');
+ check(index.allSources().filter(x=>x.kind==='thought').length===admissionCounts(config.corpus).thoughts&&index.allSources().filter(x=>x.kind==='collection').length===admissionCounts(config.corpus).collections,'couverture de provenance historique divergente');
  return index;
 }
