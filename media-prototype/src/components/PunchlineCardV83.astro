@@ -3,7 +3,7 @@ import {authorUrl} from '../lib/authors';
 import {punchlineId,punchlineUrl,collectionUrl,legacyAnchor} from '../lib/punchline-identities';
 import {collectionTitles} from '../lib/punchline-collections';
 import {urlOf,publicCycleLabel,publicGenreLabel,publicPerspectiveLabel,perspectiveOf,canonicalCycleCode,conversations} from '../lib/editorial';
-const {p,article,collection,standalone=false,hero=false,allowLegacyAnchor=true,currentCollectionId='',currentArticleId='',currentCycle='',currentSubject='',currentPerspective='',homePlacement='',homeFeedId='',homeAuthor='',homeSector='',anchorPrefix='',contextNote='',showContributors=false}=Astro.props;
+const {p,article,collection,compact=false,standalone=false,hero=false,allowLegacyAnchor=true,currentCollectionId='',currentArticleId='',currentCycle='',currentSubject='',currentPerspective='',homePlacement='',homeFeedId='',homeAuthor='',homeSector='',anchorPrefix='',contextNote='',showContributors=false}=Astro.props;
 const id=punchlineId(p);
 const alias=allowLegacyAnchor&&!anchorPrefix?legacyAnchor(p):undefined;
 const href=punchlineUrl(p);
@@ -21,15 +21,15 @@ const showContext=showSector||showSubject||showPerspective;
 // Typographie de présentation seulement : garder la citation source pour copie et partage.
 const displayText=p.text.replace(/^«[ \u00a0\u202f]+/,'«\u00a0').replace(/[ \u00a0\u202f]+»$/,'\u00a0»');
 ---
-<article class:list={['pl83-card',hero&&'pl83-hero',homePlacement&&'ux-home-punchline',homeFeedId&&'ux8-card']} id={anchorPrefix+id} data-legacy-anchor={alias} data-punchline={p.key} data-near={JSON.stringify(p.nearKeys??[])} data-permanent-id={id} data-author={homePlacement?homeAuthor||p.author:p.author} data-article-id={p.articleId} data-priority={p.priority} data-sector={homePlacement?homeSector||cycle:cycle} data-subject={article.data.cycle+'_'+subject} data-perspective={perspective} data-search-text={[p.text,p.author,collectionTitles[p.articleId],article.data.title,publicCycleLabel(cycle),conversations[article.data.cycle]?.[subject],perspective&&publicPerspectiveLabel(perspective)].filter(Boolean).join(' ')} data-share-url={href} data-card-revision="ux-punchline-v1" data-copy-text={p.text} data-ux-format={homePlacement?'punchline':undefined} data-home-content-kind={homePlacement?'punchline':undefined} data-home-content-id={homePlacement?p.key:undefined} data-home-source={homePlacement?p.articleId:undefined} data-home-placement={homePlacement||undefined} data-ux8-feed={homeFeedId||undefined} data-source={homeFeedId?p.articleId:undefined}>
+<article class:list={['pl83-card',compact&&'v941-thought',hero&&'pl83-hero',homePlacement&&'ux-home-punchline',homeFeedId&&'ux8-card']} id={anchorPrefix+id} data-legacy-anchor={alias} data-punchline={p.key} data-near={JSON.stringify(p.nearKeys??[])} data-permanent-id={id} data-author={homePlacement?homeAuthor||p.author:p.author} data-article-id={p.articleId} data-priority={p.priority} data-sector={homePlacement?homeSector||cycle:cycle} data-subject={article.data.cycle+'_'+subject} data-perspective={perspective} data-search-text={[p.text,p.author,collectionTitles[p.articleId],article.data.title,publicCycleLabel(cycle),conversations[article.data.cycle]?.[subject],perspective&&publicPerspectiveLabel(perspective)].filter(Boolean).join(' ')} data-share-url={href} data-card-revision="ux-punchline-v1" data-v941-thought={compact?id:undefined} data-copy-text={p.text} data-ux-format={homePlacement?'punchline':undefined} data-home-content-kind={homePlacement?'punchline':undefined} data-home-content-id={homePlacement?p.key:undefined} data-home-source={homePlacement?p.articleId:undefined} data-home-placement={homePlacement||undefined} data-ux8-feed={homeFeedId||undefined} data-source={homeFeedId?p.articleId:undefined}>
  {alias&&<span id={alias} class="pl83-legacy-anchor" aria-hidden="true"></span>}
- <div class="pl83-card-heading"><div class="pl83-marker" aria-hidden="true"></div><p class="pl83-label pl83-format">PUNCHLINE</p>{hero&&<span class="pl83-moment-label">À la une</span>}</div>
+ <div class="pl83-card-heading"><div class="pl83-marker" aria-hidden="true"></div><p class="pl83-label pl83-format">{compact?'PENSÉE':'PUNCHLINE'}</p>{hero&&<span class="pl83-moment-label">À la une</span>}</div>
  {contextNote&&<p class="pl83-context-note pl83-classification">{contextNote}</p>}
  <blockquote class:list={[p.text.length>190?'pl83-long':p.text.length<90?'pl83-short':'']}>{displayText}</blockquote>
  <div class="pl83-byline"><a href={authorUrl(p.author)}>{p.author}</a><div class="pl83-actions">
- <button type="button" data-pl83-action="save" aria-pressed="false" aria-label="Conserver cette Punchline" title="Conserver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
- <button type="button" data-pl83-action="copy" aria-label="Copier la Punchline" title="Copier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></svg></button>
- <button type="button" data-pl83-action="share" aria-label="Partager la Punchline" title="Partager"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-4M9 14l6 4"/></svg></button>
+ <button type="button" data-pl83-action="save" aria-pressed="false" aria-label="Conserver cette pensée" title="Conserver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+ <button type="button" data-pl83-action="copy" aria-label="Copier la pensée" title="Copier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></svg></button>
+ <button type="button" data-pl83-action="share" aria-label="Partager la pensée" title="Partager"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-4M9 14l6 4"/></svg></button>
  </div></div>
  <details class="pl83-deeper" open={standalone||undefined}><summary>Prolonger la réflexion <span aria-hidden="true">+</span></summary>
  <div class="pl83-context" data-pl83-context>
@@ -40,7 +40,7 @@ const displayText=p.text.replace(/^«[ \u00a0\u202f]+/,'«\u00a0').replace(/[ \u
  </section>}
  {showArticle&&<section class="pl83-context-group" data-context-step="article"><p class="pl83-label">Découvrir le récit</p><p class="pl83-context-note">{publicGenreLabel(article.data)}</p><a class="pl83-context-title" href={urlOf(p.articleId)}>{article.data.title}</a><span class="pl83-context-cta" aria-hidden="true">Lire l’article ↗</span></section>}
  {showCollection&&<section class="pl83-context-group" data-context-step="collection"><p class="pl83-label">Approfondir la réflexion</p><a class="pl83-context-title" href={collectionUrl(p.articleId)}>{collectionTitles[p.articleId]??article.data.title}</a>{collection&&<p class="pl83-context-note">{collection.entries.length} pensées · {collection.contributors.length} signature{collection.contributors.length!==1?'s':''}</p>}<span class="pl83-context-cta" aria-hidden="true">Découvrir le recueil ↗</span>{showContributors&&collection&&<div class="pl83-contributors"><p class="pl83-context-note">Les signatures du recueil</p><div class="pl83-contributor-list">{collection.contributors.map(c=><a href={authorUrl(c.author)}>{c.author} · {c.count}</a>)}</div></div>}</section>}
- {!standalone&&<section class="pl83-context-group pl83-context-permalink" data-context-step="permalink"><a class="pl83-context-link" href={href}>Lien permanent de la Punchline <span aria-hidden="true">↗</span></a></section>}
+ {!standalone&&<section class="pl83-context-group pl83-context-permalink" data-context-step="permalink"><a class="pl83-context-link" href={href}>Lien permanent de la pensée <span aria-hidden="true">↗</span></a></section>}
  </div>
  </details>
 </article>
@@ -89,4 +89,12 @@ html body main .pl83-label{font:600 11px/1.4 'IBM Plex Mono',monospace;text-tran
 html body main .pl83-context-title{font:600 17px/1.35 'IBM Plex Sans',Arial,sans-serif}
 html body main .pl83-context-link{font:500 13px/1.4 'IBM Plex Sans',Arial,sans-serif;text-decoration:underline!important}
 html body main .pl83-card :is(a,button,summary):focus-visible{outline:2px solid #20211f;outline-offset:3px}
+</style>
+
+<style is:global>
+html body main .pl83-card.v941-thought{gap:7px!important;padding:14px 16px!important;border-left:4px solid #20211f!important;max-width:740px}
+html body main .pl83-card.v941-thought blockquote{font:650 clamp(20px,2.5vw,27px)/1.25 'Space Grotesk','IBM Plex Sans',Arial,sans-serif!important;letter-spacing:-.025em}
+html body main .pl83-card.v941-thought .pl83-marker{width:20px;height:3px}
+html body main .pl83-card.v941-thought .pl83-byline{margin:0!important}
+html body main .pl83-card.v941-thought .pl83-deeper summary{font-size:13px!important}
 </style>

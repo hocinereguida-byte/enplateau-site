@@ -9,6 +9,7 @@ import {publicDossier} from '../../../lib/public-dossiers';
 import { articleStyle } from '../../../lib/article-style';
 import MediaHeader from '../../../components/MediaHeader.astro';
 import MediaFooter from '../../../components/MediaFooter.astro';
+import ContextualCollectionCard from '../../../components/ContextualCollectionCard.astro';
 import PunchlineCard from '../../../components/PunchlineCardV83.astro';
 import PunchlineActions from '../../../components/PunchlineActionsV83.astro';
 const model=await getContextualPageModel();
@@ -17,7 +18,7 @@ const formatNames={'sur-le-terrain':['reportage','reportages'],'petit-entretien'
 const shortSector:Record<string,string>={'industrie':'Industrie','immobilier':'Immobilier','agriculture':'Agriculture','energie':'Énergie','eau-ressources':'Eau & ressources','mobilites':'Mobilités','commerce':'Commerce','tourisme':'Tourisme','services-entreprises':'Services aux entreprises','banque-financement':'Banque & finance','ess':'Économie sociale et solidaire','internationalisation':'Internationalisation','sante':'Santé','social-medicosocial':'Social & médico-social','education-formation':'Éducation & formation','emploi-travail':'Emploi & insertion','action-publique':'Action publique','culture-medias':'Culture & sport','numerique':'Numérique','numerique-telecom':'Numérique','recherche-innovation':'Recherche & innovation'};
 const sujets=model.subjects.map(s=>{
  const publications=s.items,rec=s.rec,thoughts=s.quotes;
- const quote=thoughts.find(p=>p.priority==='prioritaire')??thoughts[0];
+ const quote=model.exposure.get('directory:'+s.id);
  const formats=[...new Set(publications.map(a=>formatOf(a.data)).filter(Boolean))];
  if(rec.length)formats.push('punchline');
  const counts=formats.map(f=>{const n=f==='punchline'?rec.length:publications.filter(a=>formatOf(a.data)===f).length;return n+' '+formatNames[f][n===1?0:1];});
@@ -30,18 +31,18 @@ if(preferred>=0)catalogue.push(left.splice(preferred,1)[0]);
 while(left.length){const i=left.findIndex(s=>s.cycle!==catalogue.at(-1)?.cycle);catalogue.push(left.splice(Math.max(0,i),1)[0]);}
 const sectors=cycleCatalogue.filter(c=>catalogue.some(s=>s.cycle===c.code));
 ---
-<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="sda-subject-revision" content="ux-v8.6"/><meta name="sda-contextual-revision" content="v9-paquet4"/><meta name="sda-design-revision" content="ux-v8.7"/><title>Les sujets qui fâchent — Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/></head>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="sda-subject-revision" content="ux-v8.6"/><meta name="sda-contextual-revision" content="v9-paquet4"/><meta name="sda-ux-revision" content="v9-paquet4.1"/><meta name="sda-design-revision" content="ux-v8.7"/><title>Les sujets qui fâchent — Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/></head>
 <body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/>
 <main id="contenu" class="shell conversation-directory su86 su87">
-<header class="su86-intro"><p class="su86-kicker">LES DÉCISIONS QUI FAÇONNENT NOS VIES</p><h1>Les sujets qui fâchent.</h1><h2>Tout le monde veut des solutions. Encore faut-il s’entendre sur le problème.</h2><p>Des décisions qui divisent, des intérêts qui s’opposent, des choix qui engagent. Explorez ces questions dans des situations concrètes, secteur par secteur.</p></header>
+<header class="su86-intro"><h1>Les sujets qui fâchent.</h1><p>Tout le monde veut des solutions. Encore faut-il s’entendre sur le problème.</p></header>
 <div class="conversation-filters" role="group" aria-label="Filtrer les sujets par secteur">
 <details class="ux7-filter-details" id="conversation-terrain"><summary class="ux7-chip" id="conversation-terrain-label">Tous les secteurs ⌄</summary><div class="ux7-chipbar" role="group" aria-label="Secteurs"><button type="button" class="ux7-chip" data-terrain-filter="" aria-pressed="true">Tous les secteurs</button>{sectors.map(c=><button type="button" class="ux7-chip" data-terrain-filter={c.code} aria-pressed="false">{c.label}</button>)}</div></details><div class="ux7-countline"><span id="conversation-count" role="status" aria-live="polite">{catalogue.length} sujets à explorer</span></div></div>
 <div class="su86-list" id="conversation-results">{catalogue.map((s,i)=><section class:list={['conversation-result','su86-subject',i===0&&'su86-featured']} data-cycle={s.cycle} data-subject-id={s.id}>
 <p class="su86-feature-label" hidden={i!==0}>LA QUESTION À LA UNE</p>
-<a class="su86-card" href={s.url}><p class="su86-kicker">{shortSector[s.cycle]??publicCycleTechnicalLabel(s.cycle)}</p><h2>{s.title}</h2><p class="su86-context v9-context-label">{s.contexts[0]}</p>{s.description&&<p class="su86-desc">{s.description}</p>}<footer><span class="su86-formats" aria-label="Formats disponibles">{s.counts.join(" · ")}</span><span class="su87-arrow" aria-hidden="true">↗</span></footer></a>
-<div class="su86-feature-extra" hidden={i!==0}>{s.quote&&<div class="su86-common-opening"><PunchlineCard p={s.quote} article={library.articles.get(s.quote.articleId)} collection={s.rec.find(c=>c.id===s.quote.articleId)} anchorPrefix="subject-feature-" allowLegacyAnchor={false}/></div>}{s.rec.length>0&&<div class="su86-recueils">{s.rec.slice(0,2).map(c=><a class="su87-book" href={collectionUrl(c.id)}><span class="su87-book-mark" aria-hidden="true">«</span><span class="su87-book-copy"><span class="su86-kicker">À MÉDITER · RECUEIL</span><strong>{c.title}</strong><small>{c.entries.length} pensées · {c.contributors.length} signature{c.contributors.length>1?'s':''}</small></span><span aria-hidden="true">↗</span></a>)}</div>}</div>
+<a class="su86-card" href={s.url}><p class="su86-kicker">{shortSector[s.cycle]??publicCycleTechnicalLabel(s.cycle)}</p><h2>{s.contexts[0]}</h2><p class="su86-context v9-context-label">Question générale : {s.title}</p>{s.description&&<p class="su86-desc">{s.description}</p>}<footer><span class="su86-formats" aria-label="Formats disponibles">{s.counts.join(" · ")}</span><span class="su87-arrow" aria-hidden="true">↗</span></footer></a>
+<div class="su86-feature-extra" hidden={i!==0}>{s.rec[0]&&<ContextualCollectionCard c={s.rec[0]} placement="directory"/>}</div>
 </section>)}</div>
-<template id="su87-breath-pool">{catalogue.map(s=><div data-breath-subject={s.id}>{s.quote&&<div class="su87-breath-card su87-breath" data-breath-format="thought" data-breath-author={s.quote.author} data-breath-url={punchlineUrl(s.quote)}><PunchlineCard p={s.quote} article={library.articles.get(s.quote.articleId)} collection={s.rec.find(c=>c.id===s.quote.articleId)} anchorPrefix="subject-breath-" allowLegacyAnchor={false}/></div>}{s.analysis&&<a class="su87-breath" data-breath-format="analysis" href={urlOf(s.analysis.id)}><p class="su86-kicker">LE FOND DU PROBLÈME · {shortSector[s.cycle]}</p><strong>{s.analysis.data.title}</strong><span class="su87-byline">Regard croisé · Lire l’analyse ↗</span></a>}</div>)}</template>
+<template id="su87-breath-pool">{catalogue.map(s=><div data-breath-subject={s.id}>{s.quote&&<div class="su87-breath-card su87-breath" data-breath-format="thought" data-breath-author={s.quote.author} data-breath-url={punchlineUrl(s.quote)}><PunchlineCard compact p={s.quote} article={library.articles.get(s.quote.articleId)} collection={s.rec.find(c=>c.id===s.quote.articleId)} anchorPrefix="subject-breath-" allowLegacyAnchor={false}/></div>}{s.analysis&&<a class="su87-breath" data-breath-format="analysis" href={urlOf(s.analysis.id)}><p class="su86-kicker">LE FOND DU PROBLÈME · {shortSector[s.cycle]}</p><strong>{s.analysis.data.title}</strong><span class="su87-byline">Regard croisé · Lire l’analyse ↗</span></a>}</div>)}</template>
 <p id="conversation-empty" hidden>Aucun sujet publié dans ce secteur.</p><button type="button" class="ux7-chip su86-more" id="su86-more" hidden>Découvrir d’autres sujets</button>
 <nav class="su86-end"><a href="/media/cycles/">Explorer les secteurs ↗</a><a href="/media/punchlines/">Toutes les pensées ↗</a></nav>
 </main><MediaFooter/><PunchlineActions/>
@@ -56,16 +57,16 @@ let selected='',limit=12;
 function compose(visible:HTMLElement[]){
  list?.querySelectorAll('.su87-break-slot,.su87-section-label').forEach(e=>e.remove());
  if(!list||!visible.length)return;
- if(visible.length>1){const heading=document.createElement('h2');heading.className='su87-section-label';heading.textContent='Les questions à explorer';visible[0].after(heading);}
+ if(visible.length>1){const heading=document.createElement('h2');heading.className='su87-section-label';heading.textContent='Les autres sujets à explorer';visible[0].after(heading);}
  const used=new Set([...visible[0].querySelectorAll<HTMLAnchorElement>('.su86-feature-extra a')].map(a=>a.getAttribute('href')));
  visible[0].querySelectorAll<HTMLElement>('.su86-feature-extra [data-share-url]').forEach(c=>used.add(c.dataset.shareUrl??null));
  const breathUrl=(el:HTMLElement)=>el.dataset.breathUrl??el.getAttribute('href');
  let pending:HTMLElement[]=[];let lastFormat='',lastAuthor='',since=0;
- for(const row of visible.slice(1)){
+ for(const row of visible){
   const source=[...(pool?.content.querySelectorAll<HTMLElement>('[data-breath-subject]')??[])].find(el=>el.dataset.breathSubject===row.dataset.subjectId);
   if(source)pending.push(...source.querySelectorAll<HTMLElement>('.su87-breath'));
   since++;
-  if(since<3)continue;
+  if(since<4)continue;
   const eligible=pending.filter(a=>!used.has(breathUrl(a)));
   if(!eligible.length)continue;
   const candidate=eligible.find(a=>a.dataset.breathFormat!==lastFormat&&(!a.dataset.breathAuthor||a.dataset.breathAuthor!==lastAuthor))??eligible.find(a=>!a.dataset.breathAuthor||a.dataset.breathAuthor!==lastAuthor)??eligible[0];
@@ -81,7 +82,7 @@ function update(){
  document.dispatchEvent(new Event('pl83-cards-changed'));
  if(count)count.textContent=eligible.length+' sujet'+(eligible.length!==1?'s':'')+' à explorer';
  if(empty)empty.hidden=eligible.length!==0;
- if(more){more.hidden=eligible.length<=limit;more.textContent='Découvrir '+Math.min(12,eligible.length-limit)+' autres sujets';}
+ if(more){more.hidden=eligible.length<=limit;more.textContent=eligible.length-limit===1?'Découvrir le dernier sujet':'Découvrir '+Math.min(12,eligible.length-limit)+' autres sujets';}
  chips.forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.terrainFilter??'')===selected)));
  if(label)label.textContent=(chips.find(b=>b.dataset.terrainFilter===selected)?.textContent?.trim()??'Tous les secteurs')+' ⌄';
 }
@@ -97,4 +98,16 @@ more?.addEventListener('click',()=>{limit+=12;update();});update();
 /* Le display:flex !important de la grille V8.7 ne doit jamais primer sur hidden. */
 html body main.conversation-directory.su87 .conversation-result.su86-subject[hidden]{display:none!important}
 html body main.conversation-directory.su87 .conversation-result .su86-card .v9-context-label{color:#386458!important}
+</style>
+
+<style is:global>
+html body main.conversation-directory.su87 .su86-featured .su86-card h2{font-size:clamp(28px,4vw,40px)!important}
+html body main.conversation-directory.su87 .su86-card .v9-context-label{border:0!important;padding:0!important;margin:2px 0!important;font:500 14px/1.4 'IBM Plex Sans',Arial,sans-serif!important;color:#565952!important}
+html body main.conversation-directory.su87 .su86-feature-extra{display:block;max-width:560px;margin:0 0 10px!important}
+html body main.conversation-directory.su87 .su86-feature-extra[hidden]{display:none!important}
+html body main.conversation-directory.su87 .su86-featured .su86-desc{display:none!important}
+html body main.conversation-directory.su87 .su86-featured{margin-bottom:14px!important}
+html body main.conversation-directory.su87 .su86-intro h1{margin:6px 0!important}
+html body main.conversation-directory.su87 .su86-intro>p:last-child{margin:6px 0!important;line-height:1.4!important}
+@media(max-width:700px){html body main.conversation-directory.su87 .su86-intro h1{font-size:clamp(33px,8vw,42px)!important}html body main.conversation-directory.su87 .conversation-result .su86-card h2{font-size:25px!important}html body main.conversation-directory.su87 .su86-featured .su86-card h2{font-size:30px!important}}
 </style>

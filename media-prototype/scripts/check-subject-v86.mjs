@@ -43,14 +43,14 @@ console.log('V8.6 : '+registry.length+' correspondances, '+rows.length+' sujets 
  const anchors=cards.map(m=>m[0].match(/\sid="([^"]+)"/)?.[1]);
  assert(anchors.every(id=>id&&/^subject-(feature|breath)-p\d+$/.test(id)));
  assert.equal(new Set(anchors).size,anchors.length,'Ancres de sujets dupliquées');
- for(const [,body] of cards)assert(body.includes('class="pl83-label pl83-format">PUNCHLINE</p>'));
+ for(const [,body] of cards)assert(body.includes('class="pl83-label pl83-format">PENSÉE</p>'));
  for(const x of registry){
   const id=(x.cycle==='numerique-telecom'?'numerique':x.cycle)+'_'+x.conversation;
   if(!rows.some(row=>row.startsWith(x.cycle+'|'+x.conversation+'|')))continue;
   const page=read('/media/cycles/'+x.cycle+'/conversations/'+x.conversation+'/');
   const quote=page.match(/<article\b[^>]*data-card-revision="ux-punchline-v1"[^>]*>([\s\S]*?)<\/article>/);
   if(!quote)continue;
-  assert(quote[1].includes('class="pl83-label pl83-format">PUNCHLINE</p>'));
+  assert(quote[1].includes('class="pl83-label pl83-format">PENSÉE</p>'));
   const extension=quote[1].match(/<div class="pl83-context"[^>]*>([\s\S]*?)<\/details>/)?.[1]??'';
   assert(!extension.includes('href="/media/cycles/'+x.cycle+'/conversations/'+x.conversation+'/"'),'Sujet courant répété');
  }

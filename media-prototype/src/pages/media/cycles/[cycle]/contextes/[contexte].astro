@@ -1,4 +1,5 @@
 ---
+import ContextualCollectionCard from '../../../../../components/ContextualCollectionCard.astro';
 import {getContextualPageModel} from '../../../../../lib/contextual-page-model';
 import { formatOf } from '../../../../../lib/editorial-formats.mjs';
 import { isPublic,validClassification,urlOf,conversations,contexts,publicContextLabel,publicPerspectiveLabel,publicGenreLabel,perspectiveOf,cycleCatalogue, canonicalCycleCode, publicCycleLabel } from '../../../../../lib/editorial';
@@ -11,15 +12,15 @@ const model=await getContextualPageModel();
 const subjects=model.subjects.filter(s=>s.cycle===cycle&&s.contexte===contexte);
 const name=publicContextLabel(cycle,contexte);
 ---
-<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="sda-contextual-revision" content="v9-paquet4"/><title>{name} — Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/></head>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="sda-contextual-revision" content="v9-paquet4"/><meta name="sda-ux-revision" content="v9-paquet4.1"/><title>{name} — Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/></head>
 <body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/><main id="contenu" class="shell v9-context-page">
 <nav aria-label="Fil d’Ariane" class="v9-crumb"><a href="/media/">Accueil</a> / <a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>{publicCycleLabel(cycle)}</a> / <a href="/media/conversations/">Les sujets qui fâchent</a></nav>
-<header class="v9-intro"><p class="v9-kicker">{publicCycleLabel(cycle)}</p><h1>{name}</h1>{contexts[cycle]?.[contexte]&&contexts[cycle][contexte]!==name&&<p class="sda-taxonomy-subtitle sda-taxonomy-page">{contexts[cycle][contexte]}</p>}</header>
+<header class="v9-intro"><p class="v9-kicker">SUJET CONTEXTUALISÉ · {publicCycleLabel(cycle)}</p><h1>{name}</h1>{contexts[cycle]?.[contexte]&&contexts[cycle][contexte]!==name&&<p class="sda-taxonomy-subtitle sda-taxonomy-page">{contexts[cycle][contexte]}</p>}</header>
 {subjects.length===0?<p>Découvrez les publications du secteur. <a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>Explorer le secteur ↗</a></p>:subjects.map(s=><section class="v9-situation" data-v9-context-subject={s.id}>
-<p class="v9-kicker">QUESTION DE DÉPART</p><h2>{s.title}</h2>{s.description&&<p class="v9-copy">{s.description}</p>}
-{s.items.some(a=>a.data.format!=='regard-croise')&&<div class="v9-card-grid">{s.items.filter(a=>a.data.format!=='regard-croise').map(a=><article class="v9-card" data-context-article={a.id} data-ux-format={formatOf(a.data)}><p class="v9-kicker">{publicGenreLabel(a.data)} · FICTION SATIRIQUE</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>{a.data.summary&&<p>{a.data.summary}</p>}<footer>{a.data.signature_auteur} · {publicPerspectiveLabel(perspectiveOf(a.data))}<a href={urlOf(a.id)}>Lire ↗</a></footer></article>)}</div>}
+<p class="v9-kicker">QUESTION GÉNÉRALE</p><h2>{s.title}</h2>{s.description&&<p class="v9-copy">{s.description}</p>}
+{s.items.some(a=>a.data.format!=='regard-croise')&&<div class="v9-card-grid">{s.items.filter(a=>a.data.format!=='regard-croise').map(a=><article class="v9-card" data-context-article={a.id} data-ux-format={formatOf(a.data)}><p class="v9-kicker">{publicGenreLabel(a.data)} · FICTION SATIRIQUE</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>{a.data.summary&&<p>{a.data.summary}</p>}<footer>{a.data.signature_auteur} · Perspective : {publicPerspectiveLabel(perspectiveOf(a.data))}<a href={urlOf(a.id)}>Lire ↗</a></footer></article>)}</div>}
 {s.analysis&&<div class="v9-analysis"><h2>Le fond du problème</h2><article class="v9-card" data-context-article={s.analysis.id} data-ux-format="regard-croise"><p class="v9-kicker">REGARD CROISÉ · ANALYSE JOURNALISTIQUE</p><h3><a href={urlOf(s.analysis.id)}>{s.analysis.data.title}</a></h3><p>{s.analysis.data.summary}</p></article></div>}
-{s.rec.length>0&&<div class="v9-recueils"><h2>À méditer</h2><p>Recueils issus des publications de cette situation.</p><div class="v9-card-grid">{s.rec.map(c=><a class="v9-book" data-context-collection={c.collectionId} href={'/media/punchlines/recueils/'+c.id+'/'}><p class="v9-kicker">RECUEIL COLLECTIF</p><strong>{c.title}</strong><span>{c.entries.length} pensées · {c.contributors.length} signatures ↗</span></a>)}</div></div>}
+{s.rec.length>0&&<div class="v9-recueils"><h2>À méditer</h2><div class="v9-card-grid">{s.rec.map(c=><ContextualCollectionCard c={c} placement="context"/>)}</div></div>}
 <nav class="v9-end"><a href={s.url}>Explorer la question dans son ensemble ↗</a><a href="/media/conversations/">Tous les sujets ↗</a></nav></section>)}
 </main><MediaFooter/></body></html>
 <style is:global>

@@ -3,9 +3,6 @@ on:
   push:
     branches: [ux-v9-paquet-1a-identite-publique]
     paths:
-      - 'media-prototype/src/lib/contextual-page-model.ts'
-      - 'media-prototype/src/pages/media/cycles/**'
-      - 'media-prototype/src/pages/media/conversations/index.astro'
       - 'media-prototype/scripts/check-v9-paquet4-*.mjs'
       - '.github/workflows/ux-v9-paquet4-preview.yml'
 permissions:

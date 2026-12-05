@@ -11,6 +11,7 @@ import {publicDossier,publicSituation,publicContribution} from '../../../../../l
 import { publicCycleTechnicalLabel } from '../../../../../lib/editorial';
 import { articleStyle } from '../../../../../lib/article-style';
 import MediaFooter from '../../../../../components/MediaFooter.astro';
+import ContextualCollectionCard from '../../../../../components/ContextualCollectionCard.astro';
 import PunchlineCard from '../../../../../components/PunchlineCardV83.astro';
 import PunchlineActions from '../../../../../components/PunchlineActionsV83.astro';
 import MediaHeader from '../../../../../components/MediaHeader.astro';
@@ -36,14 +37,14 @@ const library=model.library;
 const sourceIds=new Set(items.map(a=>a.id));
 const rec=library.collections.filter(c=>sourceIds.has(c.id));
 const quotes=library.entries.filter(p=>sourceIds.has(p.articleId));
-const opening=quotes.find(p=>p.priority==='prioritaire')??quotes[0];
+const opening=model.exposure.get('conversation:'+cycle+'|'+conversation);
 const authorOf=(a:any)=>canonicalAuthor(displayedAuthor(a.data)??'');
 const contextGroups=groupCycleArticles(items).flatMap(g=>g.contexts.map(c=>({code:c.code,label:publicContextLabel(cycle,c.code),articles:alternateArticles(c.items.filter(a=>!isAnalysis(a)),a=>uxFormatOf(a.data),authorOf),analyses:c.items.filter(isAnalysis),collections:rec.filter(r=>c.items.some(a=>a.id===r.id))})));
 const genreName=(a:any)=>publicGenreLabel(a.data);
 ---
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="robots" content="noindex,nofollow"/><meta name="sda-subject-detail-revision" content="ux-v8.6"/><meta name="sda-contextual-revision" content="v9-paquet4"/><meta name="sda-dossier-revision" content="ux-v8.8"/>
+<meta name="robots" content="noindex,nofollow"/><meta name="sda-subject-detail-revision" content="ux-v8.6"/><meta name="sda-contextual-revision" content="v9-paquet4"/><meta name="sda-ux-revision" content="v9-paquet4.1"/><meta name="sda-dossier-revision" content="ux-v8.8"/>
 <title>{name} — Scènes d’Arbitrage</title>
 <meta name="description" content={dossier?.chapo_public??name}/>
 <style is:inline set:html={articleStyle}/>
@@ -104,27 +105,27 @@ html body main.su88 .su86-thought strong{font-family:var(--sda-display)!importan
 <main class="shell su86-detail su88" id="contenu">
 <nav class="su88-breadcrumb" aria-label="Fil d’Ariane"><a href="/media/conversations/">← Les sujets qui fâchent</a><a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>{publicCycleTechnicalLabel(cycle)}</a></nav>
 <header class="sda-v5-conv-intro">
-<p class="sda-v5-conv-kicker">{cycleName.toUpperCase()}</p>
+<p class="sda-v5-conv-kicker">QUESTION GÉNÉRALE · {cycleName.toUpperCase()}</p>
 <h1>{name}</h1>
 {dossier?.chapo_public&&<p class="lead" data-dossier-lead>{dossier.chapo_public}</p>}
-<p class="sda-v5-conv-kicker">{items.length} publication{items.length>1?'s':''} · {contextGroups.length} sujet{contextGroups.length!==1?'s':''} contextualisé{contextGroups.length!==1?'s':''}{rec.length?' · '+rec.length+' recueil'+(rec.length>1?'s':''):''}</p>
+{contextGroups.length>1&&<p class="sda-v5-conv-kicker">{contextGroups.length} sujets contextualisés</p>}
 {contextGroups.length>1&&<nav class="su86-jump" aria-label="Explorer le sujet">{contextGroups.map(g=><a href={'#ctx-'+g.code}>{g.label} ↓</a>)}</nav>}
 </header>
-{opening&&<div class="su86-common-opening"><PunchlineCard p={opening} article={library.articles.get(opening.articleId)} collection={rec.find(c=>c.id===opening.articleId)} currentCycle={canonicalCycleCode(cycle)} currentSubject={cycle+'_'+conversation} allowLegacyAnchor={false}/></div>}
-{perspectives.length>1&&<section class="su88-perspectives" aria-labelledby="su88-perspectives"><p class="sda-v5-conv-kicker">PLUSIEURS REGARDS SUR UNE MÊME QUESTION</p><h2 id="su88-perspectives">Les angles morts</h2><div>{perspectives.map(p=><a href={'#'+articleAnchor(perspectiveTarget(p)!) }><span>{publicPerspectiveLabel(p)}</span><span aria-hidden="true">↓</span></a>)}</div></section>}
 {contextGroups.length>1&&<h2 class="su86-context-heading">Une question, plusieurs réalités.</h2>}
 {contextGroups.map(group=><section class="sda-v5-conv-context" data-subject-context={group.code} data-v9-conversation-subject={contextualSubjects.find(s=>s.contexte===group.code)?.id} aria-labelledby={'ctx-'+group.code}>
 <p class="sda-v5-conv-kicker">SUJET CONTEXTUALISÉ</p><h2 id={'ctx-'+group.code}>{group.label}</h2>{contextualSubjects.find(s=>s.contexte===group.code)?.description&&<p class="su88-context-copy" data-dossier-context>{contextualSubjects.find(s=>s.contexte===group.code)?.description}</p>}{contextualSubjects.find(s=>s.contexte===group.code)?.contextUrl&&<a class="v9-context-link" href={contextualSubjects.find(s=>s.contexte===group.code)?.contextUrl}>Voir les contributions de cette situation ↗</a>}
 {group.articles.some(a=>publicContribution(a.id)?.question_publique)&&<div class="su88-arbitrages"><h3>Les arbitrages en jeu</h3>{group.articles.filter(a=>publicContribution(a.id)?.question_publique).map(a=><a data-dossier-question={a.id} href={'#'+articleAnchor(a.id)}><span>{publicContribution(a.id)?.question_publique}</span><span aria-hidden="true">↓</span></a>)}</div>}
 <div class="sda-v5-conv-grid">{group.articles.map((a,i)=><article class:list={["sda-v5-conv-card",i===0?"su88-feature":"su88-compact"]} id={articleAnchor(a.id)} data-subject-article={a.id} data-ux-format={uxFormatOf(a.data)}>
-<p class="sda-v5-conv-kicker">{genreName(a)} · {publicPerspectiveLabel(perspectiveOf(a.data)) || cycleName}</p>
+<p class="sda-v5-conv-kicker">{genreName(a)} · FICTION SATIRIQUE</p>
 <h3><a href={urlOf(a.id)}>{a.data.title}</a></h3>
 {i===0&&a.data.summary&&<p>{a.data.summary}</p>}
-<footer><span>{authorStyle[authorSlug(authorOf(a))]?<a class="su86-signature" href={authorUrl(authorOf(a))}>{authorOf(a)}</a>:authorOf(a)}</span><a href={urlOf(a.id)}>Lire ↗</a></footer>
+<footer><span>{authorStyle[authorSlug(authorOf(a))]?<a class="su86-signature" href={authorUrl(authorOf(a))}>{authorOf(a)}</a>:authorOf(a)}</span><small>Perspective : {publicPerspectiveLabel(perspectiveOf(a.data)) || cycleName}</small><a href={urlOf(a.id)}>Lire ↗</a></footer>
 </article>)}</div>
-{group.collections.length>0&&<div class="su86-detail-recueils"><h3>À méditer</h3><p class="su88-context-copy">Recueils de pensées issus des publications de cette situation.</p><div class="su86-recueil-grid">{group.collections.map(c=><a data-subject-recueil={c.id} href={collectionUrl(c.id)}><p class="sda-v5-conv-kicker">{c.contributors.length>1?'RECUEIL COLLECTIF':'RECUEIL DE PENSÉES'}</p><strong>{c.title}</strong><span>{c.entries.length} pensées · {c.contributors.length} signature{c.contributors.length>1?'s':''} ↗</span><span class="su88-signatures">{c.contributors.map(a=>a.author).join(' · ')}</span></a>)}</div></div>}
-{group.analyses.length>0&&<div class="su86-analysis"><p class="sda-v5-conv-kicker">DE LA FICTION À LA RÉALITÉ</p><h3>Le fond du problème</h3><p class="su88-context-copy">Les situations racontées sont fictives. Les mécanismes économiques qu’elles interrogent existent. Confrontons-les à des situations réelles.</p>{group.analyses.map(a=><article class="sda-v5-conv-card" data-subject-article={a.id} data-subject-analysis="" data-ux-format="regard-croise"><p class="sda-v5-conv-kicker">REGARD CROISÉ · ANALYSE JOURNALISTIQUE</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3><p>{a.data.summary}</p><footer><span>Analyse documentée</span><a href={urlOf(a.id)}>Lire ↗</a></footer></article>)}</div>}
+{group.collections.length>0&&<div class="su86-detail-recueils"><h3>À méditer</h3><div class="su86-recueil-grid">{group.collections.map(c=><ContextualCollectionCard c={c} placement="conversation"/>)}</div></div>}
+{group.analyses.length>0&&<div class="su86-analysis"><p class="sda-v5-conv-kicker">DE LA FICTION À LA RÉALITÉ</p><h3>Le fond du problème</h3>{group.analyses.map(a=><article class="sda-v5-conv-card" data-subject-article={a.id} data-subject-analysis="" data-ux-format="regard-croise"><p class="sda-v5-conv-kicker">REGARD CROISÉ · ANALYSE JOURNALISTIQUE</p><h3><a href={urlOf(a.id)}>{a.data.title}</a></h3><p>{a.data.summary}</p><footer><span>Analyse documentée</span><a href={urlOf(a.id)}>Lire ↗</a></footer></article>)}</div>}
 </section>)}
+{opening&&<div class="su86-common-opening"><PunchlineCard compact p={opening} article={library.articles.get(opening.articleId)} collection={rec.find(c=>c.id===opening.articleId)} currentCycle={canonicalCycleCode(cycle)} currentSubject={cycle+'_'+conversation} allowLegacyAnchor={false}/></div>}
+{perspectives.length>1&&<section class="su88-perspectives" aria-labelledby="su88-perspectives"><p class="sda-v5-conv-kicker">PLUSIEURS REGARDS SUR UNE MÊME QUESTION</p><h2 id="su88-perspectives">Les perspectives</h2><div>{perspectives.map(p=><a href={'#'+articleAnchor(perspectiveTarget(p)!) }><span>{publicPerspectiveLabel(p)}</span><span aria-hidden="true">↓</span></a>)}</div></section>}
 <nav class="sda-v5-conv-back" aria-label="Continuer à explorer">
 <a href={'/media/cycles/'+canonicalCycleCode(cycle)+'/'}>← Explorer le terrain {cycleName}</a>
 <a href="/media/conversations/">Tous les sujets ↗</a>
@@ -135,3 +136,13 @@ html body main.su88 .su86-thought strong{font-family:var(--sda-display)!importan
 <style is:global>html body main.su86-detail .su86-common-opening{margin:18px 0;min-width:0}</style>
 
 <style is:global>html body main.su86-detail .sda-v5-conv-context{border:0;border-top:2px solid #20211f;padding:24px 0;margin:32px 0;background:#fff!important}html body main.su86-detail .sda-v5-conv-context h2{scroll-margin-top:100px;font-size:clamp(24px,4vw,36px)!important}html body main.su86-detail .v9-context-link{display:inline-block;color:#386458!important;font-weight:600;margin:0 0 16px}html body main.su86-detail .sda-v5-conv-grid{gap:12px}</style>
+
+<style is:global>
+html body main.su86-detail .sda-v5-conv-intro{padding-bottom:14px!important;margin-bottom:10px!important}
+html body main.su86-detail .sda-v5-conv-context{padding:16px 0!important;margin:18px 0!important}
+html body main.su86-detail .su86-common-opening{margin:18px 0!important}
+html body main.su86-detail .sda-v5-conv-card footer{flex-wrap:wrap;gap:6px}
+html body main.su86-detail .sda-v5-conv-card footer small{font-size:12px!important}
+html body main.su86-detail .su88-arbitrages{margin:10px 0!important}
+@media(max-width:700px){html body main.su86-detail .sda-v5-conv-intro h1{font-size:clamp(32px,8vw,43px)!important;margin:8px 0!important}html body main.su86-detail .sda-v5-conv-intro .lead{font-size:15px!important;line-height:1.45!important}html body main.su86-detail .sda-v5-conv-context h2{font-size:25px!important}html body main.su86-detail .sda-v5-conv-card{padding:14px!important}}
+</style>
