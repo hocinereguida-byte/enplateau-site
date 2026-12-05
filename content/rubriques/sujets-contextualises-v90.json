@@ -1,0 +1,1555 @@
+{
+  "schema": 1,
+  "version": "V9.0-2B",
+  "baseline_commit": "12a76c65ed0f73e91887347033e2609bc67bdd53",
+  "doctrine": "Inventaire de concordances techniques, sans création d'angle, validation de question, admission ou autorisation de publication. Les statuts sont des instantanés des sources. Les contextes sans contribution n'ont pas de conversation mère déduite. Les clôtures sont des références historiques, non un nouveau registre d'autorisation.",
+  "sources": {
+    "dossiers": "content/rubriques/dossiers-publics-v88.json",
+    "angles": "content/programmation/angles.json",
+    "clotures": "media-prototype/src/lib/cycle-composition-v85.mjs",
+    "passation": "https://docs.google.com/document/d/1_CfMW4VM8aJkNCHIMURjgQlXe0ZR7VNjmtC8Mv_HFQk/edit",
+    "registre_manuscrits": "https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit",
+    "doctrine_rattachements": "https://docs.google.com/document/d/1nuK8ltvBs258hoId2mclgW70pfJ8IzRHMc-zZSpbMwg/edit"
+  },
+  "sujets": [
+    {
+      "id": "action-publique|C7|C7-U1",
+      "cycle": "action-publique",
+      "conversation": "C7",
+      "contexte": "C7-U1",
+      "conversation_id": "action-publique|C7",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 13,
+        "contexte_v88": 22
+      },
+      "intitule_conversation_historique": "Évaluer les résultats et rendre compte",
+      "titre_conversation_v88": "Tous les objectifs sont atteints. Et alors ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Programme affichant des indicateurs flatteurs mais peu d’effets",
+      "titre_contexte_v88": "Tous les voyants au vert, et alors ?",
+      "presentation_contexte_v88": "Les indicateurs d’un programme public sont favorables, mais ses effets sur l’accès aux services demeurent incertains.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "action-publique/cmd-naf-14",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 9,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 6
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/action-publique/cmd-naf-14.md",
+            "blob_git": "6cc1bc5be60f282aa992fad3b13df648cc9475de",
+            "source_document_url": "https://docs.google.com/document/d/1iGKTju5Ed3ilUIs4Ryjegl7tGgx69DvSAxoUxoqTAWQ/edit",
+            "source_document_version": "V2.1",
+            "validation_document_url": "https://docs.google.com/document/d/1nTFB37WomGChAi_9SVoSEKKflnr2ypzK-k1Ectf1--g/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "agriculture|C1|arboriculture-sous-revue-strategique",
+      "cycle": "agriculture",
+      "conversation": "C1",
+      "contexte": "arboriculture-sous-revue-strategique",
+      "conversation_id": "agriculture|C1",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 3,
+        "contexte_v88": 15
+      },
+      "intitule_conversation_historique": "Que faut-il encore cultiver ?",
+      "titre_conversation_v88": "Que faut-il encore cultiver ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Arboriculture — exploitation rentable sous revue stratégique",
+      "titre_contexte_v88": "Rentable, et alors ?",
+      "presentation_contexte_v88": "Une exploitation rentable doit choisir comment renouveler ses vergers sans immobiliser trop de capital ni interrompre trop de production.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "agriculture/agr-c1-a02-chronique-vergers",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 30,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 27
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/agriculture/agr-c1-a02-chronique-vergers.md",
+            "blob_git": "aa4edb65fb6c7c0fb4e1758266109590241a45cc",
+            "source_document_url": "https://docs.google.com/document/d/1yIBM_R7K865X2UJ7R3JfiHYpkPZrnryo5O1q27bnki8/edit",
+            "source_document_version": "V2.4",
+            "validation_document_url": "https://docs.google.com/document/d/1SjQmsHlUJ8ZUFlbykiq6P2rMotHBYuS-z09KuB9G3vo/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "agriculture|C1|cereales-recolte-excedentaire",
+      "cycle": "agriculture",
+      "conversation": "C1",
+      "contexte": "cereales-recolte-excedentaire",
+      "conversation_id": "agriculture|C1",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 3,
+        "contexte_v88": 17
+      },
+      "intitule_conversation_historique": "Que faut-il encore cultiver ?",
+      "titre_conversation_v88": "Que faut-il encore cultiver ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Céréales — récolte exceptionnelle",
+      "titre_contexte_v88": "La récolte de trop ?",
+      "presentation_contexte_v88": "Une récolte exceptionnelle peut saturer les capacités de séchage, de collecte et de transport. Produire plus ne garantit pas de pouvoir tout valoriser.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "agriculture/agr-c1-b04-cereales",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 32,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 29
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/agriculture/agr-c1-b04-cereales.md",
+            "blob_git": "2d921932c2f4ab912542bed9fdf3f93e2f762b60",
+            "source_document_url": "https://docs.google.com/document/d/1erRRTWdAG3qJ2cFD43XZOgAbC5EyzCLjT4JIx-46SSQ/edit",
+            "source_document_version": "V2.1",
+            "validation_document_url": "https://docs.google.com/document/d/1xfhNQuoAut4I-2gJak2ZpSrYbITgmCvmk_RbkeWi6Gw/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "agriculture|C1|maraichage-debouches-concurrents",
+      "cycle": "agriculture",
+      "conversation": "C1",
+      "contexte": "maraichage-debouches-concurrents",
+      "conversation_id": "agriculture|C1",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 3,
+        "contexte_v88": 16
+      },
+      "intitule_conversation_historique": "Que faut-il encore cultiver ?",
+      "titre_conversation_v88": "Que faut-il encore cultiver ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Maraîchage — débouchés concurrents",
+      "titre_contexte_v88": "À qui vendre la récolte ?",
+      "presentation_contexte_v88": "Des débouchés aux perspectives différentes se disputent une même capacité de production. Il faut répartir les cultures avant de connaître toutes les conditions de vente.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "agriculture/agr-c1-b01-maraichage",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 31,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 28
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/agriculture/agr-c1-b01-maraichage.md",
+            "blob_git": "c8dcc2d5b3c4343054f74793380ecd83655f0ea2",
+            "source_document_url": "https://docs.google.com/document/d/1uNJRbq0DN20NxWjuHPYy-svkM61a1_w2dbOgR96wSBU/edit",
+            "source_document_version": "V2.1",
+            "validation_document_url": "https://docs.google.com/document/d/1cSW1MsDt8Ejgy_PgR68cKeK_P7qN8Usj2jnk9zxArtY/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "banque-financement|C2|C2-U1",
+      "cycle": "banque-financement",
+      "conversation": "C2",
+      "contexte": "C2-U1",
+      "conversation_id": "banque-financement|C2",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 8,
+        "contexte_v88": 8
+      },
+      "intitule_conversation_historique": "Accorder et restructurer les crédits",
+      "titre_conversation_v88": "Accorder et restructurer les crédits",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Entreprise rentable mais en tension de trésorerie",
+      "titre_contexte_v88": "Rentable, mais à court de trésorerie",
+      "presentation_contexte_v88": "Une entreprise rentable manque de liquidités. Le prêteur doit décider comment adapter son engagement avant que la difficulté de trésorerie ne devienne un impayé.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "banque-financement/ban-c2-u1-fin-01-etienne-valbrun",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 16,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 13
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/banque-financement/ban-c2-u1-fin-01-etienne-valbrun.md",
+            "blob_git": "f01a90f8514ec028f9cd27d506ec63a0c4658c28",
+            "source_document_url": "https://docs.google.com/document/d/18dogE-MrqUDgm_IFNqD_m-5Zd7qCpVVlNcw3ue-OL3U/edit",
+            "source_document_version": "V2.1",
+            "validation_document_url": "https://docs.google.com/document/d/1q6vRWrbohhaHWEq5v4lz5Z4t8X_8Qvk9kdCW0Z_SYms/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "commerce|C3|C3-U2",
+      "cycle": "commerce",
+      "conversation": "C3",
+      "contexte": "C3-U2",
+      "conversation_id": "commerce|C3",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 5,
+        "contexte_v88": 11
+      },
+      "intitule_conversation_historique": "Organiser les approvisionnements",
+      "titre_conversation_v88": "Organiser les approvisionnements",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Boutique de vêtements — stocks invendus et financement de la nouvelle collection",
+      "titre_contexte_v88": "Des invendus pour financer la suite",
+      "presentation_contexte_v88": "Une boutique doit financer sa prochaine collection alors qu’une partie du stock précédent n’a pas été vendue.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "commerce/com-c3-u2-fin-01-chronique",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 18,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 15
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/commerce/com-c3-u2-fin-01-chronique.md",
+            "blob_git": "ca5b013794742d312fb3979bb83ad7a80d3cc815",
+            "source_document_url": "https://docs.google.com/document/d/1LLRhaXRMJkNlqslr4V-2tsWevWA4zyyukufG7izuyek/edit",
+            "source_document_version": "V2.0",
+            "validation_document_url": "https://docs.google.com/document/d/1kPRAsFCvSyKI6HSYfehPcqSSxpgepDlDBUG_PCm2WFM/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "culture-medias|C5|C5-U1",
+      "cycle": "culture-medias",
+      "conversation": "C5",
+      "contexte": "C5-U1",
+      "conversation_id": "culture-medias|C5",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 12,
+        "contexte_v88": 20
+      },
+      "intitule_conversation_historique": "Monétiser les usages et partager la valeur",
+      "titre_conversation_v88": "Qui gagne vraiment quand le public paie ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Plateforme de musique indépendante",
+      "titre_contexte_v88": "La musique cherche son modèle",
+      "presentation_contexte_v88": "Une plateforme musicale veut mieux rémunérer les créateurs tout en couvrant ses propres coûts et en réglant les droits dus.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "culture-medias/cmd-naf-15",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 8,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 5
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/culture-medias/cmd-naf-15.md",
+            "blob_git": "4b57535efd8c942c15dedd9aa82c026970f3965d",
+            "source_document_url": "https://docs.google.com/document/d/1v2s-obgiGP70_l44QP6w4gEXXGVdWd20kGIeik6nBV4/edit",
+            "source_document_version": "V1.0",
+            "validation_document_url": "https://docs.google.com/document/d/1MZ-Ot-9tur_ITCHUPXov3y0St2MnrmLCoy_HRs7hyBI/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "culture-medias|C5|C5-U2",
+      "cycle": "culture-medias",
+      "conversation": "C5",
+      "contexte": "C5-U2",
+      "conversation_id": "culture-medias|C5",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 12,
+        "contexte_v88": 21
+      },
+      "intitule_conversation_historique": "Monétiser les usages et partager la valeur",
+      "titre_conversation_v88": "Qui gagne vraiment quand le public paie ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Événement sportif à billetterie accessible",
+      "titre_contexte_v88": "Événement sportif à billetterie accessible",
+      "presentation_contexte_v88": "Un événement sportif doit financer ses coûts fixes sans exclure le public qui contribue à sa valeur.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": 1,
+          "source_angle": {
+            "registre": "angles",
+            "index": 1
+          },
+          "angle_id_valide": "CUL-C5-U2-FIN-01",
+          "reference_validation_angle": "https://docs.google.com/document/d/1NmYloODsUwzS80wNZaETkpaSt15iYx9BRTqfEmugt5g/edit",
+          "document": {
+            "fichier": "content/articles/culture-medias/cul-c5-u2-fin-01-caroline-guicheton.md",
+            "blob_git": "e9afc61c03cdee0b82faea3e60d2203277fbb04d",
+            "source_document_url": "https://docs.google.com/document/d/1NJwA1xhwC9tgW05lL_YbFC8NkdYZlG_yUUE69wE7ryQ/edit",
+            "source_document_version": "V2.5",
+            "validation_document_url": "https://docs.google.com/document/d/1NmYloODsUwzS80wNZaETkpaSt15iYx9BRTqfEmugt5g/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "eau-ressources|C1|C1-U1",
+      "cycle": "eau-ressources",
+      "conversation": "C1",
+      "contexte": "C1-U1",
+      "conversation_id": "eau-ressources|C1",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 4,
+        "contexte_v88": 12
+      },
+      "intitule_conversation_historique": "Partager l’eau entre usages concurrents",
+      "titre_conversation_v88": "Quand l'eau manque, qui doit s'en passer ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Bassin agricole soumis à des restrictions d’eau",
+      "titre_contexte_v88": "Quand l'eau se rationne",
+      "presentation_contexte_v88": "Des agriculteurs et le service d’eau potable dépendent de la même ressource. La baisse des prélèvements oblige à répartir les efforts.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "eau-ressources/eau-c1-u1-str-01-chronique",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 19,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 16
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/eau-ressources/eau-c1-u1-str-01-chronique.md",
+            "blob_git": "d2070b21600c4078c75356dfe7af3f467198d2ef",
+            "source_document_url": "https://docs.google.com/document/d/1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y/edit",
+            "source_document_version": "V2.1",
+            "validation_document_url": "https://docs.google.com/document/d/1v2gE90sbFP2E38Skelj188DJV9SniLwg_PcoivI_fmM/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "education-formation|C5|C5-U1",
+      "cycle": "education-formation",
+      "conversation": "C5",
+      "contexte": "C5-U1",
+      "conversation_id": "education-formation|C5",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 15,
+        "contexte_v88": 24
+      },
+      "intitule_conversation_historique": "Concevoir les pédagogies et les outils",
+      "titre_conversation_v88": "Concevoir les pédagogies et les outils",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Déploiement d’un outil d’IA pédagogique",
+      "titre_contexte_v88": "L'IA entre en classe",
+      "presentation_contexte_v88": "Un organisme de formation envisage d’automatiser la préparation de ses documents. La première question est de savoir lesquels restent utiles.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "education-formation/cmd-naf-12",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 11,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 8
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/education-formation/cmd-naf-12.md",
+            "blob_git": "5caacb1f3501e216b6ae3fec19249e3ecce724b4",
+            "source_document_url": "https://docs.google.com/document/d/10zwyzZJngRCYAaaPK_FBV_nTeA86JAVKRuQvXpsnwJY/edit",
+            "source_document_version": "V2.2",
+            "validation_document_url": "https://docs.google.com/document/d/1Qnx5ws4GqjW4QmEOUvntS_Yrc03wE0ij0JMKJmtJcD0/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "emploi-travail|C4|C4-U1",
+      "cycle": "emploi-travail",
+      "conversation": "C4",
+      "contexte": "C4-U1",
+      "conversation_id": "emploi-travail|C4",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 14,
+        "contexte_v88": 23
+      },
+      "intitule_conversation_historique": "Accompagner les parcours d’insertion",
+      "titre_conversation_v88": "Accompagner les parcours d’insertion",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Personne éloignée durablement de l’emploi",
+      "titre_contexte_v88": "Revenir à l'emploi, mais comment ?",
+      "presentation_contexte_v88": "Accompagner des personnes durablement éloignées de l’emploi nécessite des ressources, même lorsque les sorties vers l’emploi sont différées.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "emploi-travail/cmd-naf-13",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 10,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 7
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/emploi-travail/cmd-naf-13.md",
+            "blob_git": "fce7a1e930536432b1ffbd95be157f8e2ea4dfa2",
+            "source_document_url": "https://docs.google.com/document/d/1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo/edit",
+            "source_document_version": "V2.2",
+            "validation_document_url": "https://docs.google.com/document/d/1lCPFjBAE_dUyXSv3U7Ps2U8nnufvMJPo2ABX-bBlQrg/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "energie|C5|C5-E",
+      "cycle": "energie",
+      "conversation": "C5",
+      "contexte": "C5-E",
+      "conversation_id": "energie|C5",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 2,
+        "contexte_v88": 6
+      },
+      "intitule_conversation_historique": "Financement et équilibre économique des infrastructures énergétiques",
+      "titre_conversation_v88": "Financement et équilibre économique des infrastructures énergétiques",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Préserver l’équilibre économique",
+      "titre_contexte_v88": "Préserver l’équilibre économique",
+      "presentation_contexte_v88": "Le modèle de rémunération doit permettre de financer et maintenir les infrastructures malgré l’évolution de leurs usages et de leurs recettes.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "energie/ene-c5-e02-alain-chossadouille",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 5,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 2
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/energie/ene-c5-e02-alain-chossadouille.md",
+            "blob_git": "f28eaf17c8d678c7cb1311b9dcb31269cc844e69",
+            "source_document_url": "https://docs.google.com/document/d/1gZa-KFuwJMpdALj2LcQLTacfIc-g8OE_nVdBTiloG40/edit",
+            "source_document_version": "V2.0",
+            "validation_document_url": "https://docs.google.com/document/d/1KXvPv7CNEj7V1sNOB7fYFwlLJOLWBmf2LMjyXSNmWKg/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "ess|C2|C2-U1",
+      "cycle": "ess",
+      "conversation": "C2",
+      "contexte": "C2-U1",
+      "conversation_id": "ess|C2",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 9,
+        "contexte_v88": 7
+      },
+      "intitule_conversation_historique": "Concilier utilité sociale et viabilité économique",
+      "titre_conversation_v88": "Faut-il être rentable pour être utile ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Activité socialement utile mais déficitaire",
+      "titre_contexte_v88": "Utile, mais à perte",
+      "presentation_contexte_v88": "Un service déficitaire contribue pourtant à la mission sociale et aux charges communes de l’organisation. Le fermer ne réduit pas nécessairement son déficit global.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 15,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 12
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/ess/cmd-naf-08-ess-c2-u1-blanchisserie.md",
+            "blob_git": "1b461ea6bde260ac5886400e4a2a2c79179b2c0a",
+            "source_document_url": "https://docs.google.com/document/d/1ENQxUs4Ekox9mhJre_Y2IXeYIoeF31NbQav3jkAH4Ns/edit",
+            "source_document_version": "V2.0",
+            "validation_document_url": "https://docs.google.com/document/d/1uTtnUkd6X8o1198FQxp6SFzM3bosimvrieCjbFFpK-w/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "immobilier|C1|territoire-reconversion",
+      "cycle": "immobilier",
+      "conversation": "C1",
+      "contexte": "territoire-reconversion",
+      "conversation_id": "immobilier|C1",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 26,
+        "contexte_v88": 34
+      },
+      "intitule_conversation_historique": "À quel moment une opération ne tient plus ?",
+      "titre_conversation_v88": "Une seconde vie pour les bâtiments. Mais à quel prix ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Territoire en reconversion",
+      "titre_contexte_v88": "Faire du neuf avec l'ancien",
+      "presentation_contexte_v88": "Dans un territoire marqué par la reconversion, réutiliser les bâtiments peut paraître évident. La demande réelle, les coûts de transformation, les usages et les conditions de financement peuvent pourtant remettre le projet en cause.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "immobilier/imm-c1-rc-06-alain",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 25,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 22
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/immobilier/imm-c1-rc-06-alain.md",
+            "blob_git": "f467f7f22276b15b664debaa36d5175dc9880561",
+            "source_document_url": "https://docs.google.com/document/d/1pz8eR8tpFGw5Zw6tjow7QQ4Qq9jCOXulxWBS4zEMucU/edit",
+            "source_document_version": "V4.7",
+            "validation_document_url": "https://docs.google.com/document/d/1Pn3ttjgW2YRp35NcHhjyctXRTKB-fFYKkAylNCSpANM/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "immobilier/imm-c1-rc-02-thomas",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 26,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 23
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/immobilier/imm-c1-rc-02-thomas.md",
+            "blob_git": "54b13770c3ec7210f31073952fb94b9d7c8916da",
+            "source_document_url": "https://docs.google.com/document/d/1nfw5jh7_47jsEcyuS2vCQ3kdK9e7WOeY6t65V07DdPY/edit",
+            "source_document_version": "V1.7",
+            "validation_document_url": "https://docs.google.com/document/d/1zaWKteTFi2JVnbZrpt0qZaJAKF7OCMx6_acU3ORsChs/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "immobilier/imm-c1-rc-07-patrick",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 27,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 24
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/immobilier/imm-c1-rc-07-patrick.md",
+            "blob_git": "f9cb7c36514444615094ee6c637025a787fb4f2d",
+            "source_document_url": "https://docs.google.com/document/d/1toSe9V4y2dygTKCILFs3K7DZWdmQ1os7-xmxZt73qNU/edit",
+            "source_document_version": "V10.0",
+            "validation_document_url": "https://docs.google.com/document/d/17S2CSB2TYIutKF2z40GpwAmqXqgpgaP5kbo2cBsTSpc/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "immobilier/imm-c1-rc-04-karim",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 28,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 25
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/immobilier/imm-c1-rc-04-karim.md",
+            "blob_git": "25a5630b8537a394bb1c16fc9bce155d8e5a78c2",
+            "source_document_url": "https://docs.google.com/document/d/1cqzdHlJtcaKzj7SiSgbsuDhKEmPGLr8iBdNOIcSdbiE/edit",
+            "source_document_version": "V1.3",
+            "validation_document_url": "https://docs.google.com/document/d/1YXux2K7C4NTPe7vbn7yeDV5zX-L5FXLt-bbbTZohb94/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "immobilier/imm-c1-rc-05-caserne",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 29,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 26
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/immobilier/imm-c1-rc-05-caserne.md",
+            "blob_git": "4350ae7f128b9b36b3ecc8e3c2d96c468ce4a714",
+            "source_document_url": "https://docs.google.com/document/d/1ATDiWeBE1l1PrfGfjYA-sP3qHGRYJCL-jYnSHLjulaI/edit",
+            "source_document_version": "V6.6",
+            "validation_document_url": "https://docs.google.com/document/d/1fPhOXEeT4M0if7BqsC5LkYNyKblSqqNsC8dqJ6FC-kc/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "cloture_historique_confirmee",
+        "analysis_id": "immobilier/imm-c1-rc-regard-01",
+        "source": "media-prototype/src/lib/cycle-composition-v85.mjs",
+        "date_arbitrage": "2026-12-02",
+        "document": {
+          "fichier": "content/articles/immobilier/imm-c1-rc-regard-01.md",
+          "blob_git": "b563806bb8b1eccd76f4a64fc21d287fe2bedb11",
+          "source_document_url": "https://docs.google.com/document/d/1ItF2l_2TeCC0A4r48MNMjimYpEbdhLBs0wW8gtZ-z7s/edit",
+          "source_document_version": "V2.5",
+          "validation_document_url": "https://docs.google.com/document/d/1Wkko7-YA5Q-8ZO561_nMXygeiqncTU-lYJndw-FMtSs/edit",
+          "statut_editorial": "prepublication",
+          "published": true,
+          "autorisation_publication": "preproduction_uniquement"
+        }
+      }
+    },
+    {
+      "id": "industrie|C1|CST",
+      "cycle": "industrie",
+      "conversation": "C1",
+      "contexte": "CST",
+      "conversation_id": "industrie|C1",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 18,
+        "contexte_v88": 29
+      },
+      "intitule_conversation_historique": "Croissance industrielle",
+      "titre_conversation_v88": "Quand l’usine grandit plus vite que ses moyens",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Croissance sous tension",
+      "titre_contexte_v88": "La croissance déborde",
+      "presentation_contexte_v88": "Les commandes augmentent plus vite que les moyens de production. Le défi consiste à honorer la demande sans épuiser la trésorerie, les machines ni les équipes.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "industrie/ind-c1-cst-01-brouillon",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 20,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 17
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/industrie/ind-c1-cst-01-brouillon.md",
+            "blob_git": "a50c10d1f039e9d543401623797794df156b9127",
+            "source_document_url": "https://docs.google.com/document/d/1J7l_G223uKkqx6C5tBlAFP__CsAeMsZMsP1BgZtZZmQ/edit",
+            "source_document_version": "V7.1",
+            "validation_document_url": "https://docs.google.com/document/d/1orXQ55UNTOswZcMv92uNUDp1HjF5q0MR8rUwDWJkIFA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-02-brouillon",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 21,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 18
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/industrie/ind-c1-cst-02-brouillon.md",
+            "blob_git": "fd2c3ab496a43e77f77b46e61ee0bf7071d9f1f0",
+            "source_document_url": "https://docs.google.com/document/d/1dlXuJoIMA7mOc1UYIX-Tb-jicWK_M5tlAqI4WLbwSPs/edit",
+            "source_document_version": "V10.0",
+            "validation_document_url": "https://docs.google.com/document/d/1dYnyLTw2IbekbhaRjdOVyQvk1t58g0lr7FhAEwpUIcc/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-03-brouillon",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 22,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 19
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/industrie/ind-c1-cst-03-brouillon.md",
+            "blob_git": "4a0d1fe3210628cb90e0d1eb203a1b046c6ee77d",
+            "source_document_url": "https://docs.google.com/document/d/1Q7eG4Jx0SRNl3sn3AeQQvsLPnnzy3BqcAVP8_rFwPhY/edit",
+            "source_document_version": "V5.1",
+            "validation_document_url": "https://docs.google.com/document/d/1u64NGrIDJKnWohvejXGNSnQQjPKbmLPSFNdM4Q8ZP90/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-04-brouillon",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 23,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 20
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/industrie/ind-c1-cst-04-brouillon.md",
+            "blob_git": "1b04328afdbd0197a3eb8f06562a90d9b22fb08c",
+            "source_document_url": "https://docs.google.com/document/d/1GuXNHeOk68FVREqmqOSh627MQcdEfZJ0oi8-dckB7aM/edit",
+            "source_document_version": "V9.1",
+            "validation_document_url": "https://docs.google.com/document/d/1cXuQrbWcQuA9D4W6CU38J4-o6yeBijpH-BT7-y7JAvg/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-05-brouillon",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 24,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 21
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/industrie/ind-c1-cst-05-brouillon.md",
+            "blob_git": "d4b9dd122cae53f1e6e7fc7b55310eabbff30fa6",
+            "source_document_url": "https://docs.google.com/document/d/1_L0aJaSLkw_qGP1wEF3Q4wM2ymZi4W4mEjZDzfAW-RA/edit",
+            "source_document_version": "V2.0",
+            "validation_document_url": "https://docs.google.com/document/d/1dwupnfA3ttFSiz11YYBM3Oankvm3N-1mfXNinuWsvwM/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "cloture_historique_confirmee",
+        "analysis_id": "industrie/ind-c1-cst-regard-croise-01-brouillon",
+        "source": "media-prototype/src/lib/cycle-composition-v85.mjs",
+        "date_arbitrage": "2026-12-02",
+        "document": {
+          "fichier": "content/articles/industrie/ind-c1-cst-regard-croise-01-brouillon.md",
+          "blob_git": "d8956cb3b1dbbdb9688015587ef11f61357dff1f",
+          "source_document_url": "https://docs.google.com/document/d/1nMOfIMJ0TwS3GkDXIGOr8QR2UbrUFcqatwMmMr2xO_0/edit",
+          "source_document_version": "V3.3",
+          "validation_document_url": "https://docs.google.com/document/d/170fD3IfWFc975LpUuJUcHpHIb347fShozJFJsueVKLk/edit",
+          "statut_editorial": "prepublication",
+          "published": true,
+          "autorisation_publication": "preproduction_uniquement"
+        }
+      }
+    },
+    {
+      "id": "industrie|C4|RSS",
+      "cycle": "industrie",
+      "conversation": "C4",
+      "contexte": "RSS",
+      "conversation_id": "industrie|C4",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 21,
+        "contexte_v88": 31
+      },
+      "intitule_conversation_historique": "Trajectoire industrielle",
+      "titre_conversation_v88": "Faut-il tout changer pour continuer ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Réinvention sous crise",
+      "titre_contexte_v88": "Tout revoir pour continuer",
+      "presentation_contexte_v88": "Lorsque l’activité ne peut plus continuer à l’identique, la transformation du site ou son redéploiement deviennent des options à comparer.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "industrie/ind-c4-rss-04-philippe-lardelaguere",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": 0,
+          "source_angle": {
+            "registre": "angles",
+            "index": 0
+          },
+          "angle_id_valide": "IND-C4-RSS-04",
+          "reference_validation_angle": "https://docs.google.com/document/d/1WPQFl_BBbNEHSlvXWaPIXnyjTO2VLecp3w7uq7KWeFA/edit",
+          "document": {
+            "fichier": "content/articles/industrie/ind-c4-rss-04-philippe-lardelaguere.md",
+            "blob_git": "14ba9f1b567c6cc1fbdd99fd9b0f0367fb82ecc4",
+            "source_document_url": "https://docs.google.com/document/d/1F9W7TfakOEB3AuksgpUkn8Q3LJ8vU4x24hp9htx2Skw/edit",
+            "source_document_version": "V2.5",
+            "validation_document_url": "https://docs.google.com/document/d/1WPQFl_BBbNEHSlvXWaPIXnyjTO2VLecp3w7uq7KWeFA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "internationalisation|C3|C3-U1",
+      "cycle": "internationalisation",
+      "conversation": "C3",
+      "contexte": "C3-U1",
+      "conversation_id": "internationalisation|C3",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 25,
+        "contexte_v88": 27
+      },
+      "intitule_conversation_historique": "Sécuriser les fournisseurs et les flux",
+      "titre_conversation_v88": "Peut-on dépendre de quelqu'un sans être à sa merci ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Fournisseur critique dans une seule région",
+      "titre_contexte_v88": "Quand tout dépend d'une région",
+      "presentation_contexte_v88": "Une entreprise dépend d’un fournisseur critique. Qualifier une seconde source réduit certains risques mais entraîne des coûts supplémentaires.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "internationalisation/cmd-naf-09",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 14,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 11
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/internationalisation/cmd-naf-09.md",
+            "blob_git": "61f074881accf027e63c957fb6bfc25ed3581591",
+            "source_document_url": "https://docs.google.com/document/d/1YN5LSd1obZ-UOTyhIn5EKG3qbKHDvi5jIH9jXUNW-Po/edit",
+            "source_document_version": "V2.1",
+            "validation_document_url": "https://docs.google.com/document/d/1jJe5tj9Yf2qA3nAwzapOsVVKt44JwYi9zaiOOBVxEQs/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "mobilites|C2|C2-U3",
+      "cycle": "mobilites",
+      "conversation": "C2",
+      "contexte": "C2-U3",
+      "conversation_id": "mobilites|C2",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 1,
+        "contexte_v88": 3
+      },
+      "intitule_conversation_historique": "Organiser l'offre de mobilité des voyageurs",
+      "titre_conversation_v88": "Comment faire circuler ceux qui ne sont pas assez nombreux ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Mobilité rurale",
+      "titre_contexte_v88": "Mobilité rurale",
+      "presentation_contexte_v88": "Dans les zones peu denses, maintenir des lignes régulières coûte cher, tandis qu’un service à la demande peut laisser certains voyageurs sans solution.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 4,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 1
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio.md",
+            "blob_git": "e247cd86411ea6621fd81e80dab06e579c154aaf",
+            "source_document_url": "https://docs.google.com/document/d/18xXyFZHY2AH712LMegS4QSTBeV3D6QT9fe7WXljiIAw/edit",
+            "source_document_version": "V2.1",
+            "validation_document_url": "https://docs.google.com/document/d/1-C1EZ4B1K7NasfLns4rm6f-H1H-uhkyB4ureVGvEFls/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "numerique-telecom|C4|C4-U1",
+      "cycle": "numerique-telecom",
+      "conversation": "C4",
+      "contexte": "C4-U1",
+      "conversation_id": "numerique-telecom|C4",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 11,
+        "contexte_v88": 19
+      },
+      "intitule_conversation_historique": "Automatiser et déployer l’intelligence artificielle",
+      "titre_conversation_v88": "Jusqu'où peut-on remplacer l'humain ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Assistant IA dans un service client",
+      "titre_contexte_v88": "L'IA au bout du fil",
+      "presentation_contexte_v88": "Un service client automatise ses échanges. La réduction des interventions humaines doit être confrontée aux demandes qui restent mal résolues.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "numerique-telecom/cmd-naf-16",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 7,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 4
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/numerique-telecom/cmd-naf-16.md",
+            "blob_git": "389d41b47f6682ace1863242b4dae75d6eef83b2",
+            "source_document_url": "https://docs.google.com/document/d/1CPOk-Pb9oSTzCAwEJRACHMOFZhWX6nQctBDHHbOb-sE/edit",
+            "source_document_version": "V2.1",
+            "validation_document_url": "https://docs.google.com/document/d/1770eZbLu8vVoEN9IEoiVmFV-AAdEOti78uA7aAIBqR0/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "recherche-innovation|C2|C2-U1",
+      "cycle": "recherche-innovation",
+      "conversation": "C2",
+      "contexte": "C2-U1",
+      "conversation_id": "recherche-innovation|C2",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 10,
+        "contexte_v88": 18
+      },
+      "intitule_conversation_historique": "Financer les projets et les incertitudes",
+      "titre_conversation_v88": "Qui paie pour une idée qui pourrait ne jamais rapporter ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Prototype prometteur sans marché établi",
+      "titre_contexte_v88": "Un prototype, mais pour qui ?",
+      "presentation_contexte_v88": "Une équipe dispose d’un prototype prometteur, mais les résultats décisifs et le marché restent incertains alors que la trésorerie diminue.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "recherche-innovation/cmd-naf-17",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 6,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 3
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/recherche-innovation/cmd-naf-17.md",
+            "blob_git": "eea511f4abd73126826aa139028a5fd2a0d9271c",
+            "source_document_url": "https://docs.google.com/document/d/1V4oP-WmjZF5DhhGP9j_9y0mn9g6tmZn4NmayAKjDgKc/edit",
+            "source_document_version": "V1.1",
+            "validation_document_url": "https://docs.google.com/document/d/1IHaKuWHmFmhIJY7tvObLYWyLForDbqFztqsdIzFDhRU/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "sante|C5|C5-U1",
+      "cycle": "sante",
+      "conversation": "C5",
+      "contexte": "C5-U1",
+      "conversation_id": "sante|C5",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 17,
+        "contexte_v88": 26
+      },
+      "intitule_conversation_historique": "Coordonner les parcours et les établissements",
+      "titre_conversation_v88": "Coordonner les parcours et les établissements",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Sortie d’hospitalisation",
+      "titre_contexte_v88": "La sortie, et après ?",
+      "presentation_contexte_v88": "Organiser une sortie d’hospitalisation nécessite de coordonner les interventions et les moyens disponibles en dehors de l’établissement.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "sante/cmd-naf-10",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 13,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 10
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/sante/cmd-naf-10.md",
+            "blob_git": "90deaf8f8afa81eac432106260c296a9797403ea",
+            "source_document_url": "https://docs.google.com/document/d/1UCAEnvl4hTOeKlw42nS8LSyGU42hPdBhuTvlA1SpCnk/edit",
+            "source_document_version": "V2.0",
+            "validation_document_url": "https://docs.google.com/document/d/1m-nPmM-_VCCzBIK1IWDzB6_hzOFJ-wKmPX5ceqdgFcE/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "services-entreprises|C1|C1-U2",
+      "cycle": "services-entreprises",
+      "conversation": "C1",
+      "contexte": "C1-U2",
+      "conversation_id": "services-entreprises|C1",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 0,
+        "contexte_v88": 0
+      },
+      "intitule_conversation_historique": "Définir l'offre et la proposition de valeur",
+      "titre_conversation_v88": "Peut-on vendre ce qu'on ne sait pas encore faire ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Client demande une mission hors expertise",
+      "titre_contexte_v88": "Client demande une mission hors expertise",
+      "presentation_contexte_v88": "Un client demande une prestation qui dépasse le savoir-faire actuel du prestataire. Accepter permet d’apprendre, mais expose aussi sa réputation.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 3,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 0
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux.md",
+            "blob_git": "25f63e718ae63ba9db8374698be86c9e242cd21c",
+            "source_document_url": "https://docs.google.com/document/d/1UNIExmDb9t8e_lU0xwYFKVbU2Xadgcbfn1XjP_-Yuf8/edit",
+            "source_document_version": "V2.0",
+            "validation_document_url": "https://docs.google.com/document/d/1k7XU-i6ZBzHC9fhXDVHtIPQ1O_55ncILYQ51g8oS36E/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "social-medicosocial|C2|C2-U1",
+      "cycle": "social-medicosocial",
+      "conversation": "C2",
+      "contexte": "C2-U1",
+      "conversation_id": "social-medicosocial|C2",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 16,
+        "contexte_v88": 25
+      },
+      "intitule_conversation_historique": "Dimensionner les places et les services",
+      "titre_conversation_v88": "Combien de places pour combien de besoins ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Liste d’attente d’un établissement",
+      "titre_contexte_v88": "La place qu'on attend",
+      "presentation_contexte_v88": "Un établissement a obtenu l’autorisation d’ouvrir de nouvelles places sans disposer encore des équipes nécessaires pour les faire fonctionner.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "social-medicosocial/cmd-naf-11",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 12,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 9
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/social-medicosocial/cmd-naf-11.md",
+            "blob_git": "006f7e4a6b9d1ca9438996685aaf8c9c455f6382",
+            "source_document_url": "https://docs.google.com/document/d/1XjkBU8Znsj_wR8BQAPxvSwiOvc3TiK-7HXX9eizDJkw/edit",
+            "source_document_version": "V2.0",
+            "validation_document_url": "https://docs.google.com/document/d/1av8QndiixVz7RZgu6Q6dBZ_k-Yhc-NdeP02Cf8BAcxs/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "tourisme|C2|C2-U1",
+      "cycle": "tourisme",
+      "conversation": "C2",
+      "contexte": "C2-U1",
+      "conversation_id": "tourisme|C2",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 6,
+        "contexte_v88": 9
+      },
+      "intitule_conversation_historique": "Dimensionner la capacité et la saisonnalité",
+      "titre_conversation_v88": "Peut-on vivre toute l'année de quelques semaines ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Saison très courte — hôtel indépendant",
+      "titre_contexte_v88": "Toute une année en une saison",
+      "presentation_contexte_v88": "Un hôtel indépendant doit passer la basse saison après quelques semaines de forte fréquentation. Ouvrir des chambres supplémentaires n’est pas toujours rentable.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "tourisme/tou-c2-u1-fin-01-marianne-delmas",
+          "statut_rattachement": "a_valider",
+          "source_contribution_v88": 17,
+          "source_angle": {
+            "registre": "rattachements_a_valider",
+            "index": 14
+          },
+          "angle_id_valide": null,
+          "reference_validation_angle": null,
+          "document": {
+            "fichier": "content/articles/tourisme/tou-c2-u1-fin-01-marianne-delmas.md",
+            "blob_git": "fbb34af4099ec24ea995359f56db4284fb81cab5",
+            "source_document_url": "https://docs.google.com/document/d/1nuJFpKT6onviW08bmAv9B5lV8FzH4-3rFanZDe64it0/edit",
+            "source_document_version": "V1.1",
+            "validation_document_url": "https://docs.google.com/document/d/17wP43z1QvaPyJI-lcIDXvlFclNQehrXdgx2CY6A4lsA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    },
+    {
+      "id": "tourisme|C3|C3-U1",
+      "cycle": "tourisme",
+      "conversation": "C3",
+      "contexte": "C3-U1",
+      "conversation_id": "tourisme|C3",
+      "statut_identification": "concordance_technique_a_verifier_par_recette",
+      "provenance": {
+        "conversation_v88": 7,
+        "contexte_v88": 10
+      },
+      "intitule_conversation_historique": "Fixer les prix et gérer les canaux de réservation",
+      "titre_conversation_v88": "Peut-on vendre librement quand d'autres contrôlent les réservations ?",
+      "statut_conversation_v88": "reformulation_editoriale_preprod",
+      "intitule_contexte_historique": "Dépendance à une plateforme",
+      "titre_contexte_v88": "Dépendance à une plateforme",
+      "presentation_contexte_v88": "Un hôtel veut vendre davantage en direct sans perdre la maîtrise de son logiciel de réservation et de ses données.",
+      "statut_contexte_v88": "reformulation_editoriale_preprod",
+      "question_contextualisee": null,
+      "chapo_editorial_valide": null,
+      "statut_presentation_v90": "a_valider",
+      "contributions": [
+        {
+          "article_id": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": 2,
+          "source_angle": {
+            "registre": "angles",
+            "index": 2
+          },
+          "angle_id_valide": "TOU-C3-U1-TEC-01",
+          "reference_validation_angle": "https://docs.google.com/document/d/1tHND5W_FJ4ssdvfamhKmqKCGCh-sUq7Jkn5pBF09CO8/edit",
+          "document": {
+            "fichier": "content/articles/tourisme/tou-c3-u1-tec-01-gwenaelle-libertec.md",
+            "blob_git": "d261f394b1b5cf05e38edead83ed7f3d07cf0e9a",
+            "source_document_url": "https://docs.google.com/document/d/11pEefYwfgNOJ4W4OOr03AM2Wjf4oL8c1QuQL_LfRB-I/edit",
+            "source_document_version": "V2.3",
+            "validation_document_url": "https://docs.google.com/document/d/1tHND5W_FJ4ssdvfamhKmqKCGCh-sUq7Jkn5pBF09CO8/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        }
+      ],
+      "cloture": {
+        "statut": "aucune_cloture_enregistree",
+        "analysis_id": null
+      }
+    }
+  ],
+  "inventaire_a_instruire": [
+    {
+      "cycle": "mobilites",
+      "contexte": "C2-U1",
+      "conversation": null,
+      "subject_id": null,
+      "statut_inventaire": "a_instruire",
+      "source_contexte_v88": 1,
+      "intitule_source": "Mobilité urbaine",
+      "titre_public_v88": "Mobilité urbaine",
+      "presentation_publique_v88": null,
+      "statut_source": "a_completer"
+    },
+    {
+      "cycle": "mobilites",
+      "contexte": "C2-U2",
+      "conversation": null,
+      "subject_id": null,
+      "statut_inventaire": "a_instruire",
+      "source_contexte_v88": 2,
+      "intitule_source": "Mobilité périurbaine",
+      "titre_public_v88": "Mobilité périurbaine",
+      "presentation_publique_v88": null,
+      "statut_source": "a_completer"
+    },
+    {
+      "cycle": "mobilites",
+      "contexte": "C2-U4",
+      "conversation": null,
+      "subject_id": null,
+      "statut_inventaire": "a_instruire",
+      "source_contexte_v88": 4,
+      "intitule_source": "Mobilité interurbaine nationale",
+      "titre_public_v88": "Mobilité interurbaine nationale",
+      "presentation_publique_v88": null,
+      "statut_source": "a_completer"
+    },
+    {
+      "cycle": "mobilites",
+      "contexte": "C2-U5",
+      "conversation": null,
+      "subject_id": null,
+      "statut_inventaire": "a_instruire",
+      "source_contexte_v88": 5,
+      "intitule_source": "Mobilité internationale",
+      "titre_public_v88": "Mobilité internationale",
+      "presentation_publique_v88": null,
+      "statut_source": "a_completer"
+    },
+    {
+      "cycle": "eau-ressources",
+      "contexte": "C1-U2",
+      "conversation": null,
+      "subject_id": null,
+      "statut_inventaire": "a_instruire",
+      "source_contexte_v88": 13,
+      "intitule_source": "Ville touristique en haute saison",
+      "titre_public_v88": "L'été sous pression",
+      "presentation_publique_v88": null,
+      "statut_source": "a_completer"
+    },
+    {
+      "cycle": "agriculture",
+      "contexte": "engagement-productif-longue-duree",
+      "conversation": null,
+      "subject_id": null,
+      "statut_inventaire": "a_instruire",
+      "source_contexte_v88": 14,
+      "intitule_source": "Engagement productif de longue durée",
+      "titre_public_v88": "Parier sur les prochaines années",
+      "presentation_publique_v88": null,
+      "statut_source": "a_completer"
+    },
+    {
+      "cycle": "industrie",
+      "contexte": "C3-U1",
+      "conversation": null,
+      "subject_id": null,
+      "statut_inventaire": "a_instruire",
+      "source_contexte_v88": 28,
+      "intitule_source": "Fournisseur critique — qualification d’une seconde source",
+      "titre_public_v88": "Le fournisseur qu'on ne peut pas remplacer",
+      "presentation_publique_v88": null,
+      "statut_source": "a_completer"
+    },
+    {
+      "cycle": "industrie",
+      "contexte": "ASC",
+      "conversation": null,
+      "subject_id": null,
+      "statut_inventaire": "a_instruire",
+      "source_contexte_v88": 30,
+      "intitule_source": "Adaptation sous contrainte",
+      "titre_public_v88": "Changer sans avoir le choix",
+      "presentation_publique_v88": null,
+      "statut_source": "a_completer"
+    },
+    {
+      "cycle": "immobilier",
+      "contexte": "zone-tendue",
+      "conversation": null,
+      "subject_id": null,
+      "statut_inventaire": "a_instruire",
+      "source_contexte_v88": 32,
+      "intitule_source": "Zone tendue",
+      "titre_public_v88": "Quand les mètres carrés manquent",
+      "presentation_publique_v88": null,
+      "statut_source": "a_completer"
+    },
+    {
+      "cycle": "immobilier",
+      "contexte": "zone-croissance",
+      "conversation": null,
+      "subject_id": null,
+      "statut_inventaire": "a_instruire",
+      "source_contexte_v88": 33,
+      "intitule_source": "Zone en croissance",
+      "titre_public_v88": "Quand la ville grandit",
+      "presentation_publique_v88": null,
+      "statut_source": "a_completer"
+    }
+  ]
+}
