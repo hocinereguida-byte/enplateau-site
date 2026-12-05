@@ -1,0 +1,23 @@
+name: V9.0 - paquet 2C résolution des sujets
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'media-prototype/src/lib/subject-resolution.mjs'
+      - 'media-prototype/src/lib/public-dossiers.ts'
+      - 'media-prototype/scripts/check-subject-resolution.mjs'
+      - '.github/workflows/ux-v9-paquet2c-resolution.yml'
+permissions:
+  contents: read
+jobs:
+  resolution:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Contrats 2A, 2B et résolution 2C
+        working-directory: media-prototype
+        run: node --test scripts/check-subject-identity.mjs scripts/check-subject-registry.mjs scripts/check-subject-resolution.mjs
