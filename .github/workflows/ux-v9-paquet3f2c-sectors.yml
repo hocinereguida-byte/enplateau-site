@@ -1,0 +1,25 @@
+name: V9.0 - paquet 3F.2c secteurs candidats
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'media-prototype/src/lib/sector-candidates.mjs'
+      - 'media-prototype/scripts/check-sector-candidates.mjs'
+      - '.github/workflows/ux-v9-paquet3f2c-sectors.yml'
+permissions:
+  contents: read
+jobs:
+  sectors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Tests ciblés 3F.2c et correspondance 3F.2a
+        run: node --test scripts/check-sector-candidates.mjs scripts/check-transversal-compatibility.mjs
