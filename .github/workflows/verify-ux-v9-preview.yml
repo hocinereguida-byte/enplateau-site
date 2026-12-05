@@ -1,3 +1,4 @@
+# Relance ciblée de l'alias expérimental : recette 5.1.
 name: V9 expérimentale - vérification Cloudflare
 on:
   push:
