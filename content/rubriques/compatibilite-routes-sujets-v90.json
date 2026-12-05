@@ -1,0 +1,855 @@
+{
+  "schema": 1,
+  "version": "V9.0-2D",
+  "baseline_commit": "b820f9eb9921ba2921f7c6db60b38188b09ab1eb",
+  "doctrine": "Contrat prospectif uniquement. Une correspondance certaine établit une identité, pas une admission ni une autorisation de redirection. Les chemins existants restent actifs et inchangés. Le code de secteur public numerique est utilisé dans les nouvelles URL ; le propriétaire numerique-telecom est conservé dans les identifiants et les anciennes URL. Les regroupements génériques ne sont jamais redirigés vers un sujet.",
+  "sources": {
+    "sujets": "content/rubriques/sujets-contextualises-v90.json",
+    "secteurs": "media-prototype/src/lib/editorial.ts",
+    "contextes": "media-prototype/src/pages/media/cycles/[cycle]/contextes/[contexte].astro",
+    "conversations": "media-prototype/src/pages/media/cycles/[cycle]/conversations/[conversation].astro",
+    "secteur": "media-prototype/src/pages/media/cycles/[cycle].astro"
+  },
+  "alias": [
+    {
+      "proprietaire": "numerique-telecom",
+      "public": "numerique",
+      "statut": "alias_sectoriel_existant",
+      "route_secteur": "/media/cycles/numerique/",
+      "prefixe_historique": "/media/cycles/numerique-telecom/",
+      "action": "conserver"
+    }
+  ],
+  "routes_canoniques_proposees": [
+    {
+      "subject_id": "action-publique|C7|C7-U1",
+      "path": "/media/cycles/action-publique/conversations/C7/C7-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "agriculture|C1|arboriculture-sous-revue-strategique",
+      "path": "/media/cycles/agriculture/conversations/C1/arboriculture-sous-revue-strategique/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "agriculture|C1|cereales-recolte-excedentaire",
+      "path": "/media/cycles/agriculture/conversations/C1/cereales-recolte-excedentaire/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "agriculture|C1|maraichage-debouches-concurrents",
+      "path": "/media/cycles/agriculture/conversations/C1/maraichage-debouches-concurrents/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "banque-financement|C2|C2-U1",
+      "path": "/media/cycles/banque-financement/conversations/C2/C2-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "commerce|C3|C3-U2",
+      "path": "/media/cycles/commerce/conversations/C3/C3-U2/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "culture-medias|C5|C5-U1",
+      "path": "/media/cycles/culture-medias/conversations/C5/C5-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "culture-medias|C5|C5-U2",
+      "path": "/media/cycles/culture-medias/conversations/C5/C5-U2/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "eau-ressources|C1|C1-U1",
+      "path": "/media/cycles/eau-ressources/conversations/C1/C1-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "education-formation|C5|C5-U1",
+      "path": "/media/cycles/education-formation/conversations/C5/C5-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "emploi-travail|C4|C4-U1",
+      "path": "/media/cycles/emploi-travail/conversations/C4/C4-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "energie|C5|C5-E",
+      "path": "/media/cycles/energie/conversations/C5/C5-E/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "ess|C2|C2-U1",
+      "path": "/media/cycles/ess/conversations/C2/C2-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "immobilier|C1|territoire-reconversion",
+      "path": "/media/cycles/immobilier/conversations/C1/territoire-reconversion/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "industrie|C1|CST",
+      "path": "/media/cycles/industrie/conversations/C1/CST/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "industrie|C4|RSS",
+      "path": "/media/cycles/industrie/conversations/C4/RSS/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "internationalisation|C3|C3-U1",
+      "path": "/media/cycles/internationalisation/conversations/C3/C3-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "mobilites|C2|C2-U3",
+      "path": "/media/cycles/mobilites/conversations/C2/C2-U3/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "numerique-telecom|C4|C4-U1",
+      "path": "/media/cycles/numerique/conversations/C4/C4-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "recherche-innovation|C2|C2-U1",
+      "path": "/media/cycles/recherche-innovation/conversations/C2/C2-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "sante|C5|C5-U1",
+      "path": "/media/cycles/sante/conversations/C5/C5-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "services-entreprises|C1|C1-U2",
+      "path": "/media/cycles/services-entreprises/conversations/C1/C1-U2/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "social-medicosocial|C2|C2-U1",
+      "path": "/media/cycles/social-medicosocial/conversations/C2/C2-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "tourisme|C2|C2-U1",
+      "path": "/media/cycles/tourisme/conversations/C2/C2-U1/",
+      "statut": "proposee_non_active"
+    },
+    {
+      "subject_id": "tourisme|C3|C3-U1",
+      "path": "/media/cycles/tourisme/conversations/C3/C3-U1/",
+      "statut": "proposee_non_active"
+    }
+  ],
+  "anciennes_routes_contextes": [
+    {
+      "path": "/media/cycles/action-publique/contextes/C7-U1/",
+      "cycle": "action-publique",
+      "contexte": "C7-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "action-publique|C7|C7-U1"
+      ],
+      "destination_proposee": "/media/cycles/action-publique/conversations/C7/C7-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/agriculture/contextes/arboriculture-sous-revue-strategique/",
+      "cycle": "agriculture",
+      "contexte": "arboriculture-sous-revue-strategique",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "agriculture|C1|arboriculture-sous-revue-strategique"
+      ],
+      "destination_proposee": "/media/cycles/agriculture/conversations/C1/arboriculture-sous-revue-strategique/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/agriculture/contextes/cereales-recolte-excedentaire/",
+      "cycle": "agriculture",
+      "contexte": "cereales-recolte-excedentaire",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "agriculture|C1|cereales-recolte-excedentaire"
+      ],
+      "destination_proposee": "/media/cycles/agriculture/conversations/C1/cereales-recolte-excedentaire/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/agriculture/contextes/engagement-productif-longue-duree/",
+      "cycle": "agriculture",
+      "contexte": "engagement-productif-longue-duree",
+      "statut": "a_instruire",
+      "subject_ids": [],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/agriculture/contextes/maraichage-debouches-concurrents/",
+      "cycle": "agriculture",
+      "contexte": "maraichage-debouches-concurrents",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "agriculture|C1|maraichage-debouches-concurrents"
+      ],
+      "destination_proposee": "/media/cycles/agriculture/conversations/C1/maraichage-debouches-concurrents/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/banque-financement/contextes/C2-U1/",
+      "cycle": "banque-financement",
+      "contexte": "C2-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "banque-financement|C2|C2-U1"
+      ],
+      "destination_proposee": "/media/cycles/banque-financement/conversations/C2/C2-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/commerce/contextes/C3-U2/",
+      "cycle": "commerce",
+      "contexte": "C3-U2",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "commerce|C3|C3-U2"
+      ],
+      "destination_proposee": "/media/cycles/commerce/conversations/C3/C3-U2/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/culture-medias/contextes/C5-U1/",
+      "cycle": "culture-medias",
+      "contexte": "C5-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "culture-medias|C5|C5-U1"
+      ],
+      "destination_proposee": "/media/cycles/culture-medias/conversations/C5/C5-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/culture-medias/contextes/C5-U2/",
+      "cycle": "culture-medias",
+      "contexte": "C5-U2",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "culture-medias|C5|C5-U2"
+      ],
+      "destination_proposee": "/media/cycles/culture-medias/conversations/C5/C5-U2/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/eau-ressources/contextes/C1-U1/",
+      "cycle": "eau-ressources",
+      "contexte": "C1-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "eau-ressources|C1|C1-U1"
+      ],
+      "destination_proposee": "/media/cycles/eau-ressources/conversations/C1/C1-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/eau-ressources/contextes/C1-U2/",
+      "cycle": "eau-ressources",
+      "contexte": "C1-U2",
+      "statut": "a_instruire",
+      "subject_ids": [],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/education-formation/contextes/C5-U1/",
+      "cycle": "education-formation",
+      "contexte": "C5-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "education-formation|C5|C5-U1"
+      ],
+      "destination_proposee": "/media/cycles/education-formation/conversations/C5/C5-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/emploi-travail/contextes/C4-U1/",
+      "cycle": "emploi-travail",
+      "contexte": "C4-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "emploi-travail|C4|C4-U1"
+      ],
+      "destination_proposee": "/media/cycles/emploi-travail/conversations/C4/C4-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/energie/contextes/C5-E/",
+      "cycle": "energie",
+      "contexte": "C5-E",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "energie|C5|C5-E"
+      ],
+      "destination_proposee": "/media/cycles/energie/conversations/C5/C5-E/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/ess/contextes/C2-U1/",
+      "cycle": "ess",
+      "contexte": "C2-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "ess|C2|C2-U1"
+      ],
+      "destination_proposee": "/media/cycles/ess/conversations/C2/C2-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/immobilier/contextes/territoire-reconversion/",
+      "cycle": "immobilier",
+      "contexte": "territoire-reconversion",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "immobilier|C1|territoire-reconversion"
+      ],
+      "destination_proposee": "/media/cycles/immobilier/conversations/C1/territoire-reconversion/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/immobilier/contextes/zone-croissance/",
+      "cycle": "immobilier",
+      "contexte": "zone-croissance",
+      "statut": "a_instruire",
+      "subject_ids": [],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/immobilier/contextes/zone-tendue/",
+      "cycle": "immobilier",
+      "contexte": "zone-tendue",
+      "statut": "a_instruire",
+      "subject_ids": [],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/industrie/contextes/ASC/",
+      "cycle": "industrie",
+      "contexte": "ASC",
+      "statut": "a_instruire",
+      "subject_ids": [],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/industrie/contextes/C3-U1/",
+      "cycle": "industrie",
+      "contexte": "C3-U1",
+      "statut": "a_instruire",
+      "subject_ids": [],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/industrie/contextes/CST/",
+      "cycle": "industrie",
+      "contexte": "CST",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "industrie|C1|CST"
+      ],
+      "destination_proposee": "/media/cycles/industrie/conversations/C1/CST/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/industrie/contextes/RSS/",
+      "cycle": "industrie",
+      "contexte": "RSS",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "industrie|C4|RSS"
+      ],
+      "destination_proposee": "/media/cycles/industrie/conversations/C4/RSS/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/internationalisation/contextes/C3-U1/",
+      "cycle": "internationalisation",
+      "contexte": "C3-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "internationalisation|C3|C3-U1"
+      ],
+      "destination_proposee": "/media/cycles/internationalisation/conversations/C3/C3-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/mobilites/contextes/C2-U1/",
+      "cycle": "mobilites",
+      "contexte": "C2-U1",
+      "statut": "a_instruire",
+      "subject_ids": [],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/mobilites/contextes/C2-U2/",
+      "cycle": "mobilites",
+      "contexte": "C2-U2",
+      "statut": "a_instruire",
+      "subject_ids": [],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/mobilites/contextes/C2-U3/",
+      "cycle": "mobilites",
+      "contexte": "C2-U3",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "mobilites|C2|C2-U3"
+      ],
+      "destination_proposee": "/media/cycles/mobilites/conversations/C2/C2-U3/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/mobilites/contextes/C2-U4/",
+      "cycle": "mobilites",
+      "contexte": "C2-U4",
+      "statut": "a_instruire",
+      "subject_ids": [],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/mobilites/contextes/C2-U5/",
+      "cycle": "mobilites",
+      "contexte": "C2-U5",
+      "statut": "a_instruire",
+      "subject_ids": [],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/numerique-telecom/contextes/C4-U1/",
+      "cycle": "numerique-telecom",
+      "contexte": "C4-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "numerique-telecom|C4|C4-U1"
+      ],
+      "destination_proposee": "/media/cycles/numerique/conversations/C4/C4-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/recherche-innovation/contextes/C2-U1/",
+      "cycle": "recherche-innovation",
+      "contexte": "C2-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "recherche-innovation|C2|C2-U1"
+      ],
+      "destination_proposee": "/media/cycles/recherche-innovation/conversations/C2/C2-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/sante/contextes/C5-U1/",
+      "cycle": "sante",
+      "contexte": "C5-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "sante|C5|C5-U1"
+      ],
+      "destination_proposee": "/media/cycles/sante/conversations/C5/C5-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/services-entreprises/contextes/C1-U2/",
+      "cycle": "services-entreprises",
+      "contexte": "C1-U2",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "services-entreprises|C1|C1-U2"
+      ],
+      "destination_proposee": "/media/cycles/services-entreprises/conversations/C1/C1-U2/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/social-medicosocial/contextes/C2-U1/",
+      "cycle": "social-medicosocial",
+      "contexte": "C2-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "social-medicosocial|C2|C2-U1"
+      ],
+      "destination_proposee": "/media/cycles/social-medicosocial/conversations/C2/C2-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/tourisme/contextes/C2-U1/",
+      "cycle": "tourisme",
+      "contexte": "C2-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "tourisme|C2|C2-U1"
+      ],
+      "destination_proposee": "/media/cycles/tourisme/conversations/C2/C2-U1/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/tourisme/contextes/C3-U1/",
+      "cycle": "tourisme",
+      "contexte": "C3-U1",
+      "statut": "correspondance_certaine",
+      "subject_ids": [
+        "tourisme|C3|C3-U1"
+      ],
+      "destination_proposee": "/media/cycles/tourisme/conversations/C3/C3-U1/",
+      "action": "conserver"
+    }
+  ],
+  "anciennes_routes_conversations": [
+    {
+      "path": "/media/cycles/action-publique/conversations/C7/",
+      "cycle": "action-publique",
+      "conversation": "C7",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "action-publique|C7|C7-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/agriculture/conversations/C1/",
+      "cycle": "agriculture",
+      "conversation": "C1",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "agriculture|C1|arboriculture-sous-revue-strategique",
+        "agriculture|C1|cereales-recolte-excedentaire",
+        "agriculture|C1|maraichage-debouches-concurrents"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/banque-financement/conversations/C2/",
+      "cycle": "banque-financement",
+      "conversation": "C2",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "banque-financement|C2|C2-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/commerce/conversations/C3/",
+      "cycle": "commerce",
+      "conversation": "C3",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "commerce|C3|C3-U2"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/culture-medias/conversations/C5/",
+      "cycle": "culture-medias",
+      "conversation": "C5",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "culture-medias|C5|C5-U1",
+        "culture-medias|C5|C5-U2"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/eau-ressources/conversations/C1/",
+      "cycle": "eau-ressources",
+      "conversation": "C1",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "eau-ressources|C1|C1-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/education-formation/conversations/C5/",
+      "cycle": "education-formation",
+      "conversation": "C5",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "education-formation|C5|C5-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/emploi-travail/conversations/C4/",
+      "cycle": "emploi-travail",
+      "conversation": "C4",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "emploi-travail|C4|C4-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/energie/conversations/C5/",
+      "cycle": "energie",
+      "conversation": "C5",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "energie|C5|C5-E"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/ess/conversations/C2/",
+      "cycle": "ess",
+      "conversation": "C2",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "ess|C2|C2-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/immobilier/conversations/C1/",
+      "cycle": "immobilier",
+      "conversation": "C1",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "immobilier|C1|territoire-reconversion"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/industrie/conversations/C1/",
+      "cycle": "industrie",
+      "conversation": "C1",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "industrie|C1|CST"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/industrie/conversations/C4/",
+      "cycle": "industrie",
+      "conversation": "C4",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "industrie|C4|RSS"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/internationalisation/conversations/C3/",
+      "cycle": "internationalisation",
+      "conversation": "C3",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "internationalisation|C3|C3-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/mobilites/conversations/C2/",
+      "cycle": "mobilites",
+      "conversation": "C2",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "mobilites|C2|C2-U3"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/numerique-telecom/conversations/C4/",
+      "cycle": "numerique-telecom",
+      "conversation": "C4",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "numerique-telecom|C4|C4-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/recherche-innovation/conversations/C2/",
+      "cycle": "recherche-innovation",
+      "conversation": "C2",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "recherche-innovation|C2|C2-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/sante/conversations/C5/",
+      "cycle": "sante",
+      "conversation": "C5",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "sante|C5|C5-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/services-entreprises/conversations/C1/",
+      "cycle": "services-entreprises",
+      "conversation": "C1",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "services-entreprises|C1|C1-U2"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/social-medicosocial/conversations/C2/",
+      "cycle": "social-medicosocial",
+      "conversation": "C2",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "social-medicosocial|C2|C2-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/tourisme/conversations/C2/",
+      "cycle": "tourisme",
+      "conversation": "C2",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "tourisme|C2|C2-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/tourisme/conversations/C3/",
+      "cycle": "tourisme",
+      "conversation": "C3",
+      "statut": "regroupement_historique",
+      "subject_ids": [
+        "tourisme|C3|C3-U1"
+      ],
+      "destination_proposee": null,
+      "action": "conserver"
+    }
+  ],
+  "anciennes_routes_secteurs": [
+    {
+      "path": "/media/cycles/immobilier/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/industrie/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/agriculture/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/energie/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/eau-ressources/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/mobilites/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/commerce/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/tourisme/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/services-entreprises/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/banque-financement/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/sante/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/social-medicosocial/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/education-formation/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/emploi-travail/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/ess/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/action-publique/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/culture-medias/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/numerique/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/recherche-innovation/",
+      "action": "conserver"
+    },
+    {
+      "path": "/media/cycles/internationalisation/",
+      "action": "conserver"
+    }
+  ],
+  "annuaire_historique": {
+    "path": "/media/conversations/",
+    "action": "conserver"
+  },
+  "index_secteurs": {
+    "path": "/media/cycles/",
+    "action": "conserver"
+  },
+  "redirections_actives": []
+}

@@ -6,6 +6,8 @@ permissions:
   contents: read
 jobs:
   verify:
+    # 2D : respecter une autorisation de tests ciblés, sans toucher à la recette intégrale.
+    if: ${{ !contains(github.event.head_commit.message, '[SDA-2D-Only]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     defaults:

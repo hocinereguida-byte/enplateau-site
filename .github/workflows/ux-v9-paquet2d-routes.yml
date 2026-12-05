@@ -1,0 +1,23 @@
+name: V9.0 - paquet 2D contrat des routes
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'content/rubriques/compatibilite-routes-sujets-v90.json'
+      - 'media-prototype/src/lib/subject-routes.mjs'
+      - 'media-prototype/scripts/check-subject-routes.mjs'
+      - '.github/workflows/ux-v9-paquet2d-routes.yml'
+permissions:
+  contents: read
+jobs:
+  routes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Contrats 2A à 2D
+        working-directory: media-prototype
+        run: node --test scripts/check-subject-identity.mjs scripts/check-subject-registry.mjs scripts/check-subject-resolution.mjs scripts/check-subject-routes.mjs
