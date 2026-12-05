@@ -1,0 +1,2273 @@
+{
+  "schema": 1,
+  "version": "V9.0-3F.3a",
+  "lot": 2,
+  "date": "2026-12-05",
+  "usage": "audit_documentaire_sans_arbitrage",
+  "baselineCommit": "53f643750da693b5b8a09d895390333e8cceb9f2",
+  "pr74Commit": "1e13853df076b01396fe3c1de74cb2118732b792",
+  "sourceBlob": "5ea266cfb349c0a6eb2b2561cb6d1aaafde737b2",
+  "method": "Examen ciblé des passages substantiels des manuscrits et des référentiels ; lignes non vides du corps Markdown hors frontmatter, en ordre de lecture, numérotées à partir de 1. Empreintes identiques à la PR 74. Aucun visa ni admission.",
+  "totals": {
+    "articles": 16,
+    "associations": 44,
+    "concordance": 40,
+    "reserve": 4,
+    "divergence": 0
+  },
+  "groups": {
+    "concordance": [
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "immobilier/imm-c1-rc-05-caserne",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Coût du projet et arbitrage sur les investissements publics.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/26/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Coût du projet et arbitrage sur les investissements publics.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-05-caserne.md",
+          "version": "V6.6",
+          "blob_git": "4350ae7f128b9b36b3ecc8e3c2d96c468ce4a714",
+          "pr74_blob_git": "4350ae7f128b9b36b3ecc8e3c2d96c468ce4a714",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1ATDiWeBE1l1PrfGfjYA-sP3qHGRYJCL-jYnSHLjulaI/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 88,
+            "excerpt": "De retour en mairie, Samira me sort les chiffres. La caserne devait coûter cinq millions. Maintenant, huit. Avec les aides espérées, six millions à trouver."
+          },
+          {
+            "paragraph": 99,
+            "excerpt": "Samira lui montre les autres projets : écoles, accueil après les cours, bus."
+          },
+          {
+            "paragraph": 144,
+            "excerpt": "Par rapport au grand projet, deux millions de moins à financer et 250 000 euros de moins par an. De quoi aider les écoles ou l'accueil après les cours. Pour les bus, il faudra aussi l'accord de l'autorité qui les organise."
+          }
+        ],
+        "justification": "Le passage de cinq à huit millions et les dépenses alternatives pour les écoles et bus rendent l'arbitrage financier public explicite."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "immobilier/imm-c1-rc-05-caserne",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Choix des usages et redimensionnement de la reconversion.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/26/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Choix des usages et redimensionnement de la reconversion.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-05-caserne.md",
+          "version": "V6.6",
+          "blob_git": "4350ae7f128b9b36b3ecc8e3c2d96c468ce4a714",
+          "pr74_blob_git": "4350ae7f128b9b36b3ecc8e3c2d96c468ce4a714",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1ATDiWeBE1l1PrfGfjYA-sP3qHGRYJCL-jYnSHLjulaI/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 109,
+            "excerpt": "Le nouveau projet conserverait une salle de spectacle partagée, des ateliers, des rangements fermés à clé et une petite galerie. Le reste serait fermé et sécurisé."
+          },
+          {
+            "paragraph": 113,
+            "excerpt": "— Je croyais que c'était les habitants, répond Samira."
+          },
+          {
+            "paragraph": 143,
+            "excerpt": "Le conseil municipal vote pour le projet réduit, sous réserve des financements."
+          }
+        ],
+        "justification": "La réduction du projet et le choix des usages débouchent sur un vote du conseil sous réserve de financement."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"cycle\",\"culture-medias\"]",
+        "type": "article_cycle_associe",
+        "articleId": "immobilier/imm-c1-rc-05-caserne",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "culture-medias"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "culture-medias"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Programmation culturelle confrontée aux usages des habitants.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/26/cycles/culture-medias",
+          "nature": "registre_historique",
+          "motif": "Programmation culturelle confrontée aux usages des habitants.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-05-caserne.md",
+          "version": "V6.6",
+          "blob_git": "4350ae7f128b9b36b3ecc8e3c2d96c468ce4a714",
+          "pr74_blob_git": "4350ae7f128b9b36b3ecc8e3c2d96c468ce4a714",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1ATDiWeBE1l1PrfGfjYA-sP3qHGRYJCL-jYnSHLjulaI/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 5,
+            "excerpt": "Véronique m'explique qu'il faut rendre la culture accessible à tous et sortir les habitants de leurs habitudes."
+          },
+          {
+            "paragraph": 39,
+            "excerpt": "Véronique m'explique que pour assister à certains spectacles, les habitants doivent se rendre dans une autre ville."
+          },
+          {
+            "paragraph": 109,
+            "excerpt": "Le nouveau projet conserverait une salle de spectacle partagée, des ateliers, des rangements fermés à clé et une petite galerie. Le reste serait fermé et sécurisé."
+          }
+        ],
+        "justification": "La promesse d'accès à la culture est confrontée aux usages et à une programmation revue ; la salle et les ateliers sont conservés."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-05-caserne\",\"cycle\",\"action-publique\"]",
+        "type": "article_cycle_associe",
+        "articleId": "immobilier/imm-c1-rc-05-caserne",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "action-publique"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "action-publique"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Choix municipal d’équipement et allocation des moyens.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/26/cycles/action-publique",
+          "nature": "registre_historique",
+          "motif": "Choix municipal d’équipement et allocation des moyens.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-05-caserne.md",
+          "version": "V6.6",
+          "blob_git": "4350ae7f128b9b36b3ecc8e3c2d96c468ce4a714",
+          "pr74_blob_git": "4350ae7f128b9b36b3ecc8e3c2d96c468ce4a714",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1ATDiWeBE1l1PrfGfjYA-sP3qHGRYJCL-jYnSHLjulaI/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 99,
+            "excerpt": "Samira lui montre les autres projets : écoles, accueil après les cours, bus."
+          },
+          {
+            "paragraph": 143,
+            "excerpt": "Le conseil municipal vote pour le projet réduit, sous réserve des financements."
+          },
+          {
+            "paragraph": 144,
+            "excerpt": "Par rapport au grand projet, deux millions de moins à financer et 250 000 euros de moins par an. De quoi aider les écoles ou l'accueil après les cours. Pour les bus, il faudra aussi l'accord de l'autorité qui les organise."
+          }
+        ],
+        "justification": "La municipalité arbitre entre équipement culturel et services aux habitants, avec un budget public limité."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-01-brouillon\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "industrie/ind-c1-cst-01-brouillon",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Marge des commandes et coût des ventes non rentables.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/17/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Marge des commandes et coût des ventes non rentables.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-01-brouillon.md",
+          "version": "V7.1",
+          "blob_git": "a50c10d1f039e9d543401623797794df156b9127",
+          "pr74_blob_git": "a50c10d1f039e9d543401623797794df156b9127",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1J7l_G223uKkqx6C5tBlAFP__CsAeMsZMsP1BgZtZZmQ/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 13,
+            "excerpt": "— Certaines nous coûtaient plus cher à fabriquer qu'elles nous rapportaient. On prévoyait parfois 18 % de marge."
+          },
+          {
+            "paragraph": 86,
+            "excerpt": "— Oui. Mais quand un commercial doit rappeler l'usine avant de répondre à un client, il peut perdre la commande. On a refusé près de deux millions d'euros de commandes envisagées sur plusieurs mois. Sur vingt-quatre millions de ventes annuelles, c'est pas rien. Vous les auriez refusés, vous ?"
+          },
+          {
+            "paragraph": 192,
+            "excerpt": "— On les a maintenues. Ça nous a coûté environ 80 000 euros de surcoûts constatés. Et on avait jusqu'à 100 000 euros de pénalités et de frais possibles, selon les négociations."
+          }
+        ],
+        "justification": "La marge anticipée, les commandes refusées et les surcoûts des engagements déjà signés matérialisent l'arbitrage financier."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-01-brouillon\",\"perspective\",\"ressources-humaines-competences\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "industrie/ind-c1-cst-01-brouillon",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Primes commerciales et objectifs individuels de performance.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/17/perspectives/ressources-humaines-competences",
+          "nature": "registre_historique",
+          "motif": "Primes commerciales et objectifs individuels de performance.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-01-brouillon.md",
+          "version": "V7.1",
+          "blob_git": "a50c10d1f039e9d543401623797794df156b9127",
+          "pr74_blob_git": "a50c10d1f039e9d543401623797794df156b9127",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1J7l_G223uKkqx6C5tBlAFP__CsAeMsZMsP1BgZtZZmQ/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 22,
+            "excerpt": "— Et vous donniez des primes aux commerciaux ?"
+          },
+          {
+            "paragraph": 90,
+            "excerpt": "— On les a maintenues. On avait donné notre parole. C'était pas aux clients de payer pour nos erreurs. Pour les nouvelles affaires, on a revu les prix et il fallait revoir les primes."
+          },
+          {
+            "paragraph": 97,
+            "excerpt": "— Je voulais leur expliquer le nouveau calcul des primes. Pour les prochaines affaires. Ce qu'ils avaient déjà gagné, on n'y touchait pas."
+          }
+        ],
+        "justification": "Le calcul des primes et la protection des droits acquis mettent en cause les incitations individuelles."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-02-brouillon\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "industrie/ind-c1-cst-02-brouillon",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Responsabilité du directeur dans l’autorisation d’arrêt.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/18/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Responsabilité du directeur dans l’autorisation d’arrêt.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-02-brouillon.md",
+          "version": "V10.0",
+          "blob_git": "fd2c3ab496a43e77f77b46e61ee0bf7071d9f1f0",
+          "pr74_blob_git": "fd2c3ab496a43e77f77b46e61ee0bf7071d9f1f0",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1dlXuJoIMA7mOc1UYIX-Tb-jicWK_M5tlAqI4WLbwSPs/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 71,
+            "excerpt": "Dans cette usine, Sophie peut arrêter la production si elle ne peut plus garantir la qualité des pièces."
+          },
+          {
+            "paragraph": 72,
+            "excerpt": "En revanche, c'est normalement à Philippe de donner le feu vert pour les trente-six heures de réparation."
+          },
+          {
+            "paragraph": 78,
+            "excerpt": "— C'est toi qui me demandes de l'arrêter ou c'est toi qui m'autorises à la démonter ?"
+          },
+          {
+            "paragraph": 114,
+            "excerpt": "Dans son bureau, Philippe félicite ses équipes par écrit pour avoir réagi rapidement et précise que l'arrêt a été décidé sans son accord."
+          }
+        ],
+        "justification": "L'arrêt de production et l'autorisation de démontage distinguent responsabilité formelle et responsabilité assumée."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-03-brouillon\",\"perspective\",\"ressources-humaines-competences\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "industrie/ind-c1-cst-03-brouillon",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Savoir-faire des opérateurs et évolution des rôles.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/19/perspectives/ressources-humaines-competences",
+          "nature": "registre_historique",
+          "motif": "Savoir-faire des opérateurs et évolution des rôles.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-03-brouillon.md",
+          "version": "V5.1",
+          "blob_git": "4a0d1fe3210628cb90e0d1eb203a1b046c6ee77d",
+          "pr74_blob_git": "4a0d1fe3210628cb90e0d1eb203a1b046c6ee77d",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1Q7eG4Jx0SRNl3sn3AeQQvsLPnnzy3BqcAVP8_rFwPhY/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 32,
+            "excerpt": "Tracker veut quand même étudier les robots. Hugo Matricks, ingénieur en robotique, passe du temps avec Mina Mano, une ouvrière qui connaît sa machine par cœur. Nathalie lui fait noter les gestes de Mina, ses contrôles, les bruits qui annoncent qu'un truc déconne. Mina regarde le carnet se remplir."
+          },
+          {
+            "paragraph": 39,
+            "excerpt": "Mina lui montre une grosse pièce qu'elle retourne régulièrement avec du matériel de levage. Mina n'a rien contre les robots. Si l'un d'eux pouvait lui éviter de se bousiller le dos, elle serait même ravie. Elle aimerait juste garder son boulot."
+          },
+          {
+            "paragraph": 93,
+            "excerpt": "Tracker ne va pas acheter les robots. Pas tout de suite. L'usine galère à recruter et certains gestes sont pénibles : les robots pourraient aider."
+          }
+        ],
+        "justification": "Le transfert du savoir-faire de Mina, la pénibilité et l'avenir de son poste éclairent l'évolution des rôles."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-03-brouillon\",\"perspective\",\"operations-organisation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "industrie/ind-c1-cst-03-brouillon",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Diagnostic des causes du retard avant automatisation.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/19/perspectives/operations-organisation",
+          "nature": "registre_historique",
+          "motif": "Diagnostic des causes du retard avant automatisation.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-03-brouillon.md",
+          "version": "V5.1",
+          "blob_git": "4a0d1fe3210628cb90e0d1eb203a1b046c6ee77d",
+          "pr74_blob_git": "4a0d1fe3210628cb90e0d1eb203a1b046c6ee77d",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1Q7eG4Jx0SRNl3sn3AeQQvsLPnnzy3BqcAVP8_rFwPhY/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 80,
+            "excerpt": "Dans l'atelier, Killer déplie un dessin du parcours des pièces. Mina s'approche : les grosses pièces ne passent pas toutes par là. Il faut du matériel particulier pour les déplacer et les contrôler. S'il est occupé, elles attendent."
+          },
+          {
+            "paragraph": 84,
+            "excerpt": "— Ben si personne change rien ici, elles vont arriver plus vite pour attendre."
+          },
+          {
+            "paragraph": 90,
+            "excerpt": "Mina propose de relever pendant plusieurs jours les heures d'arrivée et de contrôle des pièces, et les raisons de l'attente. Killer aimerait qu'elle l'aide."
+          },
+          {
+            "paragraph": 94,
+            "excerpt": "Il veut vérifier les vingt secondes promises, les livraisons supplémentaires, les effectifs nécessaires et le coût à l'usage avant d'engager trois millions d'euros."
+          }
+        ],
+        "justification": "Le diagnostic des attentes avant contrôle doit précéder la dépense d'automatisation."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-03-brouillon\",\"cycle\",\"numerique-telecom\"]",
+        "type": "article_cycle_associe",
+        "articleId": "industrie/ind-c1-cst-03-brouillon",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "numerique"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "numerique-telecom"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Robotisation et IA confrontées au travail réel.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/19/cycles/numerique",
+          "nature": "registre_historique",
+          "motif": "Robotisation et IA confrontées au travail réel.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-03-brouillon.md",
+          "version": "V5.1",
+          "blob_git": "4a0d1fe3210628cb90e0d1eb203a1b046c6ee77d",
+          "pr74_blob_git": "4a0d1fe3210628cb90e0d1eb203a1b046c6ee77d",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1Q7eG4Jx0SRNl3sn3AeQQvsLPnnzy3BqcAVP8_rFwPhY/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 44,
+            "excerpt": "Tracker a aussi fait venir Samuel Killer, un consultant en organisation qui utilise l'IA. Il commence par Nathalie."
+          },
+          {
+            "paragraph": 55,
+            "excerpt": "Avant de le laisser partir, elle précise que les propositions de l'IA devront être vérifiées par un humain expérimenté. Et il faudra savoir qui prend la responsabilité si l'ordinateur raconte des conneries. Tracker acquiesce."
+          },
+          {
+            "paragraph": 93,
+            "excerpt": "Tracker ne va pas acheter les robots. Pas tout de suite. L'usine galère à recruter et certains gestes sont pénibles : les robots pourraient aider."
+          },
+          {
+            "paragraph": 94,
+            "excerpt": "Il veut vérifier les vingt secondes promises, les livraisons supplémentaires, les effectifs nécessaires et le coût à l'usage avant d'engager trois millions d'euros."
+          }
+        ],
+        "justification": "Robotique et IA sont confrontées au travail réel, à la vérification humaine et aux gains attendus."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"perspective\",\"operations-organisation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "industrie/ind-c1-cst-04-brouillon",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Organisation du temps de formation en production.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/20/perspectives/operations-organisation",
+          "nature": "registre_historique",
+          "motif": "Organisation du temps de formation en production.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-04-brouillon.md",
+          "version": "V9.1",
+          "blob_git": "1b04328afdbd0197a3eb8f06562a90d9b22fb08c",
+          "pr74_blob_git": "1b04328afdbd0197a3eb8f06562a90d9b22fb08c",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1GuXNHeOk68FVREqmqOSh627MQcdEfZJ0oi8-dckB7aM/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 49,
+            "excerpt": "Depuis lundi, Kevin avait vingt-quatre heures de formation prévues. Dans le même temps, il avait réglé onze problèmes de machines."
+          },
+          {
+            "paragraph": 113,
+            "excerpt": "— Bon. Kevin reste avec les deux nouvelles."
+          },
+          {
+            "paragraph": 128,
+            "excerpt": "Pendant les formations, le chef d'atelier devrait se débrouiller autrement."
+          }
+        ],
+        "justification": "Le temps réellement disponible pour former est protégé par une réorganisation de la production."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "industrie/ind-c1-cst-04-brouillon",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Dépendance à un expert et responsabilité du management.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/20/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Dépendance à un expert et responsabilité du management.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-04-brouillon.md",
+          "version": "V9.1",
+          "blob_git": "1b04328afdbd0197a3eb8f06562a90d9b22fb08c",
+          "pr74_blob_git": "1b04328afdbd0197a3eb8f06562a90d9b22fb08c",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1GuXNHeOk68FVREqmqOSh627MQcdEfZJ0oi8-dckB7aM/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 4,
+            "excerpt": "Huit pour s'occuper des machines, huit pour former les nouveaux."
+          },
+          {
+            "paragraph": 6,
+            "excerpt": "Personne n'avait remarqué qu'on avait réservé le même mec deux fois."
+          },
+          {
+            "paragraph": 122,
+            "excerpt": "Désormais, elle noterait d'un côté les heures de formation prévues et de l'autre celles qui avaient vraiment eu lieu. Et elle n'écrirait plus qu'une recrue avait appris quelque chose avant de lui avoir demandé de montrer qu'elle savait le faire."
+          },
+          {
+            "paragraph": 128,
+            "excerpt": "Pendant les formations, le chef d'atelier devrait se débrouiller autrement."
+          }
+        ],
+        "justification": "La double affectation de Kevin et la révision des indicateurs mettent en évidence la responsabilité managériale."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"cycle\",\"emploi-travail\"]",
+        "type": "article_cycle_associe",
+        "articleId": "industrie/ind-c1-cst-04-brouillon",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "emploi-travail"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "emploi-travail"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Recrutement, formation et autonomie des nouveaux salariés.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/20/cycles/emploi-travail",
+          "nature": "registre_historique",
+          "motif": "Recrutement, formation et autonomie des nouveaux salariés.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-04-brouillon.md",
+          "version": "V9.1",
+          "blob_git": "1b04328afdbd0197a3eb8f06562a90d9b22fb08c",
+          "pr74_blob_git": "1b04328afdbd0197a3eb8f06562a90d9b22fb08c",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1GuXNHeOk68FVREqmqOSh627MQcdEfZJ0oi8-dckB7aM/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 9,
+            "excerpt": "L'usine fabriquait des pièces pour des machines d'emballage. Elle avait du boulot par-dessus la tête et voulait embaucher trente ouvriers en quatre mois."
+          },
+          {
+            "paragraph": 118,
+            "excerpt": "Ce vendredi-là, elle venait d'en laisser passer une partie pour avoir le temps d'apprendre aux nouveaux à fabriquer les pièces."
+          },
+          {
+            "paragraph": 132,
+            "excerpt": "La semaine suivante, les deux nouvelles ont enfin pu travailler avec Kevin sans qu'il disparaisse toutes les dix minutes."
+          },
+          {
+            "paragraph": 133,
+            "excerpt": "Elles ont appris à reconnaître certains défauts, à savoir quand il fallait arrêter la machine et à effectuer leurs premiers réglages sous son regard."
+          }
+        ],
+        "justification": "La campagne de recrutement impose de libérer du temps pour former les recrues avant de les rendre autonomes."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-04-brouillon\",\"cycle\",\"education-formation\"]",
+        "type": "article_cycle_associe",
+        "articleId": "industrie/ind-c1-cst-04-brouillon",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "education-formation"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "education-formation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Transmission des compétences et validation des apprentissages en situation.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/20/cycles/education-formation",
+          "nature": "registre_historique",
+          "motif": "Transmission des compétences et validation des apprentissages en situation.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-04-brouillon.md",
+          "version": "V9.1",
+          "blob_git": "1b04328afdbd0197a3eb8f06562a90d9b22fb08c",
+          "pr74_blob_git": "1b04328afdbd0197a3eb8f06562a90d9b22fb08c",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1GuXNHeOk68FVREqmqOSh627MQcdEfZJ0oi8-dckB7aM/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 122,
+            "excerpt": "Désormais, elle noterait d'un côté les heures de formation prévues et de l'autre celles qui avaient vraiment eu lieu. Et elle n'écrirait plus qu'une recrue avait appris quelque chose avant de lui avoir demandé de montrer qu'elle savait le faire."
+          },
+          {
+            "paragraph": 132,
+            "excerpt": "La semaine suivante, les deux nouvelles ont enfin pu travailler avec Kevin sans qu'il disparaisse toutes les dix minutes."
+          },
+          {
+            "paragraph": 134,
+            "excerpt": "L'une des deux a réussi un exercice du premier coup."
+          }
+        ],
+        "justification": "La validation des apprentissages par démonstration effective distingue formation planifiée et compétences acquises."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-05-brouillon\",\"perspective\",\"operations-organisation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "industrie/ind-c1-cst-05-brouillon",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Approvisionnement du métal et calendrier de production.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/21/perspectives/operations-organisation",
+          "nature": "registre_historique",
+          "motif": "Approvisionnement du métal et calendrier de production.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-05-brouillon.md",
+          "version": "V2.0",
+          "blob_git": "d4b9dd122cae53f1e6e7fc7b55310eabbff30fa6",
+          "pr74_blob_git": "d4b9dd122cae53f1e6e7fc7b55310eabbff30fa6",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1_L0aJaSLkw_qGP1wEF3Q4wM2ymZi4W4mEjZDzfAW-RA/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 38,
+            "excerpt": "— Acheter le métal, faire tourner les machines, payer les salariés. Le client nous réglerait plus tard."
+          },
+          {
+            "paragraph": 59,
+            "excerpt": "— Pendant la négociation, les premières livraisons ont été avancées. Nous n'avons pas correctement recalculé le besoin de trésorerie."
+          },
+          {
+            "paragraph": 114,
+            "excerpt": "— Nous avons commandé uniquement le métal nécessaire au premier lot de fabrication."
+          },
+          {
+            "paragraph": 208,
+            "excerpt": "— Le client a aussi accepté un acompte limité et un calendrier de premières livraisons plus progressif."
+          }
+        ],
+        "justification": "L'achat de métal et l'avancement des livraisons imposent un phasage des lots et du calendrier de production."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c1-cst-05-brouillon\",\"cycle\",\"banque-financement\"]",
+        "type": "article_cycle_associe",
+        "articleId": "industrie/ind-c1-cst-05-brouillon",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "banque-financement"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "banque-financement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Financement du besoin de fonds de roulement lié au contrat.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/21/cycles/banque-financement",
+          "nature": "registre_historique",
+          "motif": "Financement du besoin de fonds de roulement lié au contrat.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-05-brouillon.md",
+          "version": "V2.0",
+          "blob_git": "d4b9dd122cae53f1e6e7fc7b55310eabbff30fa6",
+          "pr74_blob_git": "d4b9dd122cae53f1e6e7fc7b55310eabbff30fa6",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1_L0aJaSLkw_qGP1wEF3Q4wM2ymZi4W4mEjZDzfAW-RA/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 38,
+            "excerpt": "— Acheter le métal, faire tourner les machines, payer les salariés. Le client nous réglerait plus tard."
+          },
+          {
+            "paragraph": 118,
+            "excerpt": "— Avec notre trésorerie. Nous avions de quoi financer ce premier lot."
+          },
+          {
+            "paragraph": 206,
+            "excerpt": "— Elle a accepté de financer une partie de nos besoins."
+          },
+          {
+            "paragraph": 208,
+            "excerpt": "— Le client a aussi accepté un acompte limité et un calendrier de premières livraisons plus progressif."
+          }
+        ],
+        "justification": "Le décalage entre dépenses et règlements est traité par trésorerie, financement bancaire, acompte et échéancier."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c4-rss-04-philippe-lardelaguere\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "industrie/ind-c4-rss-04-philippe-lardelaguere",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Choix de maintenir, moderniser ou redéployer un site.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/30/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Choix de maintenir, moderniser ou redéployer un site.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c4-rss-04-philippe-lardelaguere.md",
+          "version": "V2.5",
+          "blob_git": "14ba9f1b567c6cc1fbdd99fd9b0f0367fb82ecc4",
+          "pr74_blob_git": "14ba9f1b567c6cc1fbdd99fd9b0f0367fb82ecc4",
+          "subjectId": "industrie|C4|RSS",
+          "document": "https://docs.google.com/document/d/1F9W7TfakOEB3AuksgpUkn8Q3LJ8vU4x24hp9htx2Skw/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 65,
+            "excerpt": "— Si elle en a les moyens, oui. Sinon, elle peut revoir son projet, le réaliser en plusieurs étapes ou chercher un autre site."
+          },
+          {
+            "paragraph": 247,
+            "excerpt": "— Je commencerais par regarder ce qui se dégrade autour de vous. Est-ce qu'il vous faut plus de temps qu'il y a trois ans pour recruter un technicien de maintenance ? Combien de fournisseurs peuvent encore réparer vos équipements dans les délais ? Vos futurs clients se rapprochent-ils ou s'éloignent-ils ? Ensuite, regardez ce que le groupe confie à votre site : les nouveaux produits, les investissements, les budgets de formation. Il faut regarder comment les choses évoluent, pas seulement faire une photographie de la situation."
+          },
+          {
+            "paragraph": 275,
+            "excerpt": "— Philippe, si vous deviez résumer votre méthode en trois questions, avant de décider de maintenir, de transformer ou de déplacer une usine, vous demanderiez quoi ?"
+          }
+        ],
+        "justification": "Les solutions de maintien, transformation et transfert sont comparées selon les moyens et les délais du groupe."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c4-rss-04-philippe-lardelaguere\",\"perspective\",\"energie-ressources\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "industrie/ind-c4-rss-04-philippe-lardelaguere",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "energie-ressources"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "energie-ressources"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Accès à l’énergie, aux infrastructures et ressources territoriales.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/30/perspectives/energie-ressources",
+          "nature": "registre_historique",
+          "motif": "Accès à l’énergie, aux infrastructures et ressources territoriales.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c4-rss-04-philippe-lardelaguere.md",
+          "version": "V2.5",
+          "blob_git": "14ba9f1b567c6cc1fbdd99fd9b0f0367fb82ecc4",
+          "pr74_blob_git": "14ba9f1b567c6cc1fbdd99fd9b0f0367fb82ecc4",
+          "subjectId": "industrie|C4|RSS",
+          "document": "https://docs.google.com/document/d/1F9W7TfakOEB3AuksgpUkn8Q3LJ8vU4x24hp9htx2Skw/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 70,
+            "excerpt": "— Le problème, c'est qu'une entreprise et une infrastructure publique n'avancent pas toujours au même rythme. Imaginez : vous devez décider dans dix-huit mois, mais le raccordement ne sera disponible que dans quatre ans. Le territoire a une solution. Vous, vous n'avez pas le temps de l'attendre."
+          },
+          {
+            "paragraph": 136,
+            "excerpt": "— Ça peut être très efficace. Et pourtant, BASF a engagé des restructurations à Ludwigshafen, notamment parce que le site subissait des coûts énergétiques élevés et des difficultés de compétitivité."
+          },
+          {
+            "paragraph": 256,
+            "excerpt": "— Je regarderais d'abord les ressources que je risque d'avoir plus de mal à trouver demain. L'électricité, l'eau, les compétences, les infrastructures de transport."
+          }
+        ],
+        "justification": "Le raccordement, les coûts énergétiques et la disponibilité future des ressources sont des conditions d'implantation."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"industrie/ind-c4-rss-04-philippe-lardelaguere\",\"cycle\",\"action-publique\"]",
+        "type": "article_cycle_associe",
+        "articleId": "industrie/ind-c4-rss-04-philippe-lardelaguere",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "action-publique"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "action-publique"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Leviers des collectivités et conditions du soutien aux sites.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/30/cycles/action-publique",
+          "nature": "registre_historique",
+          "motif": "Leviers des collectivités et conditions du soutien aux sites.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c4-rss-04-philippe-lardelaguere.md",
+          "version": "V2.5",
+          "blob_git": "14ba9f1b567c6cc1fbdd99fd9b0f0367fb82ecc4",
+          "pr74_blob_git": "14ba9f1b567c6cc1fbdd99fd9b0f0367fb82ecc4",
+          "subjectId": "industrie|C4|RSS",
+          "document": "https://docs.google.com/document/d/1F9W7TfakOEB3AuksgpUkn8Q3LJ8vU4x24hp9htx2Skw/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 199,
+            "excerpt": "— Non. Il faut d'abord comprendre ce que cet argent permettrait de changer."
+          },
+          {
+            "paragraph": 203,
+            "excerpt": "— Absolument. Pendant cette année, on peut préparer une reconversion, chercher un repreneur ou éviter une fermeture brutale. Mais il faut être clair sur ce que vous financez : une transition, pas forcément un retour à la rentabilité."
+          },
+          {
+            "paragraph": 208,
+            "excerpt": "Un réseau électrique qui sert à plusieurs industriels, un centre de formation où différentes entreprises peuvent envoyer leurs salariés, une ancienne friche réhabilitée… Ce sont des investissements qui peuvent profiter à bien d'autres entreprises que celle qui les a demandés."
+          }
+        ],
+        "justification": "L'aide publique peut financer une transition ou lever un obstacle durable ; la collectivité doit vérifier son utilité."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"internationalisation/cmd-naf-09\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "internationalisation/cmd-naf-09",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Coûts de qualification, stocks et risques de rupture.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/11/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Coûts de qualification, stocks et risques de rupture.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/internationalisation/cmd-naf-09.md",
+          "version": "V2.1",
+          "blob_git": "61f074881accf027e63c957fb6bfc25ed3581591",
+          "pr74_blob_git": "61f074881accf027e63c957fb6bfc25ed3581591",
+          "subjectId": "internationalisation|C3|C3-U1",
+          "document": "https://docs.google.com/document/d/1YN5LSd1obZ-UOTyhIn5EKG3qbKHDvi5jIH9jXUNW-Po/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 61,
+            "excerpt": "En confiant un quart des douze mille cartes à l'autre, David dépenserait douze mille euros de plus par an. Les essais et la qualification coûteraient dix-huit mille euros."
+          },
+          {
+            "paragraph": 68,
+            "excerpt": "— Si. Quatre semaines de plus, c'est neuf cent soixante cartes, soit dix-neuf mille deux cents euros immobilisés. C'est pas une dépense à refaire chaque année. Mais il faut financer le stock, le ranger et éviter qu'il devienne obsolète."
+          },
+          {
+            "paragraph": 71,
+            "excerpt": "Philippe a simulé huit semaines sans aucune livraison du premier fournisseur, à partir du stock actuel : il manquerait mille quatre cent quarante cartes."
+          },
+          {
+            "paragraph": 73,
+            "excerpt": "— Quatre-vingts euros de marge sur coûts variables par appareil. Plus de cent quinze mille euros si toutes ces ventes sont perdues. Si on livre plus tard, c'est différent."
+          }
+        ],
+        "justification": "La qualification, l'immobilisation de stock et le manque de marge en cas de rupture sont chiffrés."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"internationalisation/cmd-naf-09\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "internationalisation/cmd-naf-09",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Dépendance stratégique et diversification du fournisseur critique.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/11/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Dépendance stratégique et diversification du fournisseur critique.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/internationalisation/cmd-naf-09.md",
+          "version": "V2.1",
+          "blob_git": "61f074881accf027e63c957fb6bfc25ed3581591",
+          "pr74_blob_git": "61f074881accf027e63c957fb6bfc25ed3581591",
+          "subjectId": "internationalisation|C3|C3-U1",
+          "document": "https://docs.google.com/document/d/1YN5LSd1obZ-UOTyhIn5EKG3qbKHDvi5jIH9jXUNW-Po/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 49,
+            "excerpt": "Nathalie a repris ses recherches et trouvé un autre fabricant dont les approvisionnements semblent indépendants de ceux du premier."
+          },
+          {
+            "paragraph": 88,
+            "excerpt": "— Parce que je sais pas combien de temps durera la prochaine rupture. Avec l'autre, je peux continuer à recevoir des cartes."
+          },
+          {
+            "paragraph": 121,
+            "excerpt": "— On lance la qualification. Si les essais sont bons et qu'on a des garanties sur les livraisons, je confierai progressivement un quart des achats au deuxième. On garde le stock de sécurité."
+          }
+        ],
+        "justification": "La qualification d'un second fabricant réellement indépendant réduit la dépendance sans éliminer le risque."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"internationalisation/cmd-naf-09\",\"cycle\",\"industrie\"]",
+        "type": "article_cycle_associe",
+        "articleId": "internationalisation/cmd-naf-09",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "industrie"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "industrie"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Sécurisation des composants et continuité de la fabrication.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/11/cycles/industrie",
+          "nature": "registre_historique",
+          "motif": "Sécurisation des composants et continuité de la fabrication.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/internationalisation/cmd-naf-09.md",
+          "version": "V2.1",
+          "blob_git": "61f074881accf027e63c957fb6bfc25ed3581591",
+          "pr74_blob_git": "61f074881accf027e63c957fb6bfc25ed3581591",
+          "subjectId": "internationalisation|C3|C3-U1",
+          "document": "https://docs.google.com/document/d/1YN5LSd1obZ-UOTyhIn5EKG3qbKHDvi5jIH9jXUNW-Po/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 71,
+            "excerpt": "Philippe a simulé huit semaines sans aucune livraison du premier fournisseur, à partir du stock actuel : il manquerait mille quatre cent quarante cartes."
+          },
+          {
+            "paragraph": 75,
+            "excerpt": "— Il propose soixante cartes par semaine, puis cent vingt à partir de la troisième semaine de rupture. Il faut vérifier et contractualiser cette capacité."
+          },
+          {
+            "paragraph": 121,
+            "excerpt": "— On lance la qualification. Si les essais sont bons et qu'on a des garanties sur les livraisons, je confierai progressivement un quart des achats au deuxième. On garde le stock de sécurité."
+          }
+        ],
+        "justification": "La disponibilité des cartes est déterminante pour la continuité de la fabrication, avec une capacité alternative à contractualiser."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\"perspective\",\"territoires-politiques-publiques\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Accessibilité des services dans les hameaux et arbitrage entre communes.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/1/perspectives/territoires-politiques-publiques",
+          "nature": "registre_historique",
+          "motif": "Accessibilité des services dans les hameaux et arbitrage entre communes.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio.md",
+          "version": "V2.1",
+          "blob_git": "e247cd86411ea6621fd81e80dab06e579c154aaf",
+          "pr74_blob_git": "e247cd86411ea6621fd81e80dab06e579c154aaf",
+          "subjectId": "mobilites|C2|C2-U3",
+          "document": "https://docs.google.com/document/d/18xXyFZHY2AH712LMegS4QSTBeV3D6QT9fe7WXljiIAw/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 14,
+            "excerpt": "— Le bus du matin, il y a des gens qui bossent avec. Mais aux heures creuses, le chauffeur voyait plus de monde sur les trottoirs que dans son véhicule. Et certains hameaux n'avaient même pas d'arrêt."
+          },
+          {
+            "paragraph": 23,
+            "excerpt": "Les départs du matin et du soir ont été conservés. En journée, un minibus sur réservation dessert les hameaux. Avec Sylvie Captetout, chargée des réservations, on a simulé un trajet pour aller déjeuner au bourg le lendemain."
+          },
+          {
+            "paragraph": 117,
+            "excerpt": "— Non. Il faut d'abord savoir si on peut leur proposer un trajet qui leur convient. Si c'est pour résoudre le problème d'un village et en créer un dans le suivant, ça sert à rien."
+          },
+          {
+            "paragraph": 124,
+            "excerpt": "— On a maintenant des habitants des hameaux qui se déplacent grâce au nouveau service. Je vais pas leur expliquer qu'on avait pas prévu qu'ils en auraient besoin."
+          }
+        ],
+        "justification": "Les hameaux sans arrêt et le risque de déplacer les difficultés entre villages démontrent l'arbitrage territorial."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\"perspective\",\"operations-organisation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Dimensionnement des lignes, réservations et tournées.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/1/perspectives/operations-organisation",
+          "nature": "registre_historique",
+          "motif": "Dimensionnement des lignes, réservations et tournées.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio.md",
+          "version": "V2.1",
+          "blob_git": "e247cd86411ea6621fd81e80dab06e579c154aaf",
+          "pr74_blob_git": "e247cd86411ea6621fd81e80dab06e579c154aaf",
+          "subjectId": "mobilites|C2|C2-U3",
+          "document": "https://docs.google.com/document/d/18xXyFZHY2AH712LMegS4QSTBeV3D6QT9fe7WXljiIAw/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 23,
+            "excerpt": "Les départs du matin et du soir ont été conservés. En journée, un minibus sur réservation dessert les hameaux. Avec Sylvie Captetout, chargée des réservations, on a simulé un trajet pour aller déjeuner au bourg le lendemain."
+          },
+          {
+            "paragraph": 38,
+            "excerpt": "Mieux valait réserver la veille. Le matin même, on pouvait toujours appeler : ça dépendait des places et de la tournée."
+          },
+          {
+            "paragraph": 100,
+            "excerpt": "Sylvie a apporté la carte : six demandes sur le même tronçon de douze kilomètres, cinq dans des hameaux hors de cet axe."
+          },
+          {
+            "paragraph": 122,
+            "excerpt": "Michel comptait proposer au conseil de tester ce départ durant les six mois restants, après vérification des horaires, des coûts et des solutions pour les autres usagers. Si les six demandes restaient régulières, il proposerait de maintenir ce départ. Sinon, il privilégierait le transport à la demande. Et si la réorganisation pénalisait des habitants sans alternative, il faudrait revoir les moyens avec les élus."
+          }
+        ],
+        "justification": "La desserte à la demande et les créneaux sont dimensionnés selon les demandes réelles."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio\",\"cycle\",\"action-publique\"]",
+        "type": "article_cycle_associe",
+        "articleId": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "action-publique"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "action-publique"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Décision intercommunale sur le niveau de service public.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/1/cycles/action-publique",
+          "nature": "registre_historique",
+          "motif": "Décision intercommunale sur le niveau de service public.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio.md",
+          "version": "V2.1",
+          "blob_git": "e247cd86411ea6621fd81e80dab06e579c154aaf",
+          "pr74_blob_git": "e247cd86411ea6621fd81e80dab06e579c154aaf",
+          "subjectId": "mobilites|C2|C2-U3",
+          "document": "https://docs.google.com/document/d/18xXyFZHY2AH712LMegS4QSTBeV3D6QT9fe7WXljiIAw/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 57,
+            "excerpt": "Michel a sorti trois simulations, recettes des billets déduites. Garder la ligne : 100 760 euros pour 6 000 voyages annuels. Passer entièrement au transport à la demande : 99 480 euros pour 6 240 voyages prévus, avec un véhicule disponible toute la journée et des renforts ponctuels."
+          },
+          {
+            "paragraph": 118,
+            "excerpt": "À trente-six voyages quotidiens, le service réorganisé reviendrait à environ 112 600 euros nets par an. Dans le budget. Restait à vérifier qu'on n'allait pas simplement déplacer le problème vers trois autres voyageurs."
+          },
+          {
+            "paragraph": 122,
+            "excerpt": "Michel comptait proposer au conseil de tester ce départ durant les six mois restants, après vérification des horaires, des coûts et des solutions pour les autres usagers. Si les six demandes restaient régulières, il proposerait de maintenir ce départ. Sinon, il privilégierait le transport à la demande. Et si la réorganisation pénalisait des habitants sans alternative, il faudrait revoir les moyens avec les élus."
+          }
+        ],
+        "justification": "L'élu compare les coûts et propose au conseil intercommunal un essai conditionnel du service."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"numerique-telecom/cmd-naf-16\",\"perspective\",\"technologie-innovation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "numerique-telecom/cmd-naf-16",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "technologie-innovation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "technologie-innovation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Limites de l’automatisation et organisation du transfert humain.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/4/perspectives/technologie-innovation",
+          "nature": "registre_historique",
+          "motif": "Limites de l’automatisation et organisation du transfert humain.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/numerique-telecom/cmd-naf-16.md",
+          "version": "V2.1",
+          "blob_git": "389d41b47f6682ace1863242b4dae75d6eef83b2",
+          "pr74_blob_git": "389d41b47f6682ace1863242b4dae75d6eef83b2",
+          "subjectId": "numerique-telecom|C4|C4-U1",
+          "document": "https://docs.google.com/document/d/1CPOk-Pb9oSTzCAwEJRACHMOFZhWX6nQctBDHHbOb-sE/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 18,
+            "excerpt": "Lunaire. J'ai demandé comment ils comptaient les clients qui avaient abandonné. Les 80 % de Stéphane, c'étaient les conversations terminées sans conseiller. Même si le client avait quitté la discussion de lui-même."
+          },
+          {
+            "paragraph": 53,
+            "excerpt": "Automatiser davantage réduirait le nombre de demandes humaines mais concentrerait les dossiers les plus lourds sur les conseillers. Revenir à l'ancienne organisation permettrait de mieux répartir les appels, mais augmenterait les coûts de personnel."
+          },
+          {
+            "paragraph": 55,
+            "excerpt": "Nadia a proposé une équipe spécialisée : un interlocuteur par dossier complexe, habilité à solliciter directement les autres services jusqu'à la résolution. Dès le transfert, il disposerait des pièces utiles. Les clients en difficulté seraient orientés plus tôt vers les conseillers."
+          },
+          {
+            "paragraph": 56,
+            "excerpt": "Sophie a retenu cette solution. Elle ajusterait les effectifs à la charge réelle, reprises et rappels compris. Elle voulait compter les problèmes réglés, pas les conversations terminées."
+          }
+        ],
+        "justification": "Le taux d'automatisation est distingué des problèmes résolus ; le transfert plus précoce et documenté est une décision technique."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"numerique-telecom/cmd-naf-16\",\"cycle\",\"services-entreprises\"]",
+        "type": "article_cycle_associe",
+        "articleId": "numerique-telecom/cmd-naf-16",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "services-entreprises"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "services-entreprises"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Organisation d’une prestation de relation client externalisée.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/4/cycles/services-entreprises",
+          "nature": "registre_historique",
+          "motif": "Organisation d’une prestation de relation client externalisée.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/numerique-telecom/cmd-naf-16.md",
+          "version": "V2.1",
+          "blob_git": "389d41b47f6682ace1863242b4dae75d6eef83b2",
+          "pr74_blob_git": "389d41b47f6682ace1863242b4dae75d6eef83b2",
+          "subjectId": "numerique-telecom|C4|C4-U1",
+          "document": "https://docs.google.com/document/d/1CPOk-Pb9oSTzCAwEJRACHMOFZhWX6nQctBDHHbOb-sE/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 21,
+            "excerpt": "À quinze jours de la conférence, le prestataire négociait le renouvellement de son principal contrat. Philippe Narcisso, le dirigeant de l'entreprise cliente, avait accepté de témoigner sur scène."
+          },
+          {
+            "paragraph": 54,
+            "excerpt": "Restait à garder l'assistant pour les cas simples et à revoir les transferts. Selon les premières estimations de Jules, les reprises absorbaient une bonne partie des économies. Il fallait comparer le coût de cette réorganisation au risque de perdre la marge sur le contrat de Philippe. Le bilan restait à établir."
+          },
+          {
+            "paragraph": 55,
+            "excerpt": "Nadia a proposé une équipe spécialisée : un interlocuteur par dossier complexe, habilité à solliciter directement les autres services jusqu'à la résolution. Dès le transfert, il disposerait des pièces utiles. Les clients en difficulté seraient orientés plus tôt vers les conseillers."
+          }
+        ],
+        "justification": "Le prestataire de relation client doit revoir son organisation face au risque de perte du contrat principal."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"recherche-innovation/cmd-naf-17\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "recherche-innovation/cmd-naf-17",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Financement par étapes et préservation de la trésorerie.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/3/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Financement par étapes et préservation de la trésorerie.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/recherche-innovation/cmd-naf-17.md",
+          "version": "V1.1",
+          "blob_git": "eea511f4abd73126826aa139028a5fd2a0d9271c",
+          "pr74_blob_git": "eea511f4abd73126826aa139028a5fd2a0d9271c",
+          "subjectId": "recherche-innovation|C2|C2-U1",
+          "document": "https://docs.google.com/document/d/1V4oP-WmjZF5DhhGP9j_9y0mn9g6tmZn4NmayAKjDgKc/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 72,
+            "excerpt": "— Au rythme de dépenses courant, nous avions neuf mois de trésorerie."
+          },
+          {
+            "paragraph": 84,
+            "excerpt": "— Il a refusé les dix-huit mois. Claire et moi avons proposé une phase de quatre mois. Le conseil nous l'a accordée, avec un plafond de quatre cent mille euros."
+          },
+          {
+            "paragraph": 92,
+            "excerpt": "— Une partie correspond aux salaires qu'on avait déjà prévu de payer. Le reste, ce sont de nouvelles prestations et d'autres dépenses. Le conseil a exigé qu'on préserve les moyens nécessaires aux autres recherches et au fonctionnement de la boîte."
+          }
+        ],
+        "justification": "Le conseil finance une phase plafonnée de quatre mois tout en protégeant les autres recherches et la trésorerie."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"recherche-innovation/cmd-naf-17\",\"perspective\",\"technologie-innovation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "recherche-innovation/cmd-naf-17",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "technologie-innovation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "technologie-innovation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Critères expérimentaux de poursuite d’une molécule.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/3/perspectives/technologie-innovation",
+          "nature": "registre_historique",
+          "motif": "Critères expérimentaux de poursuite d’une molécule.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/recherche-innovation/cmd-naf-17.md",
+          "version": "V1.1",
+          "blob_git": "eea511f4abd73126826aa139028a5fd2a0d9271c",
+          "pr74_blob_git": "eea511f4abd73126826aa139028a5fd2a0d9271c",
+          "subjectId": "recherche-innovation|C2|C2-U1",
+          "document": "https://docs.google.com/document/d/1V4oP-WmjZF5DhhGP9j_9y0mn9g6tmZn4NmayAKjDgKc/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 48,
+            "excerpt": "Kevin rigole. Il me raconte que Claire Cassedrime, sa directrice scientifique, a repris le programme de recherche avec lui. Elle lui a demandé quelles expériences répondraient aux deux questions des partenaires industriels : ce que BM-417 pourrait apporter par rapport aux autres approches et la faisabilité de la prochaine étape de développement."
+          },
+          {
+            "paragraph": 86,
+            "excerpt": "— Non. Ce n'est pas le même programme. Nous avons retiré les expériences qui n'étaient pas décisives maintenant."
+          },
+          {
+            "paragraph": 99,
+            "excerpt": "— Non. On aura des éléments pour décider si la prochaine étape mérite d'être préparée. Il reste des incertitudes scientifiques, réglementaires et financières."
+          },
+          {
+            "paragraph": 103,
+            "excerpt": "— On arrêtera de financer BM-417 dans l'entreprise."
+          }
+        ],
+        "justification": "Les expériences décisives sont sélectionnées en fonction des deux incertitudes et d'une décision de poursuite ou d'arrêt."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"sante/cmd-naf-10\",\"perspective\",\"ressources-humaines-competences\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "sante/cmd-naf-10",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Disponibilité des intervenants et temps de coordination.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/10/perspectives/ressources-humaines-competences",
+          "nature": "registre_historique",
+          "motif": "Disponibilité des intervenants et temps de coordination.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/sante/cmd-naf-10.md",
+          "version": "V2.0",
+          "blob_git": "90deaf8f8afa81eac432106260c296a9797403ea",
+          "pr74_blob_git": "90deaf8f8afa81eac432106260c296a9797403ea",
+          "subjectId": "sante|C5|C5-U1",
+          "document": "https://docs.google.com/document/d/1UCAEnvl4hTOeKlw42nS8LSyGU42hPdBhuTvlA1SpCnk/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 31,
+            "excerpt": "Le transporteur avait proposé jeudi matin. L'infirmière pouvait passer jeudi après-midi. L'aide à domicile n'avait personne avant vendredi."
+          },
+          {
+            "paragraph": 37,
+            "excerpt": "Mathieu avait proposé une réunion. Le transporteur transportait des patients, l'infirmière était en tournée et le service d'aide à domicile cherchait à remplacer une salariée absente. Aucun ne pouvait y assister."
+          },
+          {
+            "paragraph": 59,
+            "excerpt": "Elle m'a montré les appels de la matinée sur son téléphone. Certains numéros revenaient trois fois. Entre deux appels, elle mettait à jour son tableau."
+          },
+          {
+            "paragraph": 101,
+            "excerpt": "D'après Nadia, certains patients avaient pu rentrer plus tôt. Elle n'avait pas encore de bilan chiffré. Pour d'autres, la cellule attendait toujours une place ou des intervenants disponibles."
+          }
+        ],
+        "justification": "L'indisponibilité des intervenants et les appels répétés montrent le temps de coordination et les contraintes de personnel."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"sante/cmd-naf-10\",\"cycle\",\"social-medicosocial\"]",
+        "type": "article_cycle_associe",
+        "articleId": "sante/cmd-naf-10",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "social-medicosocial"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "social-medicosocial"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Aide à domicile et solutions d’accueil après hospitalisation.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/10/cycles/social-medicosocial",
+          "nature": "registre_historique",
+          "motif": "Aide à domicile et solutions d’accueil après hospitalisation.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/sante/cmd-naf-10.md",
+          "version": "V2.0",
+          "blob_git": "90deaf8f8afa81eac432106260c296a9797403ea",
+          "pr74_blob_git": "90deaf8f8afa81eac432106260c296a9797403ea",
+          "subjectId": "sante|C5|C5-U1",
+          "document": "https://docs.google.com/document/d/1UCAEnvl4hTOeKlw42nS8LSyGU42hPdBhuTvlA1SpCnk/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 18,
+            "excerpt": "Nadia Ralbol, cadre de santé et responsable de la cellule, savait désormais qui attendait une place ailleurs, du matériel ou une aide à domicile. Avant, il fallait appeler chaque service."
+          },
+          {
+            "paragraph": 68,
+            "excerpt": "À la réunion suivante, Nadia a rappelé qu'un service d'aide à domicile ne pouvait pas envoyer quelqu'un s'il manquait déjà du monde chez ses bénéficiaires."
+          },
+          {
+            "paragraph": 95,
+            "excerpt": "Le transport, les soins et l'aide à domicile étaient confirmés. L'équipe médicale avait donné son accord. Bernard aussi."
+          }
+        ],
+        "justification": "La sortie dépend de l'aide à domicile, du transport et des soins ; les structures d'accueil manquent parfois de place."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux\",\"perspective\",\"ressources-humaines-competences\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Acquisition de compétences locales et transfert de savoir-faire.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/0/perspectives/ressources-humaines-competences",
+          "nature": "registre_historique",
+          "motif": "Acquisition de compétences locales et transfert de savoir-faire.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux.md",
+          "version": "V2.0",
+          "blob_git": "25f63e718ae63ba9db8374698be86c9e242cd21c",
+          "pr74_blob_git": "25f63e718ae63ba9db8374698be86c9e242cd21c",
+          "subjectId": "services-entreprises|C1|C1-U2",
+          "document": "https://docs.google.com/document/d/1UNIExmDb9t8e_lU0xwYFKVbU2Xadgcbfn1XjP_-Yuf8/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 68,
+            "excerpt": "Dernière possibilité : partager le travail avec Lin et apprendre à en reprendre une partie. Préparation des campagnes, conception des vidéos, séances de travail et exercices de reprise. Il faudrait libérer du temps dans les plannings. Coût estimé : 150 000 euros."
+          },
+          {
+            "paragraph": 74,
+            "excerpt": "Si l'équipe apprenait réellement, elle aurait moins besoin d'assistance sur les missions suivantes. Pour une commande comparable, au même prix, Matthieu estimait qu'il resterait alors quarante-cinq mille euros au lieu de trente-sept en sous-traitant."
+          },
+          {
+            "paragraph": 90,
+            "excerpt": "Six mois de campagne plus tard, je suis retourné à l'agence. Le client avait validé le dispositif. Arnaud avait signé avec Lin, dégagé du temps pour ses équipes et renoncé à l'offre qui lui laissait davantage de contribution prévisionnelle."
+          }
+        ],
+        "justification": "Le partage du travail avec Lin organise l'acquisition de compétences et les exercices de reprise, sans garantie d'autonomie complète."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Contribution sacrifiée à court terme pour développer une offre.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/0/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Contribution sacrifiée à court terme pour développer une offre.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux.md",
+          "version": "V2.0",
+          "blob_git": "25f63e718ae63ba9db8374698be86c9e242cd21c",
+          "pr74_blob_git": "25f63e718ae63ba9db8374698be86c9e242cd21c",
+          "subjectId": "services-entreprises|C1|C1-U2",
+          "document": "https://docs.google.com/document/d/1UNIExmDb9t8e_lU0xwYFKVbU2Xadgcbfn1XjP_-Yuf8/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 69,
+            "excerpt": "— Vous avez choisi de gagner vingt-cinq mille euros alors que vous pouviez en gagner trente-sept ?"
+          },
+          {
+            "paragraph": 71,
+            "excerpt": "Matthieu a précisé que c'était ce que la mission laisserait après les coûts qu'on lui imputait, pas le bénéfice net de l'agence."
+          },
+          {
+            "paragraph": 74,
+            "excerpt": "Si l'équipe apprenait réellement, elle aurait moins besoin d'assistance sur les missions suivantes. Pour une commande comparable, au même prix, Matthieu estimait qu'il resterait alors quarante-cinq mille euros au lieu de trente-sept en sous-traitant."
+          },
+          {
+            "paragraph": 90,
+            "excerpt": "Six mois de campagne plus tard, je suis retourné à l'agence. Le client avait validé le dispositif. Arnaud avait signé avec Lin, dégagé du temps pour ses équipes et renoncé à l'offre qui lui laissait davantage de contribution prévisionnelle."
+          }
+        ],
+        "justification": "La contribution prévisionnelle est inférieure de 12 000 euros pour apprendre ; il ne s'agit pas de bénéfice net."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux\",\"cycle\",\"internationalisation\"]",
+        "type": "article_cycle_associe",
+        "articleId": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "internationalisation"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "internationalisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Adaptation et pilotage d’une campagne sur le marché chinois.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/0/cycles/internationalisation",
+          "nature": "registre_historique",
+          "motif": "Adaptation et pilotage d’une campagne sur le marché chinois.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux.md",
+          "version": "V2.0",
+          "blob_git": "25f63e718ae63ba9db8374698be86c9e242cd21c",
+          "pr74_blob_git": "25f63e718ae63ba9db8374698be86c9e242cd21c",
+          "subjectId": "services-entreprises|C1|C1-U2",
+          "document": "https://docs.google.com/document/d/1UNIExmDb9t8e_lU0xwYFKVbU2Xadgcbfn1XjP_-Yuf8/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 6,
+            "excerpt": "Arnaud a récupéré sa brochure. Son agence réalisait 2,4 millions d'euros de chiffre d'affaires par an. Depuis quatre ans, elle pilotait les campagnes européennes d'une marque française de cosmétiques. La marque vendait déjà sa crème hydratante en Chine, via un distributeur. Elle voulait y trouver de nouveaux clients."
+          },
+          {
+            "paragraph": 36,
+            "excerpt": "Le client avait accepté de payer quinze mille euros de diagnostic, compris dans les honoraires de pilotage. Pas de média ni de gros tournage avant validation du dispositif. Puis cinquante mille euros de publicité pour tester la campagne. Le client déciderait s'il engageait la suite."
+          },
+          {
+            "paragraph": 92,
+            "excerpt": "Arnaud m'a montré le récapitulatif des livraisons accepté par le client : les vingt-quatre vidéos et leurs déclinaisons, les bilans de campagne. Le compte avait été validé, le pilote réalisé et le client avait autorisé la poursuite."
+          }
+        ],
+        "justification": "Le diagnostic et le pilote sur le marché chinois conduisent à une campagne validée avec des spécialistes locaux."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"social-medicosocial/cmd-naf-11\",\"perspective\",\"ressources-humaines-competences\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "social-medicosocial/cmd-naf-11",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Pénurie de professionnels qualifiés et capacité réelle d’accueil.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/9/perspectives/ressources-humaines-competences",
+          "nature": "registre_historique",
+          "motif": "Pénurie de professionnels qualifiés et capacité réelle d’accueil.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/social-medicosocial/cmd-naf-11.md",
+          "version": "V2.0",
+          "blob_git": "006f7e4a6b9d1ca9438996685aaf8c9c455f6382",
+          "pr74_blob_git": "006f7e4a6b9d1ca9438996685aaf8c9c455f6382",
+          "subjectId": "social-medicosocial|C2|C2-U1",
+          "document": "https://docs.google.com/document/d/1XjkBU8Znsj_wR8BQAPxvSwiOvc3TiK-7HXX9eizDJkw/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 15,
+            "excerpt": "Martine m'explique qu'il lui manque cinq salariés rien que pour les trente résidents actuels. Ses équipes tiennent grâce aux changements de planning et aux remplaçants. Pour les dix nouvelles places, il faudra encore du personnel."
+          },
+          {
+            "paragraph": 36,
+            "excerpt": "— Pour certains postes, oui. Et pour tous, il faut recruter, former et encadrer. Venir boire un café avec quelqu'un et assurer son accompagnement tous les jours, c'est pas la même responsabilité."
+          },
+          {
+            "paragraph": 86,
+            "excerpt": "— C'est ce que j'essaie de faire. Mais je ne vais pas embaucher trois éducateurs imaginaires pour accompagner des personnes bien réelles."
+          }
+        ],
+        "justification": "Le manque de salariés qualifiés interdit d'ouvrir des places sur la seule base de l'autorisation."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"social-medicosocial/cmd-naf-11\",\"cycle\",\"emploi-travail\"]",
+        "type": "article_cycle_associe",
+        "articleId": "social-medicosocial/cmd-naf-11",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "emploi-travail"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "emploi-travail"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Recrutement de professionnels qualifiés et tension sur les effectifs.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/9/cycles/emploi-travail",
+          "nature": "registre_historique",
+          "motif": "Recrutement de professionnels qualifiés et tension sur les effectifs.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/social-medicosocial/cmd-naf-11.md",
+          "version": "V2.0",
+          "blob_git": "006f7e4a6b9d1ca9438996685aaf8c9c455f6382",
+          "pr74_blob_git": "006f7e4a6b9d1ca9438996685aaf8c9c455f6382",
+          "subjectId": "social-medicosocial|C2|C2-U1",
+          "document": "https://docs.google.com/document/d/1XjkBU8Znsj_wR8BQAPxvSwiOvc3TiK-7HXX9eizDJkw/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 15,
+            "excerpt": "Martine m'explique qu'il lui manque cinq salariés rien que pour les trente résidents actuels. Ses équipes tiennent grâce aux changements de planning et aux remplaçants. Pour les dix nouvelles places, il faudra encore du personnel."
+          },
+          {
+            "paragraph": 36,
+            "excerpt": "— Pour certains postes, oui. Et pour tous, il faut recruter, former et encadrer. Venir boire un café avec quelqu'un et assurer son accompagnement tous les jours, c'est pas la même responsabilité."
+          },
+          {
+            "paragraph": 62,
+            "excerpt": "— La semaine dernière, un éducateur est venu travailler chez nous après avoir quitté un foyer voisin. Le lendemain, ils m'ont recruté une infirmière de l'association. Maintenant, on envisage un échange de prisonniers."
+          },
+          {
+            "paragraph": 105,
+            "excerpt": "— Et chez vous, pour améliorer le recrutement, vous avez fait quoi ?"
+          }
+        ],
+        "justification": "Les tensions de recrutement et la concurrence entre foyers structurent l'arbitrage de capacité."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"tourisme/tou-c2-u1-fin-01-marianne-delmas\",\"perspective\",\"operations-organisation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "tourisme/tou-c2-u1-fin-01-marianne-delmas",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Fermeture d’étages et réorganisation du ménage.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/14/perspectives/operations-organisation",
+          "nature": "registre_historique",
+          "motif": "Fermeture d’étages et réorganisation du ménage.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/tourisme/tou-c2-u1-fin-01-marianne-delmas.md",
+          "version": "V1.1",
+          "blob_git": "fbb34af4099ec24ea995359f56db4284fb81cab5",
+          "pr74_blob_git": "fbb34af4099ec24ea995359f56db4284fb81cab5",
+          "subjectId": "tourisme|C2|C2-U1",
+          "document": "https://docs.google.com/document/d/1nuJFpKT6onviW08bmAv9B5lV8FzH4-3rFanZDe64it0/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 47,
+            "excerpt": "— Deux cent quarante euros pour une intervention technique supplémentaire. L'étage était en veille, il fallait notamment vérifier le circuit d'eau chaude et remettre les équipements en service. Deux cent vingt euros pour un renfort de ménage extérieur, chambres et parties communes."
+          },
+          {
+            "paragraph": 70,
+            "excerpt": "Marianne aurait pu maintenir tout l'hôtel ouvert ou chercher à remplir les étages avec des promotions. Elle a préféré concentrer les réservations dans une partie du bâtiment. Si la demande repart suffisamment pour couvrir les frais de réouverture et de séjour, elle remet d'autres chambres en service."
+          },
+          {
+            "paragraph": 96,
+            "excerpt": "— Elles sont surtout contentes d'arrêter de monter et descendre avec le chariot pour une chambre par étage. On a revu les plannings, regroupé le ménage. Et on continue d'entretenir les chambres fermées."
+          }
+        ],
+        "justification": "La mise en veille des étages, les frais de réouverture et le regroupement du ménage sont explicitement traités."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Maîtrise des dépendances et capacité de changement de prestataire.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/32/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Maîtrise des dépendances et capacité de changement de prestataire.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/tourisme/tou-c3-u1-tec-01-gwenaelle-libertec.md",
+          "version": "V2.3",
+          "blob_git": "d261f394b1b5cf05e38edead83ed7f3d07cf0e9a",
+          "pr74_blob_git": "d261f394b1b5cf05e38edead83ed7f3d07cf0e9a",
+          "subjectId": "tourisme|C3|C3-U1",
+          "document": "https://docs.google.com/document/d/11pEefYwfgNOJ4W4OOr03AM2Wjf4oL8c1QuQL_LfRB-I/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 78,
+            "excerpt": "— Bah oui. Je peux te conseiller un seul fournisseur si je sais ce que tu pourras faire le jour où tu ne voudras plus de lui. Et je peux te déconseiller cinq fournisseurs si tu dépends d'une sixième entreprise pour les faire communiquer, sans que personne d'autre sache comment elle a fait. Il a peut-être très bien fait son boulot, mais c'est une autre dépendance."
+          },
+          {
+            "paragraph": 80,
+            "excerpt": "— Carrément. Là, tu résumes bien le problème. Je regarde ce qu'il faut changer pour remplacer chaque outil. Si tu peux remplacer le moteur sans changer le logiciel de gestion ni perdre ton domaine, tu gagnes en liberté."
+          },
+          {
+            "paragraph": 89,
+            "excerpt": "— Pas forcément. Un petit hôtel ne négocie pas comme un groupe. Demande par écrit ce qu'on te propose : formats d'export, délais, coûts, aide à la sortie, accès après résiliation, restitution ou effacement des données. Si le contrat n'est pas négociable, compare les offres, accepte le risque en connaissance de cause ou négocie avec un réseau. Encore faut-il avoir une alternative."
+          },
+          {
+            "paragraph": 214,
+            "excerpt": "Mais la chaîne et l'établissement n'ont pas toujours les mêmes intérêts. L'une veut un parcours commun et une fidélité centralisée. Le franchisé veut parfois vendre une offre locale ou changer d'outil. Qui décide, qui paie, qui signe, qui assume les obligations liées aux données ? En sortant, l'hôtel doit savoir ce qu'il peut reprendre pour honorer ses séjours futurs. Il ne gardera pas nécessairement le programme de fidélité, la marque ou les dispositifs qui lui apportaient des clients."
+          }
+        ],
+        "justification": "La liberté de changer de fournisseur dépend des droits, des moyens et de la capacité de remplacer les fonctions."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\"perspective\",\"droit-regulation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "droit-regulation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "droit-regulation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Contrats, accès aux données et conditions de réversibilité.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/32/perspectives/droit-regulation",
+          "nature": "registre_historique",
+          "motif": "Contrats, accès aux données et conditions de réversibilité.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/tourisme/tou-c3-u1-tec-01-gwenaelle-libertec.md",
+          "version": "V2.3",
+          "blob_git": "d261f394b1b5cf05e38edead83ed7f3d07cf0e9a",
+          "pr74_blob_git": "d261f394b1b5cf05e38edead83ed7f3d07cf0e9a",
+          "subjectId": "tourisme|C3|C3-U1",
+          "document": "https://docs.google.com/document/d/11pEefYwfgNOJ4W4OOr03AM2Wjf4oL8c1QuQL_LfRB-I/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 82,
+            "excerpt": "— Pas forcément. Quels droits as-tu sur le code ? La documentation, les accès à l'hébergement, le droit de confier la maintenance à quelqu'un d'autre ? Même avec ça, il faut héberger, mettre à jour et maintenir les connexions."
+          },
+          {
+            "paragraph": 87,
+            "excerpt": "Ensuite, les informations indispensables : réservations à venir, modifications, annulations, tarifs, disponibilités, règlements, paramétrages utiles et données clients que tu es autorisée à traiter."
+          },
+          {
+            "paragraph": 89,
+            "excerpt": "— Pas forcément. Un petit hôtel ne négocie pas comme un groupe. Demande par écrit ce qu'on te propose : formats d'export, délais, coûts, aide à la sortie, accès après résiliation, restitution ou effacement des données. Si le contrat n'est pas négociable, compare les offres, accepte le risque en connaissance de cause ou négocie avec un réseau. Encore faut-il avoir une alternative."
+          },
+          {
+            "paragraph": 91,
+            "excerpt": "— Le Data Act facilite le changement de certains prestataires de services de traitement de données. Il faut vérifier si le service est concerné. Ça ne veut pas dire que le prochain logiciel saura reprendre toutes les configurations de l'ancien."
+          }
+        ],
+        "justification": "Les droits sur le code et les données, les exports et le Data Act encadrent la réversibilité sans garantie universelle."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"tourisme/tou-c3-u1-tec-01-gwenaelle-libertec\",\"cycle\",\"numerique-telecom\"]",
+        "type": "article_cycle_associe",
+        "articleId": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "numerique"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "numerique-telecom"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Architecture de réservation, interopérabilité et dépendance logicielle.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/32/cycles/numerique",
+          "nature": "registre_historique",
+          "motif": "Architecture de réservation, interopérabilité et dépendance logicielle.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/tourisme/tou-c3-u1-tec-01-gwenaelle-libertec.md",
+          "version": "V2.3",
+          "blob_git": "d261f394b1b5cf05e38edead83ed7f3d07cf0e9a",
+          "pr74_blob_git": "d261f394b1b5cf05e38edead83ed7f3d07cf0e9a",
+          "subjectId": "tourisme|C3|C3-U1",
+          "document": "https://docs.google.com/document/d/11pEefYwfgNOJ4W4OOr03AM2Wjf4oL8c1QuQL_LfRB-I/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 40,
+            "excerpt": "— Le logiciel de gestion, le PMS, organise notamment les réservations, les arrivées et les départs. Le moteur s'occupe de la vente en ligne. Il peut être dans le même logiciel ou non."
+          },
+          {
+            "paragraph": 42,
+            "excerpt": "— En général, un gestionnaire de canaux transmet aux distributeurs connectés les disponibilités, les tarifs et les restrictions, et récupère les réservations. Lui aussi peut être intégré."
+          },
+          {
+            "paragraph": 54,
+            "excerpt": "— Booking.com distingue, par exemple, les connexions pour les tarifs et disponibilités de celles pour les réservations. Il y a des conditions d'accès, parfois une certification. On ne branche pas son logiciel sur tous les distributeurs un lundi matin."
+          },
+          {
+            "paragraph": 76,
+            "excerpt": "— Le moteur change sa manière de transmettre les tarifs. Le prestataire de paiement modifie son service. Qui suit ces changements, corrige les connexions et paie le travail ? L'intégration ne s'arrête pas à la livraison."
+          },
+          {
+            "paragraph": 80,
+            "excerpt": "— Carrément. Là, tu résumes bien le problème. Je regarde ce qu'il faut changer pour remplacer chaque outil. Si tu peux remplacer le moteur sans changer le logiciel de gestion ni perdre ton domaine, tu gagnes en liberté."
+          }
+        ],
+        "justification": "Les fonctions de réservation, interfaces et coûts de maintien des connexions démontrent les dépendances logicielles."
+      }
+    ],
+    "reserve": [
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"industrie/ind-c1-cst-02-brouillon\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "industrie/ind-c1-cst-02-brouillon",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "reserve",
+        "originalMotif": "Coût des rebuts et des retards comparé au coût de réparation.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/18/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Coût des rebuts et des retards comparé au coût de réparation.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/industrie/ind-c1-cst-02-brouillon.md",
+          "version": "V10.0",
+          "blob_git": "fd2c3ab496a43e77f77b46e61ee0bf7071d9f1f0",
+          "pr74_blob_git": "fd2c3ab496a43e77f77b46e61ee0bf7071d9f1f0",
+          "subjectId": "industrie|C1|CST",
+          "document": "https://docs.google.com/document/d/1dlXuJoIMA7mOc1UYIX-Tb-jicWK_M5tlAqI4WLbwSPs/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 39,
+            "excerpt": "En réunion, Philippe présente les heures de marche de la machine. Sophie, les pièces réellement livrables."
+          },
+          {
+            "paragraph": 41,
+            "excerpt": "— Mais les pièces qu'on produit, on les jette !"
+          },
+          {
+            "paragraph": 130,
+            "excerpt": "Trente-six heures plus tard, la machine est réparée."
+          },
+          {
+            "paragraph": 136,
+            "excerpt": "Dans l'atelier, la machine fabrique enfin des pièces aux bonnes dimensions. Certaines des pièces ratées pourront être récupérées. Les autres finiront à la benne."
+          },
+          {
+            "paragraph": 138,
+            "excerpt": "Malgré la reprise de la production, l'usine ne pourra pas livrer toute la commande jeudi."
+          }
+        ],
+        "justification": "Les rebuts et retards sont explicites ainsi que les 36 heures de réparation, mais aucune comparaison monétaire complète des coûts n'est établie. Motif financier plausible, à nuancer."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"numerique-telecom/cmd-naf-16\",\"perspective\",\"ressources-humaines-competences\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "numerique-telecom/cmd-naf-16",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "reserve",
+        "originalMotif": "Réaffectation des conseillers aux demandes complexes.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/4/perspectives/ressources-humaines-competences",
+          "nature": "registre_historique",
+          "motif": "Réaffectation des conseillers aux demandes complexes.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/numerique-telecom/cmd-naf-16.md",
+          "version": "V2.1",
+          "blob_git": "389d41b47f6682ace1863242b4dae75d6eef83b2",
+          "pr74_blob_git": "389d41b47f6682ace1863242b4dae75d6eef83b2",
+          "subjectId": "numerique-telecom|C4|C4-U1",
+          "document": "https://docs.google.com/document/d/1CPOk-Pb9oSTzCAwEJRACHMOFZhWX6nQctBDHHbOb-sE/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 53,
+            "excerpt": "Automatiser davantage réduirait le nombre de demandes humaines mais concentrerait les dossiers les plus lourds sur les conseillers. Revenir à l'ancienne organisation permettrait de mieux répartir les appels, mais augmenterait les coûts de personnel."
+          },
+          {
+            "paragraph": 55,
+            "excerpt": "Nadia a proposé une équipe spécialisée : un interlocuteur par dossier complexe, habilité à solliciter directement les autres services jusqu'à la résolution. Dès le transfert, il disposerait des pièces utiles. Les clients en difficulté seraient orientés plus tôt vers les conseillers."
+          },
+          {
+            "paragraph": 56,
+            "excerpt": "Sophie a retenu cette solution. Elle ajusterait les effectifs à la charge réelle, reprises et rappels compris. Elle voulait compter les problèmes réglés, pas les conversations terminées."
+          },
+          {
+            "paragraph": 60,
+            "excerpt": "Deux mois plus tard, les conseillers recevaient plus tôt les dossiers sensibles, avec davantage de pièces utiles. Les dossiers avançaient mieux. Le taux d'automatisation avait légèrement baissé. Je suis retournée voir Nadia."
+          }
+        ],
+        "justification": "L'équipe spécialisée et l'ajustement à la charge réelle étayent le volet RH ; le texte ne chiffre pas la réaffectation effective des conseillers. Motif à lire comme une réorganisation décidée."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"sante/cmd-naf-10\",\"perspective\",\"territoires-politiques-publiques\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "sante/cmd-naf-10",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "reserve",
+        "originalMotif": "Coordination territoriale entre hôpital, domicile et structures d’accueil.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/10/perspectives/territoires-politiques-publiques",
+          "nature": "registre_historique",
+          "motif": "Coordination territoriale entre hôpital, domicile et structures d’accueil.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/sante/cmd-naf-10.md",
+          "version": "V2.0",
+          "blob_git": "90deaf8f8afa81eac432106260c296a9797403ea",
+          "pr74_blob_git": "90deaf8f8afa81eac432106260c296a9797403ea",
+          "subjectId": "sante|C5|C5-U1",
+          "document": "https://docs.google.com/document/d/1UCAEnvl4hTOeKlw42nS8LSyGU42hPdBhuTvlA1SpCnk/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 29,
+            "excerpt": "Il fallait une infirmière libérale, une aide à domicile et le transport adapté prescrit par son médecin."
+          },
+          {
+            "paragraph": 31,
+            "excerpt": "Le transporteur avait proposé jeudi matin. L'infirmière pouvait passer jeudi après-midi. L'aide à domicile n'avait personne avant vendredi."
+          },
+          {
+            "paragraph": 70,
+            "excerpt": "Les structures d'accueil n'avaient pas toujours de place."
+          },
+          {
+            "paragraph": 95,
+            "excerpt": "Le transport, les soins et l'aide à domicile étaient confirmés. L'équipe médicale avait donné son accord. Bernard aussi."
+          }
+        ],
+        "justification": "Le lien entre hôpital, domicile et structures d'accueil est substantiel ; le texte ne décrit pas une politique territoriale formalisée. Rattachement à étayer sous cet angle."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"social-medicosocial/cmd-naf-11\",\"perspective\",\"territoires-politiques-publiques\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "social-medicosocial/cmd-naf-11",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "reserve",
+        "originalMotif": "Choix entre places en établissement et accompagnement local.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/9/perspectives/territoires-politiques-publiques",
+          "nature": "registre_historique",
+          "motif": "Choix entre places en établissement et accompagnement local.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/social-medicosocial/cmd-naf-11.md",
+          "version": "V2.0",
+          "blob_git": "006f7e4a6b9d1ca9438996685aaf8c9c455f6382",
+          "pr74_blob_git": "006f7e4a6b9d1ca9438996685aaf8c9c455f6382",
+          "subjectId": "social-medicosocial|C2|C2-U1",
+          "document": "https://docs.google.com/document/d/1XjkBU8Znsj_wR8BQAPxvSwiOvc3TiK-7HXX9eizDJkw/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 78,
+            "excerpt": "— Si. On a aussi un service à domicile. Un homme qui attend une place m'a demandé s'il pourrait continuer son atelier de théâtre le jeudi. Sa mère ne pourra bientôt plus l'accompagner. Avec une aide adaptée, il aimerait rester chez lui."
+          },
+          {
+            "paragraph": 88,
+            "excerpt": "Martine recommande à son conseil d'administration de reporter l'ouverture, de pourvoir les postes vacants du foyer et d'étudier ensuite une ouverture progressive. Le conseil n'a pas encore tranché."
+          },
+          {
+            "paragraph": 90,
+            "excerpt": "— Je veux étudier les besoins avec les personnes intéressées, leurs proches si elles le souhaitent et les équipes. On soumettra un projet aux autorités compétentes. Il faudra des moyens, des recrutements et les accords nécessaires. Je ne peux pas transformer dix places au foyer en dix accompagnements à domicile toute seule."
+          }
+        ],
+        "justification": "Les alternatives foyer et domicile sont étudiées avec les personnes et autorités compétentes ; aucune politique territoriale ni bascule effective n'est arrêtée. Réserve sur la portée du motif."
+      }
+    ],
+    "divergence": []
+  }
+}

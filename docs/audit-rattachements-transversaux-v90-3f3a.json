@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "version": "V9.0-3F.3a",
+  "usage": "audit_documentaire_sans_arbitrage",
+  "baselineCommit": "53f643750da693b5b8a09d895390333e8cceb9f2",
+  "pr74Commit": "1e13853df076b01396fe3c1de74cb2118732b792",
+  "sourceBlob": "5ea266cfb349c0a6eb2b2561cb6d1aaafde737b2",
+  "references": [
+    {
+      "path": "content/programmation/compatibilite-rattachements-transversaux-v90.json",
+      "blob_git": "0fd2d339d4735dfd50e949d14c88750a1328e9e8"
+    },
+    {
+      "path": "content/rubriques/sujets-contextualises-v90.json",
+      "blob_git": "d898ed2646502b84179ffee9e5e4f670930c5101"
+    },
+    {
+      "path": "content/rubriques/perspectives-publics-v89.json",
+      "blob_git": "44f237c8895a5a02a86d2d0a64d973d03a60dcbb"
+    },
+    {
+      "path": "media-prototype/src/lib/editorial.ts",
+      "blob_git": "b844e861aac8a645f73d2858f9111012ca2cfa27"
+    },
+    {
+      "path": "content/programmation/angles.json",
+      "blob_git": "d3a9cc8cb704629f4935dd70849a5204abd24d3d"
+    }
+  ],
+  "parts": [
+    "docs/audit-rattachements-transversaux-v90-3f3a-01.json",
+    "docs/audit-rattachements-transversaux-v90-3f3a-02.json"
+  ],
+  "totals": {
+    "articles": 33,
+    "associations": 83,
+    "perspectives": 60,
+    "cycles": 23,
+    "concordance": 77,
+    "reserve": 6,
+    "divergence": 0
+  },
+  "method": "Appréciation documentaire sur les passages ciblés de chacun des 33 manuscrits, comparés aux motifs PR74 et aux référentiels des perspectives et secteurs. Chaque fiche conserve le statut candidate et le visa null. Les deux lots distinguent concordance, reserve et divergence ; ces catégories n'ont aucun effet éditorial. Les empreintes des 33 manuscrits ont été comparées aux arbres Git des deux commits et sont identiques. Les tests vérifient la présence et la fidélité des preuves, non la pertinence littéraire par automatisation."
+}

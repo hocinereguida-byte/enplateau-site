@@ -1,0 +1,25 @@
+name: V9.0 - paquet 3F.3a qualification documentaire
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'docs/audit-rattachements-transversaux-v90-3f3a*.json'
+      - 'media-prototype/scripts/check-transversal-documentary-audit.mjs'
+      - '.github/workflows/ux-v9-paquet3f3a-documentary.yml'
+permissions:
+  contents: read
+jobs:
+  documentary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Tests ciblés des preuves documentaires et de la correspondance
+        run: node --test scripts/check-transversal-documentary-audit.mjs scripts/check-transversal-compatibility.mjs

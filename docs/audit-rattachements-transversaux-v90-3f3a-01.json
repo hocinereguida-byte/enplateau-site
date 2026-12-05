@@ -1,0 +1,1944 @@
+{
+  "schema": 1,
+  "version": "V9.0-3F.3a",
+  "lot": 1,
+  "date": "2026-12-05",
+  "usage": "audit_documentaire_sans_arbitrage",
+  "baselineCommit": "53f643750da693b5b8a09d895390333e8cceb9f2",
+  "pr74Commit": "1e13853df076b01396fe3c1de74cb2118732b792",
+  "sourceBlob": "5ea266cfb349c0a6eb2b2561cb6d1aaafde737b2",
+  "method": "Examen ciblé des passages substantiels des manuscrits et des référentiels ; lignes non vides du corps Markdown hors frontmatter, en ordre de lecture, numérotées à partir de 1. Empreintes identiques à la PR 74. Aucun visa ni admission.",
+  "totals": {
+    "articles": 17,
+    "associations": 39,
+    "concordance": 37,
+    "reserve": 2,
+    "divergence": 0
+  },
+  "groups": {
+    "concordance": [
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"action-publique/cmd-naf-14\",\"perspective\",\"territoires-politiques-publiques\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "action-publique/cmd-naf-14",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Évaluation de l’accès aux services publics et effets réels pour les habitants.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/6/perspectives/territoires-politiques-publiques",
+          "nature": "registre_historique",
+          "motif": "Évaluation de l’accès aux services publics et effets réels pour les habitants.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/action-publique/cmd-naf-14.md",
+          "version": "V2.1",
+          "blob_git": "6cc1bc5be60f282aa992fad3b13df648cc9475de",
+          "pr74_blob_git": "6cc1bc5be60f282aa992fad3b13df648cc9475de",
+          "subjectId": "action-publique|C7|C7-U1",
+          "document": "https://docs.google.com/document/d/1iGKTju5Ed3ilUIs4Ryjegl7tGgx69DvSAxoUxoqTAWQ/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 29,
+            "excerpt": "— Oui. Et pour aller faire nos papiers, on fait toujours vingt kilomètres."
+          },
+          {
+            "paragraph": 41,
+            "excerpt": "Inès a posé devant Romain le rapport d'évaluation achevé. Les chiffres d'activité étaient confirmés. Mais les informations recueillies ne permettaient pas d'établir que l'accès aux services s'était généralement amélioré. Romain a parcouru les pages. Il s'est arrêté sur le passage consacré à la commune de Nora."
+          },
+          {
+            "paragraph": 79,
+            "excerpt": "La semaine suivante, l'association avait reçu le rapport et les annexes communicables. Inès avait préparé un nouveau communiqué. Le programme avait atteint ses objectifs d'activité. Ses effets sur l'amélioration des services restaient à établir."
+          }
+        ],
+        "justification": "Les distances d'accès et le rapport d'évaluation opposent l'activité administrative à l'amélioration effective des services : le lien avec les politiques territoriales est explicite."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-a02-chronique-vergers\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "agriculture/agr-c1-a02-chronique-vergers",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Trésorerie et financement du renouvellement progressif des vergers.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/27/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Trésorerie et financement du renouvellement progressif des vergers.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/agriculture/agr-c1-a02-chronique-vergers.md",
+          "version": "V2.4",
+          "blob_git": "aa4edb65fb6c7c0fb4e1758266109590241a45cc",
+          "pr74_blob_git": "aa4edb65fb6c7c0fb4e1758266109590241a45cc",
+          "subjectId": "agriculture|C1|arboriculture-sous-revue-strategique",
+          "document": "https://docs.google.com/document/d/1yIBM_R7K865X2UJ7R3JfiHYpkPZrnryo5O1q27bnki8/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 73,
+            "excerpt": "Le directeur de mission a affiché les dépenses, les récoltes auxquelles Luc renoncerait et les remboursements à venir. Le banquier a demandé qu'on regarde le solde du compte au moment le plus difficile, pas seulement ce que le projet rapporterait une fois les arbres adultes."
+          },
+          {
+            "paragraph": 85,
+            "excerpt": "— Je ne dis pas le contraire, a répondu le banquier. Mais si monsieur Sapousse n'a plus de quoi payer ses salariés dans deux ans, je ne pourrai pas lui prêter sur la base de ce qu'il espère vendre dans quatre."
+          },
+          {
+            "paragraph": 107,
+            "excerpt": "Luc avait mis 170 000 euros de côté pour son verger. Pour les deux hectares, les devis s'élevaient à 100 000 euros. Le banquier prévoyait encore 30 000 euros pour passer les premières années avec moins de recettes et des dépenses à régler. Il resterait 40 000 euros pour les mauvaises surprises, sans compter sur les aides ni sur les futurs acheteurs. Pour la suite, le banquier ne promettait rien."
+          }
+        ],
+        "justification": "Le banquier teste le point bas de trésorerie et chiffre l'enveloppe des deux hectares, ce qui conditionne le financement."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-a02-chronique-vergers\",\"perspective\",\"operations-organisation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "agriculture/agr-c1-a02-chronique-vergers",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Choix des surfaces et calendrier de renouvellement.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/27/perspectives/operations-organisation",
+          "nature": "registre_historique",
+          "motif": "Choix des surfaces et calendrier de renouvellement.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/agriculture/agr-c1-a02-chronique-vergers.md",
+          "version": "V2.4",
+          "blob_git": "aa4edb65fb6c7c0fb4e1758266109590241a45cc",
+          "pr74_blob_git": "aa4edb65fb6c7c0fb4e1758266109590241a45cc",
+          "subjectId": "agriculture|C1|arboriculture-sous-revue-strategique",
+          "document": "https://docs.google.com/document/d/1yIBM_R7K865X2UJ7R3JfiHYpkPZrnryo5O1q27bnki8/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 22,
+            "excerpt": "Le cabinet préconisait d'arracher six hectares sur les dix-huit pour replanter des variétés plus prometteuses."
+          },
+          {
+            "paragraph": 97,
+            "excerpt": "Jordan a remis à l'écran une troisième possibilité : commencer par les deux hectares les plus vieillissants, garder les seize autres et faire le point avant d'engager le reste."
+          },
+          {
+            "paragraph": 103,
+            "excerpt": "Luc regardait son plan. Il a indiqué une parcelle dont l'entretien lui coûtait cher. C'était celle qu'il avait repoussée trois années de suite. Renouveler celle-là lui permettrait d'agir sans se priver immédiatement des recettes d'un tiers de son verger."
+          }
+        ],
+        "justification": "Les scénarios de six puis deux hectares et le choix de la parcelle fixent un calendrier opérationnel progressif."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b04-cereales\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "agriculture/agr-c1-b04-cereales",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Coût des débouchés et conséquences d’une collecte saturée.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/29/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Coût des débouchés et conséquences d’une collecte saturée.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/agriculture/agr-c1-b04-cereales.md",
+          "version": "V2.1",
+          "blob_git": "2d921932c2f4ab912542bed9fdf3f93e2f762b60",
+          "pr74_blob_git": "2d921932c2f4ab912542bed9fdf3f93e2f762b60",
+          "subjectId": "agriculture|C1|cereales-recolte-excedentaire",
+          "document": "https://docs.google.com/document/d/1erRRTWdAG3qJ2cFD43XZOgAbC5EyzCLjT4JIx-46SSQ/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 45,
+            "excerpt": "Chez Arthur, les conditions pour ce lot revenaient à 24 euros de séchage et 8 euros de transport par tonne humide. L'autre acheteur proposait 30 euros de séchage et le transporteur demandait 19 euros."
+          },
+          {
+            "paragraph": 49,
+            "excerpt": "Pour les trois camions, 1 224 euros de frais en plus. Grain vendu, séchage et transport déduits, il resterait environ 8 060 euros. Chez Arthur, aux conditions du jour : 9 280 euros. Sauf qu'Arthur n'avait pas de place supplémentaire."
+          },
+          {
+            "paragraph": 56,
+            "excerpt": "— Si on attend, a dit Manon, six tonnes et demie de grain vendable, ça représente à peu près les 1 224 euros. Après, faut voir ce qu'on économise en séchage et transport, et ce qu'on risque sur la qualité. Je sais pas ce qu'on va perdre, justement."
+          }
+        ],
+        "justification": "La collecte saturée impose un débouché plus coûteux ; les frais et la perte de qualité sont comparés."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b04-cereales\",\"perspective\",\"energie-ressources\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "agriculture/agr-c1-b04-cereales",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "energie-ressources"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "energie-ressources"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Conservation du grain, humidité et capacités de séchage.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/29/perspectives/energie-ressources",
+          "nature": "registre_historique",
+          "motif": "Conservation du grain, humidité et capacités de séchage.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/agriculture/agr-c1-b04-cereales.md",
+          "version": "V2.1",
+          "blob_git": "2d921932c2f4ab912542bed9fdf3f93e2f762b60",
+          "pr74_blob_git": "2d921932c2f4ab912542bed9fdf3f93e2f762b60",
+          "subjectId": "agriculture|C1|cereales-recolte-excedentaire",
+          "document": "https://docs.google.com/document/d/1erRRTWdAG3qJ2cFD43XZOgAbC5EyzCLjT4JIx-46SSQ/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 18,
+            "excerpt": "Je ne savais pas que le maïs que je voyais sortir de la moissonneuse pesait plus lourd que le maïs qu'on allait payer à Stéphane. C'est Manon qui me l'a expliqué. À la récolte, le grain contient encore pas mal d'eau. Il faut le sécher pour le conserver. L'eau qu'on lui retire, personne ne vous l'achète."
+          },
+          {
+            "paragraph": 29,
+            "excerpt": "Arthur lui a confirmé les créneaux déjà prévus. Il pouvait le rappeler si une place se libérait, mais il ne voulait pas lui promettre une livraison supplémentaire. Il avait des camions qui arrivaient, des fosses de réception à vider et un séchoir qui tournait déjà à plein régime."
+          },
+          {
+            "paragraph": 54,
+            "excerpt": "Stéphane voulait attendre qu'Arthur ait de la place. Tant qu'une partie du maïs était sur pied, il n'avait pas besoin de la transporter ni de la stocker. Et si les grains perdaient un peu d'humidité au champ, il économiserait même sur le séchage."
+          }
+        ],
+        "justification": "L'humidité, la disponibilité du séchoir et le séchage au champ conditionnent la conservation du grain."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"agriculture/agr-c1-b04-cereales\",\"cycle\",\"mobilites\"]",
+        "type": "article_cycle_associe",
+        "articleId": "agriculture/agr-c1-b04-cereales",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "mobilites"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "mobilites"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Disponibilité des camions et des créneaux de collecte.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/29/cycles/mobilites",
+          "nature": "registre_historique",
+          "motif": "Disponibilité des camions et des créneaux de collecte.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/agriculture/agr-c1-b04-cereales.md",
+          "version": "V2.1",
+          "blob_git": "2d921932c2f4ab912542bed9fdf3f93e2f762b60",
+          "pr74_blob_git": "2d921932c2f4ab912542bed9fdf3f93e2f762b60",
+          "subjectId": "agriculture|C1|cereales-recolte-excedentaire",
+          "document": "https://docs.google.com/document/d/1erRRTWdAG3qJ2cFD43XZOgAbC5EyzCLjT4JIx-46SSQ/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 19,
+            "excerpt": "Avec les créneaux qu'ils avaient réservés, ils pouvaient livrer environ 500 tonnes de grain humide sur la période. Si le reste sortait autour de 26 % d'humidité, ils en auraient de l'ordre de 660 à acheminer."
+          },
+          {
+            "paragraph": 41,
+            "excerpt": "Maxime avait trouvé un autre acheteur, à une soixantaine de kilomètres de la ferme. Il pouvait prendre trois camions de 24 tonnes, à condition qu'ils confirment rapidement. Le prix proposé pour le grain sec était le même que chez Arthur : 190 euros la tonne, sous réserve de conformité du lot."
+          },
+          {
+            "paragraph": 60,
+            "excerpt": "Stéphane a finalement confirmé les livraisons réservées chez Arthur. Il a donné son accord pour les trois camions chez l'autre acheteur, après réception des conditions écrites et des créneaux. Le reste, de l'ordre de 90 tonnes humides si leurs prévisions se confirmaient, resterait sur pied pour le moment. Maxime ferait le tour des parcelles tous les jours et demanderait d'autres devis. Si la météo ou l'état des plantes changeait, ils reverraient la décision."
+          }
+        ],
+        "justification": "Les capacités de collecte et les trois camions de 24 tonnes font de la logistique une condition de décision."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b01-maraichage\",\"perspective\",\"operations-organisation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "agriculture/agr-c1-b01-maraichage",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Capacités de récolte, conditionnement et livraisons concurrentes.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/28/perspectives/operations-organisation",
+          "nature": "registre_historique",
+          "motif": "Capacités de récolte, conditionnement et livraisons concurrentes.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/agriculture/agr-c1-b01-maraichage.md",
+          "version": "V2.1",
+          "blob_git": "c8dcc2d5b3c4343054f74793380ecd83655f0ea2",
+          "pr74_blob_git": "c8dcc2d5b3c4343054f74793380ecd83655f0ea2",
+          "subjectId": "agriculture|C1|maraichage-debouches-concurrents",
+          "document": "https://docs.google.com/document/d/1uNJRbq0DN20NxWjuHPYy-svkM61a1_w2dbOgR96wSBU/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 81,
+            "excerpt": "— Pour récolter, ça peut aider. Mais on a une seule ligne commune. Il faut des équipes pour ouvrir des heures de plus, ou faire préparer une partie ailleurs."
+          },
+          {
+            "paragraph": 93,
+            "excerpt": "Sur le nouveau planning, Léa conserve quarante-cinq heures pour les contrats industriels, limite la distribution à trente et réserve quinze heures aux grossistes."
+          },
+          {
+            "paragraph": 97,
+            "excerpt": "— On les garde pour les imprévus. Un retard de récolte, un lot plus difficile à préparer, un camion décalé…"
+          }
+        ],
+        "justification": "La ligne commune de préparation et le planning d'heures répartissent la capacité entre débouchés concurrents."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"agriculture/agr-c1-b01-maraichage\",\"perspective\",\"droit-regulation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "agriculture/agr-c1-b01-maraichage",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "droit-regulation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "droit-regulation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Engagements de livraison et pénalités contractuelles.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/28/perspectives/droit-regulation",
+          "nature": "registre_historique",
+          "motif": "Engagements de livraison et pénalités contractuelles.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/agriculture/agr-c1-b01-maraichage.md",
+          "version": "V2.1",
+          "blob_git": "c8dcc2d5b3c4343054f74793380ecd83655f0ea2",
+          "pr74_blob_git": "c8dcc2d5b3c4343054f74793380ecd83655f0ea2",
+          "subjectId": "agriculture|C1|maraichage-debouches-concurrents",
+          "document": "https://docs.google.com/document/d/1uNJRbq0DN20NxWjuHPYy-svkM61a1_w2dbOgR96wSBU/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 37,
+            "excerpt": "L'industriel propose des contrats avant la campagne, avec des dates, des spécifications et parfois des pénalités."
+          },
+          {
+            "paragraph": 39,
+            "excerpt": "— Ça dépend du contrat et de ce qui s'est passé. Un aléa climatique exceptionnel, c'est autre chose."
+          },
+          {
+            "paragraph": 101,
+            "excerpt": "— Je garde de la capacité pour les clients à qui j'ai déjà promis des légumes."
+          }
+        ],
+        "justification": "Les engagements préalables, spécifications et pénalités éventuelles limitent les choix de livraison ; le texte distingue les aléas."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"banque-financement/ban-c2-u1-fin-01-etienne-valbrun\",\"perspective\",\"operations-organisation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "banque-financement/ban-c2-u1-fin-01-etienne-valbrun",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Délai d’instruction et traitement des demandes de crédit urgentes.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/13/perspectives/operations-organisation",
+          "nature": "registre_historique",
+          "motif": "Délai d’instruction et traitement des demandes de crédit urgentes.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/banque-financement/ban-c2-u1-fin-01-etienne-valbrun.md",
+          "version": "V2.1",
+          "blob_git": "f01a90f8514ec028f9cd27d506ec63a0c4658c28",
+          "pr74_blob_git": "f01a90f8514ec028f9cd27d506ec63a0c4658c28",
+          "subjectId": "banque-financement|C2|C2-U1",
+          "document": "https://docs.google.com/document/d/18dogE-MrqUDgm_IFNqD_m-5Zd7qCpVVlNcw3ue-OL3U/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 24,
+            "excerpt": "Le dirigeant avait prévenu son conseiller quinze jours avant une échéance qu'il craignait de ne pas pouvoir régler. Il avait apporté ses prévisions de trésorerie et ses factures en attente. Le conseiller ne pouvait pas autoriser seul le report. Il avait transmis le dossier. On avait demandé des chiffres actualisés et consulté l'équipe chargée des risques."
+          },
+          {
+            "paragraph": 42,
+            "excerpt": "— Il nous a surtout manqué de la rapidité. On avait déjà des éléments sérieux sur les paiements attendus. On aurait pu étudier plus tôt un aménagement, sans prétendre que le risque avait disparu."
+          },
+          {
+            "paragraph": 101,
+            "excerpt": "— Nous examinons plus vite les demandes urgentes et les solutions provisoires. Sans promettre de dire oui à tout le monde."
+          }
+        ],
+        "justification": "Le circuit de décision et la lenteur de traitement motivent une procédure accélérée des demandes urgentes."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"banque-financement/ban-c2-u1-fin-01-etienne-valbrun\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "banque-financement/ban-c2-u1-fin-01-etienne-valbrun",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Arbitrage du risque de crédit et continuité du client.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/13/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Arbitrage du risque de crédit et continuité du client.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/banque-financement/ban-c2-u1-fin-01-etienne-valbrun.md",
+          "version": "V2.1",
+          "blob_git": "f01a90f8514ec028f9cd27d506ec63a0c4658c28",
+          "pr74_blob_git": "f01a90f8514ec028f9cd27d506ec63a0c4658c28",
+          "subjectId": "banque-financement|C2|C2-U1",
+          "document": "https://docs.google.com/document/d/18dogE-MrqUDgm_IFNqD_m-5Zd7qCpVVlNcw3ue-OL3U/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 45,
+            "excerpt": "— Un report nous expose plus longtemps. Si le client ne parvient finalement pas à nous rembourser, on cherche à limiter ce qu'on risque de perdre."
+          },
+          {
+            "paragraph": 83,
+            "excerpt": "— Bien sûr. Mais lui refuser du temps, c'était aussi prendre un risque."
+          },
+          {
+            "paragraph": 98,
+            "excerpt": "— Quarante-deux emplois toujours là, et votre banque a gardé son client. Une faillite aurait au moins permis de classer le dossier."
+          }
+        ],
+        "justification": "Le report engage le risque de la banque mais le refus menace la continuité du client et les emplois."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"commerce/com-c3-u2-fin-01-chronique\",\"perspective\",\"operations-organisation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "commerce/com-c3-u2-fin-01-chronique",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Gestion des invendus et achats de la prochaine collection.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/15/perspectives/operations-organisation",
+          "nature": "registre_historique",
+          "motif": "Gestion des invendus et achats de la prochaine collection.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/commerce/com-c3-u2-fin-01-chronique.md",
+          "version": "V2.0",
+          "blob_git": "ca5b013794742d312fb3979bb83ad7a80d3cc815",
+          "pr74_blob_git": "ca5b013794742d312fb3979bb83ad7a80d3cc815",
+          "subjectId": "commerce|C3|C3-U2",
+          "document": "https://docs.google.com/document/d/1LLRhaXRMJkNlqslr4V-2tsWevWA4zyyukufG7izuyek/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 28,
+            "excerpt": "Quelques jours plus tard, Alain Liquid, l'expert-comptable de la boutique, est venu faire le point. Claire devait verser douze mille euros, TVA comprise, sous dix jours pour confirmer la livraison d'automne."
+          },
+          {
+            "paragraph": 36,
+            "excerpt": "Alain lui a expliqué que les vêtements invendus avaient absorbé une partie du pognon qu'elle avait encaissé. Pour acheter des manteaux, il fallait soit faire rentrer de l'argent, soit revoir la commande, soit trouver un financement."
+          },
+          {
+            "paragraph": 77,
+            "excerpt": "La nouvelle collection est arrivée. Léa a retrouvé l'accès aux toilettes. Claire voulait désormais commander moins et écouter davantage ses clientes."
+          }
+        ],
+        "justification": "La commande d'automne dépend de la libération de trésorerie immobilisée dans les invendus ; les achats futurs sont ensuite revus."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"culture-medias/cmd-naf-15\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "culture-medias/cmd-naf-15",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Révision du modèle de partage de la valeur et des promotions.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/5/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Révision du modèle de partage de la valeur et des promotions.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/culture-medias/cmd-naf-15.md",
+          "version": "V1.0",
+          "blob_git": "4b57535efd8c942c15dedd9aa82c026970f3965d",
+          "pr74_blob_git": "4b57535efd8c942c15dedd9aa82c026970f3965d",
+          "subjectId": "culture-medias|C5|C5-U1",
+          "document": "https://docs.google.com/document/d/1v2s-obgiGP70_l44QP6w4gEXXGVdWd20kGIeik6nBV4/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 64,
+            "excerpt": "Isabelle avait comparé les recettes, les droits et le coût d'acquisition et de service de chaque abonné. Certaines offres perdaient de l'argent. Elle avait demandé à Jérôme de revoir ses objectifs."
+          },
+          {
+            "paragraph": 90,
+            "excerpt": "— Soixante-dix pour cent pour certains nouveaux accords et renouvellements."
+          },
+          {
+            "paragraph": 99,
+            "excerpt": "David a décidé de renégocier les nouveaux accords et les renouvellements, d'arrêter les promotions déficitaires et de proposer une formule de soutien facultative. Isabelle a négocié des échéanciers et prévu une réserve de trésorerie."
+          }
+        ],
+        "justification": "Les droits, la rentabilité des offres et l'arrêt des promotions déficitaires sont au cœur de la décision de réviser le modèle."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"culture-medias/cul-c5-u2-fin-01-caroline-guicheton\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Arbitrage entre recettes, accès des publics et fidélité.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/31/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Arbitrage entre recettes, accès des publics et fidélité.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/culture-medias/cul-c5-u2-fin-01-caroline-guicheton.md",
+          "version": "V2.5",
+          "blob_git": "e9afc61c03cdee0b82faea3e60d2203277fbb04d",
+          "pr74_blob_git": "e9afc61c03cdee0b82faea3e60d2203277fbb04d",
+          "subjectId": "culture-medias|C5|C5-U2",
+          "document": "https://docs.google.com/document/d/1NJwA1xhwC9tgW05lL_YbFC8NkdYZlG_yUUE69wE7ryQ/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 208,
+            "excerpt": "— Non, Lola. Je suis contre cette façon de les évaluer. Testez une offre de découverte, un partenariat associatif, un billet famille ou un abonnement flexible. Regardez combien de personnes sont venues en plus grâce à l'offre et combien reviennent."
+          },
+          {
+            "paragraph": 210,
+            "excerpt": "— On peut aussi être fidèle à un club parce qu'on retrouve ses amis, parce que c'est une habitude familiale ou parce qu'on aime ce qui se passe autour du match. Mais on ne peut pas demander aux abonnés de compenser éternellement une prestation qui ne leur plaît plus."
+          },
+          {
+            "paragraph": 268,
+            "excerpt": "— Demandez-vous d'abord de combien de recettes vous avez besoin. Ne confondez pas ça avec le maximum que vous pourriez espérer gagner. Puis demandez-vous qui vous voulez retrouver dans vos tribunes dans cinq ans. Et regardez ce que vos tarifs d'aujourd'hui sont en train de dire à ces gens."
+          }
+        ],
+        "justification": "Les recettes, l'accessibilité et le retour des publics sont mis en balance dans le choix d'une politique tarifaire."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"culture-medias/cul-c5-u2-fin-01-caroline-guicheton\",\"perspective\",\"technologie-innovation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "technologie-innovation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "technologie-innovation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Outils de prévision, billetterie et tarification dynamique.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/31/perspectives/technologie-innovation",
+          "nature": "registre_historique",
+          "motif": "Outils de prévision, billetterie et tarification dynamique.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/culture-medias/cul-c5-u2-fin-01-caroline-guicheton.md",
+          "version": "V2.5",
+          "blob_git": "e9afc61c03cdee0b82faea3e60d2203277fbb04d",
+          "pr74_blob_git": "e9afc61c03cdee0b82faea3e60d2203277fbb04d",
+          "subjectId": "culture-medias|C5|C5-U2",
+          "document": "https://docs.google.com/document/d/1NJwA1xhwC9tgW05lL_YbFC8NkdYZlG_yUUE69wE7ryQ/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 29,
+            "excerpt": "Aujourd'hui, beaucoup d'organisations suivent leurs ventes en temps réel : quelles rencontres et catégories partent, à quel rythme, quels acheteurs reviennent. Ça a changé le métier."
+          },
+          {
+            "paragraph": 225,
+            "excerpt": "— Je déconseille d'en faire une religion. Ça peut valoriser les places rares ou aider à vendre les autres. Mais il vous faut assez de données, des règles prévisibles, des protections pour les abonnés et des prix que les gens jugent suffisamment justes."
+          },
+          {
+            "paragraph": 227,
+            "excerpt": "— Les outils devraient devenir plus accessibles : prévoir les ventes, ajuster les catégories, repérer les invendus. Mais je ne leur laisserais pas décider quelle place accorder aux familles, aux jeunes ou aux supporters historiques."
+          }
+        ],
+        "justification": "Suivi des ventes, tarification dynamique et outils de prévision sont discutés avec leurs limites de décision."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"perspective\",\"energie-ressources\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "eau-ressources/eau-c1-u1-str-01-chronique",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "energie-ressources"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "energie-ressources"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Répartition d’une ressource physique rare entre usages concurrents.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/16/perspectives/energie-ressources",
+          "nature": "registre_historique",
+          "motif": "Répartition d’une ressource physique rare entre usages concurrents.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/eau-ressources/eau-c1-u1-str-01-chronique.md",
+          "version": "V2.1",
+          "blob_git": "d2070b21600c4078c75356dfe7af3f467198d2ef",
+          "pr74_blob_git": "d2070b21600c4078c75356dfe7af3f467198d2ef",
+          "subjectId": "eau-ressources|C1|C1-U1",
+          "document": "https://docs.google.com/document/d/1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 4,
+            "excerpt": "Dans cette vallée de la Drôme, il n'avait pas plu depuis des semaines. La rivière baissait. La même nappe alimentait les captages d'eau potable et une partie des cultures. Le préfet avait déjà limité certains usages."
+          },
+          {
+            "paragraph": 42,
+            "excerpt": "D'après une estimation discutée avec les services de l'État, il faudrait réduire les prélèvements dans cette nappe d'une centaine de mètres cubes par jour pour retrouver un peu de marge. La commune pouvait en économiser dix. Avec les habitants et les hébergeurs, Alain espérait en gagner trente de plus."
+          },
+          {
+            "paragraph": 46,
+            "excerpt": "Si les économies hors agriculture suffisaient, les prélèvements agricoles encore autorisés pourraient être maintenus. Sinon, il faudrait envisager de les réduire davantage, au prix de récoltes perdues. Les restrictions relevaient du préfet, pas de Gérard."
+          }
+        ],
+        "justification": "La nappe commune, le besoin d'économies et la répartition des prélèvements établissent le conflit d'usage de la ressource."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"perspective\",\"territoires-politiques-publiques\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "eau-ressources/eau-c1-u1-str-01-chronique",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Arbitrage collectif entre habitants, producteurs et services publics.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/16/perspectives/territoires-politiques-publiques",
+          "nature": "registre_historique",
+          "motif": "Arbitrage collectif entre habitants, producteurs et services publics.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/eau-ressources/eau-c1-u1-str-01-chronique.md",
+          "version": "V2.1",
+          "blob_git": "d2070b21600c4078c75356dfe7af3f467198d2ef",
+          "pr74_blob_git": "d2070b21600c4078c75356dfe7af3f467198d2ef",
+          "subjectId": "eau-ressources|C1|C1-U1",
+          "document": "https://docs.google.com/document/d/1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 5,
+            "excerpt": "Gérard voulait sauver les récoltes, les vacances des touristes et la tranquillité des habitants."
+          },
+          {
+            "paragraph": 24,
+            "excerpt": "Éric Fovert, président de l'association des habitants, s'est indigné. Pourquoi les touristes pourraient-ils se baigner alors que les gens du village devaient regarder crever leurs jardins ?"
+          },
+          {
+            "paragraph": 29,
+            "excerpt": "Alain Concret, responsable du service intercommunal d'eau potable, nous a rappelé les priorités : boire, cuisiner, se laver."
+          },
+          {
+            "paragraph": 68,
+            "excerpt": "Il a demandé à Gérard de soutenir auprès de l'État des restrictions graduées, selon les relevés de la nappe, plutôt que des exceptions pour le tourisme."
+          }
+        ],
+        "justification": "La discussion entre élus, habitants, agriculture et service d'eau rend substantiel l'arbitrage territorial."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"cycle\",\"agriculture\"]",
+        "type": "article_cycle_associe",
+        "articleId": "eau-ressources/eau-c1-u1-str-01-chronique",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "agriculture"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "agriculture"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Restrictions d’irrigation et conséquences sur les cultures.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/16/cycles/agriculture",
+          "nature": "registre_historique",
+          "motif": "Restrictions d’irrigation et conséquences sur les cultures.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/eau-ressources/eau-c1-u1-str-01-chronique.md",
+          "version": "V2.1",
+          "blob_git": "d2070b21600c4078c75356dfe7af3f467198d2ef",
+          "pr74_blob_git": "d2070b21600c4078c75356dfe7af3f467198d2ef",
+          "subjectId": "eau-ressources|C1|C1-U1",
+          "document": "https://docs.google.com/document/d/1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 46,
+            "excerpt": "Si les économies hors agriculture suffisaient, les prélèvements agricoles encore autorisés pourraient être maintenus. Sinon, il faudrait envisager de les réduire davantage, au prix de récoltes perdues. Les restrictions relevaient du préfet, pas de Gérard."
+          },
+          {
+            "paragraph": 70,
+            "excerpt": "La nappe a continué de baisser. Les conditions réglementaires étant réunies, le préfet a renforcé les restrictions. Patrick a dû réduire ses prélèvements, sacrifier certaines parcelles et annoncer à ses clients qu'il ne pourrait pas tout livrer."
+          }
+        ],
+        "justification": "Les restrictions préfectorales ont pour conséquence des parcelles sacrifiées et des livraisons impossibles."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"eau-ressources/eau-c1-u1-str-01-chronique\",\"cycle\",\"action-publique\"]",
+        "type": "article_cycle_associe",
+        "articleId": "eau-ressources/eau-c1-u1-str-01-chronique",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "action-publique"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "action-publique"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Concertation municipale et allocation de l’eau potable.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/16/cycles/action-publique",
+          "nature": "registre_historique",
+          "motif": "Concertation municipale et allocation de l’eau potable.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/eau-ressources/eau-c1-u1-str-01-chronique.md",
+          "version": "V2.1",
+          "blob_git": "d2070b21600c4078c75356dfe7af3f467198d2ef",
+          "pr74_blob_git": "d2070b21600c4078c75356dfe7af3f467198d2ef",
+          "subjectId": "eau-ressources|C1|C1-U1",
+          "document": "https://docs.google.com/document/d/1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 60,
+            "excerpt": "Quelques jours plus tard, au conseil municipal, Karine avait fait recenser les usages que la commune pouvait supprimer."
+          },
+          {
+            "paragraph": 68,
+            "excerpt": "Il a demandé à Gérard de soutenir auprès de l'État des restrictions graduées, selon les relevés de la nappe, plutôt que des exceptions pour le tourisme."
+          },
+          {
+            "paragraph": 76,
+            "excerpt": "Alain a rappelé que l'eau potable avait été maintenue jusqu'alors. Il fallait continuer à surveiller la nappe."
+          }
+        ],
+        "justification": "Les mesures municipales et la coordination avec l'État protègent l'eau potable ; le maire ne détient pas le pouvoir préfectoral."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"education-formation/cmd-naf-12\",\"perspective\",\"operations-organisation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "education-formation/cmd-naf-12",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Suppression de tâches inutiles et réallocation des heures pédagogiques.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/8/perspectives/operations-organisation",
+          "nature": "registre_historique",
+          "motif": "Suppression de tâches inutiles et réallocation des heures pédagogiques.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/education-formation/cmd-naf-12.md",
+          "version": "V2.2",
+          "blob_git": "5caacb1f3501e216b6ae3fec19249e3ecce724b4",
+          "pr74_blob_git": "5caacb1f3501e216b6ae3fec19249e3ecce724b4",
+          "subjectId": "education-formation|C5|C5-U1",
+          "document": "https://docs.google.com/document/d/10zwyzZJngRCYAaaPK_FBV_nTeA86JAVKRuQvXpsnwJY/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 47,
+            "excerpt": "Pour le troisième essai, Sandrine a réuni les informations utiles dans un document commun. Elle a gardé la main sur les exercices et les évaluations. L'IA lui a proposé des exemples et reformulé des consignes, qu'elle a vérifiés. Julien n'a eu qu'un déroulé à contrôler."
+          },
+          {
+            "paragraph": 53,
+            "excerpt": "À ce stade, Véronique pouvait continuer comme avant, généraliser l'IA en espérant que les équipes apprendraient à mieux s'en servir, ou supprimer les doublons et ne l'utiliser que sur des tâches précises."
+          },
+          {
+            "paragraph": 56,
+            "excerpt": "Elle a retenu la troisième méthode pour les prochaines actualisations, avec les contrôles habituels et un suivi du temps gagné. Les heures libérées serviraient à améliorer les exercices et à accompagner les stagiaires en difficulté. Pas à produire des supports pour le plaisir d'en avoir davantage."
+          }
+        ],
+        "justification": "La fusion des documents et le réemploi des heures en exercices et accompagnement illustrent la réorganisation du travail."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"education-formation/cmd-naf-12\",\"perspective\",\"technologie-innovation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "education-formation/cmd-naf-12",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "technologie-innovation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "technologie-innovation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Comparaison de l’automatisation par IA avec la simplification du travail.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/8/perspectives/technologie-innovation",
+          "nature": "registre_historique",
+          "motif": "Comparaison de l’automatisation par IA avec la simplification du travail.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/education-formation/cmd-naf-12.md",
+          "version": "V2.2",
+          "blob_git": "5caacb1f3501e216b6ae3fec19249e3ecce724b4",
+          "pr74_blob_git": "5caacb1f3501e216b6ae3fec19249e3ecce724b4",
+          "subjectId": "education-formation|C5|C5-U1",
+          "document": "https://docs.google.com/document/d/10zwyzZJngRCYAaaPK_FBV_nTeA86JAVKRuQvXpsnwJY/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 44,
+            "excerpt": "Avec la méthode habituelle, il a fallu douze heures. Avec l'IA utilisée pour presque tout, treize. Julien avait passé une bonne partie du temps gagné par le formateur à relire les contenus produits."
+          },
+          {
+            "paragraph": 47,
+            "excerpt": "Pour le troisième essai, Sandrine a réuni les informations utiles dans un document commun. Elle a gardé la main sur les exercices et les évaluations. L'IA lui a proposé des exemples et reformulé des consignes, qu'elle a vérifiés. Julien n'a eu qu'un déroulé à contrôler."
+          },
+          {
+            "paragraph": 53,
+            "excerpt": "À ce stade, Véronique pouvait continuer comme avant, généraliser l'IA en espérant que les équipes apprendraient à mieux s'en servir, ou supprimer les doublons et ne l'utiliser que sur des tâches précises."
+          }
+        ],
+        "justification": "Les essais opposent IA généralisée, pratique habituelle et simplification avec usage ciblé de l'IA."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"education-formation/cmd-naf-12\",\"cycle\",\"numerique-telecom\"]",
+        "type": "article_cycle_associe",
+        "articleId": "education-formation/cmd-naf-12",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "numerique"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "numerique-telecom"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Arbitrage entre automatisation documentaire et simplification des processus.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/8/cycles/numerique",
+          "nature": "registre_historique",
+          "motif": "Arbitrage entre automatisation documentaire et simplification des processus.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/education-formation/cmd-naf-12.md",
+          "version": "V2.2",
+          "blob_git": "5caacb1f3501e216b6ae3fec19249e3ecce724b4",
+          "pr74_blob_git": "5caacb1f3501e216b6ae3fec19249e3ecce724b4",
+          "subjectId": "education-formation|C5|C5-U1",
+          "document": "https://docs.google.com/document/d/10zwyzZJngRCYAaaPK_FBV_nTeA86JAVKRuQvXpsnwJY/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 7,
+            "excerpt": "Julien Kili, le responsable pédagogique, avait invité Maxime Groguique, un consultant en intelligence artificielle, pour identifier les tâches à automatiser."
+          },
+          {
+            "paragraph": 44,
+            "excerpt": "Avec la méthode habituelle, il a fallu douze heures. Avec l'IA utilisée pour presque tout, treize. Julien avait passé une bonne partie du temps gagné par le formateur à relire les contenus produits."
+          },
+          {
+            "paragraph": 47,
+            "excerpt": "Pour le troisième essai, Sandrine a réuni les informations utiles dans un document commun. Elle a gardé la main sur les exercices et les évaluations. L'IA lui a proposé des exemples et reformulé des consignes, qu'elle a vérifiés. Julien n'a eu qu'un déroulé à contrôler."
+          }
+        ],
+        "justification": "L'automatisation documentaire est le sujet concret de l'expérimentation numérique et de sa comparaison avec la simplification."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"emploi-travail/cmd-naf-13\",\"perspective\",\"territoires-politiques-publiques\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "emploi-travail/cmd-naf-13",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "territoires-politiques-publiques"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Utilité de l’accompagnement et effets des indicateurs de politique d’insertion.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/7/perspectives/territoires-politiques-publiques",
+          "nature": "registre_historique",
+          "motif": "Utilité de l’accompagnement et effets des indicateurs de politique d’insertion.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/emploi-travail/cmd-naf-13.md",
+          "version": "V2.2",
+          "blob_git": "fce7a1e930536432b1ffbd95be157f8e2ea4dfa2",
+          "pr74_blob_git": "fce7a1e930536432b1ffbd95be157f8e2ea4dfa2",
+          "subjectId": "emploi-travail|C4|C4-U1",
+          "document": "https://docs.google.com/document/d/1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 45,
+            "excerpt": "— L'aide au poste comprend un socle et une part modulée selon les publics, l'accompagnement et les sorties. On ne nous paie pas à chaque embauche. Sinon, je recruterais devant les agences d'intérim."
+          },
+          {
+            "paragraph": 64,
+            "excerpt": "— Pas forcément. Prenez deux salariés qui ont le même problème de mobilité. Une aide du département réservée aux bénéficiaires du RSA peut financer le parcours de l'un et pas celui de l'autre."
+          },
+          {
+            "paragraph": 70,
+            "excerpt": "— On cherche des solutions à leurs problèmes, Jean. Pas des problèmes pour financer nos solutions."
+          },
+          {
+            "paragraph": 93,
+            "excerpt": "Les cours avaient commencé, par groupes. Alain suivait les dépenses, les remboursements et les commandes. Les partenaires intervenaient sur le logement et la mobilité ; d'autres besoins restaient à financer."
+          }
+        ],
+        "justification": "Les dispositifs d'insertion, les aides territoriales et leurs conditions sont discutés ; l'utilité de l'accompagnement prime sur les indicateurs."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"emploi-travail/cmd-naf-13\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "emploi-travail/cmd-naf-13",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Préserver la mission malgré les incitations financières.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/7/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Préserver la mission malgré les incitations financières.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/emploi-travail/cmd-naf-13.md",
+          "version": "V2.2",
+          "blob_git": "fce7a1e930536432b1ffbd95be157f8e2ea4dfa2",
+          "pr74_blob_git": "fce7a1e930536432b1ffbd95be157f8e2ea4dfa2",
+          "subjectId": "emploi-travail|C4|C4-U1",
+          "document": "https://docs.google.com/document/d/1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 36,
+            "excerpt": "— C'est ce que j'ai proposé. On deviendrait la première association d'insertion spécialisée dans les personnes déjà insérées."
+          },
+          {
+            "paragraph": 45,
+            "excerpt": "— L'aide au poste comprend un socle et une part modulée selon les publics, l'accompagnement et les sorties. On ne nous paie pas à chaque embauche. Sinon, je recruterais devant les agences d'intérim."
+          },
+          {
+            "paragraph": 103,
+            "excerpt": "— Bien sûr. C'est notre mission."
+          }
+        ],
+        "justification": "La tentation de sélectionner les publics faciles pour les résultats est confrontée à la mission de l'association."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"emploi-travail/cmd-naf-13\",\"cycle\",\"ess\"]",
+        "type": "article_cycle_associe",
+        "articleId": "emploi-travail/cmd-naf-13",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "ess"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "ess"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Viabilité et mission sociale d’une association d’insertion.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/7/cycles/ess",
+          "nature": "registre_historique",
+          "motif": "Viabilité et mission sociale d’une association d’insertion.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/emploi-travail/cmd-naf-13.md",
+          "version": "V2.2",
+          "blob_git": "fce7a1e930536432b1ffbd95be157f8e2ea4dfa2",
+          "pr74_blob_git": "fce7a1e930536432b1ffbd95be157f8e2ea4dfa2",
+          "subjectId": "emploi-travail|C4|C4-U1",
+          "document": "https://docs.google.com/document/d/1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 12,
+            "excerpt": "L'association est conventionnée comme atelier et chantier d'insertion. Elle emploie des personnes qui ont du mal à accéder à un emploi ordinaire et les accompagne dans leurs démarches."
+          },
+          {
+            "paragraph": 87,
+            "excerpt": "Gérard et Alain avaient comparé les devis. Un cours partagé avec une autre association coûtait moins cher et rentrait dans l'enveloppe de financement pédagogique disponible. Ils avaient vérifié qu'il convenait aux salariés et obtenu l'accord de prise en charge avant de s'engager."
+          },
+          {
+            "paragraph": 88,
+            "excerpt": "— Il restait notamment les déplacements à payer, m'a dit Alain. On les a financés sur nos ressources propres disponibles, après avoir vérifié ce qui était déjà pris en charge."
+          }
+        ],
+        "justification": "Le chantier d'insertion combine mission sociale et financement des cours, des déplacements et des postes."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"energie/ene-c5-e02-alain-chossadouille\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "energie/ene-c5-e02-alain-chossadouille",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Répartition des coûts fixes et modèle de rémunération.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/2/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Répartition des coûts fixes et modèle de rémunération.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/energie/ene-c5-e02-alain-chossadouille.md",
+          "version": "V2.0",
+          "blob_git": "f28eaf17c8d678c7cb1311b9dcb31269cc844e69",
+          "pr74_blob_git": "f28eaf17c8d678c7cb1311b9dcb31269cc844e69",
+          "subjectId": "energie|C5|C5-E",
+          "document": "https://docs.google.com/document/d/1gZa-KFuwJMpdALj2LcQLTacfIc-g8OE_nVdBTiloG40/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 21,
+            "excerpt": "— L'immeuble paie ce qu'il consomme, plus un abonnement qui dépend de la capacité de chauffage qu'on lui réserve."
+          },
+          {
+            "paragraph": 39,
+            "excerpt": "Quand le réseau vendait vingt mille mégawattheures de chaleur par an, il lui restait cent mille euros après les dépenses retenues dans son budget. Depuis les travaux, il n'en vendait plus que seize mille."
+          },
+          {
+            "paragraph": 66,
+            "excerpt": "Alain avait fait préparer plusieurs simulations. Sans hausse, il gardait son déficit. Augmenter le prix de la chaleur le laissait dépendant des volumes vendus. Augmenter l'abonnement rendait ses recettes plus stables, mais pesait proportionnellement plus sur les bâtiments qui consommaient peu à capacité réservée égale."
+          }
+        ],
+        "justification": "Les deux composantes tarifaires et le déficit après baisse des volumes conduisent à comparer des modèles de recettes."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"energie/ene-c5-e02-alain-chossadouille\",\"perspective\",\"energie-ressources\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "energie/ene-c5-e02-alain-chossadouille",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "energie-ressources"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "energie-ressources"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Baisse des consommations de chaleur et adaptation du réseau.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/2/perspectives/energie-ressources",
+          "nature": "registre_historique",
+          "motif": "Baisse des consommations de chaleur et adaptation du réseau.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/energie/ene-c5-e02-alain-chossadouille.md",
+          "version": "V2.0",
+          "blob_git": "f28eaf17c8d678c7cb1311b9dcb31269cc844e69",
+          "pr74_blob_git": "f28eaf17c8d678c7cb1311b9dcb31269cc844e69",
+          "subjectId": "energie|C5|C5-E",
+          "document": "https://docs.google.com/document/d/1gZa-KFuwJMpdALj2LcQLTacfIc-g8OE_nVdBTiloG40/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 3,
+            "excerpt": "— Oui. On a accompagné plusieurs copropriétés qui ont fait des travaux d'isolation. C'est une belle réussite."
+          },
+          {
+            "paragraph": 46,
+            "excerpt": "— Oui. Des immeubles isolés ont fait réduire la capacité de chauffage qu'on leur réserve. Au total, elle a baissé de 10 %."
+          },
+          {
+            "paragraph": 121,
+            "excerpt": "Je lui ai demandé s'il allait continuer à encourager les travaux. Oui : il n'allait pas compter sur des bâtiments mal isolés pour financer son activité. Il envisageait aussi de nouveaux raccordements, à condition que ça vaille le coût des tuyaux."
+          }
+        ],
+        "justification": "La baisse des consommations et des capacités réservées conduit à envisager l'adaptation et les raccordements du réseau."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"energie/ene-c5-e02-alain-chossadouille\",\"cycle\",\"immobilier\"]",
+        "type": "article_cycle_associe",
+        "articleId": "energie/ene-c5-e02-alain-chossadouille",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "immobilier"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "immobilier"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Effet de l’isolation des immeubles sur les charges et le réseau de chaleur.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/2/cycles/immobilier",
+          "nature": "registre_historique",
+          "motif": "Effet de l’isolation des immeubles sur les charges et le réseau de chaleur.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/energie/ene-c5-e02-alain-chossadouille.md",
+          "version": "V2.0",
+          "blob_git": "f28eaf17c8d678c7cb1311b9dcb31269cc844e69",
+          "pr74_blob_git": "f28eaf17c8d678c7cb1311b9dcb31269cc844e69",
+          "subjectId": "energie|C5|C5-E",
+          "document": "https://docs.google.com/document/d/1gZa-KFuwJMpdALj2LcQLTacfIc-g8OE_nVdBTiloG40/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 3,
+            "excerpt": "— Oui. On a accompagné plusieurs copropriétés qui ont fait des travaux d'isolation. C'est une belle réussite."
+          },
+          {
+            "paragraph": 87,
+            "excerpt": "Le premier avait été isolé. Il consommait moins et avait réduit sa capacité réservée. Avec les nouveaux tarifs, il paierait dix-sept mille deux cents euros."
+          },
+          {
+            "paragraph": 89,
+            "excerpt": "— Sur sa facture de chaleur, oui. Il faut aussi tenir compte de ce que les travaux lui ont coûté."
+          }
+        ],
+        "justification": "Les travaux d'isolation des copropriétés modifient les charges de chaleur et la capacité réservée ; le coût des travaux reste à considérer."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Contribution aux charges communes et résultat après fermeture.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/12/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Contribution aux charges communes et résultat après fermeture.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/ess/cmd-naf-08-ess-c2-u1-blanchisserie.md",
+          "version": "V2.0",
+          "blob_git": "1b461ea6bde260ac5886400e4a2a2c79179b2c0a",
+          "pr74_blob_git": "1b461ea6bde260ac5886400e4a2a2c79179b2c0a",
+          "subjectId": "ess|C2|C2-U1",
+          "document": "https://docs.google.com/document/d/1ENQxUs4Ekox9mhJre_Y2IXeYIoeF31NbQav3jkAH4Ns/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 26,
+            "excerpt": "Sur les charges de la blanchisserie, 140 000 euros correspondaient à des frais communs : bureaux, administration, logiciel. Des dépenses qu'il faudrait continuer à payer même sans laver de linge."
+          },
+          {
+            "paragraph": 31,
+            "excerpt": "Selon Élodie, après la période de fermeture, un million d'euros de dépenses pourraient disparaître. Mais en perdant toutes les recettes et sans redéployer de poste, l'association aggraverait son résultat annuel de quatre-vingt mille euros."
+          },
+          {
+            "paragraph": 34,
+            "excerpt": "Pascal lui a demandé quelles dépenses communes on pouvait économiser. Il faudrait en supprimer au moins quatre-vingt mille euros par an pour ne pas aggraver les comptes. Et les frais de fermeture n'étaient pas encore chiffrés."
+          }
+        ],
+        "justification": "Les frais communs maintenus et la perte de recettes expliquent pourquoi la fermeture peut dégrader le résultat."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\"perspective\",\"ressources-humaines-competences\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "ressources-humaines-competences"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Maintien des postes et de l’accompagnement des salariés.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/12/perspectives/ressources-humaines-competences",
+          "nature": "registre_historique",
+          "motif": "Maintien des postes et de l’accompagnement des salariés.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/ess/cmd-naf-08-ess-c2-u1-blanchisserie.md",
+          "version": "V2.0",
+          "blob_git": "1b461ea6bde260ac5886400e4a2a2c79179b2c0a",
+          "pr74_blob_git": "1b461ea6bde260ac5886400e4a2a2c79179b2c0a",
+          "subjectId": "ess|C2|C2-U1",
+          "document": "https://docs.google.com/document/d/1ENQxUs4Ekox9mhJre_Y2IXeYIoeF31NbQav3jkAH4Ns/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 37,
+            "excerpt": "Vingt-deux personnes travaillaient en insertion à la blanchisserie, soit dix-huit équivalents temps plein occupés en moyenne sur l'année."
+          },
+          {
+            "paragraph": 44,
+            "excerpt": "Même avec du travail, le redéploiement des postes conventionnés devait être examiné avec les services de l'État. Les aides ne changeaient pas d'atelier sur un coup de fil."
+          },
+          {
+            "paragraph": 69,
+            "excerpt": "Myriam voulait prévoir les heures d'accompagnement avant les heures supplémentaires. Encore fallait-il conserver assez de travail pour les salariés."
+          },
+          {
+            "paragraph": 86,
+            "excerpt": "Sylvie voulait garder les moyens d'accompagner les salariés sans mettre en péril les autres ateliers."
+          }
+        ],
+        "justification": "Le maintien des postes conventionnés et la priorité aux heures d'accompagnement sont explicitement mis en balance."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"ess/cmd-naf-08-ess-c2-u1-blanchisserie\",\"cycle\",\"emploi-travail\"]",
+        "type": "article_cycle_associe",
+        "articleId": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "emploi-travail"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "emploi-travail"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Préservation des parcours de salariés en insertion.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/12/cycles/emploi-travail",
+          "nature": "registre_historique",
+          "motif": "Préservation des parcours de salariés en insertion.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/ess/cmd-naf-08-ess-c2-u1-blanchisserie.md",
+          "version": "V2.0",
+          "blob_git": "1b461ea6bde260ac5886400e4a2a2c79179b2c0a",
+          "pr74_blob_git": "1b461ea6bde260ac5886400e4a2a2c79179b2c0a",
+          "subjectId": "ess|C2|C2-U1",
+          "document": "https://docs.google.com/document/d/1ENQxUs4Ekox9mhJre_Y2IXeYIoeF31NbQav3jkAH4Ns/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 7,
+            "excerpt": "Cette entreprise d'insertion proposait cinquante-deux postes dans trois activités : blanchisserie industrielle, recyclerie et conditionnement. L'idée était d'aider des gens à retrouver du boulot en leur apprenant des choses pendant qu'ils bossaient."
+          },
+          {
+            "paragraph": 44,
+            "excerpt": "Même avec du travail, le redéploiement des postes conventionnés devait être examiné avec les services de l'État. Les aides ne changeaient pas d'atelier sur un coup de fil."
+          },
+          {
+            "paragraph": 70,
+            "excerpt": "Le conseil d'administration a voté un recentrage par étapes : contrôler les marges, les postes occupés, les financements et la trésorerie chaque trimestre. Une fermeture restait possible si les pertes menaçaient les autres métiers."
+          }
+        ],
+        "justification": "Les parcours d'insertion et leur financement déterminent le recentrage des activités."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-06-alain\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "immobilier/imm-c1-rc-06-alain",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Choix de renoncer à un investissement malgré le prix d’achat.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/22/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Choix de renoncer à un investissement malgré le prix d’achat.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-06-alain.md",
+          "version": "V4.7",
+          "blob_git": "f467f7f22276b15b664debaa36d5175dc9880561",
+          "pr74_blob_git": "f467f7f22276b15b664debaa36d5175dc9880561",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1pz8eR8tpFGw5Zw6tjow7QQ4Qq9jCOXulxWBS4zEMucU/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 169,
+            "excerpt": "— Je l'ai déjà fait. Mais même s'il me donnait le bâtiment, ça resterait trop cher."
+          },
+          {
+            "paragraph": 172,
+            "excerpt": "Alain me prend ma calculatrice. Pour obtenir ses 7 % de rendement avec le nouveau loyer, il faudrait que toute l'opération lui coûte un peu plus d'un million huit au maximum, avant de déduire l'aide."
+          },
+          {
+            "paragraph": 187,
+            "excerpt": "— Qu'on n'y va pas dans ces conditions."
+          }
+        ],
+        "justification": "Même un bâtiment gratuit ne permettrait pas le rendement visé ; Alain renonce dans ces conditions."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-06-alain\",\"cycle\",\"tourisme\"]",
+        "type": "article_cycle_associe",
+        "articleId": "immobilier/imm-c1-rc-06-alain",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "tourisme"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "tourisme"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Viabilité économique de l’exploitation hôtelière envisagée.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/22/cycles/tourisme",
+          "nature": "registre_historique",
+          "motif": "Viabilité économique de l’exploitation hôtelière envisagée.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-06-alain.md",
+          "version": "V4.7",
+          "blob_git": "f467f7f22276b15b664debaa36d5175dc9880561",
+          "pr74_blob_git": "f467f7f22276b15b664debaa36d5175dc9880561",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1pz8eR8tpFGw5Zw6tjow7QQ4Qq9jCOXulxWBS4zEMucU/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 46,
+            "excerpt": "— Non. Le bâtiment servait notamment à héberger des stagiaires. On pourrait y aménager un trois étoiles de soixante chambres et le louer à un hôtelier. Je m'occupe des murs, lui de l'hôtel."
+          },
+          {
+            "paragraph": 86,
+            "excerpt": "— L'exploitant est revenu avec ses propres prévisions. Il ne pense pas pouvoir louer les chambres au prix que nous avions envisagé."
+          },
+          {
+            "paragraph": 91,
+            "excerpt": "L'hôtelier pense pouvoir louer ses chambres quatre-vingts euros en moyenne et les remplir un peu plus d'une nuit sur deux."
+          }
+        ],
+        "justification": "Le loyer immobilier dépend du modèle d'exploitation hôtelière et des prévisions de prix et d'occupation."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-02-thomas\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "immobilier/imm-c1-rc-02-thomas",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Coût de transformation et rendement des surfaces.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/23/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Coût de transformation et rendement des surfaces.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-02-thomas.md",
+          "version": "V1.7",
+          "blob_git": "54b13770c3ec7210f31073952fb94b9d7c8916da",
+          "pr74_blob_git": "54b13770c3ec7210f31073952fb94b9d7c8916da",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1nfw5jh7_47jsEcyuS2vCQ3kdK9e7WOeY6t65V07DdPY/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 74,
+            "excerpt": "Au départ, Bernard avait prévu de dépenser 2,86 millions d'euros. Avec ça, il achetait l'immeuble, payait les travaux, les études, les honoraires, le financement et prévoyait même de l'argent pour les mauvaises surprises."
+          },
+          {
+            "paragraph": 102,
+            "excerpt": "Pour les vingt appartements, avec 960 mètres carrés habitables, il fallait prévoir 3,42 millions d'euros. Pour les seize appartements et leurs 840 mètres carrés habitables, 2,62 millions."
+          },
+          {
+            "paragraph": 103,
+            "excerpt": "Bernard s'était fixé une limite de 3 200 euros de dépenses par mètre carré habitable, compte tenu de ce qu'il espérait tirer de son opération."
+          }
+        ],
+        "justification": "La comparaison des budgets par surface habitable et du seuil de dépenses matérialise le rendement attendu de l'opération."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-07-patrick\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "immobilier/imm-c1-rc-07-patrick",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Charges communes, loyers et viabilité du projet.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/24/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Charges communes, loyers et viabilité du projet.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-07-patrick.md",
+          "version": "V10.0",
+          "blob_git": "f9cb7c36514444615094ee6c637025a787fb4f2d",
+          "pr74_blob_git": "f9cb7c36514444615094ee6c637025a787fb4f2d",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1toSe9V4y2dygTKCILFs3K7DZWdmQ1os7-xmxZt73qNU/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 37,
+            "excerpt": "Émilie Carré, 36 ans, est chargée de trouver les locataires. Elle a préparé les tarifs : pour cent mètres carrés, 1 000 euros de loyer et environ 500 euros de charges par mois, hors taxes."
+          },
+          {
+            "paragraph": 61,
+            "excerpt": "Émilie a fait les comptes. Avec les premiers tarifs et la moitié de la surface commerciale louée, il resterait 9 000 euros par an au propriétaire, dépenses de la galerie déduites, avant la banque et les impôts. Avec les loyers réduits et les deux tiers loués, 21 000."
+          },
+          {
+            "paragraph": 80,
+            "excerpt": "Émilie espère désormais louer plus de 80 % des surfaces réservées aux boutiques. Pour cent mètres carrés, loyer et charges compris, les commerçants paieraient moins de 1 000 euros par mois, hors taxes."
+          }
+        ],
+        "justification": "Les simulations de loyers, charges, occupation et résultat montrent la viabilité économique du projet."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-07-patrick\",\"perspective\",\"operations-organisation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "immobilier/imm-c1-rc-07-patrick",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "operations-organisation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Organisation des animations et des services collectifs.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/24/perspectives/operations-organisation",
+          "nature": "registre_historique",
+          "motif": "Organisation des animations et des services collectifs.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-07-patrick.md",
+          "version": "V10.0",
+          "blob_git": "f9cb7c36514444615094ee6c637025a787fb4f2d",
+          "pr74_blob_git": "f9cb7c36514444615094ee6c637025a787fb4f2d",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1toSe9V4y2dygTKCILFs3K7DZWdmQ1os7-xmxZt73qNU/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 49,
+            "excerpt": "— Dans la colonne de gauche, notez les services que vous aimeriez avoir dans la galerie. Dans celle de droite, indiquez combien vous seriez prêts à payer."
+          },
+          {
+            "paragraph": 71,
+            "excerpt": "Émilie a repris les plans : davantage de boutiques, moins d'espaces communs, seulement les services indispensables. Chacun pourra organiser ses concerts, ses lectures ou d'autres activités avec son propre budget."
+          },
+          {
+            "paragraph": 78,
+            "excerpt": "La restauratrice voudrait que Patrick lui finance au moins un concert par mois. Émilie lui suggère de s'associer aux autres commerçants."
+          }
+        ],
+        "justification": "Le choix entre services communs et animations financées séparément organise le fonctionnement de la galerie."
+      },
+      {
+        "relationId": "rel:v1:[\"article_cycle_associe\",\"article\",\"immobilier/imm-c1-rc-07-patrick\",\"cycle\",\"commerce\"]",
+        "type": "article_cycle_associe",
+        "articleId": "immobilier/imm-c1-rc-07-patrick",
+        "sourceTarget": {
+          "kind": "cycle",
+          "id": "commerce"
+        },
+        "canonicalTarget": {
+          "kind": "cycle",
+          "id": "commerce"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Coopération des commerçants et conditions de fonctionnement de la galerie.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/24/cycles/commerce",
+          "nature": "registre_historique",
+          "motif": "Coopération des commerçants et conditions de fonctionnement de la galerie.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-07-patrick.md",
+          "version": "V10.0",
+          "blob_git": "f9cb7c36514444615094ee6c637025a787fb4f2d",
+          "pr74_blob_git": "f9cb7c36514444615094ee6c637025a787fb4f2d",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1toSe9V4y2dygTKCILFs3K7DZWdmQ1os7-xmxZt73qNU/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 64,
+            "excerpt": "Malgré la baisse des loyers, plusieurs commerçants refusent de financer les concerts. L'un voudrait même installer sa boutique à la place."
+          },
+          {
+            "paragraph": 71,
+            "excerpt": "Émilie a repris les plans : davantage de boutiques, moins d'espaces communs, seulement les services indispensables. Chacun pourra organiser ses concerts, ses lectures ou d'autres activités avec son propre budget."
+          },
+          {
+            "paragraph": 88,
+            "excerpt": "Les quatre commerçants se sont réunis chez la restauratrice après la fermeture. Sans que Patrick ait eu besoin de les inviter."
+          }
+        ],
+        "justification": "Le refus de financer les concerts et la réunion spontanée des commerçants éclairent les conditions de leur coopération."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-04-karim\",\"perspective\",\"finance-investissement\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "immobilier/imm-c1-rc-04-karim",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "finance-investissement"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "concordance",
+        "originalMotif": "Indemnisation et coût de libération des locaux.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/25/perspectives/finance-investissement",
+          "nature": "registre_historique",
+          "motif": "Indemnisation et coût de libération des locaux.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-04-karim.md",
+          "version": "V1.3",
+          "blob_git": "25a5630b8537a394bb1c16fc9bce155d8e5a78c2",
+          "pr74_blob_git": "25a5630b8537a394bb1c16fc9bce155d8e5a78c2",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1cqzdHlJtcaKzj7SiSgbsuDhKEmPGLr8iBdNOIcSdbiE/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 87,
+            "excerpt": "— Le propriétaire peut refuser de renouveler son bail, mais dans cette affaire, il devra indemniser le locataire. Et tant que cette indemnité ne lui aura pas été versée, Marcel pourra en principe rester dans les lieux."
+          },
+          {
+            "paragraph": 162,
+            "excerpt": "— Les deux cent trente mille euros correspondent à sa demande dans le cadre d'un départ négocié. Ce n'est pas une indemnité fixée par un tribunal."
+          },
+          {
+            "paragraph": 197,
+            "excerpt": "— C'était envisageable. Mais Philippe ne maîtriserait ni le montant définitif ni la date de libération des locaux."
+          }
+        ],
+        "justification": "La libération des locaux suppose une indemnisation ou un départ négocié ; le coût et le délai restent incertains."
+      }
+    ],
+    "reserve": [
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"commerce/com-c3-u2-fin-01-chronique\",\"perspective\",\"strategie-gouvernance\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "commerce/com-c3-u2-fin-01-chronique",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "strategie-gouvernance"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "reserve",
+        "originalMotif": "Politique promotionnelle et fidélisation sans dépendance aux remises.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/15/perspectives/strategie-gouvernance",
+          "nature": "registre_historique",
+          "motif": "Politique promotionnelle et fidélisation sans dépendance aux remises.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/commerce/com-c3-u2-fin-01-chronique.md",
+          "version": "V2.0",
+          "blob_git": "ca5b013794742d312fb3979bb83ad7a80d3cc815",
+          "pr74_blob_git": "ca5b013794742d312fb3979bb83ad7a80d3cc815",
+          "subjectId": "commerce|C3|C3-U2",
+          "document": "https://docs.google.com/document/d/1LLRhaXRMJkNlqslr4V-2tsWevWA4zyyukufG7izuyek/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 53,
+            "excerpt": "Léa voulait trier : maintenir les prix des articles qui se vendaient encore et réduire ceux des invendus difficiles à écouler, sans passer sous leur coût d'achat effectif. Elle avait aussi un intérêt dans l'affaire."
+          },
+          {
+            "paragraph": 77,
+            "excerpt": "La nouvelle collection est arrivée. Léa a retrouvé l'accès aux toilettes. Claire voulait désormais commander moins et écouter davantage ses clientes."
+          },
+          {
+            "paragraph": 82,
+            "excerpt": "Claire lui a expliqué qu'elle comptait justement faire moins de promotions. Jessica a répondu qu'elle pouvait attendre : elle avait encore son manteau de l'année dernière."
+          },
+          {
+            "paragraph": 84,
+            "excerpt": "Le lendemain, Claire a demandé à Léa de mettre quelques manteaux de côté pour une opération réservée aux clientes fidèles."
+          }
+        ],
+        "justification": "La réduction sélective et le souhait de faire moins de promotions sont explicites, mais la fin montre la rechute promotionnelle. Le motif décrit un objectif de fidélisation, pas une indépendance acquise."
+      },
+      {
+        "relationId": "rel:v1:[\"article_perspective_secondaire\",\"article\",\"immobilier/imm-c1-rc-02-thomas\",\"perspective\",\"droit-regulation\"]",
+        "type": "article_perspective_secondaire",
+        "articleId": "immobilier/imm-c1-rc-02-thomas",
+        "sourceTarget": {
+          "kind": "perspective",
+          "id": "droit-regulation"
+        },
+        "canonicalTarget": {
+          "kind": "perspective",
+          "id": "droit-regulation"
+        },
+        "status": "candidate",
+        "visa": null,
+        "qualification": "reserve",
+        "originalMotif": "Autorisations nécessaires et contraintes du changement d’usage.",
+        "sourceProvenance": {
+          "reference": "https://github.com/hocinereguida-byte/enplateau-site/blob/1e13853df076b01396fe3c1de74cb2118732b792/content/programmation/rattachements-transversaux.json",
+          "version": "1e13853df076b01396fe3c1de74cb2118732b792",
+          "repere": "/articles/23/perspectives/droit-regulation",
+          "nature": "registre_historique",
+          "motif": "Autorisations nécessaires et contraintes du changement d’usage.",
+          "par": "Décision direction — campagne de navigation",
+          "date": "2026-12-01"
+        },
+        "manuscript": {
+          "path": "content/articles/immobilier/imm-c1-rc-02-thomas.md",
+          "version": "V1.7",
+          "blob_git": "54b13770c3ec7210f31073952fb94b9d7c8916da",
+          "pr74_blob_git": "54b13770c3ec7210f31073952fb94b9d7c8916da",
+          "subjectId": "immobilier|C1|territoire-reconversion",
+          "document": "https://docs.google.com/document/d/1nfw5jh7_47jsEcyuS2vCQ3kdK9e7WOeY6t65V07DdPY/edit"
+        },
+        "evidence": [
+          {
+            "paragraph": 26,
+            "excerpt": "Les premiers plans prévoyaient 960 mètres carrés habitables, mais certaines pièces se retrouvaient beaucoup trop loin des fenêtres. Et pour installer toutes les cuisines et les salles de bains, il fallait revoir une bonne partie des évacuations."
+          },
+          {
+            "paragraph": 120,
+            "excerpt": "Bernard a finalement décidé de poursuivre les études sur les seize logements. Il lui restait à confirmer les coûts, les perspectives commerciales et les autorisations nécessaires avant de s'engager dans l'achat du bâtiment."
+          }
+        ],
+        "justification": "Les contraintes de transformation physique et les autorisations sont mentionnées, mais le régime du changement d'usage n'est pas développé. Le rattachement juridique reste faiblement documenté."
+      }
+    ],
+    "divergence": []
+  }
+}
