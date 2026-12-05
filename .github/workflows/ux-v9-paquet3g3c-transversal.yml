@@ -1,0 +1,25 @@
+name: V9.0 - paquet 3G.3c sélection transversale
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'media-prototype/src/lib/transversal-selection.mjs'
+      - 'media-prototype/scripts/check-transversal-selection.mjs'
+      - '.github/workflows/ux-v9-paquet3g3c-transversal.yml'
+permissions:
+  contents: read
+jobs:
+  transversal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Tests ciblés 3G.3c et non-régression 3F.3b
+        run: node --test --test-concurrency=1 scripts/check-transversal-selection.mjs scripts/check-3f-interoperability.mjs
