@@ -24,7 +24,7 @@ const decode=s=>s.replace(/&#39;|&#x27;|&apos;/gi,"'").replace(/&amp;/g,'&').rep
 for(const x of registry){
  const route='/media/cycles/'+x.cycle+'/conversations/'+x.conversation+'/';
  const id=(x.cycle==='numerique-telecom'?'numerique':x.cycle)+'_'+x.conversation;
- if(!rows.includes(id))continue;
+ if(!rows.some(row=>row.startsWith(x.cycle+'|'+x.conversation+'|')))continue;
  const html=read(route);
  assert(html.includes('name="sda-subject-detail-revision" content="ux-v8.6"'));
  assert.equal(decode(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)[1]).trim(),x.titre_public);
@@ -46,7 +46,7 @@ console.log('V8.6 : '+registry.length+' correspondances, '+rows.length+' sujets 
  for(const [,body] of cards)assert(body.includes('class="pl83-label pl83-format">PUNCHLINE</p>'));
  for(const x of registry){
   const id=(x.cycle==='numerique-telecom'?'numerique':x.cycle)+'_'+x.conversation;
-  if(!rows.includes(id))continue;
+  if(!rows.some(row=>row.startsWith(x.cycle+'|'+x.conversation+'|')))continue;
   const page=read('/media/cycles/'+x.cycle+'/conversations/'+x.conversation+'/');
   const quote=page.match(/<article\b[^>]*data-card-revision="ux-punchline-v1"[^>]*>([\s\S]*?)<\/article>/);
   if(!quote)continue;

@@ -1,5 +1,5 @@
 ---
-import { getCollection } from 'astro:content';
+import { getContextualPageModel } from '../../../lib/contextual-page-model';
 import { isPublic, validClassification, publicationInstant, urlOf, conversations, cycleCatalogue, canonicalCycleCode, publicCycleLabel, publicCycleTechnicalLabel, publicConversationContextLabels } from '../../../lib/editorial';
 import {formatOf} from '../../../lib/editorial-formats.mjs';
 import {allowedAnalysis} from '../../../lib/cycle-composition-v85.mjs';
@@ -11,23 +11,18 @@ import MediaHeader from '../../../components/MediaHeader.astro';
 import MediaFooter from '../../../components/MediaFooter.astro';
 import PunchlineCard from '../../../components/PunchlineCardV83.astro';
 import PunchlineActions from '../../../components/PunchlineActionsV83.astro';
-const articles=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)&&allowedAnalysis(a));
-const library=await getPunchlineLibrary();
+const model=await getContextualPageModel();
+const library=model.library;
 const formatNames={'sur-le-terrain':['reportage','reportages'],'petit-entretien':['interview','interviews'],'grand-entretien-approfondi':['décryptage','décryptages'],'regard-croise':['regard croisé','regards croisés'],'punchline':['recueil','recueils']};
 const shortSector:Record<string,string>={'industrie':'Industrie','immobilier':'Immobilier','agriculture':'Agriculture','energie':'Énergie','eau-ressources':'Eau & ressources','mobilites':'Mobilités','commerce':'Commerce','tourisme':'Tourisme','services-entreprises':'Services aux entreprises','banque-financement':'Banque & finance','ess':'Économie sociale et solidaire','internationalisation':'Internationalisation','sante':'Santé','social-medicosocial':'Social & médico-social','education-formation':'Éducation & formation','emploi-travail':'Emploi & insertion','action-publique':'Action publique','culture-medias':'Culture & sport','numerique':'Numérique','numerique-telecom':'Numérique','recherche-innovation':'Recherche & innovation'};
-const sujets=Object.entries(conversations).flatMap(([cycle,group])=>Object.entries(group).map(([code,title])=>{
- const publications=articles.filter(a=>a.data.cycle===cycle&&a.data.conversation===code);
- const ids=new Set(publications.map(a=>a.id));
- const rec=library.collections.filter(c=>ids.has(c.id));
- const thoughts=library.entries.filter(p=>ids.has(p.articleId));
+const sujets=model.subjects.map(s=>{
+ const publications=s.items,rec=s.rec,thoughts=s.quotes;
  const quote=thoughts.find(p=>p.priority==='prioritaire')??thoughts[0];
  const formats=[...new Set(publications.map(a=>formatOf(a.data)).filter(Boolean))];
  if(rec.length)formats.push('punchline');
  const counts=formats.map(f=>{const n=f==='punchline'?rec.length:publications.filter(a=>formatOf(a.data)===f).length;return n+' '+formatNames[f][n===1?0:1];});
- const analysis=publications.find(a=>formatOf(a.data)==='regard-croise');
- const metadata=publicDossier(cycle,code);
- return {cycle:canonicalCycleCode(cycle),code,title,count:publications.length,description:metadata?.chapo_public??'',latest:publications.reduce((m,a)=>Math.max(m,publicationInstant(a.data.publication_date)?.getTime()??0),0),contexts:publicConversationContextLabels(cycle,publications),formats,counts,rec,quote,analysis,url:'/media/cycles/'+cycle+'/conversations/'+code+'/'};
-})).filter(s=>s.count>0);
+ return {id:s.id,cycle:s.publicCycle,code:s.conversation,context:s.contexte,title:s.title,count:publications.length,description:s.description,latest:publications.reduce((m,a)=>Math.max(m,publicationInstant(a.data.publication_date)?.getTime()??0),0),contexts:[s.contextLabel],formats,counts,rec,quote,analysis:s.analysis,url:s.url};
+});
 const left=[...sujets].sort((a,b)=>b.latest-a.latest||a.cycle.localeCompare(b.cycle,'fr')||a.code.localeCompare(b.code,'fr'));
 const catalogue:typeof sujets=[];
 const preferred=left.findIndex(s=>s.cycle==='industrie'&&s.code==='C1');
@@ -35,20 +30,20 @@ if(preferred>=0)catalogue.push(left.splice(preferred,1)[0]);
 while(left.length){const i=left.findIndex(s=>s.cycle!==catalogue.at(-1)?.cycle);catalogue.push(left.splice(Math.max(0,i),1)[0]);}
 const sectors=cycleCatalogue.filter(c=>catalogue.some(s=>s.cycle===c.code));
 ---
-<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="sda-subject-revision" content="ux-v8.6"/><meta name="sda-design-revision" content="ux-v8.7"/><title>Les sujets qui fâchent — Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/></head>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="sda-subject-revision" content="ux-v8.6"/><meta name="sda-contextual-revision" content="v9-paquet4"/><meta name="sda-design-revision" content="ux-v8.7"/><title>Les sujets qui fâchent — Scènes d’Arbitrage</title><style is:inline set:html={articleStyle}/></head>
 <body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/>
 <main id="contenu" class="shell conversation-directory su86 su87">
-<header class="su86-intro"><p class="su86-kicker">LES GRANDES QUESTIONS ÉCONOMIQUES</p><h1>Les sujets qui fâchent.</h1><h2>Tout le monde veut des solutions. Encore faut-il s’entendre sur le problème.</h2><p>Des décisions qui divisent, des intérêts qui s’opposent, des choix qui engagent. Explorez les grandes contradictions de l’économie.</p></header>
+<header class="su86-intro"><p class="su86-kicker">LES DÉCISIONS QUI FAÇONNENT NOS VIES</p><h1>Les sujets qui fâchent.</h1><h2>Tout le monde veut des solutions. Encore faut-il s’entendre sur le problème.</h2><p>Des décisions qui divisent, des intérêts qui s’opposent, des choix qui engagent. Explorez ces questions dans des situations concrètes, secteur par secteur.</p></header>
 <div class="conversation-filters" role="group" aria-label="Filtrer les sujets par secteur">
 <details class="ux7-filter-details" id="conversation-terrain"><summary class="ux7-chip" id="conversation-terrain-label">Tous les secteurs ⌄</summary><div class="ux7-chipbar" role="group" aria-label="Secteurs"><button type="button" class="ux7-chip" data-terrain-filter="" aria-pressed="true">Tous les secteurs</button>{sectors.map(c=><button type="button" class="ux7-chip" data-terrain-filter={c.code} aria-pressed="false">{c.label}</button>)}</div></details><div class="ux7-countline"><span id="conversation-count" role="status" aria-live="polite">{catalogue.length} sujets à explorer</span></div></div>
-<div class="su86-list" id="conversation-results">{catalogue.map((s,i)=><section class:list={['conversation-result','su86-subject',i===0&&'su86-featured']} data-cycle={s.cycle} data-subject-id={s.cycle+'_'+s.code}>
+<div class="su86-list" id="conversation-results">{catalogue.map((s,i)=><section class:list={['conversation-result','su86-subject',i===0&&'su86-featured']} data-cycle={s.cycle} data-subject-id={s.id}>
 <p class="su86-feature-label" hidden={i!==0}>LA QUESTION À LA UNE</p>
-<a class="su86-card" href={s.url}><p class="su86-kicker">{shortSector[s.cycle]??publicCycleTechnicalLabel(s.cycle)}</p><h2>{s.title}</h2><p class="su86-context">{s.contexts.length===1?s.contexts[0]:s.contexts.length+' cas de figure explorés'}</p>{s.description&&<p class="su86-desc">{s.description}</p>}<footer><span class="su86-formats" aria-label="Formats disponibles">{s.counts.join(" · ")}</span><span class="su87-arrow" aria-hidden="true">↗</span></footer></a>
+<a class="su86-card" href={s.url}><p class="su86-kicker">{shortSector[s.cycle]??publicCycleTechnicalLabel(s.cycle)}</p><h2>{s.title}</h2><p class="su86-context v9-context-label">{s.contexts[0]}</p>{s.description&&<p class="su86-desc">{s.description}</p>}<footer><span class="su86-formats" aria-label="Formats disponibles">{s.counts.join(" · ")}</span><span class="su87-arrow" aria-hidden="true">↗</span></footer></a>
 <div class="su86-feature-extra" hidden={i!==0}>{s.quote&&<div class="su86-common-opening"><PunchlineCard p={s.quote} article={library.articles.get(s.quote.articleId)} collection={s.rec.find(c=>c.id===s.quote.articleId)} anchorPrefix="subject-feature-" allowLegacyAnchor={false}/></div>}{s.rec.length>0&&<div class="su86-recueils">{s.rec.slice(0,2).map(c=><a class="su87-book" href={collectionUrl(c.id)}><span class="su87-book-mark" aria-hidden="true">«</span><span class="su87-book-copy"><span class="su86-kicker">À MÉDITER · RECUEIL</span><strong>{c.title}</strong><small>{c.entries.length} pensées · {c.contributors.length} signature{c.contributors.length>1?'s':''}</small></span><span aria-hidden="true">↗</span></a>)}</div>}</div>
 </section>)}</div>
-<template id="su87-breath-pool">{catalogue.map(s=><div data-breath-subject={s.cycle+'_'+s.code}>{s.quote&&<div class="su87-breath-card su87-breath" data-breath-format="thought" data-breath-author={s.quote.author} data-breath-url={punchlineUrl(s.quote)}><PunchlineCard p={s.quote} article={library.articles.get(s.quote.articleId)} collection={s.rec.find(c=>c.id===s.quote.articleId)} anchorPrefix="subject-breath-" allowLegacyAnchor={false}/></div>}{s.analysis&&<a class="su87-breath" data-breath-format="analysis" href={urlOf(s.analysis.id)}><p class="su86-kicker">LE FOND DU PROBLÈME · {shortSector[s.cycle]}</p><strong>{s.analysis.data.title}</strong><span class="su87-byline">Regard croisé · Lire l’analyse ↗</span></a>}</div>)}</template>
+<template id="su87-breath-pool">{catalogue.map(s=><div data-breath-subject={s.id}>{s.quote&&<div class="su87-breath-card su87-breath" data-breath-format="thought" data-breath-author={s.quote.author} data-breath-url={punchlineUrl(s.quote)}><PunchlineCard p={s.quote} article={library.articles.get(s.quote.articleId)} collection={s.rec.find(c=>c.id===s.quote.articleId)} anchorPrefix="subject-breath-" allowLegacyAnchor={false}/></div>}{s.analysis&&<a class="su87-breath" data-breath-format="analysis" href={urlOf(s.analysis.id)}><p class="su86-kicker">LE FOND DU PROBLÈME · {shortSector[s.cycle]}</p><strong>{s.analysis.data.title}</strong><span class="su87-byline">Regard croisé · Lire l’analyse ↗</span></a>}</div>)}</template>
 <p id="conversation-empty" hidden>Aucun sujet publié dans ce secteur.</p><button type="button" class="ux7-chip su86-more" id="su86-more" hidden>Découvrir d’autres sujets</button>
-<nav class="su86-end"><a href="/media/cycles/">Explorer les secteurs ↗</a><a href="/media/punchlines/">Toutes les Punchlines ↗</a></nav>
+<nav class="su86-end"><a href="/media/cycles/">Explorer les secteurs ↗</a><a href="/media/punchlines/">Toutes les pensées ↗</a></nav>
 </main><MediaFooter/><PunchlineActions/>
 
 <script>
@@ -95,3 +90,5 @@ more?.addEventListener('click',()=>{limit+=12;update();});update();
 </script></body></html>
 
 <style is:global>html body main .su87-breath-card.su87-breath{background:transparent!important;padding:0!important;display:block!important;min-width:0;border:0!important}html body main .su86-common-opening{min-width:0;margin:8px 0}html body main .su87-breath-card>.pl83-card{width:100%}html body main .su86-feature-extra .pl83-card .pl83-context-group a{display:block}</style>
+
+<style is:global>html body main.su86 .v9-context-label{font:600 clamp(16px,2vw,20px)/1.35 'IBM Plex Sans',Arial,sans-serif!important;color:#386458!important;border-left:3px solid #386458;padding-left:12px;margin:12px 0!important}html body main.su86 .su86-card{border:1px solid #deded9!important;background:#fff!important;color:#20211f!important}html body main.su86 .su86-card :is(h2,p,span){color:#20211f!important}html body main.su86 .su86-featured .su86-card{border-top:5px solid #386458!important}html body main.su86 .su86-card:focus-visible{outline:3px solid #386458;outline-offset:3px}</style>

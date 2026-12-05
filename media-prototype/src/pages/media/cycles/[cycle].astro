@@ -1,5 +1,5 @@
 ---
-import { getCollection } from 'astro:content';
+import { getContextualPageModel } from '../../../lib/contextual-page-model';
 import { formatOf as uxFormatOf } from '../../../lib/editorial-formats.mjs';
 import { isPublic, validClassification, urlOf, conversations, publicPerspectiveLabel, publicGenreLabel, publicationInstant, cycleCatalogue, cycleBriefs, publicCycleLabel, publicCycleTechnicalLabel, publicCycleScope, cycleFamilies, publicFamilyLabel, publicContextLabel, perspectiveOf, canonicalCycleCode } from '../../../lib/editorial';
 import { displayedAuthor, canonicalAuthor, authorUrl, authorSlug, authorStyle } from '../../../lib/authors';
@@ -13,7 +13,9 @@ import PunchlineCard from '../../../components/PunchlineCardV83.astro';
 import PunchlineActions from '../../../components/PunchlineActionsV83.astro';
 export function getStaticPaths(){return cycleCatalogue.map(({code:cycle})=>({params:{cycle}}));}
 const {cycle}=Astro.params;
-const items=(await getCollection('articles')).filter(a=>isPublic(a.data)&&validClassification(a.data)&&canonicalCycleCode(a.data.cycle)===cycle&&allowedAnalysis(a)).sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
+const model=await getContextualPageModel();
+const sectorSubjects=model.subjects.filter(s=>s.publicCycle===cycle);
+const items=model.articles.filter(a=>canonicalCycleCode(a.data.cycle)===cycle).sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0));
 const itemIds=new Set(items.map(a=>a.id));
 const cycleName=publicCycleLabel(cycle);
 const technical=publicCycleTechnicalLabel(cycle);
@@ -21,7 +23,7 @@ const scope=publicCycleScope(cycle);
 const family=cycleFamilies.find(f=>f.codes.some(code=>code===cycle));
 const familyLabel=family?publicFamilyLabel(family.id):null;
 const brief=cycleBriefs[cycle];
-const library=await getPunchlineLibrary();
+const library=model.library;
 const collections=library.collections.filter(c=>itemIds.has(c.id));
 const quotes=library.entries.filter(p=>itemIds.has(p.articleId));
 const opening=quotes.find(p=>p.priority==='prioritaire')??quotes[0];
@@ -36,7 +38,7 @@ const filterEnabled=fictions.length>=5&&(perspectives.length>1||formats.length>1
 const subjectHref=(g:any)=>'/media/cycles/'+g.cycle+'/conversations/'+g.code+'/';
 const methodHref='/media/institution/notre-methode/';
 ---
-<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="sda-cycle-revision" content="ux-v8.5"/>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="sda-cycle-revision" content="ux-v8.5"/><meta name="sda-contextual-revision" content="v9-paquet4"/>
 <title>{cycleName} — Scènes d’Arbitrage</title><meta name="description" content={scope+' — '+(brief?.ambition??'Explorer les décisions économiques')}/><style is:inline set:html={articleStyle}/></head>
 <body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/>
 <main id="contenu" class="shell cy85" data-cycle-page={cycle}>
@@ -46,18 +48,18 @@ const methodHref='/media/institution/notre-methode/';
  <p class="sda-taxonomy-subtitle sda-taxonomy-page" data-cycle-domain={cycle}>{technical}</p>
  <p class="cy85-lead">{brief?.ambition}</p>
  <details class="cy85-scope"><summary>Le périmètre du secteur</summary><p>{scope}</p><p>{brief?.enjeux_et_arbitrages}</p></details>
- {items.length>0&&<div class="cy85-metrics"><span><strong>{items.length}</strong> publication{items.length!==1?'s':''}</span><span class="cy85-metric-sep" aria-hidden="true">·</span><span><strong>{groups.length}</strong> sujet{groups.length!==1?'s':''}</span>{quotes.length>0&&<><span class="cy85-metric-sep" aria-hidden="true">·</span><span><strong>{quotes.length}</strong> pensées</span></>}{collections.length>0&&<><span class="cy85-metric-sep" aria-hidden="true">·</span><span><strong>{collections.length}</strong> recueil{collections.length!==1?'s':''}</span></>}</div>}
+ {items.length>0&&<div class="cy85-metrics"><span><strong>{items.length}</strong> publication{items.length!==1?'s':''}</span><span class="cy85-metric-sep" aria-hidden="true">·</span><span><strong>{sectorSubjects.length}</strong> sujet{sectorSubjects.length!==1?'s':''}</span>{quotes.length>0&&<><span class="cy85-metric-sep" aria-hidden="true">·</span><span><strong>{quotes.length}</strong> pensées</span></>}{collections.length>0&&<><span class="cy85-metric-sep" aria-hidden="true">·</span><span><strong>{collections.length}</strong> recueil{collections.length!==1?'s':''}</span></>}</div>}
  <nav class="cy85-quick" aria-label="Explorer ce secteur">{opening&&<a href="#cy85-opening">Découvrir ↓</a>}{groups.length>0&&<a href="#cycle-conversations">Les sujets ↓</a>}{collections.length>0&&<a href="#cy85-recueils">Les recueils ↓</a>}{signatures.length>0&&<a href="#cy85-signatures">Les signatures ↓</a>}</nav>
 </header>
 {opening&&<section class="cy85-section" id="cy85-opening" aria-labelledby="cy85-opening-title"><p class="cy85-kicker">LE SECTEUR EN QUELQUES MOTS</p><h2 id="cy85-opening-title">Une pensée pour commencer</h2><PunchlineCard p={opening} article={library.articles.get(opening.articleId)} collection={collections.find(c=>c.id===opening.articleId)} currentCycle={cycle}/><a class="cy85-link" href={punchlineUrl(opening)}>Retrouver cette pensée ↗</a></section>}
 {groups.length>0&&<section class="cy85-section" aria-labelledby="cycle-conversations">
- <p class="cy85-kicker">LES GRANDES QUESTIONS DU SECTEUR</p><h2 id="cycle-conversations">Les sujets qui fâchent</h2>
- {groups.length>1&&<nav class="cy85-topicnav" aria-label="Accès rapide aux sujets">{groups.map((g,i)=><a href={'#cy85-topic-'+i}>{conversations[g.cycle]?.[g.code]}</a>)}</nav>}
+ <p class="cy85-kicker">LES SITUATIONS QUI FONT DÉBAT</p><h2 id="cycle-conversations">Les sujets qui fâchent</h2>
+ {sectorSubjects.length>1&&<nav class="cy85-topicnav" aria-label="Accès rapide aux sujets">{sectorSubjects.map(s=><a href={s.url}>{s.contextLabel}</a>)}</nav>}
  {filterEnabled&&<details class="cy85-filters"><summary>Affiner les fictions <span aria-hidden="true">⌄</span></summary><div class="cy85-filter-row">{formats.length>1&&<label>Format<select id="cy85-format"><option value="">Tous les formats</option>{formats.map(f=><option value={f}>{formatNames[f]??f}</option>)}</select></label>}{perspectives.length>1&&<label>Point de vue<select id="cy85-perspective"><option value="">Toutes les perspectives</option>{perspectives.map(p=><option value={p}>{publicPerspectiveLabel(p)}</option>)}</select></label>}</div><p id="cy85-filter-status" role="status"></p></details>}
  {groups.map((g,i)=><section class="cy85-topic" id={'cy85-topic-'+i} data-cycle-topic={g.code}>
-  <header class="cy85-topic-head"><h3><a href={subjectHref(g)}>{conversations[g.cycle]?.[g.code]}</a></h3><div class="cy85-topic-meta"><span>{g.items.length} publication{g.items.length!==1?'s':''}{g.contexts.length>1?' · '+g.contexts.length+' cas de figure':''}</span><a href={subjectHref(g)}>Explorer le sujet ↗</a></div></header>
-  {g.contexts.map(c=>{const fiction=alternateArticles(c.items.filter(a=>!isAnalysis(a)),a=>uxFormatOf(a.data),authorOf);const analyses=c.items.filter(isAnalysis);return <section class="cy85-context" data-cycle-context={c.code}>
-   <p class="cy85-kicker">CAS DE FIGURE</p><h4>{publicContextLabel(g.cycle,c.code)}</h4>
+  <header class="cy85-topic-head"><h3><a href={subjectHref(g)}>{conversations[g.cycle]?.[g.code]}</a></h3><div class="cy85-topic-meta"><span>{g.items.length} publication{g.items.length!==1?'s':''}{g.contexts.length>1?' · '+g.contexts.length+' cas de figure':''}</span><a href={subjectHref(g)}>Explorer la question ↗</a></div></header>
+  {g.contexts.map(c=>{const fiction=alternateArticles(c.items.filter(a=>!isAnalysis(a)),a=>uxFormatOf(a.data),authorOf);const analyses=c.items.filter(isAnalysis);const contextual=sectorSubjects.find(s=>s.cycle===g.cycle&&s.conversation===g.code&&s.contexte===c.code);return <section class="cy85-context" data-cycle-context={c.code} data-v9-sector-subject={contextual?.id}>
+   <p class="cy85-kicker">SUJET CONTEXTUALISÉ</p><h4>{publicContextLabel(g.cycle,c.code)}</h4>{contextual?.description&&<p class="v9-context-copy">{contextual.description}</p>}{contextual&&<a class="cy85-link v9-context-link" href={contextual.url}>Explorer cette situation ↗</a>}
    {fiction.length>0&&<div class="cy85-grid">{fiction.map((a,j)=><article class:list={['cy85-card',j===0&&'cy85-feature']} data-ux-format={uxFormatOf(a.data)} data-cycle-article={a.id} data-cycle-fiction="" data-format={uxFormatOf(a.data)} data-perspective={perspectiveOf(a.data)}>
     <p class="cy85-kicker">{publicGenreLabel(a.data)} · FICTION SATIRIQUE</p><h5><a href={urlOf(a.id)}>{a.data.title}</a></h5>{j===0&&a.data.summary&&<p class="cy85-summary">{a.data.summary}</p>}
     <footer><span>{authorOf(a)?<a href={authorStyle[authorSlug(authorOf(a))]?authorUrl(authorOf(a)):urlOf(a.id)}>{authorOf(a)}</a>:null}{perspectiveOf(a.data)&&<small>{publicPerspectiveLabel(perspectiveOf(a.data))}</small>}</span><a href={urlOf(a.id)} aria-label={'Lire : '+a.data.title}>Lire ↗</a></footer>
@@ -67,7 +69,7 @@ const methodHref='/media/institution/notre-methode/';
   </section>})}
  </section>)}
 </section>}
-{collections.length>0&&<section class="cy85-section" aria-labelledby="cy85-recueils"><p class="cy85-kicker">LES PENSÉES AUTOUR DES DÉCISIONS</p><h2 id="cy85-recueils">À méditer</h2><div class="cy85-books">{collections.map(c=><a class="cy85-book" data-cycle-collection={c.id} href={collectionUrl(c.id)}><p class="cy85-kicker">{c.contributors.length>1?'RECUEIL COLLECTIF':'RECUEIL'} · {conversations[c.article.data.cycle]?.[c.article.data.conversation]}</p><strong>{c.title}</strong><p>{c.angleQuestion}</p><footer>{c.entries.length} pensées · {c.contributors.length>1?c.contributors.length+' signatures':c.contributors[0]?.author} ↗</footer></a>)}</div><a class="cy85-link" href="/media/punchlines/#recueils-title">Tous les recueils ↗</a></section>}
+{collections.length>0&&<section class="cy85-section" aria-labelledby="cy85-recueils"><p class="cy85-kicker">LES RECUEILS ISSUS DES PUBLICATIONS DU SECTEUR</p><h2 id="cy85-recueils">À méditer</h2><div class="cy85-books">{collections.map(c=><a class="cy85-book" data-cycle-collection={c.id} href={collectionUrl(c.id)}><p class="cy85-kicker">{c.contributors.length>1?'RECUEIL COLLECTIF':'RECUEIL'} · {conversations[c.article.data.cycle]?.[c.article.data.conversation]}</p><strong>{c.title}</strong><p>{c.angleQuestion}</p><footer>{c.entries.length} pensées · {c.contributors.length>1?c.contributors.length+' signatures':c.contributors[0]?.author} ↗</footer></a>)}</div><a class="cy85-link" href="/media/punchlines/#recueils-title">Tous les recueils ↗</a></section>}
 {perspectives.length>1&&<section class="cy85-section" aria-labelledby="cy85-angles"><p class="cy85-kicker">CHANGER DE POINT DE VUE</p><h2 id="cy85-angles">Les angles morts</h2><div class="cy85-doors">{perspectives.map(p=><a href={'/media/lectures/'+p+'/'}><strong>{publicPerspectiveLabel(p)}</strong><small>Explorer ce regard dans le média ↗</small></a>)}</div></section>}
 {signatures.length>0&&<section class="cy85-section" aria-labelledby="cy85-signatures"><h2 id="cy85-signatures">Les signatures</h2><p>Les personnalités journalistiques fictives qui éclairent ce secteur.</p><div class="cy85-authors">{signatures.map(a=><a href={authorUrl(a)}><span aria-hidden="true">{a.split(' ').map(w=>w[0]).join('')}.</span><strong>{a}</strong><small>{authorStyle[authorSlug(a)].description}</small></a>)}</div></section>}
 {!items.length&&!quotes.length&&<p class="cy85-empty">Découvrez les questions économiques déjà explorées dans le média. <a href="/media/publications/">Toutes les publications ↗</a></p>}
@@ -134,3 +136,5 @@ function filter(){
 contexts.forEach(ctx=>ctx.querySelector('[data-cycle-more]')?.addEventListener('click',()=>{if(expanded.has(ctx))expanded.delete(ctx);else expanded.add(ctx);filter();}));
 format?.addEventListener('change',filter);perspective?.addEventListener('change',filter);filter();
 </script></body></html>
+
+<style is:global>html body main.cy85 .cy85-topic{border:0;border-top:2px solid #20211f;padding:0;margin:24px 0}.cy85-topic-head{background:#fff;margin:0;padding:16px 0;border-bottom:1px solid #deded9}.cy85-context{padding:16px 0}.cy85-context .v9-context-copy{max-width:740px;font:400 16px/1.5 'IBM Plex Sans',Arial,sans-serif;color:#565952;margin:6px 0 12px}.cy85-context .v9-context-link{display:inline-block;margin:0 0 16px;color:#386458!important;font-weight:600}.cy85-grid{gap:12px}.cy85-card{border-radius:0}.cy85-book{border-radius:0}.cy85-topic-meta{font-size:13px}</style>
