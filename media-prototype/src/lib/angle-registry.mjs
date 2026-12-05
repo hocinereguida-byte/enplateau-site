@@ -38,10 +38,34 @@ export function validateAngleRegistry(registry,articles){
  }
  return errors;
 }
+// Concordance de la paire explicite, sans inférence par proximité.
+// La façade historique reçoit des articles déjà admis ; le visa relationnel
+// détaillé V9.0 relève de history-decryptage-relations.mjs.
+export function exactComplementaryPair(angle,story,deep){
+ return Boolean(angle?.statut==='valide'&&typeof angle.id==='string'&&angle.id.trim()&&
+  typeof angle.question_editoriale==='string'&&angle.question_editoriale.trim()&&
+  typeof angle.reference_validation==='string'&&angle.reference_validation.trim()&&
+  angle.articles&&Object.keys(angle.articles).length===2&&
+  story?.id&&deep?.id&&story.id!==deep.id&&angle.articles.terrain===story.id&&
+  angle.articles.approfondissement===deep.id&&local.has(angle.traitement_local)&&
+  story.data&&deep.data&&formatOf(story.data)===angle.traitement_local&&
+  formatOf(deep.data)==='grand-entretien-approfondi'&&
+  keys.every(k=>typeof angle[k]==='string'&&angle[k].trim()&&story.data[k]===angle[k]&&deep.data[k]===angle[k]));
+}
 export function complementaryArticle(registry,article,visibleArticles){
- const angle=registry.angles.find(a=>a.statut==='valide'&&Object.values(a.articles??{}).includes(article.id));
- if(!angle)return null;
- const id=angle.articles.terrain===article.id?angle.articles.approfondissement:angle.articles.terrain;
- const other=visibleArticles.find(a=>a.id===id);
- return other&&other.id!==article.id?{angle,article:other}:null;
+ if(!article?.id||!Array.isArray(registry?.angles)||!Array.isArray(registry?.rattachements_a_valider)||!Array.isArray(visibleArticles))return null;
+ const containing=id=>registry.angles.filter(a=>Object.values(a.articles??{}).includes(id));
+ const matches=containing(article.id);
+ if(matches.length!==1)return null;
+ const angle=matches[0];
+ const storyId=angle.articles?.terrain,deepId=angle.articles?.approfondissement;
+ if(!storyId||!deepId||storyId===deepId)return null;
+ if(registry.angles.filter(a=>a.id===angle.id).length!==1||
+    containing(storyId).length!==1||containing(deepId).length!==1||
+    registry.rattachements_a_valider.some(p=>p.article_id===storyId||p.article_id===deepId))return null;
+ const stories=visibleArticles.filter(a=>a.id===storyId),deeps=visibleArticles.filter(a=>a.id===deepId);
+ if(stories.length!==1||deeps.length!==1)return null;
+ const story=article.id===storyId?article:stories[0],deep=article.id===deepId?article:deeps[0];
+ if(!exactComplementaryPair(angle,story,deep)||!exactComplementaryPair(angle,stories[0],deeps[0]))return null;
+ return {angle,article:article.id===storyId?deeps[0]:stories[0]};
 }
