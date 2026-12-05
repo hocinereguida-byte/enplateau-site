@@ -1,20 +1,48 @@
 ---
 import { publicPerspectives, readings, cycleCatalogue, cycleFamilies, publicCycleLabel, publicFamilyLabel, publicCycleScope, publicCycleTechnicalLabel } from '../lib/editorial';
 import MobileMenuV82 from './MobileMenuV82.astro';
+import { publicIdentity } from '../lib/public-identity';
 const {active=''}=Astro.props;
 const groupedCycles=cycleFamilies.map(f=>({label:publicFamilyLabel(f.id),technical:f.label,items:f.codes.map(code=>cycleCatalogue.find(c=>c.code===code)).filter(Boolean)}));
 ---
 <header class="press-header" id="press-site-header">
- <div class="press-utility"><span>L’INTELLIGENCE DERRIÈRE LES DÉCISIONS</span><div><a href="/media/institution/qui-sommes-nous/">Le média</a><a href="/media/newsletter/">Newsletter</a><a href="/media/proposer-un-eclairage/">Contribuer</a></div></div>
- <div class="press-masthead"><a class="press-logo" href="/media/" aria-label="Scènes d’Arbitrage, accueil"><span class="press-wordmark" aria-hidden="true">Scènes d’Arbitrage</span></a><p>La fiction pour explorer. L’analyse pour comprendre.</p></div>
+ <div class="press-utility"><span>{publicIdentity.tagline}</span><div><a href="/media/institution/qui-sommes-nous/">Le média</a><a href="/media/newsletter/">Newsletter</a><a href="/media/proposer-un-eclairage/">Contribuer</a></div></div>
+ <div class="press-masthead"><a class="press-logo" href="/media/" aria-label={`${publicIdentity.brand}, accueil`}><span class="press-wordmark" aria-hidden="true">{publicIdentity.brand}</span></a><p>{publicIdentity.baseline}</p></div>
  <div class="press-mobile-bar"><a class="press-mobile-brand" href="/media/" aria-label="Scènes d’Arbitrage — accueil"><span class="press-wordmark press-wordmark-mobile" aria-hidden="true">Scènes d’Arbitrage</span></a><div class="press-mobile-actions"><a class="press-mobile-search" href="/media/recherche/" aria-label="Rechercher dans le média"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 6 6"/></svg></a><button class="press-menu-toggle" type="button" aria-controls="ux82-menu" aria-haspopup="dialog" aria-expanded="false"><span class="press-toggle-icon" aria-hidden="true">☰</span><span class="press-toggle-label">Menu</span></button></div></div>
  <nav class="press-nav" id="press-main-navigation" aria-label="Navigation principale">
-  <a class="press-home-link" href="/media/" aria-current={active==='accueil'?'page':undefined}>À la une</a>
-  <details class="press-dropdown"><summary>Là où ça se joue <span aria-hidden="true">⌄</span></summary><div class="press-dropdown-content press-cycle-dropdown"><strong>Six grands univers · vingt rubriques</strong><div class="press-cycle-groups">{groupedCycles.map(f=><details class="press-cycle-family"><summary><span class="press-family-title">{f.label}<small class="press-family-technical">{f.technical}</small></span><span aria-hidden="true">›</span></summary><div>{f.items.map(item=><a href={`/media/cycles/${item.code}/`}><span class="press-editorial-cycle-name">{publicCycleLabel(item.code)}</span><small class="press-editorial-cycle-scope">{publicCycleTechnicalLabel(item.code)}</small><small class="press-editorial-cycle-scope">{publicCycleScope(item.code)}</small></a>)}</div></details>)}</div><a class="press-dropdown-more" href="/media/cycles/">Explorer les vingt rubriques</a></div></details>
-  <a class="press-home-link" href="/media/conversations/">Les sujets qui fâchent</a>
-  <details class="press-dropdown"><summary>Les angles morts <span aria-hidden="true">⌄</span></summary><div class="press-dropdown-content"><strong>Huit points de vue sur les décisions</strong>{Object.entries(publicPerspectives).map(([code,entry])=><a class="press-perspective-link" href={`/media/lectures/${code}/`}><span class="press-editorial-cycle-name">{entry.label}</span><small class="press-editorial-cycle-scope">{readings[code]}</small></a>)}<a class="press-dropdown-more" href="/media/lectures/">Tous les angles morts</a></div></details>
-  <details class="press-dropdown"><summary>Les formats <span aria-hidden="true">⌄</span></summary><div class="press-dropdown-content"><strong>Satire & analyse</strong><a href="/media/scenes/#sur-le-terrain"><span class="press-editorial-cycle-name">Reportages</span><small class="press-editorial-cycle-scope">Reportages fictifs et satiriques</small></a><a href="/media/scenes/#petit-entretien"><span class="press-editorial-cycle-name">Interviews</span><small class="press-editorial-cycle-scope">Entretiens fictifs avec des décideurs</small></a><a href="/media/scenes/#grand-entretien-approfondi"><span class="press-editorial-cycle-name">Décryptages</span><small class="press-editorial-cycle-scope">Grands entretiens fictifs d’expertise</small></a><a href="/media/regards-croises/"><span class="press-editorial-cycle-name">Le fond du problème</span><small class="press-editorial-cycle-scope">Regards croisés · Analyses journalistiques</small></a><a href="/media/punchlines/"><span class="press-editorial-cycle-name">Punchlines</span><small class="press-editorial-cycle-scope">Pensées signées</small></a><a href="/media/punchlines/#recueils-title"><span class="press-editorial-cycle-name">Les recueils</span><small class="press-editorial-cycle-scope">Explorer les aphorismes par thème</small></a><a class="press-dropdown-more" href="/media/publications/">Toutes les publications</a></div></details>
-  <a class="press-home-link" href="/media/institution/qui-sommes-nous/">Le média</a>
+  <details class="press-dropdown"><summary>Découvrir <span aria-hidden="true">⌄</span></summary>
+   <div class="press-dropdown-content v9-desktop-panel">
+    <a href="/media/" aria-current={active==='accueil'?'page':undefined}><span class="press-editorial-cycle-name">À la une</span></a>
+    <a href="/media/punchlines/"><span class="press-editorial-cycle-name">Les pensées</span><small class="press-editorial-cycle-scope">Pensées signées</small></a>
+    <a href="/media/punchlines/#recueils-title"><span class="press-editorial-cycle-name">Les recueils</span></a>
+    <strong class="v9-nav-group">Les histoires</strong>
+    <a href="/media/scenes/#sur-le-terrain"><span class="press-editorial-cycle-name">Reportages</span><small class="press-editorial-cycle-scope">Reportages fictifs et satiriques</small></a><a href="/media/scenes/#petit-entretien"><span class="press-editorial-cycle-name">Interviews</span><small class="press-editorial-cycle-scope">Entretiens fictifs avec des décideurs</small></a>
+    <a href="/media/scenes/#grand-entretien-approfondi"><span class="press-editorial-cycle-name">Décryptages</span><small class="press-editorial-cycle-scope">Grands entretiens fictifs d’expertise</small></a>
+    <a href="/media/regards-croises/"><span class="press-editorial-cycle-name">Le fond du problème</span><small class="press-editorial-cycle-scope">Regards croisés · Analyses journalistiques</small></a>
+    <a class="press-dropdown-more" href="/media/publications/">Toutes les publications</a>
+   </div>
+  </details>
+  <details class="press-dropdown"><summary>Explorer <span aria-hidden="true">⌄</span></summary>
+   <div class="press-dropdown-content press-cycle-dropdown v9-desktop-panel">
+    <a href="/media/conversations/"><span class="press-editorial-cycle-name">Les sujets qui fâchent</span></a>
+    <strong class="v9-nav-group">Là où ça se joue — Six univers, vingt secteurs</strong>
+    <div class="press-cycle-groups">{groupedCycles.map(f=><details class="press-cycle-family"><summary><span class="press-family-title">{f.label}<small class="press-family-technical">{f.technical}</small></span><span aria-hidden="true">›</span></summary><div>{f.items.map(item=><a href={`/media/cycles/${item.code}/`}><span class="press-editorial-cycle-name">{publicCycleLabel(item.code)}</span><small class="press-editorial-cycle-scope">{publicCycleTechnicalLabel(item.code)}</small><small class="press-editorial-cycle-scope">{publicCycleScope(item.code)}</small></a>)}</div></details>)}</div><a class="press-dropdown-more" href="/media/cycles/">Explorer les vingt rubriques</a>
+    <strong class="v9-nav-group">Les angles morts — Huit perspectives</strong>
+    <div class="v9-perspectives">{Object.entries(publicPerspectives).map(([code,entry])=><a class="press-perspective-link" href={`/media/lectures/${code}/`}><span class="press-editorial-cycle-name">{entry.label}</span><small class="press-editorial-cycle-scope">{readings[code]}</small></a>)}<a class="press-dropdown-more" href="/media/lectures/">Tous les angles morts</a></div>
+   </div>
+  </details>
+  <details class="press-dropdown"><summary>Rencontrer <span aria-hidden="true">⌄</span></summary>
+   <div class="press-dropdown-content v9-desktop-panel v9-meet-panel">
+    <a href="/media/auteurs/"><span class="press-editorial-cycle-name">Les signatures</span></a>
+    <a href="/media/institution/qui-sommes-nous/"><span class="press-editorial-cycle-name">Le média</span></a>
+    <a href="/media/institution/ligne-editoriale/"><span class="press-editorial-cycle-name">Notre démarche éditoriale</span></a>
+    <a href="/media/institution/notre-methode/"><span class="press-editorial-cycle-name">Notre méthode</span></a>
+    <strong class="v9-nav-group">Échanger</strong>
+    <a href="/media/newsletter/">Newsletter</a>
+    <a href="/media/proposer-un-eclairage/">Contribuer</a>
+    <a href="/media/contact/">Contact</a>
+   </div>
+  </details>
   <a class="press-search" href="/media/recherche/" aria-label="Rechercher dans le média"><span aria-hidden="true">⌕</span> Rechercher</a>
  </nav>
 </header>
@@ -211,6 +239,24 @@ html body .sda-taxonomy-inline-link{display:inline-flex;flex-direction:column;al
  html.ux82-menu-open #press-site-header{transform:none!important}
 }
 @media(prefers-reduced-motion:reduce){#press-site-header.press-header{transition:none!important}}
+
+/* V9.0 — paquet 1B : navigation ordinateur uniquement. */
+@media(min-width:761px){
+ #press-site-header .press-nav>.press-dropdown>summary,#press-site-header .press-nav>.press-search{min-height:44px}
+ #press-site-header .v9-desktop-panel{box-sizing:border-box;max-height:min(70vh,620px);max-height:min(70dvh,620px);overflow-y:auto;overscroll-behavior:contain}
+ #press-site-header .v9-desktop-panel:not(.press-cycle-dropdown){width:min(300px,calc(100vw - 32px));min-width:0}
+ #press-site-header .v9-meet-panel{left:auto;right:0}
+ #press-site-header .v9-nav-group{display:block;margin:12px 0 4px;padding-top:10px;border-top:1px solid currentColor;font-size:11px;letter-spacing:.04em}
+ #press-site-header .v9-perspectives{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px}
+ #press-site-header .v9-perspectives>.press-dropdown-more{grid-column:1/-1}
+ #press-site-header .press-nav summary:focus-visible,#press-site-header .press-nav a:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+ #press-site-header .press-nav a[aria-current=page]{text-decoration:underline}
+ #press-site-header .press-masthead p{letter-spacing:0!important}
+}
+@media(min-width:761px) and (max-width:1150px){
+ #press-site-header .press-masthead{flex-direction:column;align-items:flex-start;justify-content:center;gap:3px}
+ #press-site-header .press-masthead p{display:block!important;max-width:100%;font-size:10px!important;line-height:1.35!important}
+}
 </style>
 <script>
 const header=document.querySelector<HTMLElement>('#press-site-header');
@@ -236,5 +282,10 @@ header?.addEventListener('focusin',()=>header.classList.remove('ux82-retracted')
 const sections=[...nav?.querySelectorAll<HTMLDetailsElement>(':scope > details')??[]];
 sections.forEach(section=>section.addEventListener('toggle',()=>{if(section.open)sections.forEach(other=>{if(other!==section)other.open=false;});}));
 document.addEventListener('click',event=>{if(!(event.target as Element).closest('.press-nav'))sections.forEach(d=>d.open=false);});
-window.addEventListener('keydown',event=>{if(event.key==='Escape')sections.forEach(d=>d.open=false);});
+window.addEventListener('keydown',event=>{
+ if(event.key!=='Escape')return;
+ const open=sections.find(d=>d.open);
+ sections.forEach(d=>d.open=false);
+ if(!mobile.matches&&open?.contains(document.activeElement)){open.querySelector('summary')?.focus();event.preventDefault();}
+});
 </script>
