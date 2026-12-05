@@ -1,0 +1,62 @@
+name: Synchronisation éditoriale UX V7 - recette sans publication
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: sync-preprod-ux-v7-rehearsal
+  cancel-in-progress: false
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Préparer une projection des seules données éditoriales
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin refs/heads/prototype-pages-cms:refs/remotes/origin/prototype-pages-cms refs/heads/ux-v7:refs/remotes/origin/ux-v7
+          source=origin/prototype-pages-cms
+          target=origin/ux-v7
+          git switch --detach "$target"
+          # Liste fermée de données et actifs éditoriaux existants.
+          # Les fichiers TS/JS, composants, CSS, gabarits, tests, configuration
+          # et CMS ne sont jamais copiés implicitement.
+          paths=(content/articles/ content/programmation/angles.json content/rubriques/conversations.json content/rubriques/illustrations.json media-prototype/editorial-locks.json images/articles/ images/conversations/ images/cycles/ images/genres/ images/perspectives/ media-prototype/public/images/)
+          # Ne pas admettre les Punchlines par ce workflow candidat.
+          # Les futurs fichiers de Punchlines exigent leur propre visa de confidentialité.
+          git restore --source="$source" --staged --worktree -- "${paths[@]}"
+          git diff --cached --name-only -z > /tmp/ux7-delta
+          python3 - <<'PY'
+          from pathlib import Path
+          prefixes = ("content/articles/", "images/articles/", "images/conversations/", "images/cycles/", "images/genres/", "images/perspectives/", "media-prototype/public/images/")
+          files = {"content/programmation/angles.json", "content/rubriques/conversations.json", "content/rubriques/illustrations.json", "media-prototype/editorial-locks.json"}
+          images = {".png", ".jpg", ".jpeg", ".webp", ".avif", ".gif"}
+          for raw in Path("/tmp/ux7-delta").read_bytes().split(b"\0"):
+              if not raw:
+                  continue
+              p = raw.decode("utf-8")
+              valid = p in files or (p.startswith("content/articles/") and p.endswith(".md")) or (p.startswith(prefixes[1:]) and Path(p).suffix.lower() in images)
+              if not valid:
+                  raise SystemExit("Fichier hors contrat de synchronisation : " + p)
+          PY
+          git diff --cached --stat
+          git diff --exit-code "$source" -- "${paths[@]}"
+          echo "Projection candidate : aucune fusion, aucun push."
+      - name: Compiler et vérifier les données et le rendu
+        working-directory: media-prototype
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
+          node scripts/check-preview.mjs
+      - name: Résultat de la recette
+        run: |
+          echo "Recette uniquement ; aucune mise à jour des références Git."
+          echo "Une évolution des registres éditoriaux intégrés au code doit être traitée par une adaptation explicite, jamais par copie automatique."
