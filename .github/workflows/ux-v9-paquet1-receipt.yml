@@ -1,0 +1,42 @@
+name: V9.0 - recette isolée du paquet 1
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Compilation et contrôles historiques
+        run: npm run build
+      - name: Recette statique complémentaire
+        if: ${{ !cancelled() && hashFiles('media-prototype/dist/media/index.html') != '' }}
+        run: |
+          node scripts/check-preview.mjs
+          node scripts/check-ux-v7-visual.mjs
+          node scripts/check-home-v8.mjs
+      - name: Installation de Chromium
+        if: ${{ !cancelled() && hashFiles('media-prototype/dist/media/index.html') != '' }}
+        run: |
+          npm install --no-save --package-lock=false --no-audit --no-fund playwright
+          npx playwright install chromium --with-deps
+      - name: Recette V9.0 sur cinq largeurs
+        if: ${{ !cancelled() && hashFiles('media-prototype/dist/media/index.html') != '' }}
+        run: node scripts/check-v9-paquet1-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v9-paquet1-receipt
+          path: media-prototype/recette-v9/
+          if-no-files-found: warn
+          retention-days: 7
