@@ -1,0 +1,25 @@
+name: V9.0 - paquet 3G.2a éligibilité commune
+on:
+  push:
+    branches: [ux-v9-paquet-1a-identite-publique]
+    paths:
+      - 'media-prototype/src/lib/content-eligibility.mjs'
+      - 'media-prototype/scripts/check-content-eligibility.mjs'
+      - '.github/workflows/ux-v9-paquet3g2a-eligibility.yml'
+permissions:
+  contents: read
+jobs:
+  eligibility:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Tests ciblés 3G.2a et non-régression 2E
+        run: node --test scripts/check-content-eligibility.mjs scripts/check-subject-selection.mjs
