@@ -1,3 +1,4 @@
+import {interviewAdmissions} from './editorial-admissions.mjs';
 import {admissionCounts,admissionMob} from './corpus-admission.mjs';
 // V9.0 — 3G.2b : catalogue d'identités typées, sans sélection propriétaire,
 // création de relations, résolution de destinations actives ou exposition publique.
@@ -131,7 +132,9 @@ export function createHistoricalEditorialCatalogue(config){
  const collections=createHistoricalCollectionRegistry(config);
  const x=createEditorialCatalogue({...config,collections,corpusUsage:config.corpus.usage});
  const counts=admissionCounts(config.corpus);
- const expected={article:counts.articles,subject:25,thought:counts.thoughts,collection:counts.collections,cycle:20,perspective:8,angle:counts.angles};
+ const standalone=interviewAdmissions.filter(a=>a.collectionPolicy==='none'&&config.articles.some(x=>x.id===a.path.slice(0,-3)));
+ for(const a of standalone){check(config.angles.angles.some(x=>x.id===a.angleId&&x.articles.terrain===a.path.slice(0,-3)),'Angle de l’article seul absent');check(!collections.fromLegacyArticle(a.path.slice(0,-3)),'Recueil non autorisé');}
+ const expected={article:counts.articles+standalone.length,subject:25,thought:counts.thoughts,collection:counts.collections,cycle:20,perspective:8,angle:counts.angles+standalone.length};
  for(const [kind,count] of Object.entries(expected))check(x.all(kind).length===count,'couverture historique divergente : '+kind);
  return x;
 }
