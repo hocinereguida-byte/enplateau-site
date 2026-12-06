@@ -14,7 +14,7 @@ export function validateAdmissions(entries, protectedPreview=false){
   assert(/^[0-9a-f]{8}$/.test(a.publicFingerprint)&&/^[0-9a-f]{8}$/.test(a.homeFingerprint),'Empreinte de lecture invalide');
   assert(/^\d{4}-\d{2}-\d{2}$/.test(a.date)&&!Number.isNaN(Date.parse(a.date)),'Date d’admission invalide');
   assert(/^[A-Za-z0-9_-]+$/.test(a.driveId)&&/^https:\/\/docs\.google\.com\/document\/d\/[A-Za-z0-9_-]+\//.test(a.visaUrl),'Source ou visa invalide');
-  assert(a.format==='petit-entretien'?a.sourceSignature==='Par '+a.author&&typeof a.sourceFormat==='string'&&a.sourceFormat.startsWith('INTERVIEW — '):a.sourceSignaturePosition==='end'?a.sourceSignature===a.author:a.sourceSignature===a.author+' — Les Grands Entretiens','Signature source invalide');
+  assert(a.format==='petit-entretien'?a.sourceSignature==='Par '+a.author&&typeof a.sourceFormat==='string'&&(a.sourceFormat.startsWith('INTERVIEW — ')||a.sourceFormat==='Interview | Santé | Droit & régulation'):a.sourceSignaturePosition==='end'?a.sourceSignature===a.author:a.sourceSignature===a.author+' — Les Grands Entretiens','Signature source invalide');
   assert(a.format===undefined||a.format==='petit-entretien','Format admission invalide');
   for(const k of ['paragraphs','headings','references'])assert(Number.isInteger(a[k])&&a[k]>0,'Structure admission invalide : '+k);
   assert(a.paragraphs>a.headings+4,'Structure du corps invalide');

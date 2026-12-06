@@ -1270,6 +1270,28 @@
             "published": true,
             "autorisation_publication": "preproduction_uniquement"
           }
+        },
+        {
+          "article_id": "sante/san-c5-u1-dro-01-etienne-petimplon",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 5
+          },
+          "angle_id_valide": "SAN-C5-U1-DRO-01",
+          "reference_validation_angle": "https://docs.google.com/document/d/10OKuVHKGQjHTJpcQdnLOX-N11lXs4-oJqUxETJmHpPs/edit",
+          "source_admission": "https://docs.google.com/document/d/1CxWwKAetek7x31ysn8A-q8hZyXexrKSj_jSUZkGzncA/edit",
+          "document": {
+            "fichier": "content/articles/sante/san-c5-u1-dro-01-etienne-petimplon.md",
+            "blob_git": "096b4c4151fa52ac35696e979ed33cfef6c76b3a",
+            "source_document_url": "https://docs.google.com/document/d/1-9D1kBNDE2M0zsO9vzLJRlVsh-OC2oU8gVodInYQZHg/edit",
+            "source_document_version": "V1.3",
+            "validation_document_url": "https://docs.google.com/document/d/10OKuVHKGQjHTJpcQdnLOX-N11lXs4-oJqUxETJmHpPs/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
         }
       ],
       "cloture": {

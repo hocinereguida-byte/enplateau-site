@@ -64,6 +64,16 @@ jobs:
               grep -Fq '18 pensées · 6 signatures' "$collection"
               rm -f "$collection"
               echo "OK Décryptage V1.3 et recueil de 18 pensées sur ux-v7"
+              petimplon=$(mktemp)
+              curl -fsS --max-time 15 "$PREVIEW_URL/media/articles/sante/san-c5-u1-dro-01-etienne-petimplon/?check=$EXPECTED_SHA" -o "$petimplon"
+              grep -Fq 'Étienne Petimplon' "$petimplon"
+              grep -Fq 'name="robots" content="noindex,nofollow"' "$petimplon"
+              [[ $(grep -o 'data-explicit-turn="' "$petimplon" | wc -l) -eq 67 ]]
+              grep -Fq 'Repères documentaires' "$petimplon"
+              ! grep -Fq 'Note interne — hors publication' "$petimplon"
+              ! grep -Fq '/media/punchlines/recueils/sante/san-c5-u1-dro-01-etienne-petimplon/' "$petimplon"
+              rm -f "$petimplon"
+              echo "OK Interview Petimplon V1.3 — $PREVIEW_URL/media/articles/sante/san-c5-u1-dro-01-etienne-petimplon/"
               reference=$(curl -fsS --max-time 10 "$REFERENCE_URL/deployment.json?check=$EXPECTED_SHA")
               ref_sha=$(printf '%s' "$reference" | jq -r '.commit // empty')
               ref_branch=$(printf '%s' "$reference" | jq -r '.branch // empty')

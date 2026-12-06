@@ -41,6 +41,22 @@ try{
   for(const path of ['/media/cycles/mobilites/','/media/cycles/mobilites/conversations/C2/','/media/cycles/mobilites/contextes/C2-U3/','/media/lectures/technologie-innovation/','/media/auteurs/oscar-sansfroid/']){
    await open(path);assert(await page.locator('a[href="'+article+'"]').count()>0,'Article absent '+path);
   }
+  const pet='/media/articles/sante/san-c5-u1-dro-01-etienne-petimplon/';
+  await open(pet);
+  assert.equal(await page.locator('h1').innerText(),"Vous êtes sûr que quelqu'un s'en occupe ?");
+  assert.equal(await page.locator('article [data-explicit-turn]').count(),67);
+  assert.equal(await page.locator('article h2').count(),6);
+  for(const [name,n] of Object.entries({"Lola Genzed":24,"Étienne Petimplon":34,"Nadia Angaj":4,"Julien Fricomlère":1,"Nicolas Planningue":4}))assert.equal(await page.locator('article [data-explicit-speaker="'+name+'"]').count(),n);
+  assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),publicBase+pet);
+  assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'),'noindex,nofollow');
+  const petRefs=page.locator('section[aria-labelledby="pe-sources"] details');
+  await petRefs.locator('summary').click();
+  assert.equal(await petRefs.locator('a').count(),7);
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Repères documentaires débordants');
+  assert.equal(await page.locator('a[href="/media/punchlines/recueils/sante/san-c5-u1-dro-01-etienne-petimplon/"]').count(),0);
+  assert(!(await page.locator('main').innerText()).includes('Note interne — hors publication'));
+  for(const p of ['/media/cycles/sante/','/media/cycles/sante/conversations/C5/','/media/cycles/sante/contextes/C5-U1/','/media/lectures/droit-regulation/','/media/auteurs/lola-genzed/']){await open(p);assert(await page.locator('a[href="'+pet+'"]').count()>0,'Interview absente '+p);}
+  console.log('SAN DRO : '+width+' px — cinq voix, 67 répliques, 6 H2, 7 liens, parcours et absence de recueil vérifiés.');
   assert.deepEqual(errors,[],'Erreurs navigateur '+width);
   console.log('MOB : '+width+' px — accueil 5.2, article, 490 prises de parole, 224 continuations, 18 H2, bibliographie, recueil et parcours conformes.');
   await page.close();

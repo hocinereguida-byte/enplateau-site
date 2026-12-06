@@ -138,6 +138,35 @@ export const interviewAdmissions = [
     "references": 2,
     "previewExposure": "public_non_indexee",
     "previewExposureAuthorization": "GO direction du 6 décembre 2026 — figeage et admission sur ux-v7 uniquement, préproduction non indexée ; réserves A7 maintenues."
-  }
+  },
+{
+  "path": "sante/san-c5-u1-dro-01-etienne-petimplon.md",
+  "code": "SAN-C5-U1-DRO-01",
+  "cycle": "sante",
+  "conversation": "C5",
+  "context": "C5-U1",
+  "unit": "SAN-C5-U1",
+  "perspective": "droit-regulation",
+  "version": "V1.3",
+  "driveId": "1-9D1kBNDE2M0zsO9vzLJRlVsh-OC2oU8gVodInYQZHg",
+  "visaUrl": "https://docs.google.com/document/d/10OKuVHKGQjHTJpcQdnLOX-N11lXs4-oJqUxETJmHpPs/edit",
+  "angleId": "SAN-C5-U1-DRO-01",
+  "question": "Clarifier la responsabilité entre établissements et intervenants",
+  "author": "Lola Genzed",
+  "sourceSignature": "Par Lola Genzed",
+  "sourceFormat": "Interview | Santé | Droit & régulation",
+  "format": "petit-entretien",
+  "collectionPolicy": "none",
+  "date": "2026-12-06",
+  "bodySha256": "440bcfa3b24a572181ed4c344595faf312ebe68edfe3c32d4914e323205a9899",
+  "metadataSha256": "c7b1e5f87547c33ef6bf0eae5bb2a18ee32ec36223264b13f21998833fa17764",
+  "publicFingerprint": "a13994d4",
+  "homeFingerprint": "c7b4824f",
+  "paragraphs": 145,
+  "headings": 6,
+  "references": 7,
+  "previewExposure": "public_non_indexee",
+  "previewExposureAuthorization": "GO direction du 6 décembre 2026 — admission sur ux-v7 exclusivement, article seul ; réserves A7 maintenues."
+}
 ];
 export const allEditorialAdmissions = [...grandInterviewAdmissions,...interviewAdmissions];

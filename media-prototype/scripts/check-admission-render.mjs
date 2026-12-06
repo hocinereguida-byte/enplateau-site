@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {parse} from 'yaml';
 import {admissions} from './admissions.mjs';
 import {reviewedGrandInterviewDialogues} from '../src/lib/grand-interview-dialogue.mjs';
+import {petimplonSpeakers,petimplonDocumentaryIntro} from '../src/lib/petimplon-lola-v13.mjs';
 import {frozenBibliographies} from '../src/lib/frozen-bibliographies.mjs';
 
 const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&nbsp;/g,'\u00a0').replace(/&amp;/g,'&');
@@ -23,14 +24,24 @@ for(const a of admissions){
   assert(html.includes('Fiction satirique · Interview'));
   assert(html.includes('data-editorial-format="petit-entretien"'));
   assert.equal(decode(html).split(d.source_notice).length-1,1,'Notice dupliquée ou absente');
-  assert.equal([...story.matchAll(/data-explicit-turn="/g)].length,255,'Répliques');
+  if(a.collectionPolicy==='none'){
+   const actualTurns=[...story.matchAll(/data-explicit-turn="(\d+)" data-explicit-speaker="([^"]+)"/g)].map(m=>[Number(m[1]),decode(m[2])]);
+   assert.deepEqual(actualTurns,Object.entries(petimplonSpeakers).map(([i,n])=>[Number(i),n]),'Attributions E07.6');
+   assert.equal(actualTurns.length,67);
+   assert(html.includes('Repères documentaires')&&decode(html).includes(petimplonDocumentaryIntro));
+   assert(!decode(html).includes('Note interne — hors publication'));
+   assert(!html.includes('/media/punchlines/recueils/'+id+'/'),'Recueil non autorisé');
+   assert(!html.includes('data-thought-source="'+id+'"'),'Pensée non autorisée');
+  }else{
+   assert.equal([...story.matchAll(/data-explicit-turn="/g)].length,255,'Répliques');
   assert.equal([...story.matchAll(/data-explicit-speaker="Emma"/g)].length,128,'Emma');
   assert.equal([...story.matchAll(/data-explicit-speaker="Armand"/g)].length,127,'Armand');
+  }
   assert.equal([...story.matchAll(/<h2\b/g)].length,a.headings);
   assert(html.includes('name="robots" content="noindex,nofollow"'));
   for(const r of d.references_documentaires)assert(decode(html).includes(r.url),'Référence publique absente');
-  for(const route of ['media/publications/index.html','media/cycles/'+a.cycle+'/index.html','media/cycles/'+a.cycle+'/conversations/'+a.conversation+'/index.html','media/cycles/'+a.cycle+'/contextes/'+a.context+'/index.html','media/lectures/'+a.perspective+'/index.html','media/auteurs/emma-santhune/index.html'])assert(fs.readFileSync('dist/'+route,'utf8').includes(href),'Navigation absente : '+route);
-  console.log('Interview admise : '+id+', 298 paragraphes, 255 répliques, références et navigation vérifiées.');
+  for(const route of ['media/publications/index.html','media/cycles/'+a.cycle+'/index.html','media/cycles/'+a.cycle+'/conversations/'+a.conversation+'/index.html','media/cycles/'+a.cycle+'/contextes/'+a.context+'/index.html','media/lectures/'+a.perspective+'/index.html','media/auteurs/'+(a.author==='Lola Genzed'?'lola-genzed':'emma-santhune')+'/index.html'])assert(fs.readFileSync('dist/'+route,'utf8').includes(href),'Navigation absente : '+route);
+  console.log('Interview admise : '+id+', '+(a.paragraphs-5)+' paragraphes, '+[...story.matchAll(/data-explicit-turn="/g)].length+' répliques, références et navigation vérifiées.');
   continue;
  }
  const reviewed=reviewedGrandInterviewDialogues[id];

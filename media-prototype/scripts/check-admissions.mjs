@@ -7,7 +7,7 @@ import {frozenBibliographies} from '../src/lib/frozen-bibliographies.mjs';
 
 const fnv=s=>{let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;return h.toString(16).padStart(8,'0')};
 const registry=JSON.parse(fs.readFileSync('../content/programmation/angles.json','utf8'));
-const blocked=/ANNEXE INTERNE|FICHE DE CLASSEMENT CMS — HORS TEXTE PUBLIC|REGISTRE ÉDITORIAL INTERNE — HORS PUBLICATION/;
+const blocked=/ANNEXE INTERNE|FICHE DE CLASSEMENT CMS — HORS TEXTE PUBLIC|REGISTRE ÉDITORIAL INTERNE — HORS PUBLICATION|Note interne — hors publication/;
 for(const a of admissions){
  const source=fs.readFileSync('../content/articles/'+a.path,'utf8').replace(/\r\n/g,'\n');
  assert(!blocked.test(source),'Annexe interne importée : '+a.code);
