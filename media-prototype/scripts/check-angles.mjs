@@ -11,7 +11,7 @@ const read=(dir,prefix='')=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>
 const articles=read(root);
 assert.deepEqual(validateAngleRegistry(registry,articles),[]);
 const counts=Object.fromEntries(Object.keys(formatLabels).map(k=>[k,articles.filter(a=>formatOf(a.data)===k).length]));
-assert.deepEqual(counts,{'sur-le-terrain':15,'petit-entretien':15,'grand-entretien-approfondi':admissions.length,'regard-croise':2});
+assert.deepEqual(counts,{'sur-le-terrain':15,'petit-entretien':15+admissions.filter(a=>a.format==='petit-entretien').length,'grand-entretien-approfondi':admissions.filter(a=>a.format!=='petit-entretien').length,'regard-croise':2});
 assert.equal(normalizeFormatFilter('grand-entretien'),'petit-entretien');
 assert.equal(normalizeFormatFilter('chronique'),'sur-le-terrain');
 const data={cycle:'industrie',conversation:'C1',contexte:'CST',unite_programmation:'U',perspective_principale:'finance-investissement',signature_auteur:'Lola Genzed'};

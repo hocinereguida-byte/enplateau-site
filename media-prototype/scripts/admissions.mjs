@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {grandInterviewAdmissions} from '../src/lib/editorial-admissions.mjs';
+import {allEditorialAdmissions} from '../src/lib/editorial-admissions.mjs';
 
 export function validateAdmissions(entries, protectedPreview=false){
  assert(Array.isArray(entries)&&entries.length<=15,'Registre E07.2 invalide ou quota dépassé');
@@ -14,7 +14,8 @@ export function validateAdmissions(entries, protectedPreview=false){
   assert(/^[0-9a-f]{8}$/.test(a.publicFingerprint)&&/^[0-9a-f]{8}$/.test(a.homeFingerprint),'Empreinte de lecture invalide');
   assert(/^\d{4}-\d{2}-\d{2}$/.test(a.date)&&!Number.isNaN(Date.parse(a.date)),'Date d’admission invalide');
   assert(/^[A-Za-z0-9_-]+$/.test(a.driveId)&&/^https:\/\/docs\.google\.com\/document\/d\/[A-Za-z0-9_-]+\//.test(a.visaUrl),'Source ou visa invalide');
-  assert(a.sourceSignaturePosition==='end'?a.sourceSignature===a.author:a.sourceSignature===a.author+' — Les Grands Entretiens','Signature source invalide');
+  assert(a.format==='petit-entretien'?a.sourceSignature==='Par '+a.author&&typeof a.sourceFormat==='string'&&a.sourceFormat.startsWith('INTERVIEW — '):a.sourceSignaturePosition==='end'?a.sourceSignature===a.author:a.sourceSignature===a.author+' — Les Grands Entretiens','Signature source invalide');
+  assert(a.format===undefined||a.format==='petit-entretien','Format admission invalide');
   for(const k of ['paragraphs','headings','references'])assert(Number.isInteger(a[k])&&a[k]>0,'Structure admission invalide : '+k);
   assert(a.paragraphs>a.headings+4,'Structure du corps invalide');
   assert(!paths.has(a.path)&&!codes.has(a.code)&&!angles.has(a.angleId),'Admission dupliquée');
@@ -22,5 +23,5 @@ export function validateAdmissions(entries, protectedPreview=false){
  }
  return entries;
 }
-export const admissions=validateAdmissions(grandInterviewAdmissions,process.env.SDA_PROTECTED_PREVIEW==='1');
+export const admissions=validateAdmissions(allEditorialAdmissions,process.env.SDA_PROTECTED_PREVIEW==='1');
 export const expectedArticleCount=32+admissions.length;

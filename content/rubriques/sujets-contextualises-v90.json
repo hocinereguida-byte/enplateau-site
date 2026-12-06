@@ -1248,6 +1248,28 @@
             "published": true,
             "autorisation_publication": "preproduction_uniquement"
           }
+        },
+        {
+          "article_id": "sante/san-c5-u1-fin-01-armand-justeprix",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 4
+          },
+          "angle_id_valide": "SAN-C5-U1-FIN-01",
+          "reference_validation_angle": "https://docs.google.com/document/d/1p5Upie7ez9ZJSX9_Iw_gKeYIIui_oIfQ8Nvy4zj2fs4/edit",
+          "source_admission": "https://docs.google.com/document/d/1E31l05WCmZEVAeDnzE8en0luh7ci3498JT-JFhW2dRs/edit",
+          "document": {
+            "fichier": "content/articles/sante/san-c5-u1-fin-01-armand-justeprix.md",
+            "blob_git": "e3267d21c6a521487e5a89d2052aca0f704963a1",
+            "source_document_url": "https://docs.google.com/document/d/1lnRzn37zRPuJlfKEkKY7v6g9NRogyELjbedTur0iC0M/edit",
+            "source_document_version": "V1.1",
+            "validation_document_url": "https://docs.google.com/document/d/1p5Upie7ez9ZJSX9_Iw_gKeYIIui_oIfQ8Nvy4zj2fs4/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
         }
       ],
       "cloture": {

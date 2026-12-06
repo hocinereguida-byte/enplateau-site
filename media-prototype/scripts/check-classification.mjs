@@ -43,7 +43,7 @@ const records = [
   const [path, code, cycle, version, perspective, unit, family, context, format, genre, driveId] = line.split('|');
   return { path, code, cycle, version, perspective, unit, family, context, format, genre, driveId };
 });
-for (const a of admissions) records.push({...a,format:'entretien',genre:'grand-entretien',admission:true});
+for (const a of admissions) records.push({...a,formatEditorial:a.format,format:'entretien',genre:'grand-entretien',admission:true});
 const angleRegistry=JSON.parse(readFileSync(resolve(root,'../programmation/angles.json'),'utf8'));
 const errors = [];
 const perspectives = new Set(['strategie-gouvernance','finance-investissement','droit-regulation','operations-organisation','technologie-innovation','ressources-humaines-competences','energie-ressources','territoires-politiques-publiques']);
@@ -71,7 +71,7 @@ for (const r of records) {
   const tests = {code_editorial:r.code,cycle:r.cycle,conversation:r.conversation??(r.code==='MOB-C2-U3-STR-01'?'C2':r.code==='ENE-C5-E02'?'C5':r.code==='CMD-NAF-09'?'C3':r.code==='CMD-NAF-10'?'C5':r.code==='CMD-NAF-11'?'C2':r.code==='CMD-NAF-12'?'C5':r.code==='CMD-NAF-13'?'C4':r.code==='CMD-NAF-14'?'C7':r.code==='CMD-NAF-15'?'C5':r.code==='CMD-NAF-16'?'C4':r.code==='CMD-NAF-17'?'C2':['tourisme','banque-financement','ess'].includes(r.cycle)?'C2':r.cycle==='commerce'?'C3':'C1'),source_document_version:r.version,unite_programmation:r.unit,contexte:r.context,format:r.format,statut_editorial:'prepublication'};
   if (r.perspective) { tests.perspective_principale=r.perspective; tests.genre_narratif=r.genre; }
   if (r.family) tests.famille_decisionnelle=r.family;
-  if (r.admission) Object.assign(tests,{traitement_editorial:'grand-entretien-approfondi',signature_auteur:r.author,reference_angle:r.angleId,angle:r.question,autorisation_publication:'preproduction_uniquement'});
+  if (r.admission) Object.assign(tests,{traitement_editorial:r.formatEditorial??'grand-entretien-approfondi',signature_auteur:r.author,reference_angle:r.angleId,angle:r.question,autorisation_publication:'preproduction_uniquement'});
   if (r.code==='CMD-NAF-10') { tests.autorisation_publication='preproduction_uniquement'; tests.signature_auteur='Oscar Sansfroid'; }
   if (r.code==='CMD-NAF-08') { tests.angle="Maintenir le service ou recentrer l'organisation"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='B2B-C1-U2-STR-01') { tests.angle="Accepter pour apprendre ou refuser pour protéger la réputation"; tests.autorisation_publication='preproduction_uniquement'; }

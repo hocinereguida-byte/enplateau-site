@@ -1,6 +1,6 @@
 import subjectTitles from '../../../content/rubriques/titres-publics-conversations.json';
 import {formatOf,formatLabels} from './editorial-formats.mjs';
-import {grandInterviewAdmissions} from './editorial-admissions.mjs';
+import {allEditorialAdmissions} from './editorial-admissions.mjs';
 import {siteSettings} from './site-settings';
 export const cycleCatalogue = [
   {
@@ -691,9 +691,9 @@ export function publicConversationContextLabels(
 export const isPublic = (data: any, now = new Date()): boolean => {
   const date = publicationInstant(data.publication_date);
   // Un nouveau Grand Entretien admis en préproduction ne reçoit pas de fausse date de publication.
-  if(formatOf(data)==='grand-entretien-approfondi'&&data.statut_editorial==='prepublication'){
+  if((formatOf(data)==='grand-entretien-approfondi'||allEditorialAdmissions.some(a=>a.code===data.code_editorial&&a.format==='petit-entretien'))&&data.statut_editorial==='prepublication'){
     return siteSettings.environment==='preview'&&data.published===true&&data.autorisation_publication==='preproduction_uniquement'
-      &&grandInterviewAdmissions.some(a=>a.code===data.code_editorial&&a.version===data.source_document_version)
+      &&allEditorialAdmissions.some(a=>a.code===data.code_editorial&&a.version===data.source_document_version&&formatOf(data)===(a.format??'grand-entretien-approfondi'))
       &&(date===null||date.getTime()<=now.getTime())&&typeof data.summary==='string'&&data.summary.trim().length>0;
   }
   return data.published === true

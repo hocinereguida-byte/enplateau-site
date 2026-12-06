@@ -108,3 +108,36 @@ export const grandInterviewAdmissions = [
   "previewExposureAuthorization": "GO direction du 5 décembre 2026 : mise en ligne dans les préproductions, sans autorisation de production définitive."
 }
 ];
+
+// Interview admise en préproduction ; registre distinct des Décryptages.
+export const interviewAdmissions = [
+  {
+    "path": "sante/san-c5-u1-fin-01-armand-justeprix.md",
+    "code": "SAN-C5-U1-FIN-01",
+    "cycle": "sante",
+    "conversation": "C5",
+    "context": "C5-U1",
+    "unit": "SAN-C5-U1",
+    "perspective": "finance-investissement",
+    "version": "V1.1",
+    "driveId": "1lnRzn37zRPuJlfKEkKY7v6g9NRogyELjbedTur0iC0M",
+    "visaUrl": "https://docs.google.com/document/d/1p5Upie7ez9ZJSX9_Iw_gKeYIIui_oIfQ8Nvy4zj2fs4/edit",
+    "angleId": "SAN-C5-U1-FIN-01",
+    "question": "Financer une coordination qui évite des réadmissions",
+    "author": "Emma Santhune",
+    "sourceSignature": "Par Emma Santhune",
+    "sourceFormat": "INTERVIEW — SANTÉ — FINANCE & INVESTISSEMENT",
+    "format": "petit-entretien",
+    "date": "2026-12-06",
+    "bodySha256": "fc4971edc1a3114bc335ed70714475f02c6fca306d04ed68337006c3a15070f3",
+    "metadataSha256": "376eb7e939f28c80ebfb1b3e852043583a642bfb946f7d1e992a7a73fec65fc9",
+    "publicFingerprint": "33bc1122",
+    "homeFingerprint": "4f28ffb2",
+    "paragraphs": 303,
+    "headings": 4,
+    "references": 2,
+    "previewExposure": "public_non_indexee",
+    "previewExposureAuthorization": "GO direction du 6 décembre 2026 — figeage et admission sur ux-v7 uniquement, préproduction non indexée ; réserves A7 maintenues."
+  }
+];
+export const allEditorialAdmissions = [...grandInterviewAdmissions,...interviewAdmissions];

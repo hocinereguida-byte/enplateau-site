@@ -65,6 +65,22 @@
         "terrain": null,
         "approfondissement": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule"
       }
+    },
+    {
+      "id": "SAN-C5-U1-FIN-01",
+      "statut": "valide",
+      "question_editoriale": "Financer une coordination qui évite des réadmissions",
+      "cycle": "sante",
+      "conversation": "C5",
+      "contexte": "C5-U1",
+      "unite_programmation": "SAN-C5-U1",
+      "perspective_principale": "finance-investissement",
+      "traitement_local": "petit-entretien",
+      "reference_validation": "https://docs.google.com/document/d/1p5Upie7ez9ZJSX9_Iw_gKeYIIui_oIfQ8Nvy4zj2fs4/edit",
+      "articles": {
+        "terrain": "sante/san-c5-u1-fin-01-armand-justeprix",
+        "approfondissement": null
+      }
     }
   ],
   "rattachements_a_valider": [

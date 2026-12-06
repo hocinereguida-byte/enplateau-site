@@ -1,4 +1,4 @@
-import {admissionCounts,admissionMob} from './corpus-admission.mjs';
+import {admissionCounts,admissionMob,admissionSan} from './corpus-admission.mjs';
 // V9.0 — 3E.2c : rattachements matriciels explicites, sans requalification.
 import {createRelationIndex,defineRelation} from './editorial-relations.mjs';
 import {createHistoricalCollectionRegistry} from './collection-registry.mjs';
@@ -84,10 +84,10 @@ export function createHistoricalMatrixRelationIndex(config,{decisions=[],verifyR
   else check(p.angleStatus==='a_regulariser'&&p.angleId===null,'statut historique divergent');
  }
  const totals=admissionCounts(config.corpus);
- check(counts.size===2+(totals.additional?1:0)&&counts.get('TOU-C3-U1-TEC-01')===29&&counts.get('CUL-C5-U2-FIN-01')===16&&(counts.get(admissionMob.code)??0)===totals.additional&&actual.size===totals.thoughts,'répartition historique divergente');
+ check(counts.size===2+totals.additional/18&&counts.get('TOU-C3-U1-TEC-01')===29&&counts.get('CUL-C5-U2-FIN-01')===16&&(counts.get(admissionMob.code)??0)===Math.min(totals.additional,18)&&(counts.get(admissionSan.code)??0)===Math.max(0,totals.additional-18)&&actual.size===totals.thoughts,'répartition historique divergente');
  const evidence=(p,a)=>{
   const repere=p.cmsId+' / '+p.collectionId+' / '+p.angleId+' / angleStatus=valide';
-  if(p.collectionId===admissionMob.collectionId){const base={reference:admissionMob.source,version:'Recueil définitif figé — 05-12-2026',repere};return {provenance:{...base,nature:'registre_historique',motif:'Rattachement explicite au code MOB-C2-U3-TEC-02, vérifié dans le recueil figé.',par:'Direction éditoriale',date:admissionMob.date},visa:{...base,repere:repere+' ; visa : '+a.reference_validation,par:'Direction éditoriale — figeage consigné',date:admissionMob.date}};}
+  if([admissionMob,admissionSan].some(a=>a.collectionId===p.collectionId)){const admission=[admissionMob,admissionSan].find(a=>a.collectionId===p.collectionId);const base={reference:admission.source,version:'Recueil définitif figé — '+admission.date.split('-').reverse().join('-'),repere};return {provenance:{...base,nature:'registre_historique',motif:'Rattachement explicite au code '+admission.code+', vérifié dans le recueil figé.',par:'Direction éditoriale',date:admission.date},visa:{...base,repere:repere+' ; visa : '+a.reference_validation,par:'Direction éditoriale — figeage consigné',date:admission.date}};}
   const base={reference:corpusRef,version:config.corpus.sourceVersion,repere};
   return {provenance:{...base,nature:'registre_historique',motif:'Projection du rattachement explicitement validé dans le corpus actif, concordant avec angles.json.',par:'Registre technique historique',date},visa:{...base,repere:repere+' ; référence matricielle : '+a.reference_validation,par:'Registre technique historique — statut conservé',date}};
  };

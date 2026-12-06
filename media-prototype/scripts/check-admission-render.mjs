@@ -17,6 +17,22 @@ for(const a of admissions){
  assert(story,'Corps public absent : '+id);
  const actual=[...story.matchAll(/<(p|h2)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>(m[1]==='h2'?'## ':'')+plain(m[2]));
  assert.deepEqual(actual,body.trim().split(/\n\n+/),'Texte intégral rendu différent : '+id);
+ if(a.format==='petit-entretien'){
+  assert.equal(plain(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1]??''),d.title);
+  assert.equal(plain(html.match(/<p class="lead">([\s\S]*?)<\/p>/)?.[1]??''),d.summary);
+  assert(html.includes('Fiction satirique · Interview'));
+  assert(html.includes('data-editorial-format="petit-entretien"'));
+  assert.equal(decode(html).split(d.source_notice).length-1,1,'Notice dupliquée ou absente');
+  assert.equal([...story.matchAll(/data-explicit-turn="/g)].length,255,'Répliques');
+  assert.equal([...story.matchAll(/data-explicit-speaker="Emma"/g)].length,128,'Emma');
+  assert.equal([...story.matchAll(/data-explicit-speaker="Armand"/g)].length,127,'Armand');
+  assert.equal([...story.matchAll(/<h2\b/g)].length,a.headings);
+  assert(html.includes('name="robots" content="noindex,nofollow"'));
+  for(const r of d.references_documentaires)assert(decode(html).includes(r.url),'Référence publique absente');
+  for(const route of ['media/publications/index.html','media/cycles/'+a.cycle+'/index.html','media/cycles/'+a.cycle+'/conversations/'+a.conversation+'/index.html','media/cycles/'+a.cycle+'/contextes/'+a.context+'/index.html','media/lectures/'+a.perspective+'/index.html','media/auteurs/emma-santhune/index.html'])assert(fs.readFileSync('dist/'+route,'utf8').includes(href),'Navigation absente : '+route);
+  console.log('Interview admise : '+id+', 298 paragraphes, 255 répliques, références et navigation vérifiées.');
+  continue;
+ }
  const reviewed=reviewedGrandInterviewDialogues[id];
  assert(reviewed,'Grand Entretien admis sans attribution des locuteurs validée : '+id);
  if(reviewed){
