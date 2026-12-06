@@ -202,6 +202,166 @@ export const reviewedGrandInterviewDialogues={
   'tourisme/tou-c3-u1-tec-01-gwenaelle-libertec':gwenaelleV23
 };
 
+Object.assign(reviewedGrandInterviewDialogues,{
+  "sante/san-c5-u1-str-01-helene-hefecilos": {
+    "version": "V1.1",
+    "fingerprint": "3b5efac6",
+    "paragraphs": 274,
+    "turns": 247,
+    "continuations": 0,
+    "names": {
+      "J": "Thierry Chmonfils",
+      "E": "Hélène Héfécilos"
+    },
+    "journalist": "J",
+    "groups": {
+      "1": "JEJEJEJEJEJ",
+      "13": "EJE",
+      "17": "JEJEJEJEJEJ",
+      "29": "JEJEJEJEJEJEJE",
+      "44": "JEJEJEJEJEJEJEJEJEJEJEJE",
+      "69": "EJEJE",
+      "76": "EJEJEJE",
+      "84": "JEJ",
+      "88": "EJEJEJ",
+      "95": "JEJEJEJEJE",
+      "107": "JEJEJEJEJEJE",
+      "120": "JEJEJEJEJEJEJEJEJE",
+      "140": "JEJEJEJEJEJEJEJEJE",
+      "159": "JEJE",
+      "164": "JEJEJEJEJEJE",
+      "177": "JEJEJE",
+      "184": "JEJE",
+      "189": "JEJEJEJE",
+      "198": "JEJEJEJEJEJE",
+      "211": "JEJEJEJEJEJEJEJEJE",
+      "230": "JEJEJEJEJEJEJEJEJE",
+      "250": "JEJEJEJEJ",
+      "260": "JEJEJEJEJEJEJE"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  },
+  "industrie/ind-c1-cst-tec-02-benoit-cadenciel": {
+    "version": "V1.2",
+    "fingerprint": "c7df5b5f",
+    "paragraphs": 250,
+    "turns": 195,
+    "continuations": 5,
+    "names": {
+      "J": "Lola Genzed",
+      "E": "Benoît Cadenciel"
+    },
+    "journalist": "J",
+    "groups": {
+      "2": "JEJE",
+      "7": "EJEJ",
+      "12": "E",
+      "14": "J",
+      "17": "EJE",
+      "21": "CJEJE",
+      "27": "CJEJE",
+      "33": "EJEJEJ",
+      "40": "E",
+      "44": "EJE",
+      "48": "JEJE",
+      "53": "JEJEJE",
+      "60": "EJEJEJEJEJECC",
+      "74": "J",
+      "76": "E",
+      "78": "EJEJEJEJ",
+      "87": "EJE",
+      "91": "EJEJEJE",
+      "99": "JEJEJE",
+      "106": "JE",
+      "109": "J",
+      "111": "EJEJE",
+      "117": "CJEJEJE",
+      "125": "EJEJE",
+      "131": "JEJEJE",
+      "138": "JEJEJE",
+      "145": "JEJEJE",
+      "153": "EJEJEJEJE",
+      "163": "JEJEJEJE",
+      "172": "JE",
+      "176": "JEJEJE",
+      "183": "EJEJEJE",
+      "191": "JEJEJE",
+      "199": "EJE",
+      "205": "J",
+      "207": "EJEJEJE",
+      "215": "JEJEJEJE",
+      "224": "EJE",
+      "228": "JEJEJEJEJEJEJEJE",
+      "245": "EJ",
+      "248": "JE"
+    },
+    "continuationOwners": {
+      "21": 19,
+      "27": 25,
+      "71": 70,
+      "72": 70,
+      "117": 115
+    },
+    "nativeReviewed": true
+  },
+  "industrie/ind-c1-cst-fin-02-mathieu-fondroulant": {
+    "version": "V1.3",
+    "fingerprint": "7204e35c",
+    "paragraphs": 351,
+    "turns": 306,
+    "continuations": 1,
+    "names": {
+      "J": "Emma Santhune",
+      "E": "Mathieu Fondroulant"
+    },
+    "journalist": "J",
+    "groups": {
+      "1": "JEJEJEJE",
+      "10": "JEJEJE",
+      "19": "EJEJEJEJEJECJE",
+      "34": "EJEJE",
+      "40": "EJEJEJEJEJE",
+      "52": "EJEJE",
+      "58": "JEJE",
+      "63": "JEJEJEJE",
+      "72": "JEJEJEJE",
+      "81": "EJEJEJEJEJE",
+      "93": "JEJEJEJEJEJEJEJEJEJE",
+      "114": "JEJE",
+      "120": "JEJEJEJE",
+      "129": "JEJEJE",
+      "136": "EJEJEJ",
+      "143": "JEJEJE",
+      "150": "JEJEJEJEJEJEJE",
+      "165": "JEJEJEJEJE",
+      "176": "JEJE",
+      "182": "JEJEJEJEJEJE",
+      "195": "JEJEJEJEJEJE",
+      "208": "JEJE",
+      "213": "E",
+      "215": "JEJEJE",
+      "222": "JEJEJEJEJE",
+      "233": "JEJEJEJEJEJEJEJEJE",
+      "252": "JEJEJE",
+      "259": "JEJEJEJEJ",
+      "269": "JEJE",
+      "274": "JE",
+      "277": "JEJEJEJEJE",
+      "289": "JEJE",
+      "294": "JE",
+      "297": "JE",
+      "300": "JEJE",
+      "305": "E",
+      "308": "JEJEJEJEJEJEJEJEJEJEJEJEJEJE",
+      "337": "JEJEJEJEJEJEJE"
+    },
+    "continuationOwners": {
+      "30": 29
+    },
+    "nativeReviewed": true
+  }
+});
 const fingerprint=s=>{let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;return h.toString(16).padStart(8,'0')};
 const escapeText=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 const getPrefix=(text,spec)=>text.startsWith('— ')?'— ':Object.values(spec.names).map(name=>name+' — ').find(prefix=>text.startsWith(prefix))??'';
@@ -210,6 +370,7 @@ export function renderGrandInterviewDialogue(id,version,blocks,headings){
  const spec=reviewedGrandInterviewDialogues[id];
  if(!spec)return null;
  if(version!==spec.version||blocks.length!==spec.paragraphs||fingerprint(blocks.join('\n\n'))!==spec.fingerprint)throw Error('Grand Entretien : attribution à revalider pour '+id);
+ if(spec.nativeReviewed)return renderNativeReviewed(spec,blocks,headings);
  const html=[];let turns=0,continuations=0,groups=0,headingIndex=0;
  for(let i=0;i<blocks.length;){
   const block=blocks[i],sequence=spec.groups[i];
@@ -244,5 +405,28 @@ export function renderGrandInterviewDialogue(id,version,blocks,headings){
   i++;
  }
  if(turns!==spec.turns||continuations!==spec.continuations||groups!==Object.keys(spec.groups).length||headingIndex!==headings.length)throw Error('Structure des dialogues non conforme');
+ return html.join('\n');
+}
+
+// Relevés E07.6 : la continuation peut reprendre après une narration, sans nouvelle prise de parole.
+function renderNativeReviewed(spec,blocks,headings){
+ const html=[];let turns=0,continuations=0,h=0,groups=0;const actual=new Map();
+ for(let i=0;i<blocks.length;){
+  const seq=spec.groups[i],text=blocks[i];
+  if(seq){groups++;html.push('<div class="interview-dialogue" data-grand-dialogue="reviewed" role="group" aria-label="Dialogue">');
+   let voice=null;
+   for(const sym of seq){const t=blocks[i];if(!t.startsWith('— '))throw Error('Préfixe source manquant '+i);
+    if(sym==='C'){const owner=actual.get(spec.continuationOwners[i]);if(!owner)throw Error('Continuation orpheline '+i);
+     if(voice!==owner){if(voice)html.push('</div></div>');voice=owner;html.push('<div class="interview-turn interview-'+(voice===spec.journalist?'question':'answer')+'"><span class="interview-speaker">'+escapeText(spec.names[voice])+'</span><div class="interview-words">');}
+     continuations++;html.push('<p class="grand-dialogue-continuation" data-grand-continuation="'+i+'">'+escapeText(t)+'</p>');
+    }else{if(!spec.names[sym])throw Error('Locuteur inconnu');if(voice)html.push('</div></div>');voice=sym;actual.set(i,sym);turns++;html.push('<div class="interview-turn interview-'+(voice===spec.journalist?'question':'answer')+'" data-grand-turn="'+i+'"><span class="interview-speaker">'+escapeText(spec.names[voice])+'</span><div class="interview-words"><p class="grand-dialogue-line"><span hidden aria-hidden="true" class="grand-dialogue-source-prefix">— </span>'+escapeText(t.slice(2))+'</p>');}
+    i++;
+   }if(voice)html.push('</div></div>');html.push('</div>');continue;
+  }
+  if(text.startsWith('— '))throw Error('Réplique sans attribution '+i);
+  if(text.startsWith('## ')){const heading=headings[h++];if(!heading?.slug)throw Error('Ancre absente');html.push('<h2 id="'+escapeText(heading.slug)+'">'+escapeText(text.slice(3))+'</h2>');}else html.push('<p>'+escapeText(text)+'</p>');
+  i++;
+ }
+ if(turns!==spec.turns||continuations!==spec.continuations||h!==headings.length||groups!==Object.keys(spec.groups).length)throw Error('Structure E07.6 divergente');
  return html.join('\n');
 }

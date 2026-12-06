@@ -97,6 +97,56 @@
         "terrain": "sante/san-c5-u1-dro-01-etienne-petimplon",
         "approfondissement": null
       }
+    },
+    {
+      "id": "SAN-C5-U1-STR-01",
+      "statut": "valide",
+      "question_editoriale": "Sortir plus tôt avec appui à domicile ou prolonger le séjour",
+      "cycle": "sante",
+      "conversation": "C5",
+      "contexte": "C5-U1",
+      "unite_programmation": "SAN-C5-U1",
+      "perspective_principale": "strategie-gouvernance",
+      "traitement_local": null,
+      "reference_validation": "https://docs.google.com/document/d/1BG5jBVEjd4Hnr-KDTXYterboY59FeDXuxICfUxOO5s8/edit",
+      "articles": {
+        "terrain": null,
+        "approfondissement": "sante/san-c5-u1-str-01-helene-hefecilos"
+      }
+    },
+    {
+      "id": "IND-C1-CST-03",
+      "statut": "valide",
+      "question_editoriale": "Quand faut-il repenser l'outil industriel pour franchir un nouveau cap de production ?",
+      "cycle": "industrie",
+      "conversation": "C1",
+      "contexte": "CST",
+      "unite_programmation": "IND-C1-CST",
+      "perspective_principale": "technologie-innovation",
+      "traitement_local": null,
+      "reference_validation": "https://docs.google.com/document/d/1VuG1EOxY3Bfy-OHDswmf8QNmCL45O8zTI8QBt1RIPrY/edit",
+      "historical_companion_pending": "industrie/ind-c1-cst-03-brouillon",
+      "articles": {
+        "terrain": null,
+        "approfondissement": "industrie/ind-c1-cst-tec-02-benoit-cadenciel"
+      }
+    },
+    {
+      "id": "IND-C1-CST-05",
+      "statut": "valide",
+      "question_editoriale": "Comment un contrat commercial majeur peut-il fragiliser la trésorerie ?",
+      "cycle": "industrie",
+      "conversation": "C1",
+      "contexte": "CST",
+      "unite_programmation": "IND-C1-CST",
+      "perspective_principale": "finance-investissement",
+      "traitement_local": null,
+      "reference_validation": "https://docs.google.com/document/d/1D9_zqo6vaUId_lg2K6tnVdK6J-f6-p7Guqv9EQIJ-Ow/edit",
+      "historical_companion_pending": "industrie/ind-c1-cst-05-brouillon",
+      "articles": {
+        "terrain": null,
+        "approfondissement": "industrie/ind-c1-cst-fin-02-mathieu-fondroulant"
+      }
     }
   ],
   "rattachements_a_valider": [

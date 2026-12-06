@@ -95,7 +95,8 @@ for (const r of records) {
     const previous=usedPerspectives.get(key);
     if (previous) {
       const pair=r.admission&&!previous.admission&&angleRegistry.angles.some(a=>a.statut==='valide'&&a.id===r.angleId&&a.articles?.terrain===previous.path.slice(0,-3)&&a.articles?.approfondissement===r.path.slice(0,-3));
-      if(!pair)errors.push('Perspective dupliquée sans binôme validé : '+key);
+      const standalone=r.admission&&r.collectionPolicy==='none'&&r.historicalCompanion===previous.path.slice(0,-3)&&!previous.admission&&r.angleId===previous.code&&angleRegistry.angles.some(a=>a.statut==='valide'&&a.id===r.angleId&&a.historical_companion_pending===r.historicalCompanion&&a.articles?.terrain===null&&a.articles?.approfondissement===r.path.slice(0,-3))&&angleRegistry.rattachements_a_valider.some(a=>a.article_id===r.historicalCompanion&&a.code_editorial===previous.code&&a.statut==='a_valider');
+      if(!pair&&!standalone)errors.push('Perspective dupliquée sans binôme validé ou admission autonome documentée : '+key);
     }
     usedPerspectives.set(key,r);
     if (d.lecture_principale && d.lecture_principale !== r.perspective) errors.push(r.code+' : lecture historique et perspective V6 divergent');

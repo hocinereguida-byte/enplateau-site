@@ -74,6 +74,30 @@ jobs:
               ! grep -Fq '/media/punchlines/recueils/sante/san-c5-u1-dro-01-etienne-petimplon/' "$petimplon"
               rm -f "$petimplon"
               echo "OK Interview Petimplon V1.3 — $PREVIEW_URL/media/articles/sante/san-c5-u1-dro-01-etienne-petimplon/"
+              article=$(mktemp)
+              curl -fsS --max-time 15 "$PREVIEW_URL/media/articles/sante/san-c5-u1-str-01-helene-hefecilos/?check=$EXPECTED_SHA" -o "$article"
+              grep -Fq 'name="robots" content="noindex,nofollow"' "$article"
+              [[ $(grep -o 'data-grand-turn="' "$article" | wc -l) -eq 247 ]]
+              grep -Fq 'data-frozen-bibliography' "$article"
+              ! grep -Fq '/media/punchlines/recueils/sante/san-c5-u1-str-01-helene-hefecilos/' "$article"
+              rm -f "$article"
+              echo "OK Décryptage $PREVIEW_URL/media/articles/sante/san-c5-u1-str-01-helene-hefecilos/"
+              article=$(mktemp)
+              curl -fsS --max-time 15 "$PREVIEW_URL/media/articles/industrie/ind-c1-cst-tec-02-benoit-cadenciel/?check=$EXPECTED_SHA" -o "$article"
+              grep -Fq 'name="robots" content="noindex,nofollow"' "$article"
+              [[ $(grep -o 'data-grand-turn="' "$article" | wc -l) -eq 195 ]]
+              grep -Fq 'data-frozen-bibliography' "$article"
+              ! grep -Fq '/media/punchlines/recueils/industrie/ind-c1-cst-tec-02-benoit-cadenciel/' "$article"
+              rm -f "$article"
+              echo "OK Décryptage $PREVIEW_URL/media/articles/industrie/ind-c1-cst-tec-02-benoit-cadenciel/"
+              article=$(mktemp)
+              curl -fsS --max-time 15 "$PREVIEW_URL/media/articles/industrie/ind-c1-cst-fin-02-mathieu-fondroulant/?check=$EXPECTED_SHA" -o "$article"
+              grep -Fq 'name="robots" content="noindex,nofollow"' "$article"
+              [[ $(grep -o 'data-grand-turn="' "$article" | wc -l) -eq 306 ]]
+              grep -Fq 'data-frozen-bibliography' "$article"
+              ! grep -Fq '/media/punchlines/recueils/industrie/ind-c1-cst-fin-02-mathieu-fondroulant/' "$article"
+              rm -f "$article"
+              echo "OK Décryptage $PREVIEW_URL/media/articles/industrie/ind-c1-cst-fin-02-mathieu-fondroulant/"
               reference=$(curl -fsS --max-time 10 "$REFERENCE_URL/deployment.json?check=$EXPECTED_SHA")
               ref_sha=$(printf '%s' "$reference" | jq -r '.commit // empty')
               ref_branch=$(printf '%s' "$reference" | jq -r '.branch // empty')

@@ -1,4 +1,4 @@
-import {interviewAdmissions} from './editorial-admissions.mjs';
+import {allEditorialAdmissions} from './editorial-admissions.mjs';
 import {admissionCounts,admissionMob} from './corpus-admission.mjs';
 // V9.0 — 3D : identité stable des recueils, sans relation éditoriale nouvelle.
 import {createRelationIndex,relationId} from './editorial-relations.mjs';
@@ -94,7 +94,7 @@ export function createHistoricalCollectionRegistry({mapping,corpus,exported,regi
  check(same(corpus.admissions??[],exported.admissions??[]),'admissions exportées divergentes');
  const resolver=createSubjectResolver(registry,angles),routes=createSubjectRouteContract(registry,angles,compatibility);
  const articleIds=registry.sujets.flatMap(s=>[...s.contributions.map(c=>c.article_id),...(s.cloture.analysis_id?[s.cloture.analysis_id]:[])]);
- const withoutCollection=interviewAdmissions.filter(a=>a.collectionPolicy==='none'&&articleIds.includes(a.path.slice(0,-3))).map(a=>a.path.slice(0,-3));
+ const withoutCollection=allEditorialAdmissions.filter(a=>a.collectionPolicy==='none'&&articleIds.includes(a.path.slice(0,-3))).map(a=>a.path.slice(0,-3));
  check(withoutCollection.every(id=>!mapping.collections.some(c=>c.sourceArticleIds.includes(id))&&!corpus.items.some(p=>p.articleId===id)),'Recueil non autorisé');
  check(Array.isArray(articles)&&articles.length===articleIds.length&&unique(articles.map(a=>a.id))&&articles.every(a=>articleIds.includes(a.id)),'inventaire des manuscrits divergent');
  for(const a of articles){const x=resolver.inspectArticle(a);check(x.membership==='concordant'&&x.documentMatches&&x.formatMatches&&routes.canonicalPath(x.subjectId),'source de recueil non concordante : '+a.id);}

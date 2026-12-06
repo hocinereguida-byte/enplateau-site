@@ -4,7 +4,7 @@ import {parse} from 'yaml';
 import {admissions} from './admissions.mjs';
 import {reviewedGrandInterviewDialogues} from '../src/lib/grand-interview-dialogue.mjs';
 import {petimplonSpeakers,petimplonDocumentaryIntro} from '../src/lib/petimplon-lola-v13.mjs';
-import {frozenBibliographies} from '../src/lib/frozen-bibliographies.mjs';
+import {frozenBibliographies,nativeBibliographyLinks} from '../src/lib/frozen-bibliographies.mjs';
 
 const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&nbsp;/g,'\u00a0').replace(/&amp;/g,'&');
 const plain=s=>decode(s.replace(/<[^>]*>/g,'')).trim();
@@ -89,6 +89,14 @@ for(const a of admissions){
  if(references.includes('<details>'))assert(references.includes('Consulter les '+a.references+' sources'),'Compteur documentaire inexact : '+id);
  if(frozenBibliographies[id]){const rendered=[...references.matchAll(/<(p|h2|h3)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(m=>({kind:m[1],text:plain(m[2])}));assert.deepEqual(rendered,frozenBibliographies[id],'Bibliographie publique intégrale différente');}else assert.equal([...references.matchAll(/<li>/g)].length,a.references,'Références rendues incomplètes');
  for(const r of d.references_documentaires)assert(decode(references).includes(r.url),'Référence absente');
+ if(a.referenceLinks){
+  const expectedLinks=nativeBibliographyLinks[id].flatMap(p=>p.filter(s=>s.url).map(s=>s.url));
+  assert.equal(expectedLinks.length,a.referenceLinks,'Nombre de liens source');
+  const actualLinks=[...references.matchAll(/<a href="([^"]+)"/g)].map(m=>decode(m[1]));
+  assert.deepEqual(actualLinks,expectedLinks,'Destinations natives modifiées');
+  assert(!html.includes('/media/punchlines/recueils/'+id+'/'),'Recueil non autorisé');
+  assert(!html.includes('data-thought-source="'+id+'"'),'Pensée non autorisée');
+ }
  for(const page of ['media/publications/index.html','media/cycles/'+a.cycle+'/index.html','media/cycles/'+a.cycle+'/conversations/'+a.conversation+'/index.html','media/cycles/'+a.cycle+'/contextes/'+a.context+'/index.html','media/scenes/index.html','media/lectures/'+a.perspective+'/index.html']){
   assert(fs.readFileSync('dist/'+page,'utf8').includes(href),'Navigation absente : '+page);
  }

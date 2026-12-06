@@ -57,6 +57,25 @@ try{
   assert(!(await page.locator('main').innerText()).includes('Note interne — hors publication'));
   for(const p of ['/media/cycles/sante/','/media/cycles/sante/conversations/C5/','/media/cycles/sante/contextes/C5-U1/','/media/lectures/droit-regulation/','/media/auteurs/lola-genzed/']){await open(p);assert(await page.locator('a[href="'+pet+'"]').count()>0,'Interview absente '+p);}
   console.log('SAN DRO : '+width+' px — cinq voix, 67 répliques, 6 H2, 7 liens, parcours et absence de recueil vérifiés.');
+  for(const s of [{"id":"sante/san-c5-u1-str-01-helene-hefecilos","title":"Un hôpital peut aller mieux sans que son territoire aille mieux.","turns":247,"cont":0,"h2":9,"links":15,"cycle":"sante","conv":"C5","ctx":"C5-U1","persp":"strategie-gouvernance","author":"thierry-chmonfils"},{"id":"industrie/ind-c1-cst-tec-02-benoit-cadenciel","title":"Une usine peut manquer de capacité sans manquer de machines.","turns":195,"cont":5,"h2":8,"links":9,"cycle":"industrie","conv":"C1","ctx":"CST","persp":"technologie-innovation","author":"lola-genzed"},{"id":"industrie/ind-c1-cst-fin-02-mathieu-fondroulant","title":"Une entreprise peut avoir besoin d'argent sans avoir besoin de n'importe quel argent.","turns":306,"cont":1,"h2":9,"links":16,"cycle":"industrie","conv":"C1","ctx":"CST","persp":"finance-investissement","author":"emma-santhune"}]){
+   const route='/media/articles/'+s.id+'/';
+   await open(route);
+   assert.equal(await page.locator('h1').innerText(),s.title);
+   assert.equal(await page.locator('article [data-grand-turn]').count(),s.turns);
+   assert.equal(await page.locator('article [data-grand-continuation]').count(),s.cont);
+   assert.equal(await page.locator('article h2').count(),s.h2);
+   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),publicBase+route);
+   assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'),'noindex,nofollow');
+   const refs=page.locator('section[aria-labelledby="ge-sources"] details');
+   await refs.locator('summary').click();
+   assert.equal(await refs.locator('a').count(),s.links);
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Bibliographie débordante '+s.id);
+   assert.equal(await page.locator('a[href="/media/punchlines/recueils/'+s.id+'/"]').count(),0);
+   for(const p of ['/media/cycles/'+s.cycle+'/','/media/cycles/'+s.cycle+'/conversations/'+s.conv+'/','/media/cycles/'+s.cycle+'/contextes/'+s.ctx+'/','/media/lectures/'+s.persp+'/','/media/auteurs/'+s.author+'/']){
+    await open(p);assert(await page.locator('a[href="'+route+'"]').count()>0,'Décryptage absent '+p+' '+s.id);
+   }
+   console.log('Décryptage : '+s.id+' '+width+' px — texte, dialogues, références et parcours conformes ; aucun recueil.');
+  }
   assert.deepEqual(errors,[],'Erreurs navigateur '+width);
   console.log('MOB : '+width+' px — accueil 5.2, article, 490 prises de parole, 224 continuations, 18 H2, bibliographie, recueil et parcours conformes.');
   await page.close();
