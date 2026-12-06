@@ -38,5 +38,5 @@ export function selectHomeArticles(articles){
   if(a&&chosen.length<7)add(a);
  }
  for(const a of ordered)if(chosen.length<7&&!chosen.includes(a)&&fits(a))add(a);
- return {featured,latest:ordered.filter(a=>a!==featured&&chosen.includes(a)),eligible};
+ return {featured,latest:ordered.filter(a=>a!==featured&&chosen.includes(a)),eligible,ordered};
 }

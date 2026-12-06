@@ -1,4 +1,4 @@
-# Livraison ciblée de la préproduction de référence : trois Décryptages et conservation des clôtures historiques.
+# Livraison ciblée de la préproduction de référence : trois Décryptages, clôtures historiques et sélection stable.
 name: V9 expérimentale - vérification Cloudflare
 on:
   push:

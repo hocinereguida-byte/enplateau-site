@@ -3,7 +3,7 @@ import {formatOf} from './editorial-formats.mjs';
 import {unexposedThoughts} from './home-edition-v9.mjs';
 import {homeEdition51} from './home-edition-51-config.mjs';
 export function planHome51(articles,thoughts,subjects,exposure,edition=homeEdition51){
- const {eligible}=selectHomeArticles(articles);
+ const {eligible,ordered:ranked}=selectHomeArticles(articles);
  const byId=new Map(eligible.map(a=>[a.id,a])),used=new Set();
  const exact=spec=>{const a=byId.get(spec?.id);return a&&formatOf(a.data)===spec.format&&a.data.title===spec.title?a:null;};
  const feature=exact(edition.featured)??selectHomeArticles(eligible).featured;
@@ -15,7 +15,7 @@ export function planHome51(articles,thoughts,subjects,exposure,edition=homeEditi
  const cross=proposed.length===2&&proposed.every(a=>a&&!used.has(a.id))&&proposed[0].id!==proposed[1].id&&proposed[0].data.cycle!==proposed[1].data.cycle?proposed:[];
  cross.forEach(a=>used.add(a.id));
  const preferred=exact(edition.decryptage);
- const decryptage=preferred&&!used.has(preferred.id)?preferred:eligible.find(a=>!used.has(a.id)&&formatOf(a.data)==='grand-entretien-approfondi');
+ const decryptage=preferred&&!used.has(preferred.id)?preferred:ranked.find(a=>!used.has(a.id)&&formatOf(a.data)==='grand-entretien-approfondi');
  if(decryptage)used.add(decryptage.id);
  const pool=unexposedThoughts(thoughts.filter(p=>byId.has(p.articleId)),exposure);
  const headlineThought=pool.find(p=>p.key===edition.headlineThought&&!used.has(p.articleId))??pool.find(p=>!used.has(p.articleId));
@@ -28,7 +28,7 @@ export function planHome51(articles,thoughts,subjects,exposure,edition=homeEditi
  const fits=a=>!used.has(a.id)&&chosen.filter(x=>x.data.cycle===a.data.cycle).length<2&&(!author(a)||chosen.filter(x=>author(x)===author(a)).length<2);
  const add=a=>{if(a){chosen.push(a);used.add(a.id);}};
  const ordered=selectHomeArticles(eligible.filter(a=>!used.has(a.id)));
- const candidates=[ordered.featured,...ordered.latest,...eligible].filter(Boolean);
+ const candidates=[ordered.featured,...ordered.latest,...ranked].filter(Boolean);
  const interview=candidates.find(a=>formatOf(a.data)==='petit-entretien'&&fits(a));add(interview);
  const headlineFiction=[feature,decryptage,interview].filter(Boolean);
  for(const a of candidates)if(chosen.length<7&&fits(a))add(a);
