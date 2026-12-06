@@ -6,6 +6,7 @@ import {createSubjectCatalogue} from './subject-selection.mjs';
 import {createRelationIndex,defineRelation} from './editorial-relations.mjs';
 import {createHistoryDecryptageIndex} from './history-decryptage-relations.mjs';
 import {formatOf} from './editorial-formats.mjs';
+import {allEditorialAdmissions} from './editorial-admissions.mjs';
 
 const check=(ok,message)=>{if(!ok)throw new Error('Relations Regards croisés V9.0 : '+message);};
 const freeze=x=>{if(x&&typeof x==='object'){for(const v of Object.values(x))freeze(v);Object.freeze(x);}return x;};
@@ -68,13 +69,21 @@ export function createSubjectAnalysisIndex({registry,angles,compatibility,dossie
   nodes.push({...ref('subject',id),admission:v.hasAdmittedContent?'admise':'non_admise',matrixStatus:'non_applicable'});
   const p=closureProof(s,closure);
   addArticle(s,closure.analysisId,'hors_matrice','analyse',p,{reference:p.reference,version:p.version,repere:p.repere,par:p.par,date:p.date});
-  for(const c of s.contributions){
+  // Le dossier de clôture est historique : les Décryptages autonomes admis après
+  // la clôture restent dans le catalogue du sujet, sans visa rétroactif du Regard croisé.
+  const historical=s.contributions.filter(c=>{
+   if(c.source_contribution_v88!==null)return true;
+   const admission=allEditorialAdmissions.find(a=>a.path.slice(0,-3)===c.article_id&&a.collectionPolicy==='none'&&a.historicalCompanion);
+   check(admission&&c.source_admission===admission.visaUrl&&c.angle_id_valide===admission.angleId&&c.statut_rattachement==='valide'&&formatOf(byId.get(c.article_id)?.data)==='grand-entretien-approfondi'&&validDoc(c.document),'Admission ultérieure sans provenance : '+c.article_id);
+   return false;
+  });
+  for(const c of historical){
    const provenance=memberProof(s,c,d);
    addArticle(s,c.article_id,c.statut_rattachement,'fiction',provenance,{reference:receipt,version:baseline,repere:'Recette 2F ; '+registryPath+' ; '+s.id+' ; '+c.article_id,par:'Contrôle technique de concordance 2B/2F',date:'2026-12-05'});
   }
-  const stories=s.contributions.map(c=>c.article_id).filter(id=>local.includes(formatOf(byId.get(id).data)));
-  const decryptages=s.contributions.map(c=>c.article_id).filter(id=>formatOf(byId.get(id).data)==='grand-entretien-approfondi');
-  groups.set(id,freeze({subjectId:id,analysisId:closure.analysisId,storyIds:stories,registeredDecryptageIds:decryptages,closureStatus:s.cloture.statut,prospectivePath:v.prospectivePath,routeActive:false,presentationReady:v.readyForPresentation,analysisAvailable:v.admittedAnalysisIds.includes(closure.analysisId),admittedFictionIds:v.admittedFictionIds,closureDocument:s.cloture.document,contributionDocuments:s.contributions.map(c=>({articleId:c.article_id,document:c.document}))}));
+  const stories=historical.map(c=>c.article_id).filter(id=>local.includes(formatOf(byId.get(id).data)));
+  const decryptages=historical.map(c=>c.article_id).filter(id=>formatOf(byId.get(id).data)==='grand-entretien-approfondi');
+  groups.set(id,freeze({subjectId:id,analysisId:closure.analysisId,storyIds:stories,registeredDecryptageIds:decryptages,closureStatus:s.cloture.statut,prospectivePath:v.prospectivePath,routeActive:false,presentationReady:v.readyForPresentation,analysisAvailable:v.admittedAnalysisIds.includes(closure.analysisId),admittedFictionIds:v.admittedFictionIds,closureDocument:s.cloture.document,contributionDocuments:historical.map(c=>({articleId:c.article_id,document:c.document}))}));
  }
  const index=createRelationIndex({nodes,relations:edges,verifyValidatedRelation:edge=>JSON.stringify(proofs.get(edge.id))===JSON.stringify(edge)});
  function groupForArticle(id){return groups.get(articleSubjects.get(id))??null;}

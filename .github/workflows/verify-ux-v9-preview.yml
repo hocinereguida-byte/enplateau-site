@@ -1,4 +1,4 @@
-# Livraison ciblée de la préproduction de référence : recette 5.2 et admission SAN-C5-U1-DRO-01.
+# Livraison ciblée de la préproduction de référence : trois Décryptages et conservation des clôtures historiques.
 name: V9 expérimentale - vérification Cloudflare
 on:
   push:
