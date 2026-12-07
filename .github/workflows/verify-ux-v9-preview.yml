@@ -121,3 +121,5 @@ jobs:
 # Recette V4.1 : synchronisation de la dernière assertion historique de titre.
 
 # V4.1 : contrôle du DOM et rendu littéral des paragraphes et hyperliens.
+
+# Recette V4.1 : isoler le corps intégral des cartes et composants de navigation.
