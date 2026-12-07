@@ -889,7 +889,7 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
 
  // E02 / E04.4 — concordance Drive, Markdown et HTML des Regards croisés figés.
  {
- const expected=[{"slug":"industrie/ind-c1-cst-regard-croise-01-brouillon","version":"V3.3","pv":"170fD3IfWFc975LpUuJUcHpHIb347fShozJFJsueVKLk","title":"Pour produire davantage, il faut parfois commencer par faire moins.","summary":"Airbus, Safran et Boeing illustrent les ressources qu’une entreprise doit réaffecter pour accélérer sa production.","bodyCount":55,"chars":15775,"refCount":13,"plainHash":"9ab9aba7","linkHash":"6c9c958d","linkCount":26,"sourceHash":"cf64fa9d","hero":null},{"slug":"immobilier/imm-c1-rc-regard-01","version":"V2.5","pv":"1Wkko7-YA5Q-8ZO561_nMXygeiqncTU-lYJndw-FMtSs","title":"Le site avait encore un avenir. Le projet, beaucoup moins.","summary":"À travers Volx, Grasse, Fives Cail et Vierzon, une analyse des reconversions immobilières et des arbitrages économiques, techniques, juridiques et territoriaux qui conditionnent leur poursuite.","bodyCount":122,"chars":19128,"refCount":15,"plainHash":"6cb55a41","linkHash":"6e380bec","linkCount":30,"sourceHash":"6b39cfa9","hero":"/images/articles/scenes_darbitrage_article_batiment_pouvait_encore_etre_sauve_mais_a_quel_prix.webp"}];
+ const expected=[{"slug":"industrie/ind-c1-cst-regard-croise-01-brouillon","version":"V4.1","pv":"1Tj8JXyiyxWNWw8fXBmkAmqoRaJGrg2TT9v2ioY5vntc","title":"Une usine peut prendre cinq bonnes décisions et faire un mauvais choix.","summary":"Lorsque les commandes augmentent plus vite que les moyens de les exécuter, chaque direction peut défendre une décision parfaitement rationnelle. Reste à savoir si l'entreprise peut les mettre en œuvre ensemble, qui devra attendre et qui supportera le coût de cette croissance.","bodyCount":93,"chars":32223,"refCount":31,"plainHash":"2d172402","linkHash":"42aba3f8","linkCount":61,"sourceHash":"858cb879","hero":null},{"slug":"immobilier/imm-c1-rc-regard-01","version":"V2.5","pv":"1Wkko7-YA5Q-8ZO561_nMXygeiqncTU-lYJndw-FMtSs","title":"Le site avait encore un avenir. Le projet, beaucoup moins.","summary":"À travers Volx, Grasse, Fives Cail et Vierzon, une analyse des reconversions immobilières et des arbitrages économiques, techniques, juridiques et territoriaux qui conditionnent leur poursuite.","bodyCount":122,"chars":19128,"refCount":15,"plainHash":"6cb55a41","linkHash":"6e380bec","linkCount":30,"sourceHash":"6b39cfa9","hero":"/images/articles/scenes_darbitrage_article_batiment_pouvait_encore_etre_sauve_mais_a_quel_prix.webp"}];
  const fingerprint=s=>{let h=2166136261>>>0;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;return h.toString(16).padStart(8,'0')};
  const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
  const visible=s=>decode(s.replace(/<[^>]*>/g,'')).trim();
@@ -914,12 +914,17 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
    for(let i=0;i<Math.max(fromSource.length,paragraphs.length);i++)if(JSON.stringify(fromSource[i])!==JSON.stringify(normalizedParagraphs[i])){errors.push('Premier écart de paragraphe '+i+' : '+JSON.stringify({markdown:fromSource[i],html:paragraphs[i]}).slice(0,1600));break;}
   }
   if(visible(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1]??'')!==e.title||visible(html.match(/<p class="lead">([\s\S]*?)<\/p>/)?.[1]??'')!==e.summary||!decode(html).includes('Analyse journalistique · Le fond du problème')||story.includes('FIN DU TEXTE PUBLIC')||story.includes('Analyse journalistique · Le fond du problème')||/<section\b[^>]*aria-label="Signature de l’auteur"/.test(html))errors.push('Regard croisé '+e.version+' : signalétique ou titre incorrect.');
+  if(e.version==='V4.1'){
+   const signal=visible(html.match(/<p\b[^>]*data-rc-source-signal[^>]*>([\s\S]*?)<\/p>/)?.[1]??'');
+   const publicText=[e.title,e.summary,signal,...paragraphs.slice(0,biblio).map(p=>p[1])].join('\n');
+   if(signal!=="Regard croisé · Industrie · Croissance sous tension"||publicText.length!==32624||fingerprint(apostrophe(publicText))!=="0ade5699")errors.push('Regard croisé V4.1 : signalétique ou empreinte publique rendue divergente');
+  }
   if(field('source_document_version')!==e.version||!field('validation_document_url')?.includes('/d/'+e.pv+'/')||field('validation_narrative')!=='figeage_definitif_sous_reserves'||field('validation_documentaire')!=='d1_d2_favorable_sous_reserves_fabrication'||field('autorisation_publication')!=='preproduction_uniquement'||field('statut_editorial')!=='prepublication'||! /name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Regard croisé '+e.version+' : statut ou non-indexation incorrect.');
   const hero=html.match(/<meta\b[^>]*name="sda-source-illustration"[^>]*>/)?.[0];
   if(e.hero?(!hero||!hero.includes('content="'+e.hero+'"')||! /data-image-alt="[^"]+"/.test(hero)):!!hero)errors.push('Regard croisé '+e.version+' : visuel incorrect.');
   for(const page of ['media/index.html','media/publications/index.html','media/regards-croises/index.html','media/cycles/'+e.slug.split('/')[0]+'/index.html','media/cycles/'+e.slug.split('/')[0]+'/conversations/C1/index.html'])if(!read(page).includes(href))errors.push('Regard croisé '+e.version+' : navigation incorrecte '+page);
  }
- if(!errors.length)console.log('Regards croisés E02 : 177 paragraphes, 28 références, 56 hyperliens et statuts vérifiés.');
+ if(!errors.length)console.log('Regards croisés E02 : 215 paragraphes, 46 références, 91 hyperliens et statuts vérifiés.');
  }
 
 
@@ -930,7 +935,7 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  const decode=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
  const hero=luc.match(/<meta\b[^>]*name="sda-source-illustration"[^>]*>/)?.[0]??'';
  if(!decode(hero).includes('data-image-alt="'+alt+'"'))errors.push('Luc Sapousse : texte alternatif absent ou incorrect.');
- for(const [slug,count] of [['industrie/ind-c1-cst-regard-croise-01-brouillon',9],['immobilier/imm-c1-rc-regard-01',13]]){
+ for(const [slug,count] of [['industrie/ind-c1-cst-regard-croise-01-brouillon',10],['immobilier/imm-c1-rc-regard-01',13]]){
   const html=read('media/articles/'+slug+'/index.html');
   const toc=html.match(/<nav\b[^>]*class="analysis-toc"[^>]*>([\s\S]*?)<\/nav>/)?.[1]??'';
   const story=html.match(/<article\b[^>]*data-article-id="[^"]+"[^>]*>([\s\S]*?)<\/article>/)?.[1]??'';
@@ -942,7 +947,7 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
  // V6 : le sommaire devient un outil commun aux fictions et analyses ; pour les
  // anciens rendus, les ancres sont construites à partir des intertitres du HTML.
  if(!read('media/articles/industrie/ind-c1-cst-03-brouillon/index.html').includes('data-reading-design="contrast-v6"'))errors.push('Outils de lecture absents dans une fiction.');
- if(!errors.length)console.log('E04.6 : alt Luc Sapousse, 5 polices locales et 22 ancres analytiques vérifiés.');
+ if(!errors.length)console.log('E04.6 : alt Luc Sapousse, 5 polices locales et 23 ancres analytiques vérifiés.');
 }
 
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}

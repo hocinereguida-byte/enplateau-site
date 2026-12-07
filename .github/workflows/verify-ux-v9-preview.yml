@@ -98,6 +98,14 @@ jobs:
               ! grep -Fq '/media/punchlines/recueils/industrie/ind-c1-cst-fin-02-mathieu-fondroulant/' "$article"
               rm -f "$article"
               echo "OK Décryptage $PREVIEW_URL/media/articles/industrie/ind-c1-cst-fin-02-mathieu-fondroulant/"
+              rc=$(mktemp)
+              curl -fsS --max-time 15 "$PREVIEW_URL/media/articles/industrie/ind-c1-cst-regard-croise-01-brouillon/?check=$EXPECTED_SHA" -o "$rc"
+              grep -Fq 'Une usine peut prendre cinq bonnes décisions et faire un mauvais choix.' "$rc"
+              grep -Fq 'data-rc-source-signal' "$rc"
+              grep -Fq 'name="robots" content="noindex,nofollow"' "$rc"
+              grep -Fq 'Sources et références' "$rc"
+              rm -f "$rc"
+              echo "OK Regard croisé Industrie V4.1 — $PREVIEW_URL/media/articles/industrie/ind-c1-cst-regard-croise-01-brouillon/"
               reference=$(curl -fsS --max-time 10 "$REFERENCE_URL/deployment.json?check=$EXPECTED_SHA")
               ref_sha=$(printf '%s' "$reference" | jq -r '.commit // empty')
               ref_branch=$(printf '%s' "$reference" | jq -r '.branch // empty')

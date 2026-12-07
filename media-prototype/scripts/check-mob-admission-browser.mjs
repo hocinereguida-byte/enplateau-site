@@ -76,6 +76,21 @@ try{
    }
    console.log('Décryptage : '+s.id+' '+width+' px — texte, dialogues, références et parcours conformes ; aucun recueil.');
   }
+  const rc='/media/articles/industrie/ind-c1-cst-regard-croise-01-brouillon/';
+  await open(rc);
+  assert.equal(await page.locator('h1').innerText(),"Une usine peut prendre cinq bonnes décisions et faire un mauvais choix.");
+  assert.equal(await page.locator('p.lead').innerText(),"Lorsque les commandes augmentent plus vite que les moyens de les exécuter, chaque direction peut défendre une décision parfaitement rationnelle. Reste à savoir si l'entreprise peut les mettre en œuvre ensemble, qui devra attendre et qui supportera le coût de cette croissance.");
+  const rcStory=page.locator('article[data-article-id="industrie/ind-c1-cst-regard-croise-01-brouillon"]');
+  assert.equal(await rcStory.locator('p,h2,h3').count(),125);
+  assert.equal(await rcStory.locator('a[href]').count(),61);
+  assert.equal(await rcStory.locator('h2,h3').count(),10);
+  assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),publicBase+rc);
+  assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'),'noindex,nofollow');
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Regard croisé débordant');
+  for(const p of ['/media/','/media/publications/','/media/regards-croises/','/media/cycles/industrie/','/media/cycles/industrie/conversations/C1/','/media/cycles/industrie/contextes/CST/']){
+   await open(p);assert(await page.locator('a[href="'+rc+'"]').count()>0,'Regard croisé absent '+p);
+  }
+  console.log('RC Industrie V4.1 : '+width+' px — 125 blocs, 61 hyperliens, 10 intertitres, navigation et non-indexation conformes.');
   assert.deepEqual(errors,[],'Erreurs navigateur '+width);
   console.log('MOB : '+width+' px — accueil 5.2, article, 490 prises de parole, 224 continuations, 18 H2, bibliographie, recueil et parcours conformes.');
   await page.close();
