@@ -119,3 +119,5 @@ jobs:
           exit 1
 
 # Recette V4.1 : synchronisation de la dernière assertion historique de titre.
+
+# V4.1 : contrôle du DOM et rendu littéral des paragraphes et hyperliens.

@@ -81,7 +81,12 @@ try{
   assert.equal(await page.locator('h1').innerText(),"Une usine peut prendre cinq bonnes décisions et faire un mauvais choix.");
   assert.equal(await page.locator('p.lead').innerText(),"Lorsque les commandes augmentent plus vite que les moyens de les exécuter, chaque direction peut défendre une décision parfaitement rationnelle. Reste à savoir si l'entreprise peut les mettre en œuvre ensemble, qui devra attendre et qui supportera le coût de cette croissance.");
   const rcStory=page.locator('article[data-article-id="industrie/ind-c1-cst-regard-croise-01-brouillon"]');
-  assert.equal(await rcStory.locator('p,h2,h3').count(),125);
+  const rcBlocks=await rcStory.locator('p,h2,h3').evaluateAll(nodes=>nodes.map(n=>[n.tagName.toLowerCase(),n.textContent.trim().replace(/’/g,"'")]));
+  const rcLinks=await rcStory.locator('a[href]').evaluateAll(nodes=>nodes.map(n=>[n.textContent.trim().replace(/’/g,"'"),n.getAttribute('href')]));
+  const fp=s=>{let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;return h.toString(16).padStart(8,'0')};
+  assert.equal(rcBlocks.length,125,JSON.stringify(rcBlocks.filter(x=>!x[1])));
+  assert.equal(fp(JSON.stringify(rcBlocks)),'2d172402','Texte DOM divergent');
+  assert.equal(fp(JSON.stringify(rcLinks)),'42aba3f8','Liens DOM divergents');
   assert.equal(await rcStory.locator('a[href]').count(),61);
   assert.equal(await rcStory.locator('h2,h3').count(),10);
   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),publicBase+rc);
