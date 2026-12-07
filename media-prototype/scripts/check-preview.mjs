@@ -189,7 +189,7 @@ const industrieTitres=[
   ],
   [
     "media/articles/industrie/ind-c1-cst-regard-croise-01-brouillon/index.html",
-    "Pour produire davantage, il faut parfois commencer par faire moins."
+    "Une usine peut prendre cinq bonnes décisions et faire un mauvais choix."
   ]
 ];
 const decTitre=s=>s.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,v)=>String.fromCodePoint(v[0].toLowerCase()==='x'?parseInt(v.slice(1),16):Number(v))).replace(/&apos;/g,"'").replace(/&quot;/g,'"').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&');

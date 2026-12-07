@@ -117,3 +117,5 @@ jobs:
           done
           echo "Le commit attendu n'a pas été attesté par Cloudflare." >&2
           exit 1
+
+# Recette V4.1 : synchronisation de la dernière assertion historique de titre.
