@@ -49,7 +49,7 @@ html body.media-home .sda-v6-perspective-card .sda-taxonomy-subtitle{font:400 12
 <p>La fiction pour explorer. L’analyse pour comprendre.</p>
 </section>
 <section class="sda-v5-hero" aria-label="Sélection de la rédaction">
-<div class="sda-v5-feature"><p class="sda-v5-label">À LA UNE · SÉLECTION ÉDITORIALE</p>
+<div class="sda-v5-feature"><p class="sda-v5-label">À LA UNE · {featured?publicGenreLabel(featured.data).toLocaleUpperCase('fr-FR'):'SÉLECTION ÉDITORIALE'}</p>
 {featured ? <>
 <h2><a data-home-selection="featured" href={urlOf(featured.id)}>{featured.data.title}</a></h2>
 {featured.data.summary&&<p>{featured.data.summary}</p>}

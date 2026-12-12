@@ -2,8 +2,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { finalManuscripts } from '../src/lib/home-final-manuscripts.mjs';
-import { matchesFinal,selectHomeArticles,homeRevision } from '../src/lib/home-selection.mjs';
+import { matchesFinal,selectHomeArticles,homeRevision,composeHome } from '../src/lib/home-selection.mjs';
 
+import {formatOf} from '../src/lib/editorial-formats.mjs';
 const ids=new Set();
 const articles=[];
 for(const entry of finalManuscripts){
@@ -33,6 +34,24 @@ const rendered=[...html.matchAll(/<a\b[^>]*data-home-selection="(featured|latest
 const expected=selected.map((a,i)=>({type:i===0?'featured':'latest',id:a.id}));
 assert.deepEqual(rendered,expected,'Accueil : sélection différente du registre ou ancien manuscrit');
 assert(selected.length<=7);
+const formats=selected.map(a=>formatOf(a.data));
+assert(formats.every((f,i)=>i===0||f!==formats[i-1]),'Accueil : deux formats consécutifs');
+const distribution=Object.fromEntries(['sur-le-terrain','petit-entretien','grand-entretien-approfondi'].map(f=>[f,formats.filter(x=>x===f).length]));
+assert(distribution['grand-entretien-approfondi']<=2&&distribution['sur-le-terrain']<=3&&distribution['petit-entretien']<=3);
+assert.deepEqual(selectHomeArticles([...articles].reverse()).latest.map(a=>a.id),latest.map(a=>a.id),'Sélection dépendante de l’ordre d’entrée');
+if(articles.length>=33){assert.equal(selected.length,7);assert.deepEqual(Object.values(distribution).sort(),[2,2,3],'Répartition équilibrée attendue');}
+const make=(id,f,author,cycle,p)=>({id,data:{traitement_editorial:f,signature_auteur:author,cycle,perspective_principale:p,mise_en_avant:'standard'}});
+const R='sur-le-terrain',I='petit-entretien',G='grand-entretien-approfondi';
+const synthetic=[make('g1',G,'a','c1','p1'),make('g2',G,'a','c2','p2'),make('g3',G,'a','c3','p3'),...Array.from({length:6},(_,i)=>make('r'+i,R,'r'+(i%3),'r'+i,'r'+i)),...Array.from({length:6},(_,i)=>make('i'+i,I,'i'+(i%3),'i'+i,'i'+i))];
+const trial=composeHome(synthetic);
+assert.equal(trial.length,7);assert.equal(trial[0].id,'g1');
+assert(trial.every((a,i)=>i===0||formatOf(a.data)!==formatOf(trial[i-1].data)));
+assert.equal(trial.filter(a=>formatOf(a.data)===G).length,2);
+assert.deepEqual(composeHome(synthetic.slice(0,3)).map(a=>a.id),['g1'],'Stock monotype : aucune répétition artificielle');
+assert.deepEqual(composeHome([]),[]);
+assert.equal(composeHome([make('r',R,'a','c','p'),make('i',I,'a','c','p'),make('g',G,'a','c','p')]).length,2,'Respect des plafonds en stock restreint');
+assert.equal(composeHome([make('r',R,'a','c','p'),make('i1',I,'b','d','p'),make('i2',I,'b','d','q')])[1].id,'i2','Diversification de perspective à priorité comparable');
+console.log('Programmation accueil : alternance, quotas, priorité une, perspective, stock restreint et stabilité vérifiés. '+JSON.stringify(distribution));
 
 // Les analyses figées sous réserves restent distinctes du registre des fictions.
 // Ce contrôle s'applique également à la page d'accueil servie par Cloudflare.
