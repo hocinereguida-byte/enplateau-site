@@ -415,15 +415,15 @@ function renderNativeReviewed(spec,blocks,headings){
   const seq=spec.groups[i],text=blocks[i];
   if(seq){groups++;html.push('<div class="interview-dialogue" data-grand-dialogue="reviewed" role="group" aria-label="Dialogue">');
    let voice=null;
-   for(const sym of seq){const t=blocks[i];if(!t.startsWith('— '))throw Error('Préfixe source manquant '+i);
+   for(const sym of seq){const t=blocks[i],prefix=spec.mixedSourcePrefixes?getPrefix(t,spec):(t.startsWith('— ')?'— ':'');if(sym!=='C'&&!prefix||sym==='C'&&!spec.mixedSourcePrefixes&&!prefix)throw Error('Préfixe source manquant '+i);if(sym==='C'&&prefix&&prefix!=='— ')throw Error('Continuation avec nom explicite '+i);
     if(sym==='C'){const owner=actual.get(spec.continuationOwners[i]);if(!owner)throw Error('Continuation orpheline '+i);
      if(voice!==owner){if(voice)html.push('</div></div>');voice=owner;html.push('<div class="interview-turn interview-'+(voice===spec.journalist?'question':'answer')+'"><span class="interview-speaker">'+escapeText(spec.names[voice])+'</span><div class="interview-words">');}
      continuations++;html.push('<p class="grand-dialogue-continuation" data-grand-continuation="'+i+'">'+escapeText(t)+'</p>');
-    }else{if(!spec.names[sym])throw Error('Locuteur inconnu');if(voice)html.push('</div></div>');voice=sym;actual.set(i,sym);turns++;html.push('<div class="interview-turn interview-'+(voice===spec.journalist?'question':'answer')+'" data-grand-turn="'+i+'"><span class="interview-speaker">'+escapeText(spec.names[voice])+'</span><div class="interview-words"><p class="grand-dialogue-line"><span hidden aria-hidden="true" class="grand-dialogue-source-prefix">— </span>'+escapeText(t.slice(2))+'</p>');}
+    }else{if(!spec.names[sym]||(prefix!=='— '&&prefix!==spec.names[sym]+' — '))throw Error('Locuteur inconnu ou préfixe divergent');if(voice)html.push('</div></div>');voice=sym;actual.set(i,sym);turns++;html.push('<div class="interview-turn interview-'+(voice===spec.journalist?'question':'answer')+'" data-grand-turn="'+i+'"><span class="interview-speaker">'+escapeText(spec.names[voice])+'</span><div class="interview-words"><p class="grand-dialogue-line"><span hidden aria-hidden="true" class="grand-dialogue-source-prefix">'+escapeText(prefix)+'</span>'+escapeText(t.slice(prefix.length))+'</p>');}
     i++;
    }if(voice)html.push('</div></div>');html.push('</div>');continue;
   }
-  if(text.startsWith('— '))throw Error('Réplique sans attribution '+i);
+  if(getPrefix(text,spec))throw Error('Réplique sans attribution '+i);
   if(text.startsWith('## ')){const heading=headings[h++];if(!heading?.slug)throw Error('Ancre absente');html.push('<h2 id="'+escapeText(heading.slug)+'">'+escapeText(text.slice(3))+'</h2>');}else html.push('<p>'+escapeText(text)+'</p>');
   i++;
  }
@@ -864,5 +864,160 @@ Object.assign(reviewedGrandInterviewDialogues, {
     },
     "continuationOwners": {},
     "nativeReviewed": true
+  }
+});
+
+Object.assign(reviewedGrandInterviewDialogues, {
+  "sante/san-c5-u1-str-01-helene-hefecilos": {
+    "version": "V1.1",
+    "fingerprint": "4796ba64",
+    "paragraphs": 213,
+    "turns": 191,
+    "continuations": 0,
+    "names": {
+      "T": "Thierry Chmonfils",
+      "H": "Hélène Héfécilos"
+    },
+    "journalist": "T",
+    "groups": {
+      "1": "THTHTHTHTHT",
+      "13": "HTH",
+      "17": "THTHTHTHTHTTHHTHTHTHTH",
+      "40": "THTHTHTHTHTHTHTHTHTHTHTH",
+      "65": "HTHTH",
+      "72": "HTHTHTH",
+      "80": "THT",
+      "84": "HTHTHT",
+      "91": "THTHTHTHTH",
+      "103": "THTHTHTHTHTH",
+      "116": "THTHTHTHTHTHTHTHTH",
+      "136": "THTHTHTHTHTH",
+      "149": "THTH",
+      "154": "THTHTH",
+      "161": "THTHTH",
+      "168": "THTH",
+      "173": "THTHTHTH",
+      "182": "THTHTHTHTHTH",
+      "195": "THTHTHTHTHTHTHTHTH"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  },
+  "sante/san-c5-u1-str-helene-hefecilos-benchmark": {
+    "version": "V1.0",
+    "fingerprint": "bcdccb7f",
+    "paragraphs": 66,
+    "turns": 55,
+    "continuations": 0,
+    "names": {
+      "T": "Thierry Chmonfils",
+      "H": "Hélène Héfécilos"
+    },
+    "journalist": "T",
+    "groups": {
+      "1": "HTH",
+      "6": "THTHTHTHT",
+      "16": "TTHTH",
+      "22": "THTHTHTHTHTHTHH",
+      "38": "THTHTH",
+      "45": "HTHTHTH",
+      "53": "TH",
+      "56": "HTHTH",
+      "62": "HTH"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  },
+  "sante/san-c5-u1-str-helene-hefecilos-perspective": {
+    "version": "V1.1",
+    "fingerprint": "47f05c02",
+    "paragraphs": 59,
+    "turns": 49,
+    "continuations": 0,
+    "names": {
+      "T": "Thierry Chmonfils",
+      "H": "Hélène Héfécilos"
+    },
+    "journalist": "T",
+    "groups": {
+      "1": "TH",
+      "5": "THTHTHTHTHTHTHTHTHHTHTHTH",
+      "32": "THTHTH",
+      "39": "TH",
+      "43": "THTHTHTH",
+      "52": "THTHTH"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  },
+  "industrie/ind-c4-rss-04-philippe-lardelaguere": {
+    "version": "V1.1",
+    "fingerprint": "ace5ceae",
+    "paragraphs": 242,
+    "turns": 208,
+    "continuations": 8,
+    "names": {
+      "L": "Lola Genzed",
+      "P": "Philippe Lardelaguère"
+    },
+    "journalist": "L",
+    "groups": {
+      "2": "LPL",
+      "7": "LPCCLPLLPLPLPLPLPL",
+      "26": "LPLPLPLPLPLPCLPLPL",
+      "45": "PLP",
+      "49": "L",
+      "51": "LPLPLPLPLPLPLPCLPLPLP",
+      "73": "LPLPLPCLPLPLP",
+      "87": "LPLPL",
+      "93": "LPLPLPLPLPLPLPLPLPLPLPLPL",
+      "119": "PLPLPLPLP",
+      "129": "LPLPLPLPLPLPLPLPLPLPLPLPLPLPL",
+      "159": "LP",
+      "162": "LPLP",
+      "167": "LPLPLPLPLPCLPLPLPLPLPLPLPLPLP",
+      "198": "LPLPLPLPC",
+      "208": "LPCLPLPLPLPLPLPLPLPLPL",
+      "232": "PLPL",
+      "237": "L"
+    },
+    "continuationOwners": {
+      "9": 8,
+      "10": 8,
+      "38": 37,
+      "65": 64,
+      "79": 78,
+      "177": 176,
+      "206": 205,
+      "210": 209
+    },
+    "nativeReviewed": true,
+    "mixedSourcePrefixes": true
+  },
+  "industrie/ind-c4-rss-ter-philippe-lardelaguere-benchmark": {
+    "version": "V1.1",
+    "fingerprint": "087c90fe",
+    "paragraphs": 63,
+    "turns": 54,
+    "continuations": 2,
+    "names": {
+      "L": "Lola Genzed",
+      "P": "Philippe Lardelaguère"
+    },
+    "journalist": "L",
+    "groups": {
+      "1": "PLPL",
+      "7": "LPCLPLPLPLPLPLPL",
+      "24": "PLPCLPLPLPLPLPLPLP",
+      "43": "LPLPLPL",
+      "51": "LPLPLPLP",
+      "60": "LPL"
+    },
+    "continuationOwners": {
+      "9": 8,
+      "27": 26
+    },
+    "nativeReviewed": true,
+    "mixedSourcePrefixes": true
   }
 });

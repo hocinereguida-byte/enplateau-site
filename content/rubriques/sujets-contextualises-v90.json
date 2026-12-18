@@ -1105,14 +1105,36 @@
           "reference_validation_angle": "https://docs.google.com/document/d/1WPQFl_BBbNEHSlvXWaPIXnyjTO2VLecp3w7uq7KWeFA/edit",
           "document": {
             "fichier": "content/articles/industrie/ind-c4-rss-04-philippe-lardelaguere.md",
-            "blob_git": "14ba9f1b567c6cc1fbdd99fd9b0f0367fb82ecc4",
-            "source_document_url": "https://docs.google.com/document/d/1F9W7TfakOEB3AuksgpUkn8Q3LJ8vU4x24hp9htx2Skw/edit",
-            "source_document_version": "V2.5",
-            "validation_document_url": "https://docs.google.com/document/d/1WPQFl_BBbNEHSlvXWaPIXnyjTO2VLecp3w7uq7KWeFA/edit",
+            "blob_git": "9b40ba95357406c49e0d5ba08b8ef563fd612d42",
+            "source_document_url": "https://docs.google.com/document/d/1ZXFXZ5avfVddcwEGJigYlN9maWAeUdtk1TWR3H83Xww/edit",
+            "source_document_version": "V1.1",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
             "statut_editorial": "prepublication",
             "published": true,
             "autorisation_publication": "preproduction_uniquement"
           }
+        },
+        {
+          "article_id": "industrie/ind-c4-rss-ter-philippe-lardelaguere-benchmark",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 0
+          },
+          "angle_id_valide": "IND-C4-RSS-04",
+          "reference_validation_angle": "https://docs.google.com/document/d/1WPQFl_BBbNEHSlvXWaPIXnyjTO2VLecp3w7uq7KWeFA/edit",
+          "document": {
+            "fichier": "content/articles/industrie/ind-c4-rss-ter-philippe-lardelaguere-benchmark.md",
+            "blob_git": "a49446abfe0d95847edf551c0390b85e544805c6",
+            "source_document_url": "https://docs.google.com/document/d/1p4SjRSWAsZKeBBPAa8VcupLHzKW5whEav-oIjaT2MLU/edit",
+            "source_document_version": "V1.1",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          },
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
         }
       ],
       "cloture": {
@@ -1482,10 +1504,10 @@
           "source_admission": "https://docs.google.com/document/d/1BG5jBVEjd4Hnr-KDTXYterboY59FeDXuxICfUxOO5s8/edit",
           "document": {
             "fichier": "content/articles/sante/san-c5-u1-str-01-helene-hefecilos.md",
-            "blob_git": "d2bc87432745f02053095dbedfd9dd78c4f08df6",
-            "source_document_url": "https://docs.google.com/document/d/13bC7NOwEQllfw0o8yLMcqlN6pAatuKYAEcEp4x1ckpY/edit",
+            "blob_git": "293ec28880f8f20342ec6060458a87471c9b8648",
+            "source_document_url": "https://docs.google.com/document/d/1PaG5hFPbMs_E_cDlyzBk_zoaYYFreAA-H8Sux2ALhtk/edit",
             "source_document_version": "V1.1",
-            "validation_document_url": "https://docs.google.com/document/d/1BG5jBVEjd4Hnr-KDTXYterboY59FeDXuxICfUxOO5s8/edit",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
             "statut_editorial": "prepublication",
             "published": true,
             "autorisation_publication": "preproduction_uniquement"
@@ -1551,6 +1573,50 @@
             "blob_git": "86287ba535e67577d58737ad2bac410ac58e9d62",
             "source_document_url": "https://docs.google.com/document/d/1YDB1CvgTGCoRrhOOu2qQj7GrW_kcHx-o58qOZctMKIE/edit",
             "source_document_version": "V2.0",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "sante/san-c5-u1-str-helene-hefecilos-benchmark",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 6
+          },
+          "angle_id_valide": "SAN-C5-U1-STR-01",
+          "reference_validation_angle": "https://docs.google.com/document/d/1BG5jBVEjd4Hnr-KDTXYterboY59FeDXuxICfUxOO5s8/edit",
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "document": {
+            "fichier": "content/articles/sante/san-c5-u1-str-helene-hefecilos-benchmark.md",
+            "blob_git": "2ac8e027b906c566c2e853ffe51914d9dc7a5e8e",
+            "source_document_url": "https://docs.google.com/document/d/1kOZxlXZfWtVWWdB1zZf7u4iSqeXiyzcqah-EtY2Jqbw/edit",
+            "source_document_version": "V1.0",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "sante/san-c5-u1-str-helene-hefecilos-perspective",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 6
+          },
+          "angle_id_valide": "SAN-C5-U1-STR-01",
+          "reference_validation_angle": "https://docs.google.com/document/d/1BG5jBVEjd4Hnr-KDTXYterboY59FeDXuxICfUxOO5s8/edit",
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "document": {
+            "fichier": "content/articles/sante/san-c5-u1-str-helene-hefecilos-perspective.md",
+            "blob_git": "be67d705b56e63cc0aca6f4527e506cdaeb3b1b0",
+            "source_document_url": "https://docs.google.com/document/d/1cqPcsdJBATssdUJjsVdYZHwWLb8sKjIq_823CheCg3w/edit",
+            "source_document_version": "V1.1",
             "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
             "statut_editorial": "prepublication",
             "published": true,

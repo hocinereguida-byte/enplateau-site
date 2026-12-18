@@ -21,7 +21,12 @@
         {
           "article_id": "industrie/ind-c4-rss-04-philippe-lardelaguere",
           "format": "grand-entretien-approfondi",
-          "validation_ref": "https://docs.google.com/document/d/1WPQFl_BBbNEHSlvXWaPIXnyjTO2VLecp3w7uq7KWeFA/edit"
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit ; rattachement historique https://docs.google.com/document/d/1WPQFl_BBbNEHSlvXWaPIXnyjTO2VLecp3w7uq7KWeFA/edit"
+        },
+        {
+          "article_id": "industrie/ind-c4-rss-ter-philippe-lardelaguere-benchmark",
+          "format": "benchmark",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
         }
       ]
     },
@@ -169,7 +174,17 @@
         {
           "article_id": "sante/san-c5-u1-str-01-helene-hefecilos",
           "format": "grand-entretien-approfondi",
-          "validation_ref": "https://docs.google.com/document/d/1BG5jBVEjd4Hnr-KDTXYterboY59FeDXuxICfUxOO5s8/edit"
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit ; rattachement historique https://docs.google.com/document/d/1BG5jBVEjd4Hnr-KDTXYterboY59FeDXuxICfUxOO5s8/edit"
+        },
+        {
+          "article_id": "sante/san-c5-u1-str-helene-hefecilos-benchmark",
+          "format": "benchmark",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+        },
+        {
+          "article_id": "sante/san-c5-u1-str-helene-hefecilos-perspective",
+          "format": "perspective",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
         }
       ]
     },

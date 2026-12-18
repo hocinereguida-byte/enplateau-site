@@ -3,7 +3,7 @@ title: "Une usine peut avoir tout intérêt à rester là où elle n'a plus int�
 summary: "Quand une usine perd en compétitivité, faut-il la moderniser, lui trouver une nouvelle activité ou déplacer sa production ? Encore faut-il savoir ce que l'on emporte et ce que l'on laisse derrière soi. Philippe Lardelaguère, associé du cabinet McMickey & Company, accompagne depuis une vingtaine d'années des industriels confrontés à ces décisions. Lola Genzed l'a rencontré. Elle pensait qu'il suffisait de comparer les coûts de production. Lui aussi, il y a vingt ans."
 format: "entretien"
 traitement_editorial: "grand-entretien-approfondi"
-references_documentaires: [{"title":"CEA FAMES — ligne pilote et accès industriels","url":"https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx"},{"title":"RTE Dunkerquois — renforcement réseau","url":"https://www.rte-france.com/projets/nos-projets/decarbonation-dunkerque"},{"title":"RTE Boucles de la Seine — Port-Jérôme et Le Havre","url":"https://www.rte-france.com/projets/nos-projets/transition-energetique-boucles-seine"},{"title":"BASF rapport 2024 — intégration Verbund, coûts énergétiques et compétitivité","url":"https://report.basf.com/2024/en/combined-managements-report/fundamentals-of-the-group/basf-group/goals-for-the-ludwigshafen-site.html"},{"title":"BASF Site Logistics — rôle historique du Rhin et du rail","url":"https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/the-site/site-logistics"},{"title":"BASF A Strong Region — bassin Rhin-Neckar","url":"https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/neighbor-basf/economic"},{"title":"Hochschule Ludwigshafen — ville en Rhénanie-Palatinat face à Mannheim","url":"https://www.hwg-lu.de/international/exchange-students-from-partner-institutions/before-mobility/about-ludwigshafen-am-rhein"},{"title":"Facts about Germany — Ruhr, Munich et Rhin-Neckar","url":"https://www.tatsachen-ueber-deutschland.de/en/global-trade-partner/industry-germany"},{"title":"OCDE Mexique 2024 — nearshoring et contraintes infrastructure, eau et électricité","url":"https://www.oecd.org/en/publications/oecd-economic-surveys-mexico-2024_b8d974db-en/full-report/component-6.html"},{"title":"Bpifrance Création — plan de trésorerie","url":"https://bpifrance-creation.fr/encyclopedie/reprendre-entreprise-etapes/faire-son-business-plan-reprise/plan-tresorerie-reprise"},{"title":"Code du travail L1233-4","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261863/2026-05-18"},{"title":"Code du travail L1233-61","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261733/2026-06-03"},{"title":"CGCT L1511-2","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045213549/2026-04-28"},{"title":"CGCT L1511-3","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031104374/2026-06-20"},{"title":"EUR-Lex — aides régionales, effet incitatif et relocalisations","url":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"}]
+references_documentaires: [{"title":"CEA, « FAMES, une ligne pilote stratégique au service de la souveraineté technologique européenne », 2026 : accès industriel, conception, prototypage, qualification et transfert. https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx","url":"https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx"},{"title":"RTE, Schéma décennal de développement du réseau (SDDR), 2025, volet décarbonation industrielle : Dunkerque, Le Havre et Fos-sur-Mer. https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau","url":"https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau"},{"title":"Commission européenne, Lignes directrices concernant les aides d'État à finalité régionale, 2021/C 153/01, JOUE C 153 du 29 avril 2021 : effet incitatif et garde-fous contre les relocalisations. Synthèse officielle : https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362 (le régime applicable à chaque projet reste à déterminer).","url":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"},{"title":"Bpifrance Création, « Par où commencer pour faire ses comptes prévisionnels et vérifier la viabilité économique du projet ? » : distinction entre résultat prévisionnel et plan de trésorerie. https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/ou-commencer-faire-ses","url":"https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/ou-commencer-faire-ses"},{"title":"Légifrance, Code du travail, art. L1233-4 : formation, adaptation et reclassement préalables au licenciement économique. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035643810","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035643810"},{"title":"Légifrance, Code du travail, art. L1233-61 : plan de sauvegarde de l'emploi pour les entreprises et projets de licenciement remplissant les seuils légaux. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261733/2026-11-08","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261733/2026-11-08"},{"title":"Commission européenne, 2021/C 153/01, JOUE C 153, 29 avril 2021, section relative à l'effet incitatif : https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362","url":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"}]
 cycle: "industrie"
 conversation: "C4"
 contexte: "RSS"
@@ -15,11 +15,11 @@ unite_programmation: "IND-C4-RSS"
 angle: "Comment les possibilités offertes par un territoire influencent-elles la décision de maintenir, transformer ou redéployer une activité industrielle ?"
 reference_angle: "IND-C4-RSS-04"
 signature_auteur: "Lola Genzed"
-source_document_version: "V2.5"
-source_document_url: "https://docs.google.com/document/d/1F9W7TfakOEB3AuksgpUkn8Q3LJ8vU4x24hp9htx2Skw/edit"
-validation_document_url: "https://docs.google.com/document/d/1WPQFl_BBbNEHSlvXWaPIXnyjTO2VLecp3w7uq7KWeFA/edit"
-validation_narrative: "Visa littéraire et professionnel favorable ; DG, associé conseil et rédacteur en chef satirique simulés 97/100 chacun ; GO éditorial préproduction sous réserves"
-validation_documentaire: "D1 favorable sous hypothèses ; D2 favorable sous réserves documentées ; singularité ciblée favorable ; 50 critères réexaminés, 94 hérités non retestés"
+source_document_version: "V1.1"
+source_document_url: "https://docs.google.com/document/d/1ZXFXZ5avfVddcwEGJigYlN9maWAeUdtk1TWR3H83Xww/edit"
+validation_document_url: "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant de la version courte non attesté."
+validation_documentaire: "Références reproduites de la source ; nouvelle vérification documentaire différée."
 autorisation_publication: "preproduction_uniquement"
 statut_editorial: "prepublication"
 published: true
@@ -27,6 +27,7 @@ mise_en_avant: "standard"
 affichage_accueil: "automatique"
 affichage_rubrique: "automatique"
 source_notice: "Entretien fictif : la journaliste, l’expert et le cabinet sont des personnages de Scènes d’Arbitrage. Les situations de mission sont inventées ; les exemples industriels réels sont documentés."
+methodology_specific: "Succession V2.5 → V1.1 — GO direction 18/12/2026 préproduction uniquement. Annexe E07.6 ebb3ce91. Dossier de préparation, non visa : https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit. Contrôles approfondis différés."
 ---
 
 Philippe est venu me chercher à l'accueil. Beau costume, belles chaussures, quelques cheveux gris parfaitement répartis. Manifestement, chez McMickey, même le vieillissement faisait l'objet d'une stratégie.
@@ -285,66 +286,6 @@ Il a pris le temps de finir son café.
 
 — Je demande aux équipes commerciales et techniques ce qui pourrait nous faire perdre le prochain contrat, pas seulement ce qui réduit la marge sur le contrat actuel. Ce sont deux questions très différentes.
 
-## Le paradis des industriels n'existe pas.
-
-— Y a des pays qui ont mieux capté que nous cette histoire de territoire ?
-
-— Oui, certains ont construit des systèmes industriels très solides. Mais ils ont aussi leurs points faibles.
-
-Prenez l'Allemagne. On pense souvent à la Ruhr, ou à la Bavière et à ses constructeurs automobiles. Mais il y a aussi le bassin Rhin-Neckar, dans le sud-ouest du pays. C'est là, en Rhénanie-Palatinat, à Ludwigshafen, juste en face de Mannheim, que BASF a développé son immense site chimique. Le Rhin et le chemin de fer ont compté dès le choix du site. Et sur place, les unités de production sont reliées entre elles. Ce qui sort de l'une peut servir à l'autre. Elles partagent des équipements et des ressources. C'est un avantage considérable, mais ça crée aussi des dépendances.
-
-— C'est comme une coloc où tout le monde partage le frigo ?
-
-— Plutôt une coloc où le four de l'un chauffe la chambre de l'autre.
-
-— Ah oui. C'est une coloc de mecs, quoi.
-
-— Ça peut être très efficace. Et pourtant, BASF a engagé des restructurations à Ludwigshafen, notamment parce que le site subissait des coûts énergétiques élevés et des difficultés de compétitivité.
-
-— Mais fermer une installation, ça peut aussi mettre les autres en difficulté ?
-
-— Oui, et c'est tout le problème. Il faut regarder ce que cette fermeture change pour les autres unités, pour le site dans son ensemble. Pas seulement les comptes de l'installation que vous voulez fermer.
-
-— Vous avez travaillé dans combien de pays, exactement ?
-
-— Une vingtaine, à peu près.
-
-— Ah ouais… Et vous avez quel âge ?
-
-— Quarante-six ans.
-
-— Vous les faites pas.
-
-— Merci.
-
-— Enfin, ne prenez pas non plus la confiance.
-
-Il a souri.
-
-— Vous voulez que je vous parle du Mexique ?
-
-— Oui, s'il vous plaît. On est quand même là pour travailler.
-
-— Le Mexique, c'est un autre cas de figure. Vous êtes à proximité du marché nord-américain. Vous avez déjà des chaînes de production automobile et électronique qui s'étendent sur plusieurs pays. Des industriels ont donc intérêt à s'y installer pour produire plus près de leurs clients.
-
-Mais, selon l'endroit où vous vous installez, vous pouvez manquer d'électricité, d'eau, de moyens de transport ou de personnel qualifié.
-
-— Attendez, donc le bon plan, quand tout le monde a le même, ça peut devenir un mauvais plan ?
-
-— Bien sûr. Plus il y a d'entreprises qui arrivent, plus les loyers peuvent augmenter, plus les infrastructures peuvent être sollicitées, plus il peut devenir difficile de recruter. Un territoire peut devenir victime de son propre succès.
-
-— Comme les stations balnéaires où tout le monde va parce qu'il paraît que c'est tranquille.
-
-— C'est une assez bonne image.
-
-— Vous voyez ? Je pourrais grave faire du conseil.
-
-— Vous pourriez.
-
-— Vous prenez des gens sans expérience ?
-
-— On va continuer l'entretien.
-
 ## Qui a vraiment le pouvoir de retenir une usine ?
 
 — Quand un gros groupe menace de se barrer, j'ai l'impression que le maire, le président de région et le ministre deviennent tous hyper sympas avec lui.
@@ -519,63 +460,9 @@ C'est ça qui est important : fermer, c'est parfois beaucoup plus facile que rec
 
 — À condition d'y réfléchir avant.
 
-— Avant, d'accord, mais trois ans avant ? Cinq ans ? Je suis directrice de site, là. Je regarde quoi lundi matin ?
+— Donc il faudrait savoir ce qu'on risque de ne plus pouvoir faire avant de décider de ce qu'on arrête de faire.
 
-— Je commencerais par regarder ce qui se dégrade autour de vous. Est-ce qu'il vous faut plus de temps qu'il y a trois ans pour recruter un technicien de maintenance ? Combien de fournisseurs peuvent encore réparer vos équipements dans les délais ? Vos futurs clients se rapprochent-ils ou s'éloignent-ils ? Ensuite, regardez ce que le groupe confie à votre site : les nouveaux produits, les investissements, les budgets de formation. Il faut regarder comment les choses évoluent, pas seulement faire une photographie de la situation.
-
-— Donc je peux avoir des comptes nickel et commencer à paniquer ?
-
-— Pas à paniquer, non. À préparer d'autres options. Perdre un fournisseur ne condamne pas une usine. Mais si vous avez aussi du mal à recruter et que le groupe vous confie de moins en moins de projets, ces difficultés peuvent se renforcer les unes les autres.
-
-— Et vous attendez que tout passe au rouge ?
-
-— Surtout pas. Si une nouvelle activité nécessite trois ans de préparation et que votre principal contrat s'arrête dans quatre ans, vous avez à peu près un an pour décider, pas quatre. Il faut mettre côte à côte le temps dont vous disposez et celui nécessaire pour préparer chaque solution.
-
-— Donc mon indicateur d'alerte, ce n'est pas uniquement le montant que je perds. C'est aussi le temps qu'il me reste pour faire autre chose.
-
-— Exactement. Et ce délai dépend beaucoup de ce que le territoire peut vous offrir.
-
-## En 2035, qu'est-ce qui fera encore la différence ?
-
-— Bon, je dirige une usine, je dois investir pour les quinze prochaines années. Je regarde quoi autour de moi ?
-
-— Je regarderais d'abord les ressources que je risque d'avoir plus de mal à trouver demain. L'électricité, l'eau, les compétences, les infrastructures de transport.
-
-— L'eau, vraiment ?
-
-— Ah oui, pour certaines activités. Si vous êtes dans un territoire où les restrictions de prélèvement deviennent de plus en plus fréquentes, il faudra peut-être modifier vos procédés, recycler davantage d'eau ou limiter certaines productions.
-
-— Et si l'usine est déjà là ?
-
-— Il faut voir si elle peut s'adapter à un coût raisonnable. Elle n'est pas forcément obligée de déménager. Mais elle aurait tort de partir du principe que les conditions vont rester les mêmes.
-
-— Et les robots ? Parce qu'on nous répète que les usines vont de plus en plus s'automatiser. Ça change pas la donne sur le choix du territoire ?
-
-— Ça peut réduire l'importance de certains écarts de coûts salariaux, oui. Mais regardez ce dont vous avez besoin pour faire tourner une usine automatisée : parfois davantage de techniciens spécialisés, une alimentation électrique fiable et des fournisseurs capables d'intervenir rapidement.
-
-Les critères changent. La géographie ne disparaît pas.
-
-— Donc on va peut-être moins chercher les endroits où les gens coûtent moins cher et davantage ceux où on trouve les gens dont on a besoin ?
-
-— Pour certaines productions, oui. Mais il restera des industries où le coût du travail pèsera fortement dans les décisions.
-
-— Mais du coup, tous les territoires français peuvent espérer récupérer des activités industrielles ?
-
-— Tous ne peuvent pas accueillir les mêmes activités. Et, à mon avis, ils ne devraient pas tous essayer.
-
-Si vous êtes dans un bassin qui a des compétences en mécanique de précision, vous n'avez pas nécessairement intérêt à chercher à attirer les mêmes industriels qu'une zone portuaire capable d'accueillir des installations très énergivores.
-
-— Donc plutôt que de demander quelle usine on aimerait avoir, il faudrait se demander quelle usine aurait intérêt à être chez nous.
-
-— Voilà. Et quelle activité le territoire aurait lui-même intérêt à accueillir.
-
-— Parce que ce n'est pas forcément la même chose ?
-
-— Pas toujours. Une usine peut vous apporter des emplois et des recettes, mais aussi consommer beaucoup de ressources ou créer des nuisances. Vous avez, vous aussi, en tant que territoire, un choix à faire.
-
-— En vrai, personne est obligé de dire oui à personne.
-
-— En théorie, non. Après, dans la réalité, tout le monde n'a pas le même pouvoir de négociation.
+— Oui. Et à quel coût on pourrait retrouver ces possibilités.
 
 — Philippe, si vous deviez résumer votre méthode en trois questions, avant de décider de maintenir, de transformer ou de déplacer une usine, vous demanderiez quoi ?
 

@@ -3,7 +3,7 @@ title: "Un hôpital peut aller mieux sans que son territoire aille mieux."
 summary: "Hélène Héfécilos a dirigé l’offre de soins d’une agence régionale de santé. Elle sait combien il est difficile de faire coopérer des organisations qui n’ont pas les mêmes moyens ni les mêmes objectifs. Avec Thierry Chmonfils, qui aime bien qu’on lui reconnaisse le mérite d’avoir mis les gens en relation, elle revient sur les décisions qui permettent de raccourcir les séjours hospitaliers sans confondre la réussite d’un établissement avec celle d’un territoire."
 format: "entretien"
 traitement_editorial: "grand-entretien-approfondi"
-references_documentaires: [{"title":"DREES — Les établissements de santé en 2024, édition 2026. Capacités par mode d’hospitalisation et évolutions : https://www.drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024","url":"https://www.drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024"},{"title":"DREES — Accessibilité aux soins de premier recours en 2024, diffusion 2026. Indicateur d’accessibilité potentielle localisée et disparités territoriales. Champ : professionnels libéraux et salariés en centre de santé de 65 ans ou moins, France hors Mayotte : https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260722-accessibilite-aux-soins-de-premier-recours-en-2024","url":"https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260722-accessibilite-aux-soins-de-premier-recours-en-2024"},{"title":"Cochrane — Discharge planning from hospital, revue systématique, 2022. Planification individualisée des sorties, durée du séjour, réadmissions et incertitude sur les coûts : https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital","url":"https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital"},{"title":"Code de la santé publique — Compétences des ARS, article L1431-2, version en vigueur depuis le 9 février 2022 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045136971/2026-07-13 ; projet régional et schéma régional de santé, article L1434-2, version en vigueur depuis le 28 mai 2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137481","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045136971/2026-07-13"},{"title":"Code de la santé publique — Consentement aux soins, article L1111-4, version du 20 juillet 2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20 ; coopération territoriale, article L1434-12 : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000020891617/2026-06-27/ ; appui à la coordination, article L6327-2 : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140639/2026-06-03/","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20"},{"title":"Assurance maladie — Prado, le service de retour à domicile, présentation aux établissements : https://www.ameli.fr/etablissement/exercice-professionnel/services-patient/prado-le-service-de-retour-domicile","url":"https://www.ameli.fr/etablissement/exercice-professionnel/services-patient/prado-le-service-de-retour-domicile"},{"title":"Code de la sécurité sociale — Financement des activités de médecine, chirurgie, gynécologie-obstétrique et odontologie, articles L162-22 et L162-22-2, dispositions générales : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/ ; Assurance maladie — Tarification de l’activité d’hospitalisation à domicile : https://www.ameli.fr/etablissement/textes-reference/tarifications/tarification-activite-hospitalisation-domicile","url":"https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/"},{"title":"DREES — 9,3 millions de personnes déclarent apporter une aide régulière à un proche en situation de handicap ou de perte d’autonomie en 2021, Études et Résultats n° 1255, février 2023 : https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255EMB.pdf","url":"https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255EMB.pdf"},{"title":"NHS England — Virtual wards operational framework, 27 août 2024, mis à jour le 4 juillet 2025. Périmètre, critères, soins aigus à domicile et organisation : https://www.england.nhs.uk/long-read/virtual-wards-operational-framework/","url":"https://www.england.nhs.uk/long-read/virtual-wards-operational-framework/"},{"title":"NHS England — Summary of South East region virtual wards evaluation, 2024. Estimations et limites de l’évaluation : https://www.england.nhs.uk/long-read/summary-of-south-east-region-virtual-wards-evaluation/ ; NHS Payment Scheme 2026/27 : https://www.england.nhs.uk/pay-syst/nhs-payment-scheme/","url":"https://www.england.nhs.uk/long-read/summary-of-south-east-region-virtual-wards-evaluation/"}]
+references_documentaires: [{"title":"DREES — Les établissements de santé en 2024, édition 2026. Capacités par mode d’hospitalisation et évolutions : https://www.drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024","url":"https://www.drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024"},{"title":"Cochrane — Discharge planning from hospital, revue systématique, 2022. Planification individualisée des sorties, durée du séjour, réadmissions et incertitude sur les coûts : https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital","url":"https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital"},{"title":"Code de la santé publique — Compétences des ARS, article L1431-2, version en vigueur depuis le 9 février 2022 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045136971/2026-07-13 ; projet régional et schéma régional de santé, article L1434-2, version en vigueur depuis le 28 mai 2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137481","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045136971/2026-07-13"},{"title":"Code de la santé publique — Consentement aux soins, article L1111-4, version du 20 juillet 2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20 ; coopération territoriale, article L1434-12 : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000020891617/2026-06-27/ ; appui à la coordination, article L6327-2 : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140639/2026-06-03/","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20"},{"title":"Assurance maladie — Prado, le service de retour à domicile, présentation aux établissements : https://www.ameli.fr/etablissement/exercice-professionnel/services-patient/prado-le-service-de-retour-domicile","url":"https://www.ameli.fr/etablissement/exercice-professionnel/services-patient/prado-le-service-de-retour-domicile"},{"title":"Code de la sécurité sociale — Financement des activités de médecine, chirurgie, gynécologie-obstétrique et odontologie, articles L162-22 et L162-22-2, dispositions générales : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/ ; Assurance maladie — Tarification de l’activité d’hospitalisation à domicile : https://www.ameli.fr/etablissement/textes-reference/tarifications/tarification-activite-hospitalisation-domicile","url":"https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/"},{"title":"DREES — 9,3 millions de personnes déclarent apporter une aide régulière à un proche en situation de handicap ou de perte d’autonomie en 2021, Études et Résultats n° 1255, février 2023 : https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255EMB.pdf","url":"https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255EMB.pdf"}]
 cycle: "sante"
 conversation: "C5"
 contexte: "C5-U1"
@@ -16,17 +16,18 @@ angle: "Sortir plus tôt avec appui à domicile ou prolonger le séjour"
 reference_angle: "SAN-C5-U1-STR-01"
 signature_auteur: "Thierry Chmonfils"
 source_document_version: "V1.1"
-source_document_url: "https://docs.google.com/document/d/13bC7NOwEQllfw0o8yLMcqlN6pAatuKYAEcEp4x1ckpY/edit"
-validation_document_url: "https://docs.google.com/document/d/1BG5jBVEjd4Hnr-KDTXYterboY59FeDXuxICfUxOO5s8/edit"
-validation_narrative: "Version figée sur GO de direction du 7 décembre 2026 ; 126 C, 5 PC, 0 NC, 6 NV, 7 NA dans l'audit initial ; propositions G04/CH14 documentées, réserves préservées."
-validation_documentaire: "Visas internes D1/D2 favorables dans leurs périmètres respectifs sous réserves ; aucune certification externe."
+source_document_url: "https://docs.google.com/document/d/1PaG5hFPbMs_E_cDlyzBk_zoaYYFreAA-H8Sux2ALhtk/edit"
+validation_document_url: "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant de la version courte non attesté."
+validation_documentaire: "Références reproduites de la source ; nouvelle vérification documentaire différée."
 autorisation_publication: "preproduction_uniquement"
 statut_editorial: "prepublication"
 published: true
 mise_en_avant: "standard"
 affichage_accueil: "automatique"
 affichage_rubrique: "automatique"
-source_notice: "Notice de fiction — Le journaliste, l’experte, leur rencontre et leurs expériences sont imaginaires. Les simulations chiffrées et les trajectoires prospectives sont hypothétiques. Les données, études et mécanismes institutionnels réels sont documentés dans les références publiques."
+source_notice: "Notice de fiction — Le journaliste, l’experte, leur rencontre et leurs expériences sont imaginaires. Les simulations chiffrées sont hypothétiques. Les données, études et mécanismes institutionnels réels sont documentés dans les références publiques."
+methodology_specific: "Succession V1.1 → V1.1 — GO direction 18/12/2026 préproduction uniquement. Annexe E07.6 50bc4b08. Dossier de préparation, non visa : https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit. Contrôles approfondis différés."
 ---
 
 J'avais proposé à Hélène Héfécilos un café où je connais le patron. J'aime bien recevoir les gens dans un endroit où on vient me saluer. Ça fait toujours son petit effet. Quand je suis arrivé, elle était déjà installée à la meilleure table.
@@ -85,23 +86,15 @@ Elle a ri. La jeune femme a apporté nos cafés. Hélène m'a poussé un des deu
 
 — Ah ! Vous voyez, on y vient.
 
-J'allais lui dire que, si elle cherchait un associé, je possédais quelques qualités complémentaires aux siennes.
-
 — Mais pourquoi aurait-on voulu fermer des lits si des gens attendaient pour rentrer à l'hôpital ?
 
 — Parce que les besoins et les pratiques changent. On réalise en journée ou à domicile certains soins qui exigeaient un séjour. Il est légitime d'examiner si les capacités anciennes correspondent encore aux besoins. C'est beaucoup plus délicat de le décider en regardant seulement la durée des séjours.
 
-— Quand je passe devant un hôpital, je vois le même bâtiment qu'il y a vingt ans. C'est l'activité à l'intérieur qui a changé ?
-
-— Le panorama de la DREES pour fin 2024 compte environ 367 100 lits d'hospitalisation complète, 91 000 places partielles et une capacité d'hospitalisation à domicile (HAD) de 25 400 patients simultanément. Les lits complets diminuent par rapport à 2023 ; les deux autres capacités augmentent. Mais elles ne sont pas trois exemplaires du même bien.
+— Le panorama de la DREES pour fin 2024 compte environ 367 100 lits d'hospitalisation complète, 91 000 places partielles et une capacité d'hospitalisation à domicile (HAD) de 25 400 patients simultanément. Les lits complets diminuent ; les deux autres capacités augmentent par rapport à 2023. Mais ce ne sont pas trois exemplaires du même bien.
 
 — Donc les additionner, ce serait faire un beau total avec des choses différentes.
 
-— Et la diminution des lits a plusieurs explications. Si les effectifs ne permettent plus de faire fonctionner une capacité, ce n'est pas forcément que les patients ont moins besoin de soins. Un nombre de lits ne dit pas, à lui seul, si la population y a gagné.
-
-— Et avec le vieillissement, on devrait avoir besoin de plus de lits, non ?
-
-— Pas nécessairement. Les besoins chroniques et les soins de longue durée posent aussi la question de ce qu'une personne peut faire de sa vie hors de l'hôpital. L'enjeu, c'est de disposer de la bonne prise en charge, y compris d'une possibilité de retour quand elle est nécessaire.
+— Et une capacité peut diminuer faute d'effectifs. Le nombre de lits ne dit pas, à lui seul, si la population y a gagné.
 
 — Il y a des gens qui préfèrent rester ?
 
@@ -225,7 +218,7 @@ Elle a ri. Je n'avais pas complètement renoncé à la photo.
 
 — Et si vous êtes maire de la commune où cette personne attend une solution ?
 
-— Vous pouvez estimer les bénéfices mal répartis. Vous n'organisez pas pour autant les soins de tous les professionnels. Selon vos compétences, vous pouvez agir sur les transports, l'attractivité du territoire ou demander une révision de la stratégie.
+— Vous pouvez demander une révision de la stratégie et agir dans votre champ de compétence. Vous n'organisez pas pour autant tous les soins.
 
 — Voilà des gens qui n'ont pas la même raison de se réjouir, et qui peuvent tous avoir raison.
 
@@ -317,21 +310,9 @@ Je lui ai tendu les sablés. Elle en a repris un.
 
 — Mais vous n'avez pas trente heures de réserve interchangeables. Un médecin ne remplace pas automatiquement un infirmier ; une heure d'aide ne remplace pas un soin. Et les douze journées actives de nos six cohortes ne se confondent pas avec le reste du mois.
 
-— Et vous supposez quinze minutes de trajet par visite pour vos infirmiers ?
+— Et vos quinze minutes de trajet par visite, vous les retrouvez partout ?
 
-— Quinze minutes dans le territoire intermédiaire. À trente minutes, chaque parcours demande cinq heures et demie de travail infirmier au lieu de quatre heures et demie.
-
-— Dans votre territoire dispersé, vous avez cent cinquante heures d'infirmier dans le mois. Avec vos cinq heures et demie par personne, je peux en accompagner vingt-sept. Même vingt-sept et un petit bout du vingt-huitième.
-
-— On va éviter le petit bout du vingt-huitième.
-
-— C'est une façon de parler.
-
-— Mais il y a six groupes, deux jours d'appui par groupe. Vous avez douze heures et demie disponibles chaque jour actif. Avec trente minutes de trajet par visite, il faut deux heures trois quarts par patient et par jour.
-
-— Cinq, ça fait treize heures quarante-cinq. Il manque une heure et quart.
-
-— Oui. Et quatre, ça fait onze heures. Six groupes de quatre, vingt-quatre parcours. Les heures qui restent un autre jour ne peuvent pas forcément revenir le mardi.
+— Non. Avec des trajets plus longs, il faut regarder les disponibilités par jour et par métier, pas seulement les totaux du mois.
 
 — Vous n'avez pas une infirmière qui peut vous dépanner ?
 
@@ -357,21 +338,9 @@ J'avais sorti mon téléphone pour faire la division. Ma femme m'avait écrit. J
 
 J'ai mis le téléphone en silencieux et demandé un verre d'eau.
 
-— On pourrait éviter des déplacements en organisant les patients par secteur. Ça vous ferait gagner du temps de travail.
+— On pourrait regrouper les patients par secteur.
 
-— Oui, si les secteurs, horaires, qualifications et besoins le permettent. Une tournée ne se construit pas seulement pour minimiser une distance. Et si un professionnel est disponible ailleurs, il faut tenir compte de ce qu'il faisait déjà.
-
-— Ce qui m'étonne, c'est que vous puissiez savoir qu'un territoire a besoin de soins sans savoir combien de professionnels seront réellement disponibles à un moment donné.
-
-— Les données d'offre ne sont pas des agendas. Pour les généralistes en 2024, la DREES estime l'accessibilité potentielle à 5,7 consultations, visites ou téléconsultations par an et par habitant standardisé chez les 10 % les mieux dotés, contre environ 1,3 chez les 10 % les moins bien dotés. C'est pour la France hors Mayotte, avec un champ défini de professionnels. Ce n'est pas une promesse de rendez-vous demain matin.
-
-— Et ça change la décision sur les lits ?
-
-— Je ne construirais pas la même stratégie dans deux bassins très différemment desservis sans chercher à compenser les écarts. Mais conserver un établissement incapable de proposer les soins nécessaires ne suffit pas non plus.
-
-— Il faut donc parfois dépenser plus au kilomètre pour que les gens aient accès aux mêmes soins.
-
-— L'égalité d'accès n'impose pas des moyens identiques partout. Il ne faut pas transformer une adaptation légitime en justification d'une offre durablement inférieure.
+— Oui, si les horaires, qualifications et besoins le permettent. Et les professionnels mobilisés avaient peut-être déjà d'autres patients. Les données d'offre ne sont pas des agendas.
 
 — Ce qui nous ramène à la marge. Vous la payez, cette marge ?
 
@@ -451,17 +420,17 @@ Nous avons parlé un moment de cuisine. Elle ne voulait généralement pas d'aid
 
 J'ai applaudi une fois, les mains rapprochées pour ne pas faire trop de bruit. Elle m'a remercié d'un petit mouvement de tête.
 
-— Quand vous conseillez aujourd'hui des établissements, vous leur dites ce que vous leur disiez quand vous étiez à l'ARS ?
+— Aujourd'hui, vous conseillez les établissements. Vous leur dites ce que vous leur disiez quand vous étiez à l'ARS ?
 
-— Je n'ai plus le même rôle. À l'agence, je devais tenir compte d'une stratégie publique et de l'ensemble de l'offre relevant de nos compétences. Aujourd'hui, un établissement me demande comment évoluer dans le cadre qui lui est donné. Je connais les contraintes de ses partenaires, sans disposer des leviers de l'agence.
+— Je n'ai plus le même mandat. À l'agence, je devais tenir compte d'une stratégie publique et de l'ensemble de l'offre relevant de nos compétences. Aujourd'hui, je conseille un établissement dans le cadre qui lui est donné. Je connais les contraintes de ses partenaires, sans disposer des leviers de l'agence.
 
 — Ça ne peut pas vous servir, quand même ?
 
-— Bien sûr. Vous ne pensiez tout de même pas que j'allais faire abstraction de mon expérience pour avoir l'air impartiale ? Mais je dois être claire sur mon mandat et sur les conditions qui me feraient changer de recommandation.
+— Bien sûr. Mais je dois être claire sur mon mandat et sur les conditions qui me feraient changer de recommandation.
 
-— Vous avez donc tout intérêt à ce que les gens aient encore des transformations à conduire.
+— Vous avez tout intérêt à ce qu'il reste des transformations à conduire.
 
-— Oui. Et intérêt à ce qu'ils jugent mes conseils utiles. La satisfaction de vendre une mission n'est pas le résultat du projet accompagné. Vous pouvez m'interroger là-dessus, et juger mes arguments sans présumer que mon métier les disqualifie.
+— Oui. Mais la satisfaction de vendre une mission n'est pas le résultat du projet accompagné. Jugez mes arguments.
 
 — Bon. Si j'ai bien compris, vous proposez de ne supprimer aucune capacité avant d'être absolument sûre que la nouvelle fonctionne. Au moins, tout le monde peut être tranquille.
 
@@ -486,93 +455,3 @@ J'ai applaudi une fois, les mains rapprochées pour ne pas faire trop de bruit. 
 — D'accord sur le fait qu'on n'est pas forcément d'accord. Ça, c'est gratuit.
 
 — Pour le moment.
-
-## Trois territoires en 2040
-
-— Si je vous retrouve ici en 2040, et que je vous demande si l'hôpital a changé dans le bon sens, vous regarderez quoi ?
-
-— Je ne sais pas à quoi ressemblera l'offre dans quatorze ans. Imaginez un territoire où les soins de proximité et à domicile se sont développés : personnels qualifiés, remplacement, repli, transition financée. Les gens qui le souhaitent reçoivent des soins adaptés chez eux. On a réexaminé les besoins, y compris hors programme, puis reconverti certaines capacités hospitalières ou changé leur usage.
-
-— Là, si vous avez fait ça, vous avez le droit de dire que vous avez réussi.
-
-— Si l'accès, la sécurité, la santé et le vécu des personnes s'améliorent, oui. Et si les proches ne supportent pas des contraintes qu'ils n'ont pas choisies. Une offre excellente pour certains et inaccessible aux autres ne serait pas la même réussite.
-
-— Et dans un deuxième territoire ?
-
-— Un bassin éloigné, des temps de trajet longs, des soins complexes ou une demande variable peuvent justifier le maintien de capacités hospitalières importantes. Des capacités armées, pas des lits sur le papier. On peut y développer le domicile, sans en faire la solution pour tout le monde.
-
-— Vous ne le classeriez pas derrière le premier parce qu'il aurait davantage de lits ?
-
-— Non. Je ne confonds pas nombre de lits et modernité. En revanche, si une capacité ne répond plus à un besoin et prive d'autres prises en charge des moyens nécessaires, il faut réexaminer son usage.
-
-— Vous avez un troisième exemple où les résultats ne vous permettent pas encore de vous prononcer ?
-
-— Un territoire où les sorties accompagnées sont développées de manière inégale. Certains parcours fonctionnent, d'autres besoins restent sans réponse aux moments nécessaires. Les délais hospitaliers peuvent avoir baissé sans que l'aval soit devenu suffisamment accessible. Il faut déterminer si l'on renforce les moyens, modifie le rythme, maintient ou rétablit une capacité, ou revoit l'ambition.
-
-— Ça ressemble à votre mardi matin.
-
-— Si le déficit devient récurrent, c'est le dimensionnement de l'offre qu'il faut interroger. Il peut aussi être lié au fait que la transformation n'est pas allée assez loin. Ne diagnostiquons pas une réforme trop rapide chaque fois qu'une organisation alternative manque de moyens.
-
-— Ah, ça, vous n'avez pas envie qu'on vous le dise.
-
-— Je veux qu'on me le démontre. Je n'ai pas non plus envie d'accélérer sans raison. Il faut examiner les décisions accessibles : recrutement, formation, réorganisation, financement, maintien ou reconversion.
-
-— Dans les trois territoires, vous pourriez avoir utilisé les mêmes mots au moment de lancer le projet. Et quatorze ans après, vous ne raconteriez pas la même histoire.
-
-— Je ne mesurerais pas la réussite par la seule part des soins hors hôpital. Je regarderais les délais, la continuité, les recours non programmés, les résultats de santé, le vécu et les choix des personnes, les charges et les moyens. Une réadmission peut être nécessaire ; ne pas revenir n'est pas automatiquement une bonne nouvelle. Et les populations comparées doivent être comparables.
-
-— Ça me ramène à la personne hors de votre groupe de trente. Qu'elle trouve une solution ailleurs ou non, il faut qu'elle entre dans un bilan.
-
-— Oui. Évaluer les résultats chez les bénéficiaires et évaluer les effets sur l'ensemble de l'offre sont deux questions distinctes. Je tiendrais aux deux résultats.
-
-## Ce qu'on ne rapporte pas d'Angleterre
-
-J'ai voulu savoir jusqu'où on pouvait aller chercher des solutions.
-
-— Quand vous allez voir ce que font les Anglais, vous revenez avec quoi ?
-
-— Des questions, généralement. Et parfois de bonnes idées.
-
-— Leurs virtual wards, c'est notre hospitalisation à domicile avec un autre nom ?
-
-— Pas exactement. Les virtual wards permettent à des patients sélectionnés de recevoir des soins aigus de niveau hospitalier chez eux, pour éviter une admission ou faciliter une sortie. L'HAD française a son propre cadre et son organisation. Un retour avec des professionnels libéraux ou un service d'aide n'est pas nécessairement de l'HAD.
-
-— Ce qu'il y a de nouveau chez eux, c'est que les gens peuvent être surveillés à distance ?
-
-— La technologie peut aider, mais il faut une organisation clinique, des critères d'admission, une équipe et des recours. Un appareil peut transmettre une mesure sans fournir le professionnel qui interviendra.
-
-— J'ai déjà essayé de reproduire à Paris un événement qui avait très bien marché ailleurs. J'avais le programme, les horaires, le plan de la salle. Je n'avais pas les gens qui avaient fait marcher le premier.
-
-— Et vous aviez la même salle ?
-
-— Non. Mais j'avais gardé le plan. Il était très bien fait.
-
-Elle a ri. J'ai écarté les mains devant moi pour lui figurer pourquoi la deuxième salle m'avait posé des problèmes.
-
-— Je me suis adapté. Après, tout le monde disait qu'on avait fait le même événement. Ce n'était pas le même travail. Si un dispositif anglais a réussi, je veux savoir ce qu'il a réussi et avec quels moyens.
-
-— Une évaluation du sud-est de l'Angleterre a estimé des admissions hospitalières non programmées évitées, en lien avec l'activité des virtual wards. Elle ne démontre pas qu'on raccourcira de deux jours les séjours de nos patients. Ce n'est pas le même résultat.
-
-— Et même si on veut obtenir le même résultat, il faut retrouver les conditions qui le rendent possible.
-
-— Ou en construire d'autres. Le financement, les équipes, les distances, le recours à l'hôpital si nécessaire : cela peut changer d'un système de santé à l'autre, et même à l'intérieur d'un pays.
-
-— Vous n'avez pas, en Angleterre, une organisation qui décide de tout à l'échelle d'un territoire, avec un budget pour l'hôpital et les autres soins ?
-
-— Le NHS anglais offre des possibilités d'organisation et de financement différentes. Il n'est pas pour autant un acteur unique disposant à volonté de toutes les ressources. Selon les activités, les paiements mêlent composantes fixes ou variables et arrangements locaux. Il faut examiner les liens avec les soins primaires, les services communautaires et l'aide sociale.
-
-— Ce qui m'intéresserait, moi, c'est de savoir si les infirmiers qui faisaient les soins dans l'hôpital sont ceux qui vont les faire à domicile.
-
-— Très bonne question. Cela change les compétences, les recrutements, les trajets et la capacité hospitalière qu'on peut garder. Si on mobilise des professionnels déjà présents ailleurs, il faut examiner les besoins auxquels ils répondaient.
-
-— Donc le fait que ça ait marché ailleurs peut vous donner envie d'essayer, mais il ne vous dispense pas de faire votre travail.
-
-— Et ce travail varie en France même. Une ville dense peut disposer d'une offre importante mais très sollicitée, avec des problèmes de circulation ou de logement. Dans un bassin rural, les trajets et l'hôpital de proximité peuvent peser davantage. Une ville moyenne peut avoir des filières solides dans certaines spécialités et pas d'autres.
-
-— Vous voyez, je n'avais pas besoin d'aller en Angleterre. J'avais déjà fait l'expérience avec ma salle.
-
-— Je vous reconnais une expérience des conditions de transposition. Pour le reste, je vous conseillerais quand même d'aller voir.
-
-— Si vous m'invitez, je suis prêt à m'enrichir intellectuellement.
-
-— Dans une ville dense, un bassin rural ou une autre organisation de santé, je voudrais savoir quels soins sont réellement accessibles, à quelles personnes, avec quelles possibilités de repli, et ce que deviennent les besoins auxquels on ne répond pas. On peut poursuivre les mêmes objectifs et prendre des décisions de capacité très différentes. Ce que je chercherais à transposer, ce n'est pas un nombre de lits ou une durée de séjour. C'est une manière de vérifier que la solution répond aux besoins du territoire.

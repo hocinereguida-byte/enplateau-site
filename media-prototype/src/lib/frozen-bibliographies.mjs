@@ -2258,3 +2258,645 @@ Object.assign(nativeBibliographyLinks, {
     ]
   ]
 });
+
+Object.assign(frozenBibliographies, {
+  "sante/san-c5-u1-str-01-helene-hefecilos": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "DREES — Les établissements de santé en 2024, édition 2026. Capacités par mode d’hospitalisation et évolutions : https://www.drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024"
+    },
+    {
+      "kind": "p",
+      "text": "Cochrane — Discharge planning from hospital, revue systématique, 2022. Planification individualisée des sorties, durée du séjour, réadmissions et incertitude sur les coûts : https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital"
+    },
+    {
+      "kind": "p",
+      "text": "Code de la santé publique — Compétences des ARS, article L1431-2, version en vigueur depuis le 9 février 2022 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045136971/2026-07-13 ; projet régional et schéma régional de santé, article L1434-2, version en vigueur depuis le 28 mai 2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137481"
+    },
+    {
+      "kind": "p",
+      "text": "Code de la santé publique — Consentement aux soins, article L1111-4, version du 20 juillet 2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20 ; coopération territoriale, article L1434-12 : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000020891617/2026-06-27/ ; appui à la coordination, article L6327-2 : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140639/2026-06-03/"
+    },
+    {
+      "kind": "p",
+      "text": "Assurance maladie — Prado, le service de retour à domicile, présentation aux établissements : https://www.ameli.fr/etablissement/exercice-professionnel/services-patient/prado-le-service-de-retour-domicile"
+    },
+    {
+      "kind": "p",
+      "text": "Code de la sécurité sociale — Financement des activités de médecine, chirurgie, gynécologie-obstétrique et odontologie, articles L162-22 et L162-22-2, dispositions générales : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/ ; Assurance maladie — Tarification de l’activité d’hospitalisation à domicile : https://www.ameli.fr/etablissement/textes-reference/tarifications/tarification-activite-hospitalisation-domicile"
+    },
+    {
+      "kind": "p",
+      "text": "DREES — 9,3 millions de personnes déclarent apporter une aide régulière à un proche en situation de handicap ou de perte d’autonomie en 2021, Études et Résultats n° 1255, février 2023 : https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255EMB.pdf"
+    }
+  ],
+  "sante/san-c5-u1-str-helene-hefecilos-benchmark": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "DREES — Accessibilité aux soins de premier recours en 2024, diffusion 2026. Indicateur d’accessibilité potentielle localisée et disparités territoriales. Champ : professionnels libéraux et salariés en centre de santé de 65 ans ou moins, France hors Mayotte : https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260722-accessibilite-aux-soins-de-premier-recours-en-2024"
+    },
+    {
+      "kind": "p",
+      "text": "Cochrane — Discharge planning from hospital, revue systématique, 2022. Planification individualisée des sorties, durée du séjour, réadmissions et incertitude sur les coûts : https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital"
+    },
+    {
+      "kind": "p",
+      "text": "Code de la santé publique — Consentement aux soins, article L1111-4, version du 20 juillet 2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20 ; coopération territoriale, article L1434-12 : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000020891617/2026-06-27/ ; appui à la coordination, article L6327-2 : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140639/2026-06-03/"
+    },
+    {
+      "kind": "p",
+      "text": "Assurance maladie — Prado, le service de retour à domicile, présentation aux établissements : https://www.ameli.fr/etablissement/exercice-professionnel/services-patient/prado-le-service-de-retour-domicile"
+    },
+    {
+      "kind": "p",
+      "text": "Code de la sécurité sociale — Financement des activités de médecine, chirurgie, gynécologie-obstétrique et odontologie, articles L162-22 et L162-22-2, dispositions générales : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/ ; Assurance maladie — Tarification de l’activité d’hospitalisation à domicile : https://www.ameli.fr/etablissement/textes-reference/tarifications/tarification-activite-hospitalisation-domicile"
+    },
+    {
+      "kind": "p",
+      "text": "NHS England — Virtual wards operational framework, 27 août 2024, mis à jour le 4 juillet 2025. Périmètre, critères, soins aigus à domicile et organisation : https://www.england.nhs.uk/long-read/virtual-wards-operational-framework/"
+    },
+    {
+      "kind": "p",
+      "text": "NHS England — Summary of South East region virtual wards evaluation, 2024. Estimations et limites de l’évaluation : https://www.england.nhs.uk/long-read/summary-of-south-east-region-virtual-wards-evaluation/ ; NHS Payment Scheme 2026/27 : https://www.england.nhs.uk/pay-syst/nhs-payment-scheme/"
+    }
+  ],
+  "sante/san-c5-u1-str-helene-hefecilos-perspective": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "DREES — Les établissements de santé en 2024, édition 2026. Capacités par mode d’hospitalisation et évolutions : https://www.drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024"
+    },
+    {
+      "kind": "p",
+      "text": "DREES — Accessibilité aux soins de premier recours en 2024, diffusion 2026. Indicateur d’accessibilité potentielle localisée et disparités territoriales. Champ : professionnels libéraux et salariés en centre de santé de 65 ans ou moins, France hors Mayotte : https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260722-accessibilite-aux-soins-de-premier-recours-en-2024"
+    },
+    {
+      "kind": "p",
+      "text": "Cochrane — Discharge planning from hospital, revue systématique, 2022. Planification individualisée des sorties, durée du séjour, réadmissions et incertitude sur les coûts : https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital"
+    },
+    {
+      "kind": "p",
+      "text": "Code de la santé publique — Compétences des ARS, article L1431-2, version en vigueur depuis le 9 février 2022 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045136971/2026-07-13 ; projet régional et schéma régional de santé, article L1434-2, version en vigueur depuis le 28 mai 2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137481"
+    },
+    {
+      "kind": "p",
+      "text": "Code de la santé publique — Consentement aux soins, article L1111-4, version du 20 juillet 2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20 ; coopération territoriale, article L1434-12 : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000020891617/2026-06-27/ ; appui à la coordination, article L6327-2 : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140639/2026-06-03/"
+    },
+    {
+      "kind": "p",
+      "text": "Code de la sécurité sociale — Financement des activités de médecine, chirurgie, gynécologie-obstétrique et odontologie, articles L162-22 et L162-22-2, dispositions générales : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/ ; Assurance maladie — Tarification de l’activité d’hospitalisation à domicile : https://www.ameli.fr/etablissement/textes-reference/tarifications/tarification-activite-hospitalisation-domicile"
+    },
+    {
+      "kind": "p",
+      "text": "DREES — 9,3 millions de personnes déclarent apporter une aide régulière à un proche en situation de handicap ou de perte d’autonomie en 2021, Études et Résultats n° 1255, février 2023 : https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255EMB.pdf"
+    },
+    {
+      "kind": "p",
+      "text": "NHS England — Virtual wards operational framework, 27 août 2024, mis à jour le 4 juillet 2025. Périmètre, critères, soins aigus à domicile et organisation : https://www.england.nhs.uk/long-read/virtual-wards-operational-framework/"
+    }
+  ],
+  "industrie/ind-c4-rss-04-philippe-lardelaguere": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "CEA, « FAMES, une ligne pilote stratégique au service de la souveraineté technologique européenne », 2026 : accès industriel, conception, prototypage, qualification et transfert. https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx"
+    },
+    {
+      "kind": "p",
+      "text": "RTE, Schéma décennal de développement du réseau (SDDR), 2025, volet décarbonation industrielle : Dunkerque, Le Havre et Fos-sur-Mer. https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau"
+    },
+    {
+      "kind": "p",
+      "text": "Commission européenne, Lignes directrices concernant les aides d'État à finalité régionale, 2021/C 153/01, JOUE C 153 du 29 avril 2021 : effet incitatif et garde-fous contre les relocalisations. Synthèse officielle : https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362 (le régime applicable à chaque projet reste à déterminer)."
+    },
+    {
+      "kind": "p",
+      "text": "Bpifrance Création, « Par où commencer pour faire ses comptes prévisionnels et vérifier la viabilité économique du projet ? » : distinction entre résultat prévisionnel et plan de trésorerie. https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/ou-commencer-faire-ses"
+    },
+    {
+      "kind": "p",
+      "text": "Légifrance, Code du travail, art. L1233-4 : formation, adaptation et reclassement préalables au licenciement économique. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035643810"
+    },
+    {
+      "kind": "p",
+      "text": "Légifrance, Code du travail, art. L1233-61 : plan de sauvegarde de l'emploi pour les entreprises et projets de licenciement remplissant les seuils légaux. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261733/2026-11-08"
+    },
+    {
+      "kind": "p",
+      "text": "Commission européenne, 2021/C 153/01, JOUE C 153, 29 avril 2021, section relative à l'effet incitatif : https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"
+    }
+  ],
+  "industrie/ind-c4-rss-ter-philippe-lardelaguere-benchmark": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "CEA, « FAMES, une ligne pilote stratégique au service de la souveraineté technologique européenne », 2026 : accès industriel, conception, prototypage, qualification et transfert. https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx"
+    },
+    {
+      "kind": "p",
+      "text": "RTE, Schéma décennal de développement du réseau (SDDR), 2025, volet décarbonation industrielle : Dunkerque, Le Havre et Fos-sur-Mer. https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau"
+    },
+    {
+      "kind": "p",
+      "text": "BASF, Report 2024, « Goals for the Ludwigshafen Site », 21 mars 2025 : système Verbund, coûts du gaz, demande, compétitivité et fermetures annoncées. Source d'entreprise. https://report.basf.com/2024/en/combined-managements-report/fundamentals-of-the-group/basf-group/goals-for-the-ludwigshafen-site.html"
+    },
+    {
+      "kind": "p",
+      "text": "OCDE, OECD Economic Surveys: Mexico 2024, chapitre 3, « Harnessing nearshoring opportunities by boosting productivity and fighting climate change » : automobile, électronique, infrastructures, compétences, électricité et eau. https://www.oecd.org/en/publications/oecd-economic-surveys-mexico-2024_b8d974db-en/full-report/component-6.html"
+    },
+    {
+      "kind": "p",
+      "text": "Commission européenne, Lignes directrices concernant les aides d'État à finalité régionale, 2021/C 153/01, JOUE C 153 du 29 avril 2021 : effet incitatif et garde-fous contre les relocalisations. Synthèse officielle : https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362 (le régime applicable à chaque projet reste à déterminer)."
+    },
+    {
+      "kind": "p",
+      "text": "BASF — The Site / A Strong Region / Site Logistics : bassin Rhin-Neckar, intégration industrielle, rôle historique du Rhin et du chemin de fer. https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/the-site/site-logistics"
+    },
+    {
+      "kind": "p",
+      "text": "BASF — Rhine logistics : localisation de part et d'autre du Rhin, Mannheim et Rhénanie-Palatinat. https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/the-site/site-logistics/lebensader-rhein/logistik-rhein"
+    },
+    {
+      "kind": "p",
+      "text": "BASF — A Strong Region : aire métropolitaine Rhin-Neckar. https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/neighbor-basf/economic"
+    },
+    {
+      "kind": "p",
+      "text": "OCDE — Benchmarking German innovation performance, Germany 2022 : spécialisation industrielle des régions méridionales. https://www.oecd.org/en/publications/oecd-reviews-of-innovation-policy-germany-2022_50b32331-en/full-report/component-9.html"
+    },
+    {
+      "kind": "p",
+      "text": "Facts about Germany — Industry in Germany: an engine for innovation : repères Ruhr, Munich et automobile. https://www.tatsachen-ueber-deutschland.de/en/global-trade-partner/industry-germany"
+    }
+  ]
+});
+Object.assign(nativeBibliographyLinks, {
+  "sante/san-c5-u1-str-01-helene-hefecilos": [
+    [
+      {
+        "text": "DREES — Les établissements de santé en 2024, édition 2026. Capacités par mode d’hospitalisation et évolutions : "
+      },
+      {
+        "text": "https://www.drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024",
+        "url": "https://www.drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024"
+      }
+    ],
+    [
+      {
+        "text": "Cochrane — Discharge planning from hospital, revue systématique, 2022. Planification individualisée des sorties, durée du séjour, réadmissions et incertitude sur les coûts : "
+      },
+      {
+        "text": "https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital",
+        "url": "https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital"
+      }
+    ],
+    [
+      {
+        "text": "Code de la santé publique — Compétences des ARS, article L1431-2, version en vigueur depuis le 9 février 2022 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045136971/2026-07-13",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045136971/2026-07-13"
+      },
+      {
+        "text": " ; projet régional et schéma régional de santé, article L1434-2, version en vigueur depuis le 28 mai 2026 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137481",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137481"
+      }
+    ],
+    [
+      {
+        "text": "Code de la santé publique — Consentement aux soins, article L1111-4, version du 20 juillet 2026 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20"
+      },
+      {
+        "text": " ; coopération territoriale, article L1434-12 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000020891617/2026-06-27/",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000020891617/2026-06-27/"
+      },
+      {
+        "text": " ; appui à la coordination, article L6327-2 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140639/2026-06-03/",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140639/2026-06-03/"
+      }
+    ],
+    [
+      {
+        "text": "Assurance maladie — Prado, le service de retour à domicile, présentation aux établissements : "
+      },
+      {
+        "text": "https://www.ameli.fr/etablissement/exercice-professionnel/services-patient/prado-le-service-de-retour-domicile",
+        "url": "https://www.ameli.fr/etablissement/exercice-professionnel/services-patient/prado-le-service-de-retour-domicile"
+      }
+    ],
+    [
+      {
+        "text": "Code de la sécurité sociale — Financement des activités de médecine, chirurgie, gynécologie-obstétrique et odontologie, articles L162-22 et L162-22-2, dispositions générales : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/"
+      },
+      {
+        "text": " ; Assurance maladie — Tarification de l’activité d’hospitalisation à domicile : "
+      },
+      {
+        "text": "https://www.ameli.fr/etablissement/textes-reference/tarifications/tarification-activite-hospitalisation-domicile",
+        "url": "https://www.ameli.fr/etablissement/textes-reference/tarifications/tarification-activite-hospitalisation-domicile"
+      }
+    ],
+    [
+      {
+        "text": "DREES — 9,3 millions de personnes déclarent apporter une aide régulière à un proche en situation de handicap ou de perte d’autonomie en 2021, Études et Résultats n° 1255, février 2023 : "
+      },
+      {
+        "text": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255EMB.pdf",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255EMB.pdf"
+      }
+    ]
+  ],
+  "sante/san-c5-u1-str-helene-hefecilos-benchmark": [
+    [
+      {
+        "text": "DREES — Accessibilité aux soins de premier recours en 2024, diffusion 2026. Indicateur d’accessibilité potentielle localisée et disparités territoriales. Champ : professionnels libéraux et salariés en centre de santé de 65 ans ou moins, France hors Mayotte : "
+      },
+      {
+        "text": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260722-accessibilite-aux-soins-de-premier-recours-en-2024",
+        "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260722-accessibilite-aux-soins-de-premier-recours-en-2024"
+      }
+    ],
+    [
+      {
+        "text": "Cochrane — Discharge planning from hospital, revue systématique, 2022. Planification individualisée des sorties, durée du séjour, réadmissions et incertitude sur les coûts : "
+      },
+      {
+        "text": "https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital",
+        "url": "https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital"
+      }
+    ],
+    [
+      {
+        "text": "Code de la santé publique — Consentement aux soins, article L1111-4, version du 20 juillet 2026 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20"
+      },
+      {
+        "text": " ; coopération territoriale, article L1434-12 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000020891617/2026-06-27/",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000020891617/2026-06-27/"
+      },
+      {
+        "text": " ; appui à la coordination, article L6327-2 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140639/2026-06-03/",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140639/2026-06-03/"
+      }
+    ],
+    [
+      {
+        "text": "Assurance maladie — Prado, le service de retour à domicile, présentation aux établissements : "
+      },
+      {
+        "text": "https://www.ameli.fr/etablissement/exercice-professionnel/services-patient/prado-le-service-de-retour-domicile",
+        "url": "https://www.ameli.fr/etablissement/exercice-professionnel/services-patient/prado-le-service-de-retour-domicile"
+      }
+    ],
+    [
+      {
+        "text": "Code de la sécurité sociale — Financement des activités de médecine, chirurgie, gynécologie-obstétrique et odontologie, articles L162-22 et L162-22-2, dispositions générales : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/"
+      },
+      {
+        "text": " ; Assurance maladie — Tarification de l’activité d’hospitalisation à domicile : "
+      },
+      {
+        "text": "https://www.ameli.fr/etablissement/textes-reference/tarifications/tarification-activite-hospitalisation-domicile",
+        "url": "https://www.ameli.fr/etablissement/textes-reference/tarifications/tarification-activite-hospitalisation-domicile"
+      }
+    ],
+    [
+      {
+        "text": "NHS England — Virtual wards operational framework, 27 août 2024, mis à jour le 4 juillet 2025. Périmètre, critères, soins aigus à domicile et organisation : "
+      },
+      {
+        "text": "https://www.england.nhs.uk/long-read/virtual-wards-operational-framework/",
+        "url": "https://www.england.nhs.uk/long-read/virtual-wards-operational-framework/"
+      }
+    ],
+    [
+      {
+        "text": "NHS England — Summary of South East region virtual wards evaluation, 2024. Estimations et limites de l’évaluation : "
+      },
+      {
+        "text": "https://www.england.nhs.uk/long-read/summary-of-south-east-region-virtual-wards-evaluation/",
+        "url": "https://www.england.nhs.uk/long-read/summary-of-south-east-region-virtual-wards-evaluation/"
+      },
+      {
+        "text": " ; NHS Payment Scheme 2026/27 : "
+      },
+      {
+        "text": "https://www.england.nhs.uk/pay-syst/nhs-payment-scheme/",
+        "url": "https://www.england.nhs.uk/pay-syst/nhs-payment-scheme/"
+      }
+    ]
+  ],
+  "sante/san-c5-u1-str-helene-hefecilos-perspective": [
+    [
+      {
+        "text": "DREES — Les établissements de santé en 2024, édition 2026. Capacités par mode d’hospitalisation et évolutions : "
+      },
+      {
+        "text": "https://www.drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024",
+        "url": "https://www.drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024"
+      }
+    ],
+    [
+      {
+        "text": "DREES — Accessibilité aux soins de premier recours en 2024, diffusion 2026. Indicateur d’accessibilité potentielle localisée et disparités territoriales. Champ : professionnels libéraux et salariés en centre de santé de 65 ans ou moins, France hors Mayotte : "
+      },
+      {
+        "text": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260722-accessibilite-aux-soins-de-premier-recours-en-2024",
+        "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260722-accessibilite-aux-soins-de-premier-recours-en-2024"
+      }
+    ],
+    [
+      {
+        "text": "Cochrane — Discharge planning from hospital, revue systématique, 2022. Planification individualisée des sorties, durée du séjour, réadmissions et incertitude sur les coûts : "
+      },
+      {
+        "text": "https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital",
+        "url": "https://www.cochrane.org/evidence/CD000313_discharge-planning-hospital"
+      }
+    ],
+    [
+      {
+        "text": "Code de la santé publique — Compétences des ARS, article L1431-2, version en vigueur depuis le 9 février 2022 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045136971/2026-07-13",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045136971/2026-07-13"
+      },
+      {
+        "text": " ; projet régional et schéma régional de santé, article L1434-2, version en vigueur depuis le 28 mai 2026 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137481",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137481"
+      }
+    ],
+    [
+      {
+        "text": "Code de la santé publique — Consentement aux soins, article L1111-4, version du 20 juillet 2026 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054137430/2026-07-20"
+      },
+      {
+        "text": " ; coopération territoriale, article L1434-12 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000020891617/2026-06-27/",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000020891617/2026-06-27/"
+      },
+      {
+        "text": " ; appui à la coordination, article L6327-2 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140639/2026-06-03/",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140639/2026-06-03/"
+      }
+    ],
+    [
+      {
+        "text": "Code de la sécurité sociale — Financement des activités de médecine, chirurgie, gynécologie-obstétrique et odontologie, articles L162-22 et L162-22-2, dispositions générales : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185861/"
+      },
+      {
+        "text": " ; Assurance maladie — Tarification de l’activité d’hospitalisation à domicile : "
+      },
+      {
+        "text": "https://www.ameli.fr/etablissement/textes-reference/tarifications/tarification-activite-hospitalisation-domicile",
+        "url": "https://www.ameli.fr/etablissement/textes-reference/tarifications/tarification-activite-hospitalisation-domicile"
+      }
+    ],
+    [
+      {
+        "text": "DREES — 9,3 millions de personnes déclarent apporter une aide régulière à un proche en situation de handicap ou de perte d’autonomie en 2021, Études et Résultats n° 1255, février 2023 : "
+      },
+      {
+        "text": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255EMB.pdf",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255EMB.pdf"
+      }
+    ],
+    [
+      {
+        "text": "NHS England — Virtual wards operational framework, 27 août 2024, mis à jour le 4 juillet 2025. Périmètre, critères, soins aigus à domicile et organisation : "
+      },
+      {
+        "text": "https://www.england.nhs.uk/long-read/virtual-wards-operational-framework/",
+        "url": "https://www.england.nhs.uk/long-read/virtual-wards-operational-framework/"
+      }
+    ]
+  ],
+  "industrie/ind-c4-rss-04-philippe-lardelaguere": [
+    [
+      {
+        "text": "CEA, « FAMES, une ligne pilote stratégique au service de la souveraineté technologique européenne », 2026 : accès industriel, conception, prototypage, qualification et transfert. "
+      },
+      {
+        "text": "https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx",
+        "url": "https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx"
+      }
+    ],
+    [
+      {
+        "text": "RTE, Schéma décennal de développement du réseau (SDDR), 2025, volet décarbonation industrielle : Dunkerque, Le Havre et Fos-sur-Mer. "
+      },
+      {
+        "text": "https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau",
+        "url": "https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau"
+      }
+    ],
+    [
+      {
+        "text": "Commission européenne, Lignes directrices concernant les aides d'État à finalité régionale, 2021/C 153/01, JOUE C 153 du 29 avril 2021 : effet incitatif et garde-fous contre les relocalisations. Synthèse officielle : "
+      },
+      {
+        "text": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"
+      },
+      {
+        "text": " (le régime applicable à chaque projet reste à déterminer)."
+      }
+    ],
+    [
+      {
+        "text": "Bpifrance Création, « Par où commencer pour faire ses comptes prévisionnels et vérifier la viabilité économique du projet ? » : distinction entre résultat prévisionnel et plan de trésorerie. "
+      },
+      {
+        "text": "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/ou-commencer-faire-ses",
+        "url": "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/ou-commencer-faire-ses"
+      }
+    ],
+    [
+      {
+        "text": "Légifrance, Code du travail, art. L1233-4 : formation, adaptation et reclassement préalables au licenciement économique. "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035643810",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035643810"
+      }
+    ],
+    [
+      {
+        "text": "Légifrance, Code du travail, art. L1233-61 : plan de sauvegarde de l'emploi pour les entreprises et projets de licenciement remplissant les seuils légaux. "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261733/2026-11-08",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261733/2026-11-08"
+      }
+    ],
+    [
+      {
+        "text": "Commission européenne, 2021/C 153/01, JOUE C 153, 29 avril 2021, section relative à l'effet incitatif : "
+      },
+      {
+        "text": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"
+      }
+    ]
+  ],
+  "industrie/ind-c4-rss-ter-philippe-lardelaguere-benchmark": [
+    [
+      {
+        "text": "CEA, « FAMES, une ligne pilote stratégique au service de la souveraineté technologique européenne », 2026 : accès industriel, conception, prototypage, qualification et transfert. "
+      },
+      {
+        "text": "https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx",
+        "url": "https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx"
+      }
+    ],
+    [
+      {
+        "text": "RTE, Schéma décennal de développement du réseau (SDDR), 2025, volet décarbonation industrielle : Dunkerque, Le Havre et Fos-sur-Mer. "
+      },
+      {
+        "text": "https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau",
+        "url": "https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau"
+      }
+    ],
+    [
+      {
+        "text": "BASF, Report 2024, « Goals for the Ludwigshafen Site », 21 mars 2025 : système Verbund, coûts du gaz, demande, compétitivité et fermetures annoncées. Source d'entreprise. "
+      },
+      {
+        "text": "https://report.basf.com/2024/en/combined-managements-report/fundamentals-of-the-group/basf-group/goals-for-the-ludwigshafen-site.html",
+        "url": "https://report.basf.com/2024/en/combined-managements-report/fundamentals-of-the-group/basf-group/goals-for-the-ludwigshafen-site.html"
+      }
+    ],
+    [
+      {
+        "text": "OCDE, OECD Economic Surveys: Mexico 2024, chapitre 3, « Harnessing nearshoring opportunities by boosting productivity and fighting climate change » : automobile, électronique, infrastructures, compétences, électricité et eau. "
+      },
+      {
+        "text": "https://www.oecd.org/en/publications/oecd-economic-surveys-mexico-2024_b8d974db-en/full-report/component-6.html",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-mexico-2024_b8d974db-en/full-report/component-6.html"
+      }
+    ],
+    [
+      {
+        "text": "Commission européenne, Lignes directrices concernant les aides d'État à finalité régionale, 2021/C 153/01, JOUE C 153 du 29 avril 2021 : effet incitatif et garde-fous contre les relocalisations. Synthèse officielle : "
+      },
+      {
+        "text": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"
+      },
+      {
+        "text": " (le régime applicable à chaque projet reste à déterminer)."
+      }
+    ],
+    [
+      {
+        "text": "BASF — The Site / A Strong Region / Site Logistics : bassin Rhin-Neckar, intégration industrielle, rôle historique du Rhin et du chemin de fer. "
+      },
+      {
+        "text": "https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/the-site/site-logistics",
+        "url": "https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/the-site/site-logistics"
+      }
+    ],
+    [
+      {
+        "text": "BASF — Rhine logistics : localisation de part et d'autre du Rhin, Mannheim et Rhénanie-Palatinat. "
+      },
+      {
+        "text": "https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/the-site/site-logistics/lebensader-rhein/logistik-rhein",
+        "url": "https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/the-site/site-logistics/lebensader-rhein/logistik-rhein"
+      }
+    ],
+    [
+      {
+        "text": "BASF — A Strong Region : aire métropolitaine Rhin-Neckar. "
+      },
+      {
+        "text": "https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/neighbor-basf/economic",
+        "url": "https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/neighbor-basf/economic"
+      }
+    ],
+    [
+      {
+        "text": "OCDE — Benchmarking German innovation performance, Germany 2022 : spécialisation industrielle des régions méridionales. "
+      },
+      {
+        "text": "https://www.oecd.org/en/publications/oecd-reviews-of-innovation-policy-germany-2022_50b32331-en/full-report/component-9.html",
+        "url": "https://www.oecd.org/en/publications/oecd-reviews-of-innovation-policy-germany-2022_50b32331-en/full-report/component-9.html"
+      }
+    ],
+    [
+      {
+        "text": "Facts about Germany — Industry in Germany: an engine for innovation : repères Ruhr, Munich et automobile. "
+      },
+      {
+        "text": "https://www.tatsachen-ueber-deutschland.de/en/global-trade-partner/industry-germany",
+        "url": "https://www.tatsachen-ueber-deutschland.de/en/global-trade-partner/industry-germany"
+      }
+    ]
+  ]
+});
