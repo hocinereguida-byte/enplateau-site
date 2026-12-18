@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 const read=p=>fs.readFileSync('dist/media/'+p+'index.html','utf8');
-for(const p of ['', 'publications/', 'punchlines/', 'conversations/', 'lectures/', 'auteurs/', 'articles/industrie/ind-c1-cst-01-brouillon/', 'recherche/']){
+for(const p of ['', 'publications/', 'punchlines/', 'conversations/', 'lectures/', 'auteurs/', 'articles/industrie/ind-c1-cst-01-brouillon/', 'recherche/', 'scenes/', ...['reportages','interviews','decryptages','benchmarks','perspectives'].map(s=>'scenes/'+s+'/')]){
  const html=read(p);
  assert(html.includes('id="ux82-menu"'),'Menu mobile absent : '+p);
  assert(html.includes('aria-controls="ux82-menu"'),'Commande du menu absente : '+p);
@@ -17,7 +17,7 @@ for(const p of ['', 'publications/', 'punchlines/', 'conversations/', 'lectures/
  assert(!/<img\b/i.test(menu),'Photographie dans le menu');
  const main=menu.match(/<nav\b[^>]*data-ux82-panel="main"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
  assert(main,'Menu principal absent');
- const directLinks=[["/media/scenes/#sur-le-terrain","Reportages"],["/media/scenes/#petit-entretien","Interviews"],["/media/scenes/#grand-entretien-approfondi","Décryptages"],["/media/scenes/#benchmark","Benchmarks"],["/media/scenes/#perspective","Perspectives"],["/media/regards-croises/","Le fond du problème"],["/media/punchlines/","Les pensées"],["/media/punchlines/#recueils-title","Les recueils"]];
+ const directLinks=[["/media/scenes/reportages/","Reportages"],["/media/scenes/interviews/","Interviews"],["/media/scenes/decryptages/","Décryptages"],["/media/scenes/benchmarks/","Benchmarks"],["/media/scenes/perspectives/","Perspectives"],["/media/regards-croises/","Le fond du problème"],["/media/punchlines/","Les pensées"],["/media/punchlines/#recueils-title","Les recueils"]];
  for(const [url,label] of directLinks){
   assert(main.includes('href="'+url+'">'+label+'</a>'),'Accès direct mobile absent : '+label);
   assert(html.includes('href="'+url+'"><span class="press-editorial-cycle-name">'+label+'</span>'),'Accès direct ordinateur absent : '+label);
@@ -47,4 +47,4 @@ assert.equal(items.filter(x=>x.startsWith('punchline|')).length,corpus.length,'C
 assert.equal(items.filter(x=>x.startsWith('recueil|')).length,new Set(corpus.map(x=>x.articleId)).size,'Recueils incomplets');
 assert.equal(items.filter(x=>x.startsWith('auteur|')).length,6);
 assert(!read('conversations/').includes('id="conversation-search"'),'Filtre sectoriel historique altéré');
-console.log('Menu compact : cinq formats directs sur mobile et ordinateur, ancres, routes, recherche et garde-fous vérifiés.');
+console.log('Menu compact : cinq pages de format dédiées sur mobile et ordinateur, ancres, routes, recherche et garde-fous vérifiés.');

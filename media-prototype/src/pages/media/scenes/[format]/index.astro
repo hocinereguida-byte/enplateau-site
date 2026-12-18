@@ -1,0 +1,9 @@
+---
+import FormatDirectory from '../../../../components/FormatDirectory.astro';
+import { investigationFormats, formatPageSlugs } from '../../../../lib/editorial-formats.mjs';
+export function getStaticPaths(){
+ return investigationFormats.map(code=>({params:{format:formatPageSlugs[code]},props:{code}}));
+}
+const { code } = Astro.props;
+---
+<FormatDirectory format={code}/>

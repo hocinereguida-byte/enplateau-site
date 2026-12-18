@@ -1,5 +1,6 @@
 ---
 import { publicPerspectives, readings, cycleCatalogue, cycleFamilies, publicCycleLabel, publicFamilyLabel, publicCycleScope, publicCycleTechnicalLabel } from '../lib/editorial';
+import { formatPageUrl } from '../lib/editorial-formats.mjs';
 import MobileMenuV82 from './MobileMenuV82.astro';
 import { publicIdentity } from '../lib/public-identity';
 const {active=''}=Astro.props;
@@ -13,11 +14,11 @@ const groupedCycles=cycleFamilies.map(f=>({label:publicFamilyLabel(f.id),technic
   <details class="press-dropdown"><summary>Découvrir <span aria-hidden="true">⌄</span></summary>
    <div class="press-dropdown-content v9-desktop-panel">
     <a href="/media/" aria-current={active==='accueil'?'page':undefined}><span class="press-editorial-cycle-name">À la une</span></a>
-    <a href="/media/scenes/#sur-le-terrain"><span class="press-editorial-cycle-name">Reportages</span></a>
-    <a href="/media/scenes/#petit-entretien"><span class="press-editorial-cycle-name">Interviews</span></a>
-    <a href="/media/scenes/#grand-entretien-approfondi"><span class="press-editorial-cycle-name">Décryptages</span></a>
-    <a href="/media/scenes/#benchmark"><span class="press-editorial-cycle-name">Benchmarks</span></a>
-    <a href="/media/scenes/#perspective"><span class="press-editorial-cycle-name">Perspectives</span></a>
+    <a href={formatPageUrl('sur-le-terrain')}><span class="press-editorial-cycle-name">Reportages</span></a>
+    <a href={formatPageUrl('petit-entretien')}><span class="press-editorial-cycle-name">Interviews</span></a>
+    <a href={formatPageUrl('grand-entretien-approfondi')}><span class="press-editorial-cycle-name">Décryptages</span></a>
+    <a href={formatPageUrl('benchmark')}><span class="press-editorial-cycle-name">Benchmarks</span></a>
+    <a href={formatPageUrl('perspective')}><span class="press-editorial-cycle-name">Perspectives</span></a>
     <a href="/media/regards-croises/"><span class="press-editorial-cycle-name">Le fond du problème</span></a>
     <a href="/media/punchlines/"><span class="press-editorial-cycle-name">Les pensées</span></a>
     <a href="/media/punchlines/#recueils-title"><span class="press-editorial-cycle-name">Les recueils</span></a>

@@ -25,3 +25,13 @@ export const formatDescriptions={
  'perspective':'Exploration des évolutions possibles, de leurs conditions et incertitudes.',
  'regard-croise':'Analyses journalistiques autonomes, non fictionnelles, confrontant les mécanismes économiques aux faits et aux sources vérifiables.'
 };
+
+/** URL publiques dédiées : les identifiants de traitement existants ne changent pas. */
+export const formatPageSlugs=Object.freeze({
+ 'sur-le-terrain':'reportages',
+ 'petit-entretien':'interviews',
+ 'grand-entretien-approfondi':'decryptages',
+ 'benchmark':'benchmarks',
+ 'perspective':'perspectives'
+});
+export const formatPageUrl=code=>formatPageSlugs[code]?'/media/scenes/'+formatPageSlugs[code]+'/':code==='regard-croise'?'/media/regards-croises/':null;

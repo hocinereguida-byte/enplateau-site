@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {parse} from 'yaml';
 import {admissions} from './admissions.mjs';
+import {formatPageUrl} from '../src/lib/editorial-formats.mjs';
 import {reviewedGrandInterviewDialogues} from '../src/lib/grand-interview-dialogue.mjs';
 import {petimplonSpeakers,petimplonDocumentaryIntro} from '../src/lib/petimplon-lola-v13.mjs';
 import {frozenBibliographies,nativeBibliographyLinks} from '../src/lib/frozen-bibliographies.mjs';
@@ -99,7 +100,7 @@ for(const a of admissions){
    assert(!html.includes('data-thought-source="'+id+'"'),'Pensée non autorisée');
   }else if(a.path.includes('vincent-roulemapoule'))assert(html.includes('/media/punchlines/recueils/'+id+'/'),'Recueil historique absent');
  }
- for(const page of ['media/publications/index.html','media/cycles/'+a.cycle+'/index.html','media/cycles/'+a.cycle+'/conversations/'+a.conversation+'/index.html','media/cycles/'+a.cycle+'/contextes/'+a.context+'/index.html','media/scenes/index.html','media/lectures/'+a.perspective+'/index.html']){
+ for(const page of ['media/publications/index.html','media/cycles/'+a.cycle+'/index.html','media/cycles/'+a.cycle+'/conversations/'+a.conversation+'/index.html','media/cycles/'+a.cycle+'/contextes/'+a.context+'/index.html',formatPageUrl(a.format??'grand-entretien-approfondi').slice(1)+'index.html','media/lectures/'+a.perspective+'/index.html']){
   assert(fs.readFileSync('dist/'+page,'utf8').includes(href),'Navigation absente : '+page);
  }
  const author=html.match(/grand-interview-byline"><a href="([^"]+)"/)?.[1];

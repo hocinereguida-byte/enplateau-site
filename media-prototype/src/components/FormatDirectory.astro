@@ -1,0 +1,96 @@
+---
+import { getCollection } from 'astro:content';
+import { formatOf, formatLabels, investigationFormats, formatPageUrl } from '../lib/editorial-formats.mjs';
+import { isPublic, validClassification, urlOf, publicationInstant, publicCycleLabel } from '../lib/editorial';
+import { displayedAuthor, canonicalAuthor } from '../lib/authors';
+import { articleStyle } from '../lib/article-style';
+import MediaHeader from './MediaHeader.astro';
+import MediaFooter from './MediaFooter.astro';
+
+const { format = null } = Astro.props;
+const title = format ? formatLabels[format] : 'Les formats';
+const descriptions = {
+ 'sur-le-terrain':'Des reportages fictifs et satiriques au cœur des organisations.',
+ 'petit-entretien':'Des entretiens fictifs et satiriques avec ceux qui prennent les décisions.',
+ 'grand-entretien-approfondi':'Des entretiens fictifs d’expertise pour comprendre les mécanismes économiques.',
+ 'benchmark':'Comparer des pratiques, des modèles et leurs résultats.',
+ 'perspective':'Explorer les évolutions possibles, leurs conditions et leurs incertitudes.'
+};
+const description = format ? descriptions[format] : 'Cinq façons d’explorer les décisions qui façonnent nos vies.';
+const articles = (await getCollection('articles'))
+ .filter(a=>isPublic(a.data)&&validClassification(a.data)&&investigationFormats.includes(formatOf(a.data)))
+ .sort((a,b)=>(publicationInstant(b.data.publication_date)?.getTime()??0)-(publicationInstant(a.data.publication_date)?.getTime()??0)||a.id.localeCompare(b.id,'fr'));
+const group = format ? articles.filter(a=>formatOf(a.data)===format) : [];
+const legacyAnchors = Object.fromEntries([...investigationFormats.map(g=>[g,formatPageUrl(g)]),
+ ['chronique',formatPageUrl('sur-le-terrain')],['grand-entretien',formatPageUrl('petit-entretien')]]);
+---
+<!doctype html>
+<html lang="fr">
+<head>
+ <meta charset="utf-8"/>
+ <meta name="viewport" content="width=device-width,initial-scale=1"/>
+ <meta name="robots" content="noindex,nofollow"/>
+ <title>{title} — Scènes d’Arbitrage</title>
+ <meta name="description" content={description}/>
+ <style is:inline set:html={articleStyle}/>
+ <style is:global>
+ html body.format-directory,html body.format-directory main.format-page{background:#fff!important;color:#20211f!important}
+ html body.format-directory main.format-page{width:min(100%,920px)!important;margin:0 auto!important;padding:clamp(16px,4vw,36px)!important;border:0!important;box-shadow:none!important}
+ .format-page .format-breadcrumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 16px;color:#565952;font:500 13px/1.5 var(--sda-ui)}
+ .format-page .format-breadcrumb a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+ .format-page .format-intro{padding:0 0 20px;margin:0;border-bottom:1px solid #deded9}
+ html body main.format-page .format-intro h1{font:700 clamp(36px,6vw,58px)/1.07 var(--sda-display)!important;letter-spacing:-.045em!important;margin:0 0 8px!important;color:#20211f!important}
+ .format-page .format-intro p{max-width:680px;margin:0;color:#565952;font:400 17px/1.55 var(--sda-ui)}
+ .format-page .format-entry{padding:18px 0;margin:0;border-bottom:1px solid #deded9;min-width:0}
+ .format-page .format-meta{margin:0 0 5px;color:#565952;font:500 12px/1.45 var(--sda-ui)}
+ html body main.format-page .format-entry h2{color:#20211f!important;font:700 clamp(23px,3.3vw,30px)/1.2 var(--sda-display)!important;letter-spacing:-.025em!important;margin:0 0 8px!important}
+ .format-page .format-entry h2 a{color:inherit;text-decoration:none}
+ .format-page .format-entry h2 a:hover,.format-page .format-index-row:hover h2{text-decoration:underline;text-underline-offset:4px}
+ .format-page .format-summary{color:#373a35;font:400 16px/1.55 var(--sda-ui);margin:0;max-width:760px}
+ .format-page .format-index-row{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:76px;padding:14px 0;border-bottom:1px solid #deded9;text-decoration:none;color:#20211f;scroll-margin-top:90px}
+ html body main.format-page .format-index-row h2{font:700 clamp(22px,3vw,29px)/1.2 var(--sda-display)!important;letter-spacing:-.025em;margin:0 0 4px!important;color:#20211f!important}
+ .format-page .format-index-row p{margin:0;color:#565952;font:400 15px/1.45 var(--sda-ui)}
+ .format-page .format-index-row>span:last-child{flex:none;font-size:20px}
+ .format-page .format-footer-nav{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:16px;margin:0}
+ .format-page .format-footer-nav a{min-height:44px;display:inline-flex;align-items:center;color:#20211f;font:600 14px/1.4 var(--sda-ui);text-decoration:underline;text-underline-offset:3px}
+ @media(max-width:600px){.format-page .format-entry{padding:15px 0}.format-page .format-meta{font-size:12px}.format-page .format-summary{font-size:15px}}
+ </style>
+</head>
+<body class="format-directory">
+ <a class="skip" href="#contenu">Aller au contenu</a>
+ <MediaHeader/>
+ <main class="format-page" id="contenu" data-format-page={format??'index'}>
+  <nav class="format-breadcrumb" aria-label="Fil d’Ariane">
+   <a href="/media/">Accueil</a><span aria-hidden="true">/</span>
+   {format?<><a href="/media/scenes/">Formats</a><span aria-hidden="true">/</span><span aria-current="page">{title}</span></>:<span aria-current="page">Formats</span>}
+  </nav>
+  <header class="format-intro"><h1>{title}</h1><p>{description}</p></header>
+  {format ? <div class="format-articles">
+   {group.length ? group.map(a=>{
+    const author=displayedAuthor(a.data);
+    return <article class="format-entry" data-format-entry={format}>
+     <p class="format-meta">{publicCycleLabel(a.data.cycle)}{author?' · '+canonicalAuthor(author):''}</p>
+     <h2><a href={urlOf(a.id)}>{a.data.title}</a></h2>
+     {a.data.summary&&<p class="format-summary">{a.data.summary}</p>}
+    </article>
+   }) : <p>Aucun article disponible dans ce format pour le moment.</p>}
+  </div> : <nav class="format-index" aria-label="Les cinq formats">
+   {investigationFormats.map(g=><a id={g} class="format-index-row" href={formatPageUrl(g)}><div>
+    {g==='sur-le-terrain'&&<span id="chronique" aria-hidden="true"></span>}
+    {g==='petit-entretien'&&<span id="grand-entretien" aria-hidden="true"></span>}
+    <h2>{formatLabels[g]}</h2><p>{descriptions[g]}</p></div><span aria-hidden="true">›</span></a>)}
+  </nav>}
+  <nav class="format-footer-nav" aria-label="Poursuivre la découverte">
+   {format&&<a href="/media/scenes/">Tous les formats</a>}
+   <a href="/media/publications/">Toutes les publications</a>
+   <a href="/media/regards-croises/">Le fond du problème</a>
+  </nav>
+ </main>
+ <MediaFooter/>
+ {!format&&<script define:vars={{legacyAnchors}}>
+  const followLegacyHash=()=>{const destination=legacyAnchors[location.hash.slice(1)];if(typeof destination==='string')location.replace(destination);};
+  followLegacyHash();
+  window.addEventListener('hashchange',followLegacyHash);
+ </script>}
+</body>
+</html>

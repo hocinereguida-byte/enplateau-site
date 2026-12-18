@@ -1,14 +1,15 @@
 ---
 import { cycleFamilies, publicFamilyLabel, publicCycleLabel, publicCycleTechnicalLabel, publicPerspectives, readings } from '../lib/editorial';
+import { formatPageUrl } from '../lib/editorial-formats.mjs';
 import { authorStyle, authorUrl } from '../lib/authors';
 import { publicIdentity } from '../lib/public-identity';
 const signatures=['Oscar Sansfroid','Lola Genzed','Thierry Chmonfils','Jean Toksik','Emma Santhune','Winnie Bouba'];
 const formats=[
- {title:'Reportages',format:'sur-le-terrain',url:'/media/scenes/#sur-le-terrain'},
- {title:'Interviews',format:'petit-entretien',url:'/media/scenes/#petit-entretien'},
- {title:'Décryptages',format:'grand-entretien-approfondi',url:'/media/scenes/#grand-entretien-approfondi'},
- {title:'Benchmarks',format:'benchmark',url:'/media/scenes/#benchmark'},
- {title:'Perspectives',format:'perspective',url:'/media/scenes/#perspective'},
+ {title:'Reportages',format:'sur-le-terrain',url:formatPageUrl('sur-le-terrain')},
+ {title:'Interviews',format:'petit-entretien',url:formatPageUrl('petit-entretien')},
+ {title:'Décryptages',format:'grand-entretien-approfondi',url:formatPageUrl('grand-entretien-approfondi')},
+ {title:'Benchmarks',format:'benchmark',url:formatPageUrl('benchmark')},
+ {title:'Perspectives',format:'perspective',url:formatPageUrl('perspective')},
  {title:'Le fond du problème',format:'regard-croise',url:'/media/regards-croises/'},
  {title:'Les pensées',format:'punchline',url:'/media/punchlines/'},
  {title:'Les recueils',format:'punchline',url:'/media/punchlines/#recueils-title'}
