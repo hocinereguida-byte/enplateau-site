@@ -1,6 +1,6 @@
 ---
 // Les permaliens des Punchlines sont gérés par le composant commun.
-import {formatOf} from '../../../lib/editorial-formats.mjs';
+import {formatOf,formatPageUrl,formatLabels} from '../../../lib/editorial-formats.mjs';
 import {renderRegardIndustrieV41} from '../../../lib/regard-industrie-v41.mjs';
 import { getPunchlineLibrary } from '../../../lib/punchline-library';
 import { allowedAnalysis, alternateArticles } from '../../../lib/cycle-composition-v85.mjs';
@@ -76,6 +76,8 @@ const perspectiveCode=perspectiveOf(d);
 const reading=perspectiveCode ? publicPerspectiveLabel(perspectiveCode) : '';
 const genre=genreOf(d);
 const publicFormat=formatOf(d);
+const articleFormatHref=formatPageUrl(publicFormat)??'/media/publications/';
+const articleFormatLabel=formatLabels[publicFormat]??'Publications';
 const isLongInterview=['grand-entretien-approfondi','benchmark','perspective'].includes(publicFormat??'');
 const isInterview=isLongInterview||publicFormat==='petit-entretien';
 // Le Markdown Astro transforme les apostrophes via sa typographie intelligente.
@@ -303,6 +305,19 @@ html body main.article-page-v812{max-width:1120px!important;padding:clamp(16px,4
 html body main.article-page-v812 .reading{max-width:790px!important;margin:0 auto!important;padding:0!important;border:0!important;box-shadow:none!important;background:var(--sda-paper)!important}
 html body main.article-page-v812 .ux7-article-heading{border-top-width:4px!important;padding-top:12px!important}
 html body main.article-page-v812 .ux7-article-heading .kicker{font:500 12px/1.5 var(--sda-ui)!important;text-transform:none!important;letter-spacing:0!important;margin:0 0 12px!important;color:var(--sda-muted)!important}
+html body main.article-page-v812 .ar-format-crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+html body main.article-page-v812 .ar-format-crumb a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+html body main.article-page-v812 .ar-article-context{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 20px;margin:12px 0 8px;padding:0;border-top:1px solid var(--sda-line);border-bottom:1px solid var(--sda-line);font:500 13px/1.5 var(--sda-ui);color:var(--sda-ink)}
+html body main.article-page-v812 .ar-article-context a{color:var(--sda-ink);text-decoration:underline;text-underline-offset:3px}
+html body main.article-page-v812 .ar-conversation-link{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px;min-height:44px;padding:6px 0}
+html body main.article-page-v812 .ar-article-context a>span:not([aria-hidden]){color:var(--sda-muted);font-weight:500;margin-right:3px}
+html body main.article-page-v812 .ar-context-details{min-width:0;margin:0;padding:0;border:0;background:transparent}
+html body main.article-page-v812 .ar-context-details summary{display:flex;align-items:center;gap:6px;min-height:44px;font:500 13px/1.5 var(--sda-ui);cursor:pointer}
+html body main.article-page-v812 .ar-context-details summary::after{content:'+';color:var(--sda-muted)}
+html body main.article-page-v812 .ar-context-details[open] summary::after{content:'−'}
+html body main.article-page-v812 .ar-context-details>div{display:grid;gap:7px;padding:0 0 12px}
+html body main.article-page-v812 .ar-context-details a{display:block;min-height:32px}
+@media(max-width:600px){html body main.article-page-v812 .ar-article-context{display:block}html body main.article-page-v812 .ar-conversation-link{display:flex;padding:7px 0}html body main.article-page-v812 .ar-context-details{border-top:1px solid var(--sda-line)}}
 html body main.article-page-v812 .ux7-article-heading :is(.grand-interview-byline,.ar812-byline){margin:0 0 8px!important}
 html body main.article-page-v812 .ux7-article-heading h1{font:700 clamp(34px,5.5vw,58px)/1.08 var(--sda-display)!important;letter-spacing:-.045em!important;margin:8px 0 16px!important;text-wrap:pretty}
 html body main.article-page-v812 .ux7-article-heading .lead{font:400 clamp(18px,2.2vw,22px)/1.48 var(--sda-ui)!important;color:var(--sda-muted)!important;margin:0 0 14px!important}
@@ -347,12 +362,19 @@ html body .ar812-contribute a{background:var(--sda-ink)!important;color:#fff!imp
 
 </style></head><body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/><main class="shell article-page-v812" id="contenu"><div class="reading">
 
-<header class="ux7-article-heading" data-reading-format={publicFormat}><p class="kicker"><a href={`/media/cycles/${canonicalCycleCode(d.cycle)}/`}>{publicCycleLabel(d.cycle)}</a> / <a href={`/media/cycles/${d.cycle}/conversations/${d.conversation}/`}>{classification}</a> / <a href={`/media/cycles/${d.cycle}/contextes/${d.contexte}/`}>{context}</a></p>{isLongInterview&&authorSignature&&<p class="micro grand-interview-byline"><a href={authorHref}>{authorSignature}</a> — {publicFormat==='benchmark'?'Benchmarks':publicFormat==='perspective'?'Perspectives':'Décryptages'}</p>}{!isLongInterview&&authorSignature&&<p class="micro ar812-byline"><a href={authorHref}>{authorSignature}</a> · {publicGenreLabel(d)}</p>}<h1>{d.title}</h1>
+<header class="ux7-article-heading" data-reading-format={publicFormat}><nav class="kicker ar-format-crumb" aria-label="Fil d’Ariane"><a href="/media/">Accueil</a><span aria-hidden="true">/</span><a href={articleFormatHref} data-article-format-link>{articleFormatLabel}</a></nav>{isLongInterview&&authorSignature&&<p class="micro grand-interview-byline"><a href={authorHref}>{authorSignature}</a> — {publicFormat==='benchmark'?'Benchmarks':publicFormat==='perspective'?'Perspectives':'Décryptages'}</p>}{!isLongInterview&&authorSignature&&<p class="micro ar812-byline"><a href={authorHref}>{authorSignature}</a> · {publicGenreLabel(d)}</p>}<h1>{d.title}</h1>
 
 {d.summary&&<p class="lead">{d.summary}</p>}
 {article.id==="industrie/ind-c1-cst-regard-croise-01-brouillon"&&d.source_document_version==="V4.1"&&<p class="micro" data-rc-source-signal>Regard croisé · Industrie · Croissance sous tension</p>}
 {(isLongInterview||isJusteprix||isPetimplon)&&summaryProfile&&<p class="small grand-interview-notice" role="note">{summaryProfile}</p>}
-<div class="meta">{editorialLabel&&<span>{editorialLabel}</span>}{perspectiveCode&&d.format!=='regard-croise'&&<a class="sda-taxonomy-inline-link" href={`/media/lectures/${perspectiveCode}/`}>Les angles morts : {reading}<small class="sda-taxonomy-inline">{readings[perspectiveCode]}</small></a>}{pubDate&&<span>Publié le {formattedDate(pubDate)}</span>}{updated&&<span>Mis à jour le {formattedDate(updated)}</span>}</div></header>
+<div class="meta">{editorialLabel&&<span>{editorialLabel}</span>}{perspectiveCode&&d.format!=='regard-croise'&&<a class="sda-taxonomy-inline-link" href={`/media/lectures/${perspectiveCode}/`}>Les angles morts : {reading}<small class="sda-taxonomy-inline">{readings[perspectiveCode]}</small></a>}{pubDate&&<span>Publié le {formattedDate(pubDate)}</span>}{updated&&<span>Mis à jour le {formattedDate(updated)}</span>}</div>
+<nav class="ar-article-context" aria-label="Explorer le contexte">
+ <a class="ar-conversation-link" href={`/media/cycles/${d.cycle}/conversations/${d.conversation}/`}><span>Conversation</span> {classification} <span aria-hidden="true">↗</span></a>
+ <details class="ar-context-details"><summary>Secteur et situation</summary><div>
+  <a href={`/media/cycles/${canonicalCycleCode(d.cycle)}/`}><span>Secteur</span> {publicCycleLabel(d.cycle)}</a>
+  <a href={`/media/cycles/${d.cycle}/contextes/${d.contexte}/`}><span>Situation</span> {context}</a>
+ </div></details>
+</nav></header>
 <div class="reader-toolbar" aria-label="Outils de lecture"><details class="reader-tool" id="audio-reader"><summary aria-label="Ouvrir la lecture audio"><span aria-hidden="true">♫</span> Écouter</summary><div class="tool-panel"><p class="audio-description">Lecture vocale avec la voix française disponible sur votre appareil.</p><div class="audio-controls"><button type="button" id="audio-play">Écouter</button><button type="button" id="audio-pause" disabled>Pause</button><button type="button" id="audio-resume" disabled>Reprendre</button><button type="button" id="audio-stop" disabled>Arrêter</button></div><p class="audio-status" id="audio-status" role="status" aria-live="polite">Prêt à écouter.</p></div></details><details class="reader-tool share-tool"><summary aria-label="Afficher les options de partage"><span aria-hidden="true">↗</span> Partager</summary><div class="tool-panel"><div class="share-links" aria-label="Options de partage"><a href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareBase)}`} target="_blank" rel="noopener noreferrer">LinkedIn</a><a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareBase)}`} target="_blank" rel="noopener noreferrer">Facebook</a><a href={`https://twitter.com/intent/tweet?url=${encodeURIComponent(shareBase)}&text=${encodeURIComponent(d.title)}`} target="_blank" rel="noopener noreferrer">X</a><a href={`mailto:?subject=${encodeURIComponent(d.title)}&body=${encodeURIComponent(shareBase)}`}>E-mail</a><button id="copy-article-link" type="button">Copier le lien</button></div></div></details></div><div class="reading-stage"><ReadingPilot articleId={article.id} version={d.source_document_version??'initial'} body={article.body??''} headings={(isLongInterview||isJusteprix||isPetimplon||d.format==='regard-croise')?readingHeadings:[]} isInterview={isInterview}/><article class:list={['article', { 'article-literary': d.format!=='regard-croise','article-grand-entretien':isLongInterview }]} data-article-id={article.id} data-editorial-format={publicFormat} data-author-slug={authorKey} data-chronique-dialogues={genre==='chronique' ? '' : undefined} aria-label="Texte intégral">{isLongInterview ? (longDialogueHtml!==null ? <Fragment set:html={longDialogueHtml}/> : longParagraphs.map(p=>p.heading?<h2 id={p.slug}>{p.text}</h2>:<p>{p.text}</p>)) : linkedDialogueHtml!==null ? <Fragment set:html={linkedDialogueHtml}/> : regardV41Html!==null ? <Fragment set:html={regardV41Html}/> : <Content/>}</article></div>
 
 {!isLongInterview&&authorSignature&&!hasHarmonisedFinal(article.id)&&article.id!=='industrie/ind-c1-cst-03-brouillon'&&article.id!=='immobilier/imm-c1-rc-07-patrick'&&article.id!=='immobilier/imm-c1-rc-06-alain'&&<section class="panel" aria-label="Signature de l’auteur"><p class="micro">SIGNATURE</p><a class="author-panel-link" href={authorHref}><h2>{authorSignature}</h2></a>{d.signature_biographie&&<p>{d.signature_biographie}</p>}{d.signature_tonalite&&<p class="small">Tonalité : {d.signature_tonalite}</p>}</section>}
