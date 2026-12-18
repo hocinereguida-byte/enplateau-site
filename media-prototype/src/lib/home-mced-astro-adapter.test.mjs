@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {adaptArticles,projectAstroSections,planAstroEdition} from './home-mced-astro-adapter.mjs';
+const a=(id,extra={})=>({id,data:{allowed:true,valid:true,cycle:'industrie',conversation:'c',contexte:'u',traitement_editorial:'sur-le-terrain',...extra}});
+const policy={isAdmitted:d=>d.allowed,hasValidClassification:d=>d.valid,registeredIds:new Set(['a','b','c'])};
+test('admission policy excludes unauthorized articles',()=>assert.deepEqual(adaptArticles([a('a',{allowed:false})],policy).diagnostics,[{id:'a',reason:'not-admitted'}]));
+test('classification policy excludes invalid articles',()=>assert.deepEqual(adaptArticles([a('b',{valid:false})],policy).diagnostics,[{id:'b',reason:'invalid-classification'}]));
+test('missing registry is diagnosed',()=>assert.deepEqual(adaptArticles([a('x')],policy).diagnostics,[{id:'x',reason:'missing-registry'}]));
+test('duplicate identities are rejected',()=>assert.throws(()=>adaptArticles([a('a'),a('a')],policy)));
+test('projection preserves original Astro objects',()=>{const article=a('a');const result=projectAstroSections({plan:{cards:[{id:'a',section:'headline'}]},byId:new Map([['a',article]])});assert.equal(result.sections.headline[0],article);});
+test('projection rejects duplicate and unknown identities',()=>{const byId=new Map([['a',a('a')]]);assert.throws(()=>projectAstroSections({plan:{cards:[{id:'a',section:'headline'},{id:'a',section:'more'}]},byId}));assert.throws(()=>projectAstroSections({plan:{cards:[{id:'x',section:'headline'}]},byId}));});
+test('planner receives only admitted entries',()=>{const article=a('a');const result=planAstroEdition({articles:[article,a('b',{allowed:false})],policy,date:'2026-12-18',slots:['headline']});assert.deepEqual(result.plan.cards,[{id:'a',section:'headline'}]);assert.equal(result.byId.get('a'),article);assert.equal(result.byId.has('b'),false);});
