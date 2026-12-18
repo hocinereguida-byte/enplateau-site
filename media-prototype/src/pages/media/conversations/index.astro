@@ -14,7 +14,7 @@ import PunchlineCard from '../../../components/PunchlineCardV83.astro';
 import PunchlineActions from '../../../components/PunchlineActionsV83.astro';
 const model=await getContextualPageModel();
 const library=model.library;
-const formatNames={'sur-le-terrain':['reportage','reportages'],'petit-entretien':['interview','interviews'],'grand-entretien-approfondi':['décryptage','décryptages'],'regard-croise':['regard croisé','regards croisés'],'punchline':['recueil','recueils']};
+const formatNames={'sur-le-terrain':['reportage','reportages'],'petit-entretien':['interview','interviews'],'grand-entretien-approfondi':['décryptage','décryptages'],'benchmark':['benchmark','benchmarks'],'perspective':['perspective','perspectives'],'regard-croise':['regard croisé','regards croisés'],'punchline':['recueil','recueils']};
 const shortSector:Record<string,string>={'industrie':'Industrie','immobilier':'Immobilier','agriculture':'Agriculture','energie':'Énergie','eau-ressources':'Eau & ressources','mobilites':'Mobilités','commerce':'Commerce','tourisme':'Tourisme','services-entreprises':'Services aux entreprises','banque-financement':'Banque & finance','ess':'Économie sociale et solidaire','internationalisation':'Internationalisation','sante':'Santé','social-medicosocial':'Social & médico-social','education-formation':'Éducation & formation','emploi-travail':'Emploi & insertion','action-publique':'Action publique','culture-medias':'Culture & sport','numerique':'Numérique','numerique-telecom':'Numérique','recherche-innovation':'Recherche & innovation'};
 const sujets=model.subjects.map(s=>{
  const publications=s.items,rec=s.rec,thoughts=s.quotes;
