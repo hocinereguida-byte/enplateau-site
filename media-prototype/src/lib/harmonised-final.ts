@@ -926,7 +926,7 @@ const specs:Record<string,Spec>={
 const esc=(s:string)=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 // Les successions ne sont activées qu'après admission explicite de la version.
 type VersionedSpec={version:string;spec:Spec};
-const versionedSpecs:Record<string,VersionedSpec[]>={};
+const versionedSpecs:Record<string,VersionedSpec[]>={"immobilier/imm-c1-rc-05-caserne":[{"version":"V1.0","spec":{"fingerprint":"d3e9057e","interview":false,"turns":30,"headings":4,"separators":0,"groups":{"7":["Gérard Fêtier"],"9":["Monique Fêtier","Jacqueline Roussel"],"13":["Véronique Delasalle","Oscar Sansfroid","Véronique Delasalle"],"20":["Jacqueline Roussel"],"27":["Les comédiens","Gérard Fêtier","Les comédiens"],"32":["Oscar Sansfroid","Jacqueline Roussel","Véronique Delasalle","Oscar Sansfroid","Véronique Delasalle"],"43":["Oscar Sansfroid","Samira Bilan","Véronique Delasalle","Samira Bilan"],"48":["Samira Bilan","Véronique Delasalle"],"53":["Oscar Sansfroid","Un membre de la troupe de théâtre"],"57":["Véronique Delasalle","Samira Bilan"],"60":["Oscar Sansfroid","Samira Bilan","Oscar Sansfroid"],"65":["Michel Duroy","Samira Bilan"]}}}]};
 const historicalVersions:Record<string,string>={"immobilier/imm-c1-rc-05-caserne":"V6.6"};
 export const hasHarmonisedFinal=(id:string)=>Object.prototype.hasOwnProperty.call(specs,id);
 function resolveSpec(id:string,version?:string):Spec|undefined{
