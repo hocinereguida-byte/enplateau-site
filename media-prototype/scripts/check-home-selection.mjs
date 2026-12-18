@@ -86,3 +86,13 @@ for(const [card,state,body] of laneCards){
 }
 assert.equal(conversationIds.length,3,'Le corpus actuel doit alimenter les trois états');
 console.log('MCED : trois états de conversation, unicité et routes de dossiers vérifiés.');
+
+/* Vue épurée : six univers, vingt secteurs, aucun monogramme décoratif de recueil. */
+const sectors=[...html.matchAll(/<a\b[^>]*data-home-sector="([^"]+)"[^>]*>/g)].map(m=>m[1]);
+const families=[...html.matchAll(/data-home-family="([^"]+)"/g)].map(m=>m[1]);
+assert.equal(sectors.length,20,'Vingt liens sectoriels requis');
+assert.equal(new Set(sectors).size,20,'Secteur répété');
+assert.equal(families.length,6,'Six univers requis');
+assert.equal(new Set(families).size,6,'Univers répété');
+assert(!/<span\b[^>]*class="[^"]*v951-book-mark/.test(html),'Monogramme du recueil encore rendu');
+console.log('Accueil épuré : 6 univers, 20 secteurs distincts et aucun monogramme de recueil.');
