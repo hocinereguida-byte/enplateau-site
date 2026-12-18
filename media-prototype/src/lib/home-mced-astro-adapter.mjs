@@ -22,3 +22,15 @@ export function planAstroEdition({articles,policy,date,slots,validatedSyntheses=
   const plan=planEdition({eligible,validatedSyntheses:syntheses,date,slots,relations,thoughts,collections,previous,history});
   return {plan,diagnostics,byId:new Map(eligible.map(a=>[a.id,a]))};
 }
+
+// Resolve only admitted article identities; preserve original Astro entries.
+export function projectAstroSections({plan,byId}) {
+  const sections=Object.create(null);
+  const seen=new Set();
+  for(const {id,section} of plan.cards) {
+    if(seen.has(id)||!byId.has(id)) throw new Error('Invalid selected article: '+id);
+    seen.add(id);
+    (sections[section]??=[]).push(byId.get(id));
+  }
+  return {sections,meditation:plan.meditation,elsewhere:plan.elsewhere,subjectState:plan.subjectState,warnings:plan.warnings};
+}
