@@ -43,7 +43,12 @@ const records = [
   const [path, code, cycle, version, perspective, unit, family, context, format, genre, driveId] = line.split('|');
   return { path, code, cycle, version, perspective, unit, family, context, format, genre, driveId };
 });
-for (const a of admissions) records.push({...a,formatEditorial:a.format,format:'entretien',genre:'grand-entretien',admission:true});
+for (const a of admissions) {
+  if(a.admissionSchema===2){
+    if(!['reportage','entretien','chronique'].includes(a.narrativeFormat)||typeof a.narrativeGenre!=='string'||!a.narrativeGenre.trim()) throw new Error('Classification narrative explicite requise : '+a.code);
+    records.push({...a,formatEditorial:a.format,format:a.narrativeFormat,genre:a.narrativeGenre,admission:true});
+  } else records.push({...a,formatEditorial:a.format,format:'entretien',genre:'grand-entretien',admission:true});
+}
 const angleRegistry=JSON.parse(readFileSync(resolve(root,'../programmation/angles.json'),'utf8'));
 const errors = [];
 const perspectives = new Set(['strategie-gouvernance','finance-investissement','droit-regulation','operations-organisation','technologie-innovation','ressources-humaines-competences','energie-ressources','territoires-politiques-publiques']);
