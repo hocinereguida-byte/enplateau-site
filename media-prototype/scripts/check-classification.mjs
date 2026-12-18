@@ -86,7 +86,7 @@ for (const r of records) {
   if (r.code==='MOB-C2-U3-STR-01') { tests.angle="Maintenir des lignes fixes ou basculer vers un transport à la demande dans les zones à faible densité"; tests.autorisation_publication='preproduction_uniquement'; }
   if (r.code==='ENE-C5-E02') { tests.angle='Adaptation du modèle de rémunération'; tests.autorisation_publication='preproduction_uniquement'; }
   for (const [key,value] of Object.entries(tests)) if (d[key] !== value) errors.push(r.code+' : '+key+' attendu '+JSON.stringify(value)+', trouvé '+JSON.stringify(d[key]));
-  if (r.code === 'IMM-C1-RC-04' && d.title !== "Un promoteur veut acheter des murs. Il aurait préféré qu'ils soient vides.") errors.push('Titre Édouard V1.2 bis différent du titre validé');
+  if (r.code === 'IMM-C1-RC-04' && d.title !== "Un promoteur veut acheter des murs. Il aurait préféré qu’ils soient vides.") errors.push('Titre Édouard V1.0 court différent du titre source');
   if (d.published !== true) errors.push(r.code+' : consultation préproduction désactivée');
   const actualDriveId = d.source_document_url?.match(/^https:\/\/(?:docs\.google\.com\/document|drive\.google\.com\/file)\/d\/([A-Za-z0-9_-]+)(?:\/|$)/)?.[1] ?? '(absent ou URL invalide)';
   if (r.driveId && actualDriveId !== r.driveId) {
