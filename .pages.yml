@@ -83,7 +83,7 @@ content:
     label: Traitement éditorial explicite (nouveaux manuscrits)
     type: select
     readonly: true
-    description: Les valeurs historiques restent intactes. Le format Décryptage (grand entretien approfondi) doit être explicitement identifié.
+    description: Les traitements explicites sont distincts et plusieurs peuvent relever d'un même angle. Les valeurs historiques restent intactes.
     options:
       values:
       - name: sur-le-terrain
@@ -92,6 +92,10 @@ content:
         label: Interviews
       - name: grand-entretien-approfondi
         label: Décryptages
+      - name: benchmark
+        label: Benchmarks
+      - name: perspective
+        label: Perspectives
   - &e07_references_documentaires
     name: references_documentaires
     label: Références documentaires (Décryptage)
@@ -2967,7 +2971,7 @@ content:
       type: string
       readonly: true
     - name: articles
-      label: Deux traitements associés
+      label: Emplacements historiques (compatibilité)
       type: object
       readonly: true
       fields:
@@ -2977,6 +2981,39 @@ content:
         readonly: true
       - name: approfondissement
         label: Décryptage — Grand Entretien
+        type: string
+        readonly: true
+    - name: validation_scope
+      label: Portée du rattachement
+      type: string
+      readonly: true
+    - name: treatments
+      label: Traitements associés
+      type: object
+      list: true
+      readonly: true
+      fields:
+      - name: article_id
+        label: Article
+        type: string
+        readonly: true
+      - name: format
+        label: Format éditorial
+        type: string
+        readonly: true
+      - name: validation_ref
+        label: Référence de rattachement
+        type: string
+        readonly: true
+    - name: legacy_pair
+      label: Binôme historique éventuel
+      type: object
+      readonly: true
+      fields:
+      - name: terrain
+        type: string
+        readonly: true
+      - name: approfondissement
         type: string
         readonly: true
   - name: rattachements_a_valider
