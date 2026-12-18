@@ -1060,3 +1060,826 @@ Object.assign(nativeBibliographyLinks, {
     ]
   ]
 });
+
+Object.assign(frozenBibliographies, {
+  "sante/san-c5-u1-tec-eric-sanschaine-perspective": [
+    {
+      "kind": "h2",
+      "text": "Sources et références documentaires"
+    },
+    {
+      "kind": "p",
+      "text": "[7] ANS, Produits et services destinés aux établissements de santé. HDS, PGSSI-S, CERT Santé, CI-SIS, services d'identité et d'échange. https://esante.gouv.fr/etablissement-sante/produits-services Hébergement : CSP L.1111-8, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033862549/"
+    },
+    {
+      "kind": "p",
+      "text": "Référence reprise du manuscrit V1.6 du 8 décembre 2026 ; pas de nouvelle vérification documentaire. Les trajectoires à l'horizon 2040 sont des hypothèses."
+    }
+  ],
+  "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule": [
+    {
+      "kind": "h2",
+      "text": "Sources publiques du Décryptage"
+    },
+    {
+      "kind": "p",
+      "text": "Références reprises du manuscrit patrimonial V1.3 figé du 5 décembre 2026. Aucune nouvelle vérification externe. Les chiffres de l'entreprise et les simulations relèvent de la fiction."
+    },
+    {
+      "kind": "p",
+      "text": "Transformations territoriales et usages numériques"
+    },
+    {
+      "kind": "p",
+      "text": "INSEE — Évolution des distances domicile-travail en milieu rural : https://www.insee.fr/fr/statistiques/7622203"
+    },
+    {
+      "kind": "p",
+      "text": "Comparaison entre 1999 et 2019."
+    },
+    {
+      "kind": "p",
+      "text": "INSEE — En milieu rural, les bourgs structurent l'accès aux services de la vie courante : https://www.insee.fr/fr/statistiques/9129562"
+    },
+    {
+      "kind": "p",
+      "text": "Temps moyens d'accès aux services et diversité territoriale."
+    },
+    {
+      "kind": "p",
+      "text": "INSEE — Une personne sur trois manque de compétences numériques : https://www.insee.fr/fr/statistiques/8739245"
+    },
+    {
+      "kind": "p",
+      "text": "Données 2025 sur l'illectronisme, notamment chez les personnes âgées."
+    },
+    {
+      "kind": "p",
+      "text": "Cadre réglementaire"
+    },
+    {
+      "kind": "p",
+      "text": "Code des transports — Article L3132-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039784386/"
+    },
+    {
+      "kind": "p",
+      "text": "Définition du covoiturage."
+    },
+    {
+      "kind": "p",
+      "text": "Code des transports — Article L3133-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033738086"
+    },
+    {
+      "kind": "p",
+      "text": "Services de transport d'utilité sociale."
+    },
+    {
+      "kind": "p",
+      "text": "Code des transports — Article R3111-2 (Légifrance)"
+    },
+    {
+      "kind": "p",
+      "text": "Services publics de transport routier à la demande."
+    },
+    {
+      "kind": "p",
+      "text": "Ministère de la Transition écologique — Covoiturage : https://www.ecologie.gouv.fr/politiques-publiques/covoiturage-france-ses-avantages-reglementation-vigueur"
+    },
+    {
+      "kind": "p",
+      "text": "Partage des frais et cadre des incitations financières."
+    },
+    {
+      "kind": "p",
+      "text": "CNIL — Géolocalisation et applications mobiles : https://www.cnil.fr/fr/geolocalisation-applications-mobiles-quelles-regles"
+    },
+    {
+      "kind": "p",
+      "text": "Obligations concernant les données de localisation."
+    },
+    {
+      "kind": "p",
+      "text": "RGPD — Règlement européen 2016/679 : https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "kind": "p",
+      "text": "Principes du traitement des données personnelles et protections renforcées de certaines catégories de données, notamment articles 5, 6 et 9."
+    }
+  ],
+  "mobilites/mob-c2-u3-tec-vincent-roulemapoule-benchmark": [
+    {
+      "kind": "h2",
+      "text": "Sources publiques du Benchmark"
+    },
+    {
+      "kind": "p",
+      "text": "Références reprises du manuscrit patrimonial V1.3 figé du 5 décembre 2026. Aucune nouvelle vérification externe. Les dispositifs documentés ne constituent pas une mesure de leur efficacité comparative."
+    },
+    {
+      "kind": "p",
+      "text": "Comparaison européenne"
+    },
+    {
+      "kind": "p",
+      "text": "France — Atchoum, covoiturage et transport solidaire : https://atchoum.eu/passager/"
+    },
+    {
+      "kind": "p",
+      "text": "Modalités de réservation et articulation des services."
+    },
+    {
+      "kind": "p",
+      "text": "Danemark — Nabogo, présentation et conditions du service : https://go.nabogo.com/dk/en/legal/terms/"
+    },
+    {
+      "kind": "p",
+      "text": "Collaboration avec la municipalité de Vejle et le projet MAMBA."
+    },
+    {
+      "kind": "p",
+      "text": "Norvège — Brakar, service de covoiturage : https://brakar.no/carpooling/"
+    },
+    {
+      "kind": "p",
+      "text": "Projet de coopération avec Nabogo."
+    },
+    {
+      "kind": "p",
+      "text": "Belgique — Mpact, Mobitwin : https://www.mpact.be/fr/service/mobitwin/"
+    },
+    {
+      "kind": "p",
+      "text": "Organisation des centrales locales, réservation téléphonique et mobilisation de bénévoles."
+    },
+    {
+      "kind": "p",
+      "text": "Union européenne — Commission européenne, recommandations SMARTA-NET, 30 juillet 2025 : https://transport.ec.europa.eu/news-events/news/commission-publishes-new-guidance-sustainable-rural-mobility-and-ecotourism-2025-07-30_en"
+    },
+    {
+      "kind": "p",
+      "text": "Planification et transférabilité des dispositifs de mobilité rurale."
+    },
+    {
+      "kind": "p",
+      "text": "Cadre réglementaire"
+    },
+    {
+      "kind": "p",
+      "text": "Code des transports — Article L3132-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039784386/"
+    },
+    {
+      "kind": "p",
+      "text": "Définition du covoiturage."
+    },
+    {
+      "kind": "p",
+      "text": "Code des transports — Article L3133-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033738086"
+    },
+    {
+      "kind": "p",
+      "text": "Services de transport d'utilité sociale."
+    },
+    {
+      "kind": "p",
+      "text": "Code des transports — Article R3111-2 (Légifrance)"
+    },
+    {
+      "kind": "p",
+      "text": "Services publics de transport routier à la demande."
+    },
+    {
+      "kind": "p",
+      "text": "Ministère de la Transition écologique — Covoiturage : https://www.ecologie.gouv.fr/politiques-publiques/covoiturage-france-ses-avantages-reglementation-vigueur"
+    }
+  ],
+  "mobilites/mob-c2-u3-tec-vincent-roulemapoule-perspective": [
+    {
+      "kind": "h2",
+      "text": "Sources publiques de la Perspective"
+    },
+    {
+      "kind": "p",
+      "text": "Références reprises du manuscrit patrimonial V1.3 figé du 5 décembre 2026 ; pas de nouvelle vérification externe. Les scénarios et indicateurs sont des hypothèses rédactionnelles. Aucun accord avec une application de navigation ni résultat d'expérimentation n'est présenté comme acquis."
+    },
+    {
+      "kind": "p",
+      "text": "Technologies et précédents industriels"
+    },
+    {
+      "kind": "p",
+      "text": "Google for Developers — Présentation de Navigation Connect : https://developers.google.com/maps/documentation/navigation/connect/overview"
+    },
+    {
+      "kind": "p",
+      "text": "Intégration de sessions de navigation dans les applications partenaires."
+    },
+    {
+      "kind": "p",
+      "text": "Google for Developers — Configuration et autorisations : https://developers.google.com/maps/documentation/navigation/connect/setup-overview-requirements?hl=fr"
+    },
+    {
+      "kind": "p",
+      "text": "Conditions techniques et consentement nécessaire à la transmission des données de navigation."
+    },
+    {
+      "kind": "p",
+      "text": "BlaBlaCar — Présentation de BlaBlaCar Daily, 26 avril 2021 : https://newsroom.blablacar.fr/news/blablacar-presente-blablacar-daily-l-application-de-covoiturage-quotidien"
+    },
+    {
+      "kind": "p",
+      "text": "Précédent de réservation de places disponibles depuis Google Maps."
+    },
+    {
+      "kind": "p",
+      "text": "Waze — Annonce de l'abandon de Waze Carpool, 25 août 2022 : https://www.waze.com/discuss/t/retiring-the-waze-carpool-service/330261"
+    },
+    {
+      "kind": "p",
+      "text": "Précédent historique de développement d'un service de covoiturage par une application de navigation."
+    },
+    {
+      "kind": "p",
+      "text": "CNIL — Géolocalisation et applications mobiles : https://www.cnil.fr/fr/geolocalisation-applications-mobiles-quelles-regles"
+    },
+    {
+      "kind": "p",
+      "text": "Obligations concernant les données de localisation."
+    },
+    {
+      "kind": "p",
+      "text": "RGPD — Règlement européen 2016/679 : https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "kind": "p",
+      "text": "Principes du traitement des données personnelles et protections renforcées de certaines catégories de données, notamment articles 5, 6 et 9."
+    }
+  ],
+  "industrie/ind-c1-cst-fin-02-mathieu-fondroulant": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "Banque de France, Valentin Georges et Thomas Allen, « Évolution de la structure de financement du secteur industriel », Bloc-notes Éco, billet 456, 10 juillet 2026. Structure de la dette et concentration industrielle. https://www.banque-france.fr/fr/publications-et-statistiques/publications/evolution-de-la-structure-de-financement-du-secteur-industriel"
+    },
+    {
+      "kind": "p",
+      "text": "Banque de France, Mathias Lé et Frédéric Vinas, « Le financement de l’investissement : taille des entreprises, taille et nature de l’investissement », document de travail 777, 29 juillet 2020, présentation de l'étude. https://www.banque-france.fr/fr/publications-et-statistiques/publications/le-financement-de-linvestissement-taille-des-entreprises-taille-et-nature-de-linvestissement"
+    },
+    {
+      "kind": "p",
+      "text": "Banque de France, « Financement des entreprises – 2026-09 », 12 novembre 2026, section 3, données provisoires de septembre 2026. https://www.banque-france.fr/fr/statistiques/credit/financement-des-entreprises-2026-09"
+    },
+    {
+      "kind": "p",
+      "text": "Banque de France, Olivier Gonzalez, « En 2025, les délais fournisseurs ont diminué pour toutes les catégories d’entreprises, mais des marges de progrès persistent », Bulletin 266, article 5, 16 octobre 2026. https://www.banque-france.fr/fr/publications-et-statistiques/publications/en-2025-les-delais-fournisseurs-ont-diminue-pour-toutes-les-categories-dentreprises-mais-des-marges"
+    },
+    {
+      "kind": "p",
+      "text": "Banque de France, « Le référentiel des financements des entreprises », index des fiches thématiques. https://www.banque-france.fr/fr/a-votre-service/entreprises/etre-accompagne-vie-entreprise/referentiels-financements"
+    },
+    {
+      "kind": "p",
+      "text": "Banque centrale européenne, « The euro area bank lending survey – Third quarter of 2026 », enquête bancaire, section 2.4. https://www.ecb.europa.eu/stats/ecb_surveys/bank_lending_survey/html/ecb.blssurvey2026q3~c6a731e213.en.html"
+    },
+    {
+      "kind": "p",
+      "text": "Banque centrale européenne, « Stress in global private credit markets and its implications for euro area financial stability », mai 2026. Dette privée, interconnexions et comparaison des marchés. https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202605_04~3f2135af91.cs.html"
+    },
+    {
+      "kind": "p",
+      "text": "Autorité de contrôle prudentiel et de résolution, « Intermédiaires en opérations de banque et services de paiement », présentation du périmètre réglementaire. https://acpr.banque-france.fr/fr/professionnels/lacpr-vous-accompagne/intermediaires/intermediaires-en-operations-de-banque-et-services-de-paiement"
+    },
+    {
+      "kind": "p",
+      "text": "Banque de France, « Accès des entreprises au crédit – 2026-Q3 », 20 octobre 2026, enquête sur les demandes et l'obtention de crédits des PME et ETI. https://www.banque-france.fr/fr/statistiques/credit/acces-des-entreprises-au-credit-2026-q3"
+    },
+    {
+      "kind": "p",
+      "text": "Code monétaire et financier, articles L. 519-1 et R. 519-2 à R. 519-4, périmètre de l'intermédiation bancaire, exclusions et catégories. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563888/2026-02-01 ; https://www.legifrance.gouv.fr/codes/id/LEGISCTA000021032966/ ; article L. 519-6, perception des frais : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022436309/2026-11-20"
+    },
+    {
+      "kind": "p",
+      "text": "Union européenne, règlement (UE) 2024/1623 du 31 mai 2024, modification du règlement relatif aux exigences prudentielles des établissements de crédit (CRR III). https://eur-lex.europa.eu/eli/reg/2024/1623/oj"
+    },
+    {
+      "kind": "p",
+      "text": "Références reprises du manuscrit patrimonial A6 V1.3 du 6 décembre 2026 ; pas de nouvelle vérification externe. Les exemples, entreprises et montants de financement sont fictifs."
+    }
+  ]
+});
+Object.assign(nativeBibliographyLinks, {
+  "sante/san-c5-u1-tec-eric-sanschaine-perspective": [
+    [
+      {
+        "text": "[7] ANS, Produits et services destinés aux établissements de santé. HDS, PGSSI-S, CERT Santé, CI-SIS, services d'identité et d'échange. "
+      },
+      {
+        "text": "https://esante.gouv.fr/etablissement-sante/produits-services",
+        "url": "https://esante.gouv.fr/etablissement-sante/produits-services"
+      },
+      {
+        "text": " Hébergement : CSP L.1111-8, "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033862549/",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033862549/"
+      }
+    ],
+    [
+      {
+        "text": "Référence reprise du manuscrit V1.6 du 8 décembre 2026 ; pas de nouvelle vérification documentaire. Les trajectoires à l'horizon 2040 sont des hypothèses."
+      }
+    ]
+  ],
+  "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule": [
+    [
+      {
+        "text": "Références reprises du manuscrit patrimonial V1.3 figé du 5 décembre 2026. Aucune nouvelle vérification externe. Les chiffres de l'entreprise et les simulations relèvent de la fiction."
+      }
+    ],
+    [
+      {
+        "text": "Transformations territoriales et usages numériques"
+      }
+    ],
+    [
+      {
+        "text": "INSEE — Évolution des distances domicile-travail en milieu rural : "
+      },
+      {
+        "text": "https://www.insee.fr/fr/statistiques/7622203",
+        "url": "https://www.insee.fr/fr/statistiques/7622203"
+      }
+    ],
+    [
+      {
+        "text": "Comparaison entre 1999 et 2019."
+      }
+    ],
+    [
+      {
+        "text": "INSEE — En milieu rural, les bourgs structurent l'accès aux services de la vie courante : "
+      },
+      {
+        "text": "https://www.insee.fr/fr/statistiques/9129562",
+        "url": "https://www.insee.fr/fr/statistiques/9129562"
+      }
+    ],
+    [
+      {
+        "text": "Temps moyens d'accès aux services et diversité territoriale."
+      }
+    ],
+    [
+      {
+        "text": "INSEE — Une personne sur trois manque de compétences numériques : "
+      },
+      {
+        "text": "https://www.insee.fr/fr/statistiques/8739245",
+        "url": "https://www.insee.fr/fr/statistiques/8739245"
+      }
+    ],
+    [
+      {
+        "text": "Données 2025 sur l'illectronisme, notamment chez les personnes âgées."
+      }
+    ],
+    [
+      {
+        "text": "Cadre réglementaire"
+      }
+    ],
+    [
+      {
+        "text": "Code des transports — Article L3132-1 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039784386/",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039784386/"
+      }
+    ],
+    [
+      {
+        "text": "Définition du covoiturage."
+      }
+    ],
+    [
+      {
+        "text": "Code des transports — Article L3133-1 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033738086",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033738086"
+      }
+    ],
+    [
+      {
+        "text": "Services de transport d'utilité sociale."
+      }
+    ],
+    [
+      {
+        "text": "Code des transports — Article R3111-2 (Légifrance)"
+      }
+    ],
+    [
+      {
+        "text": "Services publics de transport routier à la demande."
+      }
+    ],
+    [
+      {
+        "text": "Ministère de la Transition écologique — Covoiturage : "
+      },
+      {
+        "text": "https://www.ecologie.gouv.fr/politiques-publiques/covoiturage-france-ses-avantages-reglementation-vigueur",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/covoiturage-france-ses-avantages-reglementation-vigueur"
+      }
+    ],
+    [
+      {
+        "text": "Partage des frais et cadre des incitations financières."
+      }
+    ],
+    [
+      {
+        "text": "CNIL — Géolocalisation et applications mobiles : "
+      },
+      {
+        "text": "https://www.cnil.fr/fr/geolocalisation-applications-mobiles-quelles-regles",
+        "url": "https://www.cnil.fr/fr/geolocalisation-applications-mobiles-quelles-regles"
+      }
+    ],
+    [
+      {
+        "text": "Obligations concernant les données de localisation."
+      }
+    ],
+    [
+      {
+        "text": "RGPD — Règlement européen 2016/679 : "
+      },
+      {
+        "text": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      }
+    ],
+    [
+      {
+        "text": "Principes du traitement des données personnelles et protections renforcées de certaines catégories de données, notamment articles 5, 6 et 9."
+      }
+    ]
+  ],
+  "mobilites/mob-c2-u3-tec-vincent-roulemapoule-benchmark": [
+    [
+      {
+        "text": "Références reprises du manuscrit patrimonial V1.3 figé du 5 décembre 2026. Aucune nouvelle vérification externe. Les dispositifs documentés ne constituent pas une mesure de leur efficacité comparative."
+      }
+    ],
+    [
+      {
+        "text": "Comparaison européenne"
+      }
+    ],
+    [
+      {
+        "text": "France — Atchoum, covoiturage et transport solidaire : "
+      },
+      {
+        "text": "https://atchoum.eu/passager/",
+        "url": "https://atchoum.eu/passager/"
+      }
+    ],
+    [
+      {
+        "text": "Modalités de réservation et articulation des services."
+      }
+    ],
+    [
+      {
+        "text": "Danemark — Nabogo, présentation et conditions du service : "
+      },
+      {
+        "text": "https://go.nabogo.com/dk/en/legal/terms/",
+        "url": "https://go.nabogo.com/dk/en/legal/terms/"
+      }
+    ],
+    [
+      {
+        "text": "Collaboration avec la municipalité de Vejle et le projet MAMBA."
+      }
+    ],
+    [
+      {
+        "text": "Norvège — Brakar, service de covoiturage : "
+      },
+      {
+        "text": "https://brakar.no/carpooling/",
+        "url": "https://brakar.no/carpooling/"
+      }
+    ],
+    [
+      {
+        "text": "Projet de coopération avec Nabogo."
+      }
+    ],
+    [
+      {
+        "text": "Belgique — Mpact, Mobitwin : "
+      },
+      {
+        "text": "https://www.mpact.be/fr/service/mobitwin/",
+        "url": "https://www.mpact.be/fr/service/mobitwin/"
+      }
+    ],
+    [
+      {
+        "text": "Organisation des centrales locales, réservation téléphonique et mobilisation de bénévoles."
+      }
+    ],
+    [
+      {
+        "text": "Union européenne — Commission européenne, recommandations SMARTA-NET, 30 juillet 2025 : "
+      },
+      {
+        "text": "https://transport.ec.europa.eu/news-events/news/commission-publishes-new-guidance-sustainable-rural-mobility-and-ecotourism-2025-07-30_en",
+        "url": "https://transport.ec.europa.eu/news-events/news/commission-publishes-new-guidance-sustainable-rural-mobility-and-ecotourism-2025-07-30_en"
+      }
+    ],
+    [
+      {
+        "text": "Planification et transférabilité des dispositifs de mobilité rurale."
+      }
+    ],
+    [
+      {
+        "text": "Cadre réglementaire"
+      }
+    ],
+    [
+      {
+        "text": "Code des transports — Article L3132-1 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039784386/",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039784386/"
+      }
+    ],
+    [
+      {
+        "text": "Définition du covoiturage."
+      }
+    ],
+    [
+      {
+        "text": "Code des transports — Article L3133-1 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033738086",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033738086"
+      }
+    ],
+    [
+      {
+        "text": "Services de transport d'utilité sociale."
+      }
+    ],
+    [
+      {
+        "text": "Code des transports — Article R3111-2 (Légifrance)"
+      }
+    ],
+    [
+      {
+        "text": "Services publics de transport routier à la demande."
+      }
+    ],
+    [
+      {
+        "text": "Ministère de la Transition écologique — Covoiturage : "
+      },
+      {
+        "text": "https://www.ecologie.gouv.fr/politiques-publiques/covoiturage-france-ses-avantages-reglementation-vigueur",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/covoiturage-france-ses-avantages-reglementation-vigueur"
+      }
+    ]
+  ],
+  "mobilites/mob-c2-u3-tec-vincent-roulemapoule-perspective": [
+    [
+      {
+        "text": "Références reprises du manuscrit patrimonial V1.3 figé du 5 décembre 2026 ; pas de nouvelle vérification externe. Les scénarios et indicateurs sont des hypothèses rédactionnelles. Aucun accord avec une application de navigation ni résultat d'expérimentation n'est présenté comme acquis."
+      }
+    ],
+    [
+      {
+        "text": "Technologies et précédents industriels"
+      }
+    ],
+    [
+      {
+        "text": "Google for Developers — Présentation de Navigation Connect : "
+      },
+      {
+        "text": "https://developers.google.com/maps/documentation/navigation/connect/overview",
+        "url": "https://developers.google.com/maps/documentation/navigation/connect/overview"
+      }
+    ],
+    [
+      {
+        "text": "Intégration de sessions de navigation dans les applications partenaires."
+      }
+    ],
+    [
+      {
+        "text": "Google for Developers — Configuration et autorisations : "
+      },
+      {
+        "text": "https://developers.google.com/maps/documentation/navigation/connect/setup-overview-requirements?hl=fr",
+        "url": "https://developers.google.com/maps/documentation/navigation/connect/setup-overview-requirements?hl=fr"
+      }
+    ],
+    [
+      {
+        "text": "Conditions techniques et consentement nécessaire à la transmission des données de navigation."
+      }
+    ],
+    [
+      {
+        "text": "BlaBlaCar — Présentation de BlaBlaCar Daily, 26 avril 2021 : "
+      },
+      {
+        "text": "https://newsroom.blablacar.fr/news/blablacar-presente-blablacar-daily-l-application-de-covoiturage-quotidien",
+        "url": "https://newsroom.blablacar.fr/news/blablacar-presente-blablacar-daily-l-application-de-covoiturage-quotidien"
+      }
+    ],
+    [
+      {
+        "text": "Précédent de réservation de places disponibles depuis Google Maps."
+      }
+    ],
+    [
+      {
+        "text": "Waze — Annonce de l'abandon de Waze Carpool, 25 août 2022 : "
+      },
+      {
+        "text": "https://www.waze.com/discuss/t/retiring-the-waze-carpool-service/330261",
+        "url": "https://www.waze.com/discuss/t/retiring-the-waze-carpool-service/330261"
+      }
+    ],
+    [
+      {
+        "text": "Précédent historique de développement d'un service de covoiturage par une application de navigation."
+      }
+    ],
+    [
+      {
+        "text": "CNIL — Géolocalisation et applications mobiles : "
+      },
+      {
+        "text": "https://www.cnil.fr/fr/geolocalisation-applications-mobiles-quelles-regles",
+        "url": "https://www.cnil.fr/fr/geolocalisation-applications-mobiles-quelles-regles"
+      }
+    ],
+    [
+      {
+        "text": "Obligations concernant les données de localisation."
+      }
+    ],
+    [
+      {
+        "text": "RGPD — Règlement européen 2016/679 : "
+      },
+      {
+        "text": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      }
+    ],
+    [
+      {
+        "text": "Principes du traitement des données personnelles et protections renforcées de certaines catégories de données, notamment articles 5, 6 et 9."
+      }
+    ]
+  ],
+  "industrie/ind-c1-cst-fin-02-mathieu-fondroulant": [
+    [
+      {
+        "text": "Banque de France, Valentin Georges et Thomas Allen, « Évolution de la structure de financement du secteur industriel », Bloc-notes Éco, billet 456, 10 juillet 2026. Structure de la dette et concentration industrielle. "
+      },
+      {
+        "text": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/evolution-de-la-structure-de-financement-du-secteur-industriel",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/evolution-de-la-structure-de-financement-du-secteur-industriel"
+      }
+    ],
+    [
+      {
+        "text": "Banque de France, Mathias Lé et Frédéric Vinas, « Le financement de l’investissement : taille des entreprises, taille et nature de l’investissement », document de travail 777, 29 juillet 2020, présentation de l'étude. "
+      },
+      {
+        "text": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/le-financement-de-linvestissement-taille-des-entreprises-taille-et-nature-de-linvestissement",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/le-financement-de-linvestissement-taille-des-entreprises-taille-et-nature-de-linvestissement"
+      }
+    ],
+    [
+      {
+        "text": "Banque de France, « Financement des entreprises – 2026-09 », 12 novembre 2026, section 3, données provisoires de septembre 2026. "
+      },
+      {
+        "text": "https://www.banque-france.fr/fr/statistiques/credit/financement-des-entreprises-2026-09",
+        "url": "https://www.banque-france.fr/fr/statistiques/credit/financement-des-entreprises-2026-09"
+      }
+    ],
+    [
+      {
+        "text": "Banque de France, Olivier Gonzalez, « En 2025, les délais fournisseurs ont diminué pour toutes les catégories d’entreprises, mais des marges de progrès persistent », Bulletin 266, article 5, 16 octobre 2026. "
+      },
+      {
+        "text": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/en-2025-les-delais-fournisseurs-ont-diminue-pour-toutes-les-categories-dentreprises-mais-des-marges",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/en-2025-les-delais-fournisseurs-ont-diminue-pour-toutes-les-categories-dentreprises-mais-des-marges"
+      }
+    ],
+    [
+      {
+        "text": "Banque de France, « Le référentiel des financements des entreprises », index des fiches thématiques. "
+      },
+      {
+        "text": "https://www.banque-france.fr/fr/a-votre-service/entreprises/etre-accompagne-vie-entreprise/referentiels-financements",
+        "url": "https://www.banque-france.fr/fr/a-votre-service/entreprises/etre-accompagne-vie-entreprise/referentiels-financements"
+      }
+    ],
+    [
+      {
+        "text": "Banque centrale européenne, « The euro area bank lending survey – Third quarter of 2026 », enquête bancaire, section 2.4. "
+      },
+      {
+        "text": "https://www.ecb.europa.eu/stats/ecb_surveys/bank_lending_survey/html/ecb.blssurvey2026q3~c6a731e213.en.html",
+        "url": "https://www.ecb.europa.eu/stats/ecb_surveys/bank_lending_survey/html/ecb.blssurvey2026q3~c6a731e213.en.html"
+      }
+    ],
+    [
+      {
+        "text": "Banque centrale européenne, « Stress in global private credit markets and its implications for euro area financial stability », mai 2026. Dette privée, interconnexions et comparaison des marchés. "
+      },
+      {
+        "text": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202605_04~3f2135af91.cs.html",
+        "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202605_04~3f2135af91.cs.html"
+      }
+    ],
+    [
+      {
+        "text": "Autorité de contrôle prudentiel et de résolution, « Intermédiaires en opérations de banque et services de paiement », présentation du périmètre réglementaire. "
+      },
+      {
+        "text": "https://acpr.banque-france.fr/fr/professionnels/lacpr-vous-accompagne/intermediaires/intermediaires-en-operations-de-banque-et-services-de-paiement",
+        "url": "https://acpr.banque-france.fr/fr/professionnels/lacpr-vous-accompagne/intermediaires/intermediaires-en-operations-de-banque-et-services-de-paiement"
+      }
+    ],
+    [
+      {
+        "text": "Banque de France, « Accès des entreprises au crédit – 2026-Q3 », 20 octobre 2026, enquête sur les demandes et l'obtention de crédits des PME et ETI. "
+      },
+      {
+        "text": "https://www.banque-france.fr/fr/statistiques/credit/acces-des-entreprises-au-credit-2026-q3",
+        "url": "https://www.banque-france.fr/fr/statistiques/credit/acces-des-entreprises-au-credit-2026-q3"
+      }
+    ],
+    [
+      {
+        "text": "Code monétaire et financier, articles L. 519-1 et R. 519-2 à R. 519-4, périmètre de l'intermédiation bancaire, exclusions et catégories. "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563888/2026-02-01",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563888/2026-02-01"
+      },
+      {
+        "text": " ; "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000021032966/",
+        "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000021032966/"
+      },
+      {
+        "text": " ; article L. 519-6, perception des frais : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022436309/2026-11-20",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022436309/2026-11-20"
+      }
+    ],
+    [
+      {
+        "text": "Union européenne, règlement (UE) 2024/1623 du 31 mai 2024, modification du règlement relatif aux exigences prudentielles des établissements de crédit (CRR III). "
+      },
+      {
+        "text": "https://eur-lex.europa.eu/eli/reg/2024/1623/oj",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1623/oj"
+      }
+    ],
+    [
+      {
+        "text": "Références reprises du manuscrit patrimonial A6 V1.3 du 6 décembre 2026 ; pas de nouvelle vérification externe. Les exemples, entreprises et montants de financement sont fictifs."
+      }
+    ]
+  ]
+});

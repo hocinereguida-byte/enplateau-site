@@ -90,7 +90,17 @@
         {
           "article_id": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
           "format": "grand-entretien-approfondi",
-          "validation_ref": "https://docs.google.com/document/d/1-TRuJVGLXmVKozFozsd7Edlm5ISvc0D4_6s0hovHunI/edit"
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit ; rattachement historique https://docs.google.com/document/d/1-TRuJVGLXmVKozFozsd7Edlm5ISvc0D4_6s0hovHunI/edit"
+        },
+        {
+          "article_id": "mobilites/mob-c2-u3-tec-vincent-roulemapoule-benchmark",
+          "format": "benchmark",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+        },
+        {
+          "article_id": "mobilites/mob-c2-u3-tec-vincent-roulemapoule-perspective",
+          "format": "perspective",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
         }
       ]
     },
@@ -207,7 +217,7 @@
         {
           "article_id": "industrie/ind-c1-cst-fin-02-mathieu-fondroulant",
           "format": "grand-entretien-approfondi",
-          "validation_ref": "https://docs.google.com/document/d/1D9_zqo6vaUId_lg2K6tnVdK6J-f6-p7Guqv9EQIJ-Ow/edit"
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit ; rattachement historique https://docs.google.com/document/d/1D9_zqo6vaUId_lg2K6tnVdK6J-f6-p7Guqv9EQIJ-Ow/edit"
         }
       ]
     },
@@ -236,6 +246,11 @@
         {
           "article_id": "sante/san-c5-u1-tec-eric-sanschaine-benchmark",
           "format": "benchmark",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+        },
+        {
+          "article_id": "sante/san-c5-u1-tec-eric-sanschaine-perspective",
+          "format": "perspective",
           "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
         }
       ]

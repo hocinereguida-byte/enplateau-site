@@ -23,14 +23,14 @@ try{
   assert.equal(await page.locator('main [data-home-sector]').count(),20);
   await open(article);
   assert.equal(await page.locator('h1').innerText(),'Des voitures partout. Et des gens qui ne peuvent pas se déplacer.');
-  assert.equal(await page.locator('article [data-grand-turn]').count(),490);
-  assert.equal(await page.locator('article [data-grand-continuation]').count(),224);
-  assert.equal(await page.locator('article h2').count(),18);
+  assert.equal(await page.locator('article [data-grand-turn]').count(),245);
+  assert.equal(await page.locator('article [data-grand-continuation]').count(),1);
+  assert.equal(await page.locator('article h2').count(),13);
   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),publicBase+article);
   assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'),'noindex,nofollow');
   const bibliography=page.locator('section[aria-labelledby="ge-sources"] details');
   await bibliography.locator('summary').click();
-  assert.equal(await page.locator('[data-frozen-bibliography] > :is(p,h3)').count(),43);
+  assert.equal(await page.locator('[data-frozen-bibliography] > :is(p,h3)').count(),21);
   assert(await page.locator('[data-frozen-bibliography]').isVisible());
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Bibliographie débordante');
   assert(await page.locator('a[href="'+collection+'"]').count()>0,'Recueil inaccessible');
@@ -57,7 +57,7 @@ try{
   assert(!(await page.locator('main').innerText()).includes('Note interne — hors publication'));
   for(const p of ['/media/cycles/sante/','/media/cycles/sante/conversations/C5/','/media/cycles/sante/contextes/C5-U1/','/media/lectures/droit-regulation/','/media/auteurs/lola-genzed/']){await open(p);assert(await page.locator('a[href="'+pet+'"]').count()>0,'Interview absente '+p);}
   console.log('SAN DRO : '+width+' px — cinq voix, 49 répliques, 6 H2, 7 liens, parcours et absence de recueil vérifiés.');
-  for(const s of [{"id":"sante/san-c5-u1-str-01-helene-hefecilos","title":"Un hôpital peut aller mieux sans que son territoire aille mieux.","turns":247,"cont":0,"h2":9,"links":15,"cycle":"sante","conv":"C5","ctx":"C5-U1","persp":"strategie-gouvernance","author":"thierry-chmonfils"},{"id":"industrie/ind-c1-cst-tec-02-benoit-cadenciel","title":"Une usine peut manquer de capacité sans manquer de machines.","turns":195,"cont":5,"h2":8,"links":9,"cycle":"industrie","conv":"C1","ctx":"CST","persp":"technologie-innovation","author":"lola-genzed"},{"id":"industrie/ind-c1-cst-fin-02-mathieu-fondroulant","title":"Une entreprise peut avoir besoin d'argent sans avoir besoin de n'importe quel argent.","turns":306,"cont":1,"h2":9,"links":16,"cycle":"industrie","conv":"C1","ctx":"CST","persp":"finance-investissement","author":"emma-santhune"}]){
+  for(const s of [{"id":"sante/san-c5-u1-str-01-helene-hefecilos","title":"Un hôpital peut aller mieux sans que son territoire aille mieux.","turns":247,"cont":0,"h2":9,"links":15,"cycle":"sante","conv":"C5","ctx":"C5-U1","persp":"strategie-gouvernance","author":"thierry-chmonfils"},{"id":"industrie/ind-c1-cst-tec-02-benoit-cadenciel","title":"Une usine peut manquer de capacité sans manquer de machines.","turns":195,"cont":5,"h2":8,"links":9,"cycle":"industrie","conv":"C1","ctx":"CST","persp":"technologie-innovation","author":"lola-genzed"},{"id":"industrie/ind-c1-cst-fin-02-mathieu-fondroulant","title":"Une entreprise peut avoir besoin d'argent sans avoir besoin de n'importe quel argent.","turns":198,"cont":0,"h2":7,"links":13,"cycle":"industrie","conv":"C1","ctx":"CST","persp":"finance-investissement","author":"emma-santhune"},{"id":"sante/san-c5-u1-tec-eric-sanschaine-perspective","title":"En 2040, les hôpitaux pourront-ils encore changer de logiciel ?","turns":56,"cont":0,"h2":3,"links":2,"cycle":"sante","conv":"C5","ctx":"C5-U1","persp":"technologie-innovation","author":"winnie-bouba"},{"id":"mobilites/mob-c2-u3-tec-vincent-roulemapoule-benchmark","title":"Peut-on importer une solution de mobilité sans importer les gens qui la font fonctionner ?","turns":53,"cont":0,"h2":5,"links":8,"cycle":"mobilites","conv":"C2","ctx":"C2-U3","persp":"technologie-innovation","author":"oscar-sansfroid"},{"id":"mobilites/mob-c2-u3-tec-vincent-roulemapoule-perspective","title":"En 2040, votre GPS vous demandera-t-il de prendre un passager ?","turns":53,"cont":0,"h2":4,"links":6,"cycle":"mobilites","conv":"C2","ctx":"C2-U3","persp":"technologie-innovation","author":"oscar-sansfroid"}]){
    const route='/media/articles/'+s.id+'/';
    await open(route);
    assert.equal(await page.locator('h1').innerText(),s.title);
@@ -100,7 +100,7 @@ try{
   }
   console.log('RC Industrie V4.1 : '+width+' px — 125 blocs, 61 hyperliens, 10 intertitres, navigation et non-indexation conformes.');
   assert.deepEqual(errors,[],'Erreurs navigateur '+width);
-  console.log('MOB : '+width+' px — accueil 5.2, article, 490 prises de parole, 224 continuations, 18 H2, bibliographie, recueil et parcours conformes.');
+  console.log('MOB : '+width+' px — accueil 5.2, article, 245 prises de parole, 1 continuation, 13 H2, bibliographie, recueil et parcours conformes.');
   await page.close();
  }
 }finally{await browser?.close();server.kill();}

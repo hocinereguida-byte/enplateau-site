@@ -94,8 +94,10 @@ for(const a of admissions){
   assert.equal(expectedLinks.length,a.referenceLinks,'Nombre de liens source');
   const actualLinks=[...references.matchAll(/<a href="([^"]+)"/g)].map(m=>decode(m[1]));
   assert.deepEqual(actualLinks,expectedLinks,'Destinations natives modifiées');
-  assert(!html.includes('/media/punchlines/recueils/'+id+'/'),'Recueil non autorisé');
-  assert(!html.includes('data-thought-source="'+id+'"'),'Pensée non autorisée');
+  if(a.collectionPolicy==='none'){
+   assert(!html.includes('/media/punchlines/recueils/'+id+'/'),'Recueil non autorisé');
+   assert(!html.includes('data-thought-source="'+id+'"'),'Pensée non autorisée');
+  }else if(a.path.includes('vincent-roulemapoule'))assert(html.includes('/media/punchlines/recueils/'+id+'/'),'Recueil historique absent');
  }
  for(const page of ['media/publications/index.html','media/cycles/'+a.cycle+'/index.html','media/cycles/'+a.cycle+'/conversations/'+a.conversation+'/index.html','media/cycles/'+a.cycle+'/contextes/'+a.context+'/index.html','media/scenes/index.html','media/lectures/'+a.perspective+'/index.html']){
   assert(fs.readFileSync('dist/'+page,'utf8').includes(href),'Navigation absente : '+page);

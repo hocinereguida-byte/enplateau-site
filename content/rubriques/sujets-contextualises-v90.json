@@ -956,10 +956,10 @@
           "source_admission": "https://docs.google.com/document/d/1D9_zqo6vaUId_lg2K6tnVdK6J-f6-p7Guqv9EQIJ-Ow/edit",
           "document": {
             "fichier": "content/articles/industrie/ind-c1-cst-fin-02-mathieu-fondroulant.md",
-            "blob_git": "a02d56eb6ea33770e1ae12b41171c3716b6ea37a",
-            "source_document_url": "https://docs.google.com/document/d/1FtfBqbY8zu6N5VViSaP08TSbJLmvX7z3KjtroRxLDh0/edit",
-            "source_document_version": "V1.3",
-            "validation_document_url": "https://docs.google.com/document/d/1D9_zqo6vaUId_lg2K6tnVdK6J-f6-p7Guqv9EQIJ-Ow/edit",
+            "blob_git": "5e412bfd6f94d55afceaa42a3c881d4541ef0afa",
+            "source_document_url": "https://docs.google.com/document/d/1xPori3jFYv6QMzJ-1T5sFB8vvcAAYEJYJInZP42zhPM/edit",
+            "source_document_version": "V1.1",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
             "statut_editorial": "prepublication",
             "published": true,
             "autorisation_publication": "preproduction_uniquement"
@@ -1137,10 +1137,54 @@
           "source_admission": "https://docs.google.com/document/d/1tZQGrtSvPSLwlQTqs2vsvbp8ndOVx3ZnZupWodnscPM/edit",
           "document": {
             "fichier": "content/articles/mobilites/mob-c2-u3-tec-02-vincent-roulemapoule.md",
-            "blob_git": "e6c00600901ba9691c58648da80245b611ad716c",
-            "source_document_url": "https://docs.google.com/document/d/1Q4hXodrnaeeY1g2N_MuN_778rRwU9rJ4NjIEoUFIsDs/edit",
-            "source_document_version": "V1.3",
-            "validation_document_url": "https://docs.google.com/document/d/1-TRuJVGLXmVKozFozsd7Edlm5ISvc0D4_6s0hovHunI/edit",
+            "blob_git": "e72d52e68918c41c0e726b87f1b05929eab13ca5",
+            "source_document_url": "https://docs.google.com/document/d/1KK5hrPTe4Vdh4MBPPjszeobAdVrCGPl42RqE8OWrL_o/edit",
+            "source_document_version": "V1.1",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "mobilites/mob-c2-u3-tec-vincent-roulemapoule-benchmark",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 3
+          },
+          "angle_id_valide": "MOB-C2-U3-TEC-02",
+          "reference_validation_angle": "https://docs.google.com/document/d/1-TRuJVGLXmVKozFozsd7Edlm5ISvc0D4_6s0hovHunI/edit",
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "document": {
+            "fichier": "content/articles/mobilites/mob-c2-u3-tec-vincent-roulemapoule-benchmark.md",
+            "blob_git": "d861cc5b23fb6f8a3c9bd84ebdf1bc69c30a75af",
+            "source_document_url": "https://docs.google.com/document/d/1oZFP9lIRjOYLZ8I5jgFwZO8v_phTBqBcmMmVrjmS94M/edit",
+            "source_document_version": "V1.0",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "mobilites/mob-c2-u3-tec-vincent-roulemapoule-perspective",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 3
+          },
+          "angle_id_valide": "MOB-C2-U3-TEC-02",
+          "reference_validation_angle": "https://docs.google.com/document/d/1-TRuJVGLXmVKozFozsd7Edlm5ISvc0D4_6s0hovHunI/edit",
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "document": {
+            "fichier": "content/articles/mobilites/mob-c2-u3-tec-vincent-roulemapoule-perspective.md",
+            "blob_git": "167b798fb45d03c7163ba27c5d006610db3a1b7a",
+            "source_document_url": "https://docs.google.com/document/d/1VE65ExyfVuR2EVHv7AVUmHcXKzLCYw4U7nsGmaZfAPk/edit",
+            "source_document_version": "V1.1",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
             "statut_editorial": "prepublication",
             "published": true,
             "autorisation_publication": "preproduction_uniquement"
@@ -1396,6 +1440,28 @@
             "fichier": "content/articles/sante/san-c5-u1-tec-eric-sanschaine-benchmark.md",
             "blob_git": "585bfb9e201f06dc4602f8cd91c02b27d1bb2d6a",
             "source_document_url": "https://docs.google.com/document/d/1_xsfiIA3_08u0zt6HXu6TrH-cqSxPsVYPcfGDeF5guU/edit",
+            "source_document_version": "V2.0",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "sante/san-c5-u1-tec-eric-sanschaine-perspective",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 9
+          },
+          "angle_id_valide": "SAN-C5-U1-TEC-PA03-L54",
+          "reference_validation_angle": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "document": {
+            "fichier": "content/articles/sante/san-c5-u1-tec-eric-sanschaine-perspective.md",
+            "blob_git": "86287ba535e67577d58737ad2bac410ac58e9d62",
+            "source_document_url": "https://docs.google.com/document/d/1YDB1CvgTGCoRrhOOu2qQj7GrW_kcHx-o58qOZctMKIE/edit",
             "source_document_version": "V2.0",
             "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
             "statut_editorial": "prepublication",
