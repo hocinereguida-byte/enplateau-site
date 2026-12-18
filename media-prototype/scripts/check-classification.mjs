@@ -34,7 +34,8 @@ const records = [
   "immobilier/imm-c1-rc-02-thomas.md|IMM-C1-RC-02|immobilier|V1.7|operations-organisation|IMM-C1-RC||territoire-reconversion|chronique|chronique|1nfw5jh7_47jsEcyuS2vCQ3kdK9e7WOeY6t65V07DdPY",
   "immobilier/imm-c1-rc-07-patrick.md|IMM-C1-RC-07|immobilier|V10.0|strategie-gouvernance|IMM-C1-RC||territoire-reconversion|chronique|chronique|1toSe9V4y2dygTKCILFs3K7DZWdmQ1os7-xmxZt73qNU",
   "immobilier/imm-c1-rc-04-karim.md|IMM-C1-RC-04|immobilier|V1.3|droit-regulation|IMM-C1-RC||territoire-reconversion|entretien|grand-entretien|1cqzdHlJtcaKzj7SiSgbsuDhKEmPGLr8iBdNOIcSdbiE",
-  "immobilier/imm-c1-rc-05-caserne.md|IMM-C1-RC-05|immobilier|V6.6|territoires-politiques-publiques|IMM-C1-RC||territoire-reconversion|chronique|chronique|1ATDiWeBE1l1PrfGfjYA-sP3qHGRYJCL-jYnSHLjulaI",
+  // Succession autorisée V6.6 → V1.0 courte ; historique conservé dans Git.
+  "immobilier/imm-c1-rc-05-caserne.md|IMM-C1-RC-05|immobilier|V1.0|territoires-politiques-publiques|IMM-C1-RC||territoire-reconversion|chronique|chronique|1bQZxMiu11N38Mp-bLUb94Cy1NZQD9WzfjRs553jZcwk",
   "immobilier/imm-c1-rc-regard-01.md|IMM-C1-RC-REGARD-01|immobilier|V2.5||IMM-C1-RC||territoire-reconversion|regard-croise||1ItF2l_2TeCC0A4r48MNMjimYpEbdhLBs0wW8gtZ-z7s",
   "agriculture/agr-c1-a02-chronique-vergers.md|AGR-C1-A02|agriculture|V2.4|strategie-gouvernance|AGR-C1-A|engagement-productif-longue-duree|arboriculture-sous-revue-strategique|chronique|chronique|1yIBM_R7K865X2UJ7R3JfiHYpkPZrnryo5O1q27bnki8",
   "agriculture/agr-c1-b01-maraichage.md|AGR-C1-B01|agriculture|V2.1|strategie-gouvernance|AGR-C1-B|debouches-variables|maraichage-debouches-concurrents|entretien|grand-entretien|1uNJRbq0DN20NxWjuHPYy-svkM61a1_w2dbOgR96wSBU",
