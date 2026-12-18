@@ -26,8 +26,21 @@ jobs:
         run: npm install --no-audit --no-fund
       - name: Build and existing checks
         env:
+          MCED_CORPUS_PATH: ${{ runner.temp }}/mced-corpus.json
           MCED_CANDIDATE_PATH: ${{ runner.temp }}/mced-candidate.json
         run: npm run build
+      - name: Simulate real corpus
+        if: ${{ !cancelled() }}
+        run: |
+          test -s "$RUNNER_TEMP/mced-corpus.json"
+          node scripts/simulate-mced-corpus.mjs "$RUNNER_TEMP/mced-corpus.json" "$RUNNER_TEMP/mced-simulation.json" "$(TZ=Europe/Paris date +%F)"
+      - name: Preserve simulation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mced-simulation
+          path: ${{ runner.temp }}/mced-simulation.json
+          if-no-files-found: warn
       - name: Preserve candidate for review
         if: always()
         uses: actions/upload-artifact@v4
