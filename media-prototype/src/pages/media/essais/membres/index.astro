@@ -1,0 +1,33 @@
+---
+import {articleStyle} from '../../../../lib/article-style';
+import {memberPolicy} from '../../../../lib/member-policy.mjs';
+import MediaHeader from '../../../../components/MediaHeader.astro';
+import MediaFooter from '../../../../components/MediaFooter.astro';
+---
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>Inscription — aperçu de préproduction</title><style is:inline set:html={articleStyle}/><style is:global>
+html body.member-preview,html body.member-preview main{background:#fff!important;color:#20211f!important}
+html body.member-preview main{width:min(100%,560px);margin:0 auto;padding:clamp(18px,5vw,36px);border:0}
+.member-preview .member-note{font:500 13px/1.45 var(--sda-ui);color:#565952;margin:0 0 20px}
+html body main.member-box h1{font:700 clamp(32px,6.6vw,47px)/1.07 var(--sda-display)!important;letter-spacing:-.045em!important;margin:0 0 10px!important}
+.member-box .member-intro{font:400 17px/1.5 var(--sda-ui);color:#565952;margin:0 0 22px}
+.member-box .member-options{display:grid;gap:8px;margin:0 0 17px}
+.member-box .member-option{display:flex;align-items:center;justify-content:center;min-height:48px;width:100%;border:1px solid #deded9;border-radius:0;background:#fff;color:#20211f;font:600 15px/1.4 var(--sda-ui);padding:10px 14px;cursor:default}
+.member-box .member-option[data-provider="linkedin_oidc"]{background:#0a66c2;border-color:#0a66c2;color:#fff}
+.member-box .member-option[data-provider="x"]{background:#242522;border-color:#242522;color:#fff}
+.member-box .member-option[data-provider="email"]{background:#f1c74c;border-color:#f1c74c;color:#20211f}
+.member-box .member-foot{font:400 14px/1.5 var(--sda-ui);color:#565952;margin:14px 0}
+.member-box .member-return{color:#20211f;text-underline-offset:3px}
+</style></head>
+<body class="member-preview"><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/>
+<main id="contenu" class="member-box" data-member-preview="MEM-01">
+ <p class="member-note">Aperçu de préproduction · Connexions non activées</p>
+ <h1>Devenez membre gratuitement.</h1>
+ <p class="member-intro">Accédez à l’intégralité de nos articles.</p>
+ <div class="member-options">
+ {memberPolicy.providers.map(p=><button type="button" class="member-option" data-provider={p.id} disabled>{p.label}</button>)}
+ </div>
+ <p class="member-foot">100 % gratuit. Aucune carte bancaire requise.</p>
+ <p class="member-foot">Aucune donnée n’est collectée dans cet aperçu.</p>
+ <a class="member-return" href="/media/">Revenir à l’accueil</a>
+</main><MediaFooter/></body></html>
