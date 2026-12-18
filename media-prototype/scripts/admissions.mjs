@@ -4,7 +4,7 @@ import {allEditorialAdmissions} from '../src/lib/editorial-admissions.mjs';
 export function validateAdmissions(entries, protectedPreview=false){
  assert(Array.isArray(entries),'Registre d’admission invalide');
  const historical=entries.filter(a=>a?.admissionSchema!==2);
- assert(historical.length<=15,'Quota historique E07.2 dépassé');
+ assert(historical.length<=15,'Registre E07.2 invalide ou quota historique dépassé');
  for(const a of entries)assert(protectedPreview||(a?.previewExposure==='public_non_indexee'&&typeof a.previewExposureAuthorization==='string'&&a.previewExposureAuthorization.trim()),'Admission interdite : aperçu protégé ou autorisation explicite individuelle de préproduction publique requise.');
  const paths=new Set(),codes=new Set(),angles=new Set();
  for(const a of entries){
