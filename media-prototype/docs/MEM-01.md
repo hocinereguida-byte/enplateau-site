@@ -3,7 +3,7 @@
 - Premier tiers du corps de chaque article en accès anonyme ; texte intégral pour tout membre authentifié ; aucun paiement.
 - Google, LinkedIn OIDC, Facebook, X OAuth 2.0 et e-mail ; TikTok à réexaminer.
 - Titres, chapôs, accueil, catalogues, conversations, pensées et recueils restent publics par défaut (à confirmer pour les recueils).
-- Coupure au bloc complet le plus proche de 1/3 ; `reviewDrift` est une tolérance d'audit de ±8 points, non un seuil d'autorisation. Tout écart significatif doit être arbitré avant activation.
+- Coupure au bloc complet ou, exclusivement dans un dialogue structuré et validé, entre une réponse entière et une nouvelle question, au plus proche de 1/3 ; `reviewDrift` est une tolérance d'audit de ±8 points, non un seuil d'autorisation. Tout écart significatif doit être arbitré avant activation.
 - `memberPolicy.enabled=false` : ne jamais masquer un contenu en préproduction active sans authentification effective.
 
 ## Architecture cible
@@ -15,7 +15,7 @@
 6. Séparer newsletter et compte gratuit ; champs minimaux, politique de confidentialité, suppression du compte, consentements distincts. Limiter les abus par le contrôle de débit et une vérification e-mail.
 
 ## Recette
-- Audit de tous les corps HTML par parse5, conservation exacte des deux fragments concaténés, titres et dialogues non coupés ; aucun export du fragment privé à cette étape.
+- Audit de tous les corps HTML par parse5, conservation exacte des deux fragments concaténés, titres non isolés, répliques complètes, fragments autonomes `publicPreviewHtml` et `privateRenderHtml` (avec fermeture/réouverture de la seule enveloppe du dialogue si nécessaire) ; concaténation exacte réservée aux fragments bruts `publicHtml` et `privateHtml` ; aucun export du fragment privé à cette étape.
 - Vérification de la non-divulgation anonyme (HTML, JS, JSON, endpoint, cache, source, prévisualisations).
 - Test réel de chaque fournisseur, du formulaire e-mail, retour au point de lecture, déconnexion, expiration, réinscription et échec fermé.
 - Préproduction seulement. Aucun compte externe créé ni fournisseur activé par MEM-01. Aucun changement de droits du dépôt.
