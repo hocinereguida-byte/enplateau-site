@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "baseline_commit": "49ac9b212c6021a7d39775aaa7d046225558323c",
   "angles": [
     {
@@ -16,7 +16,14 @@
       "articles": {
         "terrain": null,
         "approfondissement": "industrie/ind-c4-rss-04-philippe-lardelaguere"
-      }
+      },
+      "treatments": [
+        {
+          "article_id": "industrie/ind-c4-rss-04-philippe-lardelaguere",
+          "format": "grand-entretien-approfondi",
+          "validation_ref": "https://docs.google.com/document/d/1WPQFl_BBbNEHSlvXWaPIXnyjTO2VLecp3w7uq7KWeFA/edit"
+        }
+      ]
     },
     {
       "id": "CUL-C5-U2-FIN-01",
@@ -32,7 +39,14 @@
       "articles": {
         "terrain": null,
         "approfondissement": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton"
-      }
+      },
+      "treatments": [
+        {
+          "article_id": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton",
+          "format": "grand-entretien-approfondi",
+          "validation_ref": "https://docs.google.com/document/d/1NmYloODsUwzS80wNZaETkpaSt15iYx9BRTqfEmugt5g/edit"
+        }
+      ]
     },
     {
       "id": "TOU-C3-U1-TEC-01",
@@ -48,7 +62,14 @@
       "articles": {
         "terrain": null,
         "approfondissement": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec"
-      }
+      },
+      "treatments": [
+        {
+          "article_id": "tourisme/tou-c3-u1-tec-01-gwenaelle-libertec",
+          "format": "grand-entretien-approfondi",
+          "validation_ref": "https://docs.google.com/document/d/1tHND5W_FJ4ssdvfamhKmqKCGCh-sUq7Jkn5pBF09CO8/edit"
+        }
+      ]
     },
     {
       "id": "MOB-C2-U3-TEC-02",
@@ -64,7 +85,14 @@
       "articles": {
         "terrain": null,
         "approfondissement": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule"
-      }
+      },
+      "treatments": [
+        {
+          "article_id": "mobilites/mob-c2-u3-tec-02-vincent-roulemapoule",
+          "format": "grand-entretien-approfondi",
+          "validation_ref": "https://docs.google.com/document/d/1-TRuJVGLXmVKozFozsd7Edlm5ISvc0D4_6s0hovHunI/edit"
+        }
+      ]
     },
     {
       "id": "SAN-C5-U1-FIN-01",
@@ -80,7 +108,14 @@
       "articles": {
         "terrain": "sante/san-c5-u1-fin-01-armand-justeprix",
         "approfondissement": null
-      }
+      },
+      "treatments": [
+        {
+          "article_id": "sante/san-c5-u1-fin-01-armand-justeprix",
+          "format": "petit-entretien",
+          "validation_ref": "https://docs.google.com/document/d/1p5Upie7ez9ZJSX9_Iw_gKeYIIui_oIfQ8Nvy4zj2fs4/edit"
+        }
+      ]
     },
     {
       "id": "SAN-C5-U1-DRO-01",
@@ -96,7 +131,14 @@
       "articles": {
         "terrain": "sante/san-c5-u1-dro-01-etienne-petimplon",
         "approfondissement": null
-      }
+      },
+      "treatments": [
+        {
+          "article_id": "sante/san-c5-u1-dro-01-etienne-petimplon",
+          "format": "petit-entretien",
+          "validation_ref": "https://docs.google.com/document/d/10OKuVHKGQjHTJpcQdnLOX-N11lXs4-oJqUxETJmHpPs/edit"
+        }
+      ]
     },
     {
       "id": "SAN-C5-U1-STR-01",
@@ -112,7 +154,14 @@
       "articles": {
         "terrain": null,
         "approfondissement": "sante/san-c5-u1-str-01-helene-hefecilos"
-      }
+      },
+      "treatments": [
+        {
+          "article_id": "sante/san-c5-u1-str-01-helene-hefecilos",
+          "format": "grand-entretien-approfondi",
+          "validation_ref": "https://docs.google.com/document/d/1BG5jBVEjd4Hnr-KDTXYterboY59FeDXuxICfUxOO5s8/edit"
+        }
+      ]
     },
     {
       "id": "IND-C1-CST-03",
@@ -129,7 +178,14 @@
       "articles": {
         "terrain": null,
         "approfondissement": "industrie/ind-c1-cst-tec-02-benoit-cadenciel"
-      }
+      },
+      "treatments": [
+        {
+          "article_id": "industrie/ind-c1-cst-tec-02-benoit-cadenciel",
+          "format": "grand-entretien-approfondi",
+          "validation_ref": "https://docs.google.com/document/d/1VuG1EOxY3Bfy-OHDswmf8QNmCL45O8zTI8QBt1RIPrY/edit"
+        }
+      ]
     },
     {
       "id": "IND-C1-CST-05",
@@ -146,7 +202,43 @@
       "articles": {
         "terrain": null,
         "approfondissement": "industrie/ind-c1-cst-fin-02-mathieu-fondroulant"
-      }
+      },
+      "treatments": [
+        {
+          "article_id": "industrie/ind-c1-cst-fin-02-mathieu-fondroulant",
+          "format": "grand-entretien-approfondi",
+          "validation_ref": "https://docs.google.com/document/d/1D9_zqo6vaUId_lg2K6tnVdK6J-f6-p7Guqv9EQIJ-Ow/edit"
+        }
+      ]
+    },
+    {
+      "id": "SAN-C5-U1-TEC-PA03-L54",
+      "statut": "valide",
+      "question_editoriale": "Partager un dossier de sortie interopérable entre hôpital et intervenants à domicile",
+      "cycle": "sante",
+      "conversation": "C5",
+      "contexte": "C5-U1",
+      "unite_programmation": "SAN-C5-U1",
+      "perspective_principale": "technologie-innovation",
+      "traitement_local": null,
+      "articles": {
+        "terrain": null,
+        "approfondissement": "sante/san-c5-u1-tec-eric-sanschaine-decryptage"
+      },
+      "reference_validation": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+      "validation_scope": "Direction 2026-12-18 — préproduction uniquement ; identifiant technique provisoire, pas de visa indépendant ni allocation matricielle.",
+      "treatments": [
+        {
+          "article_id": "sante/san-c5-u1-tec-eric-sanschaine-decryptage",
+          "format": "grand-entretien-approfondi",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+        },
+        {
+          "article_id": "sante/san-c5-u1-tec-eric-sanschaine-benchmark",
+          "format": "benchmark",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+        }
+      ]
     }
   ],
   "rattachements_a_valider": [

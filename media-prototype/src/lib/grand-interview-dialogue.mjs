@@ -430,3 +430,66 @@ function renderNativeReviewed(spec,blocks,headings){
  if(turns!==spec.turns||continuations!==spec.continuations||h!==headings.length||groups!==Object.keys(spec.groups).length)throw Error('Structure E07.6 divergente');
  return html.join('\n');
 }
+
+Object.assign(reviewedGrandInterviewDialogues, {
+  "sante/san-c5-u1-tec-eric-sanschaine-decryptage": {
+    "version": "V2.0",
+    "fingerprint": "4c6cfbe2",
+    "paragraphs": 280,
+    "turns": 259,
+    "continuations": 0,
+    "names": {
+      "W": "Winnie Bouba",
+      "E": "Éric Sanschaîne"
+    },
+    "journalist": "W",
+    "groups": {
+      "2": "WEWEWEWE",
+      "11": "EWEWE",
+      "17": "WEWEWEWEWEWEWEWE",
+      "34": "WEWEWEWEW",
+      "44": "EWEWEWEWEWEWEWEWEWEWEWEWEW",
+      "71": "WEWEWEWEWEWEWEWEWEWEWEWEWEWEWEWEW",
+      "105": "WEWEWEWEWEWEWEWEWEWEWEWEWE",
+      "132": "WEWEWEWEWEWEW",
+      "146": "WEWEWEWEWEWEWEWEWEWEWE",
+      "169": "WEWE",
+      "174": "WEWEWEWE",
+      "183": "EWEWEWEWEWEW",
+      "196": "WEWEWEWEW",
+      "206": "WEWEW",
+      "212": "WEWEWEWEWEWEWEWEWEWEWEWEWEWE",
+      "241": "WEWEWEWEWEWEWE",
+      "256": "WEWEWEWEW",
+      "266": "WEWEWEW",
+      "274": "WEWE",
+      "279": "W"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  },
+  "sante/san-c5-u1-tec-eric-sanschaine-benchmark": {
+    "version": "V2.0",
+    "fingerprint": "0106e208",
+    "paragraphs": 74,
+    "turns": 65,
+    "continuations": 0,
+    "names": {
+      "W": "Winnie Bouba",
+      "E": "Éric Sanschaîne"
+    },
+    "journalist": "W",
+    "groups": {
+      "1": "WEWEW",
+      "7": "WEWEWEWEWE",
+      "18": "EWEWEWE",
+      "26": "WEWEWE",
+      "34": "WEWEWEWEWEWEWE",
+      "49": "WEWEWEWEWEWEWE",
+      "64": "WEWEWE",
+      "71": "WEW"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  }
+});

@@ -14,7 +14,7 @@ for(const a of admissions){
  const m=source.match(/^---\n([\s\S]*?)\n---\n\n([\s\S]*)$/);
  assert(m,'Frontmatter invalide : '+a.code);
  const d=parse(m[1],{uniqueKeys:true}),body=m[2];
- const required={code_editorial:a.code,cycle:a.cycle,conversation:a.conversation,contexte:a.context,unite_programmation:a.unit,perspective_principale:a.perspective,source_document_version:a.version,validation_document_url:a.visaUrl,reference_angle:a.angleId,angle:a.question,signature_auteur:a.author,traitement_editorial:a.format??'grand-entretien-approfondi',format:'entretien',genre_narratif:'grand-entretien',statut_editorial:'prepublication',autorisation_publication:'preproduction_uniquement',published:true};
+ const required={code_editorial:a.code,cycle:a.cycle,conversation:a.conversation,contexte:a.context,unite_programmation:a.unit,perspective_principale:a.perspective,source_document_version:a.version,validation_document_url:a.dossierUrl??a.visaUrl,reference_angle:a.angleId,angle:a.question,signature_auteur:a.author,traitement_editorial:a.format??'grand-entretien-approfondi',format:a.narrativeFormat??'entretien',genre_narratif:a.narrativeGenre??'grand-entretien',statut_editorial:'prepublication',autorisation_publication:'preproduction_uniquement',published:true};
  for(const [k,v] of Object.entries(required))assert.equal(d[k],v,a.code+' : '+k);
  assert(String(d.source_document_url).startsWith('https://docs.google.com/document/d/'+a.driveId+'/'),'Source Drive non conforme');
  for(const k of ['title','summary','source_notice','validation_narrative','validation_documentaire'])assert(typeof d[k]==='string'&&d[k].trim(),'Métadonnée manquante '+k);
@@ -29,7 +29,7 @@ for(const a of admissions){
  assert.equal(fnv(canonical),a.publicFingerprint,'Empreinte source publique différente');
  assert.equal(manuscriptFingerprint({data:d,body}),a.homeFingerprint,'Empreinte accueil différente');
  const angle=registry.angles.find(x=>x.id===a.angleId);
- assert(angle?.statut==='valide'&&angle.question_editoriale===a.question&&angle.articles?.[a.format==='petit-entretien'?'terrain':'approfondissement']===a.path.slice(0,-3)&&(a.format!=='petit-entretien'||angle.traitement_local==='petit-entretien'),'Angle non validé ou rattachement différent');
+ assert(angle?.statut==='valide'&&angle.question_editoriale===a.question&&(registry.schema===2?angle.treatments?.some(t=>t.article_id===a.path.slice(0,-3)&&t.format===(a.format??'grand-entretien-approfondi')):angle.articles?.[a.format==='petit-entretien'?'terrain':'approfondissement']===a.path.slice(0,-3)&&(a.format!=='petit-entretien'||angle.traitement_local==='petit-entretien')),'Angle non validé ou rattachement différent');
 }
 // Tests purement en mémoire ; aucune fiction créée dans le corpus.
 assert.deepEqual(validateAdmissions([],false),[]);

@@ -1358,6 +1358,50 @@
             "published": true,
             "autorisation_publication": "preproduction_uniquement"
           }
+        },
+        {
+          "article_id": "sante/san-c5-u1-tec-eric-sanschaine-decryptage",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 9
+          },
+          "angle_id_valide": "SAN-C5-U1-TEC-PA03-L54",
+          "reference_validation_angle": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "document": {
+            "fichier": "content/articles/sante/san-c5-u1-tec-eric-sanschaine-decryptage.md",
+            "blob_git": "9aba68e2dcbdb33e539b859ac85a69740edf7aad",
+            "source_document_url": "https://docs.google.com/document/d/1mnoIudGRlQyoSdJfEMVVEchJB2aLGNmAde2yhklLobc/edit",
+            "source_document_version": "V2.0",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "sante/san-c5-u1-tec-eric-sanschaine-benchmark",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 9
+          },
+          "angle_id_valide": "SAN-C5-U1-TEC-PA03-L54",
+          "reference_validation_angle": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "document": {
+            "fichier": "content/articles/sante/san-c5-u1-tec-eric-sanschaine-benchmark.md",
+            "blob_git": "585bfb9e201f06dc4602f8cd91c02b27d1bb2d6a",
+            "source_document_url": "https://docs.google.com/document/d/1_xsfiIA3_08u0zt6HXu6TrH-cqSxPsVYPcfGDeF5guU/edit",
+            "source_document_version": "V2.0",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
         }
       ],
       "cloture": {

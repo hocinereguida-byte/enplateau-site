@@ -1,4 +1,5 @@
 import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';
+import {admissions} from './admissions.mjs';
 const root='dist/media';
 export const catalogues=['/media/','/media/publications/','/media/lectures/','/media/conversations/','/media/cycles/','/media/scenes/','/media/regards-croises/','/media/lectures/finance-investissement/','/media/cycles/industrie/','/media/cycles/industrie/conversations/C1/'];
 export function verifyArticle(html,id){
@@ -25,6 +26,6 @@ if(process.argv[2]){
  assert(files.length>0);
  for(const file of files){const html=fs.readFileSync(file,'utf8'),id=path.relative(root+'/articles',file).replace(/\/index\.html$/,'');verifyArticle(html,id);const format=html.match(/data-editorial-format="([^"]+)"/)?.[1];formats[format]=(formats[format]??0)+1;}
  for(const file of visit(root).filter(p=>!p.startsWith(root+'/articles/')&& !p.startsWith(root+'/essais/'))){verifyCatalogue(fs.readFileSync(file,'utf8'),file);}
- assert.equal(Object.keys(formats).length,4);
+ assert.deepEqual(Object.keys(formats).sort(),[...new Set(['sur-le-terrain','petit-entretien','grand-entretien-approfondi','regard-croise',...admissions.filter(a=>a.admissionSchema===2).map(a=>a.format)])].sort());
  console.log('UX V6 : '+files.length+' articles équipés, '+JSON.stringify(formats)+' ; navigation sans bandeau de lecture.');
 }

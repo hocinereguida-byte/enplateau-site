@@ -4,7 +4,7 @@ import {createRelationIndex,defineRelation} from './editorial-relations.mjs';
 import {createHistoricalCollectionRegistry} from './collection-registry.mjs';
 import {createHistoricalMembershipIndex} from './thought-membership.mjs';
 import {createHistoricalSourceArticleIndex} from './source-article-relations.mjs';
-import {validateAngleRegistry} from './angle-registry.mjs';
+import {validateAngleRegistry,angleArticleIds} from './angle-registry.mjs';
 
 const check=(ok,message)=>{if(!ok)throw new Error('Relations matricielles V9.0 : '+message);};
 const freeze=x=>{if(x&&typeof x==='object'){for(const v of Object.values(x))freeze(v);Object.freeze(x);}return x;};
@@ -94,6 +94,6 @@ export function createHistoricalMatrixRelationIndex(config,{decisions=[],verifyR
  return createMatrixRelationIndex({registry,angles:config.angles.angles,decisions,verifyRelationVisa,historicalProof:evidence,verifyHistorical:(edge,p,a)=>{
   const original=actual.get(p.cmsId),proof=evidence(p,a);
   // L'article source n'est qu'un contrôle de concordance, jamais une origine d'angle.
-  return original?.angleStatus==='valide'&&original.angleId===a.id&&original.angleQuestion===a.question_editoriale&&original.collectionId===p.collectionId&&Object.values(a.articles).includes(p.articleId)&&edge.to.id===original.angleId&&JSON.stringify(edge.provenance)===JSON.stringify(proof.provenance)&&JSON.stringify(edge.visa)===JSON.stringify(proof.visa);
+  return original?.angleStatus==='valide'&&original.angleId===a.id&&original.angleQuestion===a.question_editoriale&&original.collectionId===p.collectionId&&angleArticleIds(a).includes(p.articleId)&&edge.to.id===original.angleId&&JSON.stringify(edge.provenance)===JSON.stringify(proof.provenance)&&JSON.stringify(edge.visa)===JSON.stringify(proof.visa);
  }});
 }

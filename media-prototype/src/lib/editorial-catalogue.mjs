@@ -8,7 +8,7 @@ import {createSubjectResolver} from './subject-resolution.mjs';
 import {createSubjectRouteContract} from './subject-routes.mjs';
 import {createHistoricalCollectionRegistry} from './collection-registry.mjs';
 import {createContentEligibility} from './content-eligibility.mjs';
-import {validateAngleRegistry} from './angle-registry.mjs';
+import {validateAngleRegistry,angleArticleIds} from './angle-registry.mjs';
 import {formatOf} from './editorial-formats.mjs';
 
 const check=(ok,message)=>{if(!ok)throw new Error('Catalogue V9.0 : '+message);};
@@ -133,8 +133,8 @@ export function createHistoricalEditorialCatalogue(config){
  const x=createEditorialCatalogue({...config,collections,corpusUsage:config.corpus.usage});
  const counts=admissionCounts(config.corpus);
  const standalone=allEditorialAdmissions.filter(a=>a.collectionPolicy==='none'&&config.articles.some(x=>x.id===a.path.slice(0,-3)));
- for(const a of standalone){check(config.angles.angles.some(x=>x.id===a.angleId&&x.articles[a.format==='petit-entretien'?'terrain':'approfondissement']===a.path.slice(0,-3)),'Angle de l’article seul absent');check(!collections.fromLegacyArticle(a.path.slice(0,-3)),'Recueil non autorisé');}
- const expected={article:counts.articles+standalone.length,subject:25,thought:counts.thoughts,collection:counts.collections,cycle:20,perspective:8,angle:counts.angles+standalone.length};
+ for(const a of standalone){check(config.angles.angles.some(x=>x.id===a.angleId&&angleArticleIds(x).includes(a.path.slice(0,-3))),'Angle de l’article seul absent');check(!collections.fromLegacyArticle(a.path.slice(0,-3)),'Recueil non autorisé');}
+ const expected={article:counts.articles+standalone.length,subject:25,thought:counts.thoughts,collection:counts.collections,cycle:20,perspective:8,angle:counts.angles+new Set(standalone.map(a=>a.angleId)).size};
  for(const [kind,count] of Object.entries(expected))check(x.all(kind).length===count,'couverture historique divergente : '+kind);
  return x;
 }

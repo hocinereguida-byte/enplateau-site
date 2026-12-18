@@ -4,6 +4,7 @@
 import {createHistoricalEditorialCatalogue} from './editorial-catalogue.mjs';
 import {createHistoricalMatrixRelationIndex} from './matrix-thought-relations.mjs';
 import {subjectId} from './subject-identity.mjs';
+import {angleArticleIds} from './angle-registry.mjs';
 import {defineRelation} from './editorial-relations.mjs';
 const check=(ok,message)=>{if(!ok)throw new Error('Sélection propriétaire V9.0 : '+message);};
 const freeze=x=>{if(x&&typeof x==='object'){for(const v of Object.values(x))freeze(v);Object.freeze(x);}return x;};
@@ -51,7 +52,7 @@ export function createOwnerSelection({catalogue,registry,angles,matrix}){
   const r=known(ref('angle',a.id)),sid=subjectId(a.cycle,a.conversation,a.contexte);
   check(!angleSeen.has(a.id)&&a.statut==='valide'&&r.subjectId===sid&&r.perspectiveId===a.perspective_principale&&r.validationReference===a.reference_validation&&r.eligibility.matrixStatus==='valide','angle divergent ou dupliqué');
   angleSeen.add(a.id);
-  for(const id of Object.values(a.articles))if(id!==null){
+  for(const id of angleArticleIds(a)){
    const art=known(ref('article',id));
    check(!angleArticles.has(id)&&art.subjectId===sid&&art.perspectiveId===r.perspectiveId&&art.eligibility.matrixStatus==='valide','article matriciel divergent');
    angleArticles.add(id);add(ref('angle',a.id),art);

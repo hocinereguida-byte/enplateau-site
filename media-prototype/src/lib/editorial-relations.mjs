@@ -8,9 +8,9 @@ const freeze=x=>{
 const check=(ok,message)=>{if(!ok)throw new Error('Relations V9.0 : '+message);};
 const nonEmpty=x=>typeof x==='string'&&x.trim().length>0;
 const segment=x=>typeof x==='string'&&/^[A-Za-z0-9]+(?:[-_][A-Za-z0-9]+)*$/.test(x);
-const formats=['sur-le-terrain','petit-entretien','grand-entretien-approfondi','regard-croise'];
+const formats=['sur-le-terrain','petit-entretien','grand-entretien-approfondi','benchmark','perspective','regard-croise'];
 const local=formats.slice(0,2);
-const fiction=formats.slice(0,3);
+const fiction=formats.filter(f=>f!=='regard-croise');
 const admissionStates=['admise','non_admise','non_evaluee','non_applicable'];
 const matrixStates=['valide','a_valider','a_regulariser','hors_matrice','non_etabli','divergent','non_applicable'];
 export const relationStatuses=freeze(['candidate','valide','reserve']);

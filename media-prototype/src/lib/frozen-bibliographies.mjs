@@ -686,3 +686,377 @@ export const nativeBibliographyLinks={
     ]
   ]
 };
+
+Object.assign(frozenBibliographies, {
+  "sante/san-c5-u1-tec-eric-sanschaine-decryptage": [
+    {
+      "kind": "h2",
+      "text": "Sources et références documentaires"
+    },
+    {
+      "kind": "p",
+      "text": "[1] Agence du numérique en santé (ANS), Volet IDL – Informations de liaison, version 2022.01, publiée le 6 décembre 2022. Modèles de lettres d'entrée et de sortie, remise et destinataires de la lettre de liaison. https://esante.gouv.fr/volet-idl-informations-de-liaison Fondement : CSP R.1112-1-2, décret n°2016-995 du 20 juillet 2016, art.1 : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032922482"
+    },
+    {
+      "kind": "p",
+      "text": "[2] ANS, Volet de transmission d'un document CDA-R2 en HL7v2 ; cadre CI-SIS, modèles de contenus CDA. Supports documentaires et messages, coexistence des formats. https://esante.gouv.fr/volet-de-transmission-dun-document-cda-r2-en-hl7v2 ; https://esante.gouv.fr/volet-de-reference-modeles-de-contenus-cda Versions de volets affichées : transmission 2.1.2 (04/03/2025), modèles CDA 3.16 (23/07/2026)."
+    },
+    {
+      "kind": "p",
+      "text": "[3] HL7 International, FHIR Overview, R4 (4.0.1) ; ImplementationGuide, R5 (5.0.0). Ressources, échanges électroniques, guides et règles de mise en œuvre. https://www.hl7.org/fhir/R4/overview.html ; https://www.hl7.org/fhir/R5/implementationguide.html FHIR R4 Security et R5 DataAbsentReason : https://hl7.org/fhir/R4/security.html ; https://www.hl7.org/fhir/R5/valueset-data-absent-reason.html"
+    },
+    {
+      "kind": "p",
+      "text": "[4] ANS, Identité nationale de santé – Référentiel INS. Usage obligatoire pour le référencement des données de santé depuis le 1er janvier 2021, qualification de l'identité. https://prod-convergence.esante.gouv.fr/produits-services/referentiel-ins Référentiel v2.1, arrêté du 24 décembre 2019 modifié le 12 décembre 2024 : https://www.legifrance.gouv.fr/loda/id/JORFTEXT000039682814/"
+    },
+    {
+      "kind": "p",
+      "text": "[5] ANS, Pro Santé Connect. Authentification des professionnels raccordés, distinction entre identification et autorisation d'accès. https://esante.gouv.fr/produits-services/pro-sante-connect"
+    },
+    {
+      "kind": "p",
+      "text": "[6] OCDE, Towards an Integrated Health Information System in the Netherlands, 2022, chapitre « The strengths and weaknesses of the current Dutch way of managing health and social care data ». Distribution des coûts et bénéfices de l'interopérabilité. https://www.oecd.org/en/publications/towards-an-integrated-health-information-system-in-the-netherlands_a1568975-en/full-report/component-6.html Chapitre, section An updated reimbursement model would create better incentives to collaborate : constat qualitatif des experts interrogés. DOI 10.1787/a1568975-en."
+    },
+    {
+      "kind": "p",
+      "text": "Références reprises du manuscrit V1.6 du 8 décembre 2026 ; pas de nouvelle vérification documentaire. Le modèle économique et le modèle de douze systèmes sont des illustrations fictives."
+    }
+  ],
+  "sante/san-c5-u1-tec-eric-sanschaine-benchmark": [
+    {
+      "kind": "h2",
+      "text": "Sources et références documentaires"
+    },
+    {
+      "kind": "p",
+      "text": "[7] ANS, Produits et services destinés aux établissements de santé. HDS, PGSSI-S, CERT Santé, CI-SIS, services d'identité et d'échange. https://esante.gouv.fr/etablissement-sante/produits-services Hébergement : CSP L.1111-8, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033862549/"
+    },
+    {
+      "kind": "p",
+      "text": "[8] ANS, Le Ségur du numérique en santé à l'hôpital ; dispositif PFI Vague 2 du Couloir Hôpital. Mise à niveau des logiciels, transmission documentaire et plateformes d'intermédiation. https://esante.gouv.fr/segur/hopital ; https://prod-convergence.esante.gouv.fr/ens/segur-numerique-sante/vague-2/dispositif-pfi-couloir-hopital"
+    },
+    {
+      "kind": "p",
+      "text": "[9] ANS, Dispositif DUI MS1 PA/PH/DOM du Couloir Social et Médico-social, périmètre fonctionnel. Réception et intégration documentaire, notamment des lettres de liaison de sortie. https://esante.gouv.fr/ens/segur-numerique-sante/vague-1/dispositif-dui-ms1-pa-ph-dom-couloir-social-medico-social"
+    },
+    {
+      "kind": "p",
+      "text": "[10] MedCom, Historie ; Hjemmepleje-sygehus, actualisé le 30 juin 2026 ; HospitalNotification, Clinical Guidelines for application, FHIR R4. Échanges entre hôpitaux et municipalités, distinction notification et autres messages. https://medcom.dk/om-os/historie/ ; https://medcom.dk/projekter/basisaktiviteter/hjemmepleje-sygehus/ ; https://medcomdk.github.io/dk-medcom-hospitalnotification/assets/documents/Clinical-guidelines-ENG.html Bilan de mise en service HospitalNotification, actualisé 24/06/2025 : https://medcom.dk/projekter/afsluttede-projekter/advis-om-sygehusophold/"
+    },
+    {
+      "kind": "p",
+      "text": "[11] Kanta, Patient Data Repository ; Data recorded in Kanta ; FHIR Technology and Kanta. Dépôt national, limites de complétude, coexistence CDA et FHIR. https://www.kanta.fi/en/professionals/patient-data-repository ; https://www.kanta.fi/en/data-in-kanta ; https://www.kanta.fi/en/system-developers/fhir-technology-and-kanta"
+    },
+    {
+      "kind": "p",
+      "text": "[12] TEHIK, New generation health information system (upTIS) ; Stories from Estonia's Health Information System: Why Is Estonia Moving to Event-Based Data Exchange? Trajectoire de modernisation, échange événementiel. https://www.tehik.ee/en/uptis ; https://www.tehik.ee/en/uudis/stories-estonias-health-information-system-why-estonia-moving-event-based-data-exchange"
+    },
+    {
+      "kind": "p",
+      "text": "[13] ASTP/ONC, Trusted Exchange Framework & Common Agreement (TEFCA). Réseau de réseaux, jalon de décembre 2023. https://healthit.gov/policy/tefca/"
+    },
+    {
+      "kind": "p",
+      "text": "[14] ASTP/ONC, Electronic Health Information Exchange by Hospitals, série 2014–2025. Enquête AHA, hôpitaux américains non fédéraux de soins aigus, quatre domaines d'échange. https://healthit.gov/data/quickstats/electronic-health-information-exchange-hospitals/ Tableau All 4 Domains et méthode, estimations pondérées AHA IT Supplement."
+    },
+    {
+      "kind": "p",
+      "text": "[15] ASTP/ONC, Interoperable Exchange of Patient Health Information Among U.S. Hospitals: 2023, Data Brief 71, mai 2024. Différence entre disponibilité habituelle et utilisation fréquente des informations cliniques externes, données déclaratives. https://healthit.gov/data/data-briefs/interoperable-exchange-patient-health-information-among-us-hospitals-2023/ Figure 4 et méthode, unité statistique : hôpital."
+    },
+    {
+      "kind": "p",
+      "text": "[16] Commission européenne, Règlement relatif à l'espace européen des données de santé (EHDS), calendrier de mise en application du règlement (UE) 2025/327. Jalons prévus de mars 2029 et mars 2031. https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_fr Règlement (UE) 2025/327, art.14 et 105 : https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng ; règlement d'exécution (UE) 2026/2083 du 18 septembre 2026, MyHealth@EU : https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex%3A32026R2083 (calendrier recoupé par la Commission et les extraits officiels ; textes intégraux non directement accessibles lors du contrôle)."
+    },
+    {
+      "kind": "p",
+      "text": "Références reprises du manuscrit V1.6 du 8 décembre 2026 ; pas de nouvelle vérification documentaire. Les dispositifs ne sont pas classés selon une performance comparative qui n'a pas été mesurée."
+    }
+  ]
+});
+Object.assign(nativeBibliographyLinks, {
+  "sante/san-c5-u1-tec-eric-sanschaine-decryptage": [
+    [
+      {
+        "text": "[1] Agence du numérique en santé (ANS), Volet IDL – Informations de liaison, version 2022.01, publiée le 6 décembre 2022. Modèles de lettres d'entrée et de sortie, remise et destinataires de la lettre de liaison. "
+      },
+      {
+        "text": "https://esante.gouv.fr/volet-idl-informations-de-liaison",
+        "url": "https://esante.gouv.fr/volet-idl-informations-de-liaison"
+      },
+      {
+        "text": " Fondement : CSP R.1112-1-2, décret n°2016-995 du 20 juillet 2016, art.1 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032922482",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032922482"
+      }
+    ],
+    [
+      {
+        "text": "[2] ANS, Volet de transmission d'un document CDA-R2 en HL7v2 ; cadre CI-SIS, modèles de contenus CDA. Supports documentaires et messages, coexistence des formats. "
+      },
+      {
+        "text": "https://esante.gouv.fr/volet-de-transmission-dun-document-cda-r2-en-hl7v2",
+        "url": "https://esante.gouv.fr/volet-de-transmission-dun-document-cda-r2-en-hl7v2"
+      },
+      {
+        "text": " ; "
+      },
+      {
+        "text": "https://esante.gouv.fr/volet-de-reference-modeles-de-contenus-cda",
+        "url": "https://esante.gouv.fr/volet-de-reference-modeles-de-contenus-cda"
+      },
+      {
+        "text": " Versions de volets affichées : transmission 2.1.2 (04/03/2025), modèles CDA 3.16 (23/07/2026)."
+      }
+    ],
+    [
+      {
+        "text": "[3] HL7 International, FHIR Overview, R4 (4.0.1) ; ImplementationGuide, R5 (5.0.0). Ressources, échanges électroniques, guides et règles de mise en œuvre. "
+      },
+      {
+        "text": "https://www.hl7.org/fhir/R4/overview.html",
+        "url": "https://www.hl7.org/fhir/R4/overview.html"
+      },
+      {
+        "text": " ; "
+      },
+      {
+        "text": "https://www.hl7.org/fhir/R5/implementationguide.html",
+        "url": "https://www.hl7.org/fhir/R5/implementationguide.html"
+      },
+      {
+        "text": " FHIR R4 Security et R5 DataAbsentReason : "
+      },
+      {
+        "text": "https://hl7.org/fhir/R4/security.html",
+        "url": "https://hl7.org/fhir/R4/security.html"
+      },
+      {
+        "text": " ; "
+      },
+      {
+        "text": "https://www.hl7.org/fhir/R5/valueset-data-absent-reason.html",
+        "url": "https://www.hl7.org/fhir/R5/valueset-data-absent-reason.html"
+      }
+    ],
+    [
+      {
+        "text": "[4] ANS, Identité nationale de santé – Référentiel INS. Usage obligatoire pour le référencement des données de santé depuis le 1er janvier 2021, qualification de l'identité. "
+      },
+      {
+        "text": "https://prod-convergence.esante.gouv.fr/produits-services/referentiel-ins",
+        "url": "https://prod-convergence.esante.gouv.fr/produits-services/referentiel-ins"
+      },
+      {
+        "text": " Référentiel v2.1, arrêté du 24 décembre 2019 modifié le 12 décembre 2024 : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000039682814/",
+        "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000039682814/"
+      }
+    ],
+    [
+      {
+        "text": "[5] ANS, Pro Santé Connect. Authentification des professionnels raccordés, distinction entre identification et autorisation d'accès. "
+      },
+      {
+        "text": "https://esante.gouv.fr/produits-services/pro-sante-connect",
+        "url": "https://esante.gouv.fr/produits-services/pro-sante-connect"
+      }
+    ],
+    [
+      {
+        "text": "[6] OCDE, Towards an Integrated Health Information System in the Netherlands, 2022, chapitre « The strengths and weaknesses of the current Dutch way of managing health and social care data ». Distribution des coûts et bénéfices de l'interopérabilité. "
+      },
+      {
+        "text": "https://www.oecd.org/en/publications/towards-an-integrated-health-information-system-in-the-netherlands_a1568975-en/full-report/component-6.html",
+        "url": "https://www.oecd.org/en/publications/towards-an-integrated-health-information-system-in-the-netherlands_a1568975-en/full-report/component-6.html"
+      },
+      {
+        "text": " Chapitre, section An updated reimbursement model would create better incentives to collaborate : constat qualitatif des experts interrogés. DOI 10.1787/a1568975-en."
+      }
+    ],
+    [
+      {
+        "text": "Références reprises du manuscrit V1.6 du 8 décembre 2026 ; pas de nouvelle vérification documentaire. Le modèle économique et le modèle de douze systèmes sont des illustrations fictives."
+      }
+    ]
+  ],
+  "sante/san-c5-u1-tec-eric-sanschaine-benchmark": [
+    [
+      {
+        "text": "[7] ANS, Produits et services destinés aux établissements de santé. HDS, PGSSI-S, CERT Santé, CI-SIS, services d'identité et d'échange. "
+      },
+      {
+        "text": "https://esante.gouv.fr/etablissement-sante/produits-services",
+        "url": "https://esante.gouv.fr/etablissement-sante/produits-services"
+      },
+      {
+        "text": " Hébergement : CSP L.1111-8, "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033862549/",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033862549/"
+      }
+    ],
+    [
+      {
+        "text": "[8] ANS, Le Ségur du numérique en santé à l'hôpital ; dispositif PFI Vague 2 du Couloir Hôpital. Mise à niveau des logiciels, transmission documentaire et plateformes d'intermédiation. "
+      },
+      {
+        "text": "https://esante.gouv.fr/segur/hopital",
+        "url": "https://esante.gouv.fr/segur/hopital"
+      },
+      {
+        "text": " ; "
+      },
+      {
+        "text": "https://prod-convergence.esante.gouv.fr/ens/segur-numerique-sante/vague-2/dispositif-pfi-couloir-hopital",
+        "url": "https://prod-convergence.esante.gouv.fr/ens/segur-numerique-sante/vague-2/dispositif-pfi-couloir-hopital"
+      }
+    ],
+    [
+      {
+        "text": "[9] ANS, Dispositif DUI MS1 PA/PH/DOM du Couloir Social et Médico-social, périmètre fonctionnel. Réception et intégration documentaire, notamment des lettres de liaison de sortie. "
+      },
+      {
+        "text": "https://esante.gouv.fr/ens/segur-numerique-sante/vague-1/dispositif-dui-ms1-pa-ph-dom-couloir-social-medico-social",
+        "url": "https://esante.gouv.fr/ens/segur-numerique-sante/vague-1/dispositif-dui-ms1-pa-ph-dom-couloir-social-medico-social"
+      }
+    ],
+    [
+      {
+        "text": "[10] MedCom, Historie ; Hjemmepleje-sygehus, actualisé le 30 juin 2026 ; HospitalNotification, Clinical Guidelines for application, FHIR R4. Échanges entre hôpitaux et municipalités, distinction notification et autres messages. "
+      },
+      {
+        "text": "https://medcom.dk/om-os/historie/",
+        "url": "https://medcom.dk/om-os/historie/"
+      },
+      {
+        "text": " ; "
+      },
+      {
+        "text": "https://medcom.dk/projekter/basisaktiviteter/hjemmepleje-sygehus/",
+        "url": "https://medcom.dk/projekter/basisaktiviteter/hjemmepleje-sygehus/"
+      },
+      {
+        "text": " ; "
+      },
+      {
+        "text": "https://medcomdk.github.io/dk-medcom-hospitalnotification/assets/documents/Clinical-guidelines-ENG.html",
+        "url": "https://medcomdk.github.io/dk-medcom-hospitalnotification/assets/documents/Clinical-guidelines-ENG.html"
+      },
+      {
+        "text": " Bilan de mise en service HospitalNotification, actualisé 24/06/2025 : "
+      },
+      {
+        "text": "https://medcom.dk/projekter/afsluttede-projekter/advis-om-sygehusophold/",
+        "url": "https://medcom.dk/projekter/afsluttede-projekter/advis-om-sygehusophold/"
+      }
+    ],
+    [
+      {
+        "text": "[11] Kanta, Patient Data Repository ; Data recorded in Kanta ; FHIR Technology and Kanta. Dépôt national, limites de complétude, coexistence CDA et FHIR. "
+      },
+      {
+        "text": "https://www.kanta.fi/en/professionals/patient-data-repository",
+        "url": "https://www.kanta.fi/en/professionals/patient-data-repository"
+      },
+      {
+        "text": " ; "
+      },
+      {
+        "text": "https://www.kanta.fi/en/data-in-kanta",
+        "url": "https://www.kanta.fi/en/data-in-kanta"
+      },
+      {
+        "text": " ; "
+      },
+      {
+        "text": "https://www.kanta.fi/en/system-developers/fhir-technology-and-kanta",
+        "url": "https://www.kanta.fi/en/system-developers/fhir-technology-and-kanta"
+      }
+    ],
+    [
+      {
+        "text": "[12] TEHIK, New generation health information system (upTIS) ; Stories from Estonia's Health Information System: Why Is Estonia Moving to Event-Based Data Exchange? Trajectoire de modernisation, échange événementiel. "
+      },
+      {
+        "text": "https://www.tehik.ee/en/uptis",
+        "url": "https://www.tehik.ee/en/uptis"
+      },
+      {
+        "text": " ; "
+      },
+      {
+        "text": "https://www.tehik.ee/en/uudis/stories-estonias-health-information-system-why-estonia-moving-event-based-data-exchange",
+        "url": "https://www.tehik.ee/en/uudis/stories-estonias-health-information-system-why-estonia-moving-event-based-data-exchange"
+      }
+    ],
+    [
+      {
+        "text": "[13] ASTP/ONC, Trusted Exchange Framework & Common Agreement (TEFCA). Réseau de réseaux, jalon de décembre 2023. "
+      },
+      {
+        "text": "https://healthit.gov/policy/tefca/",
+        "url": "https://healthit.gov/policy/tefca/"
+      }
+    ],
+    [
+      {
+        "text": "[14] ASTP/ONC, Electronic Health Information Exchange by Hospitals, série 2014–2025. Enquête AHA, hôpitaux américains non fédéraux de soins aigus, quatre domaines d'échange. "
+      },
+      {
+        "text": "https://healthit.gov/data/quickstats/electronic-health-information-exchange-hospitals/",
+        "url": "https://healthit.gov/data/quickstats/electronic-health-information-exchange-hospitals/"
+      },
+      {
+        "text": " Tableau All 4 Domains et méthode, estimations pondérées AHA IT Supplement."
+      }
+    ],
+    [
+      {
+        "text": "[15] ASTP/ONC, Interoperable Exchange of Patient Health Information Among U.S. Hospitals: 2023, Data Brief 71, mai 2024. Différence entre disponibilité habituelle et utilisation fréquente des informations cliniques externes, données déclaratives. "
+      },
+      {
+        "text": "https://healthit.gov/data/data-briefs/interoperable-exchange-patient-health-information-among-us-hospitals-2023/",
+        "url": "https://healthit.gov/data/data-briefs/interoperable-exchange-patient-health-information-among-us-hospitals-2023/"
+      },
+      {
+        "text": " Figure 4 et méthode, unité statistique : hôpital."
+      }
+    ],
+    [
+      {
+        "text": "[16] Commission européenne, Règlement relatif à l'espace européen des données de santé (EHDS), calendrier de mise en application du règlement (UE) 2025/327. Jalons prévus de mars 2029 et mars 2031. "
+      },
+      {
+        "text": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_fr",
+        "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_fr"
+      },
+      {
+        "text": " Règlement (UE) 2025/327, art.14 et 105 : "
+      },
+      {
+        "text": "https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng",
+        "url": "https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng"
+      },
+      {
+        "text": " ; règlement d'exécution (UE) 2026/2083 du 18 septembre 2026, MyHealth@EU : "
+      },
+      {
+        "text": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex%3A32026R2083",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex%3A32026R2083"
+      },
+      {
+        "text": " (calendrier recoupé par la Commission et les extraits officiels ; textes intégraux non directement accessibles lors du contrôle)."
+      }
+    ],
+    [
+      {
+        "text": "Références reprises du manuscrit V1.6 du 8 décembre 2026 ; pas de nouvelle vérification documentaire. Les dispositifs ne sont pas classés selon une performance comparative qui n'a pas été mesurée."
+      }
+    ]
+  ]
+});

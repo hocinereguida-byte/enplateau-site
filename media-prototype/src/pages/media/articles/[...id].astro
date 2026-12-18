@@ -76,8 +76,8 @@ const perspectiveCode=perspectiveOf(d);
 const reading=perspectiveCode ? publicPerspectiveLabel(perspectiveCode) : '';
 const genre=genreOf(d);
 const publicFormat=formatOf(d);
-const isLongInterview=publicFormat==='grand-entretien-approfondi';
-const isInterview=publicFormat==='grand-entretien-approfondi'||publicFormat==='petit-entretien';
+const isLongInterview=['grand-entretien-approfondi','benchmark','perspective'].includes(publicFormat??'');
+const isInterview=isLongInterview||publicFormat==='petit-entretien';
 // Le Markdown Astro transforme les apostrophes via sa typographie intelligente.
 // Les paragraphes validés sont rendus comme texte échappé, sans réécriture ni HTML injecté.
 const longBlocks=isLongInterview?(article.body??'').replace(/\r\n/g,'\n').trim().split(/\n\n+/):[];
@@ -347,7 +347,7 @@ html body .ar812-contribute a{background:var(--sda-ink)!important;color:#fff!imp
 
 </style></head><body><a class="skip" href="#contenu">Aller au contenu</a><MediaHeader/><main class="shell article-page-v812" id="contenu"><div class="reading">
 
-<header class="ux7-article-heading" data-reading-format={publicFormat}><p class="kicker"><a href={`/media/cycles/${canonicalCycleCode(d.cycle)}/`}>{publicCycleLabel(d.cycle)}</a> / <a href={`/media/cycles/${d.cycle}/conversations/${d.conversation}/`}>{classification}</a> / <a href={`/media/cycles/${d.cycle}/contextes/${d.contexte}/`}>{context}</a></p>{isLongInterview&&authorSignature&&<p class="micro grand-interview-byline"><a href={authorHref}>{authorSignature}</a> — Décryptages</p>}{!isLongInterview&&authorSignature&&<p class="micro ar812-byline"><a href={authorHref}>{authorSignature}</a> · {publicGenreLabel(d)}</p>}<h1>{d.title}</h1>
+<header class="ux7-article-heading" data-reading-format={publicFormat}><p class="kicker"><a href={`/media/cycles/${canonicalCycleCode(d.cycle)}/`}>{publicCycleLabel(d.cycle)}</a> / <a href={`/media/cycles/${d.cycle}/conversations/${d.conversation}/`}>{classification}</a> / <a href={`/media/cycles/${d.cycle}/contextes/${d.contexte}/`}>{context}</a></p>{isLongInterview&&authorSignature&&<p class="micro grand-interview-byline"><a href={authorHref}>{authorSignature}</a> — {publicFormat==='benchmark'?'Benchmarks':publicFormat==='perspective'?'Perspectives':'Décryptages'}</p>}{!isLongInterview&&authorSignature&&<p class="micro ar812-byline"><a href={authorHref}>{authorSignature}</a> · {publicGenreLabel(d)}</p>}<h1>{d.title}</h1>
 
 {d.summary&&<p class="lead">{d.summary}</p>}
 {article.id==="industrie/ind-c1-cst-regard-croise-01-brouillon"&&d.source_document_version==="V4.1"&&<p class="micro" data-rc-source-signal>Regard croisé · Industrie · Croissance sous tension</p>}

@@ -1,7 +1,7 @@
 // V9.0 — paquet 2C. Résolution exacte, sans sélection publique ni changement de visa.
 import {subjectId,conversationId,parseSubjectId} from './subject-identity.mjs';
 import {closedContexts,allowedAnalysis} from './cycle-composition-v85.mjs';
-import {formatOf,fictionFormats} from './editorial-formats.mjs';
+import {formatOf,investigationFormats} from './editorial-formats.mjs';
 
 const key=d=>subjectId(d.cycle,d.conversation,d.contexte);
 const immutable=value=>{
@@ -21,7 +21,7 @@ const sameTriplet=(x,id)=>key(x)===id;
  */
 export function createSubjectResolver(registry,angleRegistry,{isAdmitted,hasValidClassification}={}){
   require(registry?.schema===1&&Array.isArray(registry.sujets)&&Array.isArray(registry.inventaire_a_instruire),'registre de sujets invalide');
-  require(angleRegistry?.schema===1&&Array.isArray(angleRegistry.angles)&&Array.isArray(angleRegistry.rattachements_a_valider),'registre matriciel invalide');
+  require([1,2].includes(angleRegistry?.schema)&&Array.isArray(angleRegistry.angles)&&Array.isArray(angleRegistry.rattachements_a_valider),'registre matriciel invalide');
   const r=immutable(structuredClone(registry)),a=immutable(structuredClone(angleRegistry));
   const subjects=new Map(),members=new Map(),inventory=new Set(),closures=new Map();
   const matricial=new Map();
@@ -31,6 +31,11 @@ export function createSubjectResolver(registry,angleRegistry,{isAdmitted,hasVali
   };
   for(const angle of a.angles){
     require(angle.statut==='valide'&&typeof angle.id==='string'&&angle.id&&typeof angle.reference_validation==='string'&&angle.reference_validation.trim(),'visa matriciel invalide');
+    if(a.schema===2){
+      require(Array.isArray(angle.treatments)&&angle.treatments.length>0,'traitements absents');
+      for(const t of angle.treatments){require(investigationFormats.includes(t.format)&&typeof t.validation_ref==='string'&&t.validation_ref.trim(),'traitement matrice invalide');addAngle(t.article_id,{angle,role:'traitement',expectedFormat:t.format,status:'valide'});}
+      continue;
+    }
     for(const [role,id] of Object.entries(angle.articles??{})){
       require(role==='terrain'||role==='approfondissement','rôle matriciel inconnu');
       if(id!==null) addAngle(id,{angle,role,status:'valide'});
@@ -99,8 +104,8 @@ export function createSubjectResolver(registry,angleRegistry,{isAdmitted,hasVali
         matrixStatus='hors_matrice';
       }else{
         const {angle,role,status}=member.matrix;
-        const expectedFormat=role==='approfondissement'?'grand-entretien-approfondi':angle.traitement_local;
-        formatMatches=fictionFormats.includes(format)&&format===expectedFormat;
+        const expectedFormat=member.matrix.expectedFormat??(role==='approfondissement'?'grand-entretien-approfondi':angle.traitement_local);
+        formatMatches=investigationFormats.includes(format)&&format===expectedFormat;
         const compatible= ['unite_programmation','perspective_principale'].every(k=>typeof d[k]==='string'&&d[k]===angle[k])
           &&(status==='valide'||(d.code_editorial===angle.code_editorial&&(d.reference_angle??null)===angle.reference_angle_historique&&(d.angle??null)===angle.question_historique));
         matrixStatus=compatible&&formatMatches?status:'divergent';
