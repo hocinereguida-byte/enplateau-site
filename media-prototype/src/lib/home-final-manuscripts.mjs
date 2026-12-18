@@ -101,10 +101,10 @@ export const finalManuscripts = [
   },
   {
     "id": "industrie/ind-c1-cst-05-brouillon",
-    "version": "V2.0",
-    "source": "1_L0aJaSLkw_qGP1wEF3Q4wM2ymZi4W4mEjZDzfAW-RA",
-    "date": "2026-11-30",
-    "fingerprint": "691d86ff",
+    "version": "V1.0",
+    "source": "1x0pwpSARBEpCO2mdu2ut921tYXcXLbYElzUWhAzNcQg",
+    "date": "2026-12-18",
+    "fingerprint": "1c545f8f",
     "status": "integrated"
   },
   {
@@ -181,10 +181,10 @@ export const finalManuscripts = [
   },
   {
     "id": "immobilier/imm-c1-rc-06-alain",
-    "version": "V4.7",
-    "source": "1pz8eR8tpFGw5Zw6tjow7QQ4Qq9jCOXulxWBS4zEMucU",
-    "date": "2026-11-30",
-    "fingerprint": "8a8a86a7",
+    "version": "V1.0",
+    "source": "1XFwq3ksAtBj0inSVyKkV666y5aA-qCoLyNtsFVHBLeI",
+    "date": "2026-12-18",
+    "fingerprint": "1abe8725",
     "status": "integrated"
   },
   {
@@ -205,10 +205,10 @@ export const finalManuscripts = [
   },
   {
     "id": "industrie/ind-c1-cst-01-brouillon",
-    "version": "V7.1",
-    "source": "1J7l_G223uKkqx6C5tBlAFP__CsAeMsZMsP1BgZtZZmQ",
-    "date": "2026-11-30",
-    "fingerprint": "c7016f29",
+    "version": "V1.0",
+    "source": "1UPkdSHET3DzPLE5Y2AL0plpXS8A5kYxbX6iIRiLW53o",
+    "date": "2026-12-18",
+    "fingerprint": "57370bd1",
     "status": "integrated"
   },
   {

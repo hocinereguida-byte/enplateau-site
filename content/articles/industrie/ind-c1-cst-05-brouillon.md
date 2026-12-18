@@ -2,7 +2,7 @@
 title: "Ils ont signé le contrat du siècle. Reste à payer le métal."
 hero_image: "/images/ind-c1-cst-05-laurent-visuel-v1.webp"
 image_alt: "Une clé industrielle démesurée, une petite tirelire et une coupe de champagne symbolisent le contraste entre l’ambition commerciale et les moyens financiers."
-summary: "Deux cents salariés, trois cents tonnes de métal, le plus gros contrat de l'histoire de l'usine. Wouah ! Moi, à leur place, je serais déjà en train de regarder les villas à Dubaï. Laurent Dafdaf, le directeur financier, lui, se demandait comment ils allaient payer le métal. Fallait que je rencontre ce mec."
+summary: "Deux cents salariés, trois cents tonnes de métal, le plus gros contrat de l’histoire de l’usine. Wouah ! Moi, à leur place, je serais déjà en train de regarder les villas à Dubaï. Laurent Dafdaf, le directeur financier, lui, se demandait comment ils allaient payer le métal. Fallait que je rencontre ce mec."
 format: "entretien"
 cycle: "industrie"
 conversation: "C1"
@@ -21,11 +21,11 @@ tag_3: "Financement industriel"
 tag_4: "Contrats commerciaux"
 tag_5: "Croissance industrielle"
 source_notice: "Personnages, entreprise, localisation générale, dialogues et chiffres du scénario inventés."
-methodology_specific: "Winnie Bouba V2.0, Grand Entretien définitif figé sous réserves le 30 novembre 2026. Visa littéraire interne (comité simulé) 95/100 ; D1 favorable avec réserve mineure sur l'ancienneté dans la fonction ; D2 favorable sous hypothèses et réserves ; singularité favorable ciblée. Audit différentiel 144 critères : 111 C, 7 PC, 0 NC, 5 NV, 21 NA ; 70 constats actualisés et 74 reconduits. 13 412 caractères du corps/intertitres hors LF, 270 paragraphes document, 232 prises de parole, 28 didascalies, 6 H2 ; dérogation +4 412 acceptée. Réserves : tests lecteurs externes, lecture humaine orale, comparaison exhaustive, contrats, trésorerie et conditions de travail réels non certifiés ; deux URL historiques/directes non accessibles, alternatives documentées au PV. GO technique préproduction uniquement ; aucun bon à publier public."
-source_document_url: "https://docs.google.com/document/d/1_L0aJaSLkw_qGP1wEF3Q4wM2ymZi4W4mEjZDzfAW-RA/edit"
-source_document_version: "V2.0"
-validation_narrative: "laurent_winnie_v20_visa_litteraire_95_100"
-validation_documentaire: "laurent_winnie_v20_d1_reserve_mineure_d2_sous_hypotheses_reserves_pv_30_11_2026"
+methodology_specific: "Succession courte V1.0 ; historique V2.0 (https://docs.google.com/document/d/1_L0aJaSLkw_qGP1wEF3Q4wM2ymZi4W4mEjZDzfAW-RA/edit) conservé dans Git. Autorisation direction — préproduction uniquement ; contrôles éditoriaux approfondis différés. Annexe E07.6 829a06fd. Le document de validation conservé concerne la version historique."
+source_document_url: "https://docs.google.com/document/d/1x0pwpSARBEpCO2mdu2ut921tYXcXLbYElzUWhAzNcQg/edit"
+source_document_version: "V1.0"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant non attesté."
+validation_documentaire: "Dérogation direction — préproduction uniquement ; réserves historiques conservées."
 autorisation_publication: "preproduction_uniquement"
 genre_narratif: "grand-entretien"
 signature_auteur: "Winnie Bouba"
@@ -43,7 +43,7 @@ Par Winnie Bouba
 
 — Très bien, merci.
 
-— Tranquille. Ici, on parle vrai, hein. Pas de langue de bois, pas de cinéma.
+— Tranquille. Ici, on parle vrai, hein. Pas de cinéma.
 
 (Laurent regarde les deux caméras.)
 
@@ -53,37 +53,7 @@ Par Winnie Bouba
 
 — Dylan, cadre un peu plus large. On voit pas ma montre.
 
-(Dylan recule légèrement.)
-
-— Bon, Laurent. Directeur financier d'une boîte de deux cents personnes. Ça gagne combien, ça ?
-
-— Je préfère ne pas vous le dire.
-
-— Ah, t'es comme ça ! T'inquiète, je gagne sûrement plus que toi.
-
-— C'est possible.
-
-— Mais tu sais qui je suis, quand même ?
-
-— Oui. Votre assistante m'a envoyé votre biographie.
-
-— Et alors ?
-
-— C'était très complet.
-
-— Merci, frère !
-
-— Il y avait notamment six pages de photographies.
-
-(Winnie regarde la caméra.)
-
-— Bon. Lui, ça va être compliqué.
-
 ## Le contrat du siècle. Laurent demande qui va payer.
-
-— Neuf ans que t'es dans cette boîte. Et là, boum ! Le contrat du siècle !
-
-— C'est effectivement le plus important que nous ayons obtenu.
 
 — Vous avez sorti le champagne ?
 
@@ -91,53 +61,25 @@ Par Winnie Bouba
 
 — Et toi ?
 
-— J'ai demandé combien il fallait dépenser avant que le client commence à nous payer.
+— J’ai demandé combien il fallait dépenser avant que le client commence à nous payer.
 
-— Imagine, je fais un concert à l'Olympia. Salle pleine, tout le monde crie mon nom, et toi tu débarques : « Excusez-moi, monsieur Bouba, mais qui rembourse les éclairages ? »
+— Imagine, je fais un concert à l’Olympia. Salle pleine, tout le monde crie mon nom, et toi tu débarques : « Qui rembourse les éclairages ? »
 
 — Vous devez pourtant les payer.
 
-— Mais... Laisse-moi profiter du concert !
+— Mais laisse-moi profiter du concert ! Votre contrat, il était rentable ?
 
-(Laurent attend.)
+— Nous prévoyions une marge positive. Encore fallait-il financer la fabrication.
 
-— Bon. Votre contrat, il était rentable ?
+— T’es directeur financier et t’as pas les finances ?
 
-— Nous prévoyions une marge positive.
+— Pas assez pour payer toutes les dépenses au moment où elles arrivaient.
 
-— Bah voilà ! C'est magnifique !
-
-— Encore fallait-il financer la fabrication.
-
-— C'est-à-dire ?
-
-— Acheter le métal, faire tourner les machines, payer les salariés. Le client nous réglerait plus tard.
-
-— Bah tu prends l'argent de la boîte.
-
-— Nous n'en avions pas suffisamment.
-
-— Attends. T'es directeur financier...
-
-— Oui.
-
-— Et t'as pas les finances ?
-
-— Nous en avions. Pas assez pour payer toutes les dépenses au moment où elles arrivaient.
-
-— Ah ouais... Mais là, je vois très bien. Moi, quand je tourne un clip, je paie le réal, les figurants, les locations...
-
-— Et comment financez-vous le tournage ?
-
-— Avec mes cachets, les avances, les partenariats...
-
-— Donc vous devez aussi disposer de l'argent avant de connaître les recettes.
-
-— Moi, une fois, j'avais un partenariat avec une marque de boissons. Un showcase privé. J'avais déjà réservé un rooftop, fait venir un DJ, commandé une énorme pancarte avec mon blaze.
+— Moi, une fois, j’avais un partenariat avec une marque de boissons. J’avais réservé un rooftop, un DJ, commandé une pancarte avec mon blaze.
 
 — Le partenariat était signé ?
 
-— Pas encore, mais c'était quasiment fait.
+— Pas encore, mais c’était quasiment fait.
 
 — Et alors ?
 
@@ -145,87 +87,55 @@ Par Winnie Bouba
 
 — Vous avez dû payer la réservation ?
 
-— Ouais. Mais ça m'a fait de la visibilité.
+— Ouais. Mais ça m’a fait de la visibilité.
 
 — Sans showcase ?
 
 (Silence.)
 
-— Bon. On va revenir à ton usine, Laurent. Qui a merdé avec les chiffres ?
+— Bon. Qui a merdé avec les chiffres ?
 
-— Pendant la négociation, les premières livraisons ont été avancées. Nous n'avons pas correctement recalculé le besoin de trésorerie.
+— Les premières livraisons ont été avancées pendant la négociation. Nous avons mal recalculé le besoin de trésorerie.
 
-— Et vous aviez pas une procédure pour éviter ça ?
+— Et vous aviez pas une procédure ?
 
-— Si. J'avais d'ailleurs participé à sa mise en place.
+— Si. J’avais participé à sa mise en place.
 
-— Oh le délire ! Le mec, il fait une procédure pour empêcher les problèmes. Après, le problème arrive, et...
+— Oh le délire ! Tu rejettes la faute sur qui ?
 
-— Je reconnais que nous avons mal appliqué cette procédure.
-
-— Donc là, tu rejettes la faute sur qui ? Les commerciaux ? Le directeur ?
-
-— Sur personne. J'aurais dû demander une nouvelle estimation avant de confirmer les délais. J'ai ma part de responsabilité.
+— Sur personne. J’aurais dû demander une nouvelle estimation avant de confirmer les délais. J’ai ma part de responsabilité.
 
 (Winnie baisse le ton.)
 
-— Ah. Respect.
+— Ah. Respect. Un mec qui reconnaît qu’il a fait une connerie, moi j’aime ça. C’est rare.
 
-— Merci.
-
-— Nan, sérieux. Un mec qui reconnaît qu'il a fait une connerie, moi j'aime ça. C'est rare. Très rare.
-
-— Je ne sais pas si c'est si rare.
+— Je ne sais pas si c’est si rare.
 
 — Eh ! Tu vas pas me contredire quand je te fais un compliment !
 
 ## Trois cents tonnes de métal. Et personne veut attendre.
 
-— Bon ! Trois cents tonnes de métal, c'est ça ?
+— Le fournisseur pouvait pas attendre ?
 
-— Pour l'ensemble du contrat.
-
-— Ouais, j'avais compris ! Et le fournisseur, il pouvait pas attendre un peu pour être payé ?
-
-— Il acceptait de réserver le métal, mais seulement jusqu'au lendemain midi.
-
-— Et toi ?
-
-— Je voulais suspendre certains achats pendant quarante-huit heures, pour vérifier ce que nous pouvions financer.
+— Il réservait le métal jusqu’au lendemain midi. Je voulais suspendre certains achats quarante-huit heures pour vérifier ce que nous pouvions financer.
 
 — Et la banque ?
 
 — Elle étudiait notre demande.
 
-— Elle étudiait quoi ? T'as un contrat énorme, deux cents salariés, des machines partout !
+— Elle étudiait quoi ? Vous avez le contrat !
 
-— Elle voulait savoir si nous pourrions la rembourser.
+— Un contrat n’est pas de l’argent disponible.
 
-— Mais évidemment ! Vous avez le contrat !
-
-— Un contrat n'est pas de l'argent disponible.
-
-— Vous les financiers, c'est quand même particulier. T'as gagné le contrat, mais t'as pas gagné l'argent.
+— T’as gagné le contrat, mais t’as pas gagné l’argent.
 
 — Exactement.
 
-— Et ton client, frère ? Il pouvait pas te lâcher un peu de thunes avant ?
+— Et ton client ?
 
-— Nous lui avions demandé un acompte.
+— Nous avions demandé un acompte. Il n’avait pas encore accepté.
 
-— Et ?
-
-— Il n'avait pas encore accepté.
-
-Dylan — Winnie, en parlant de ça...
-
-Winnie — Quoi ?
-
-Dylan — La location du matériel.
-
-Winnie — Dylan...
-
-Dylan — J'ai avancé les frais. Tu devais me rembourser hier.
+Dylan — Winnie, en parlant de ça… J’ai avancé la location du matériel. Tu devais me rembourser hier.
 
 Winnie — Mais oui, ça arrive !
 
@@ -233,115 +143,89 @@ Dylan — Ça fait deux jours que tu me dis ça.
 
 Winnie — Et ça fait deux jours que je te dis que ça arrive !
 
-(Laurent regarde les caméras.)
-
-— C'est assez proche de notre problème.
+Laurent — C’est assez proche de notre problème.
 
 — Ah nan ! Mélange pas tout !
 
 — Dylan a engagé une dépense en attendant votre paiement.
 
-— Mais Dylan, c'est mon gars !
+— Mais Dylan, c’est mon gars !
 
 — Cela ne change pas sa dépense.
 
-— Bon. Si tu prends pas ton métal, il se passe quoi ?
+— Bon. Si tu prends pas ton métal ?
 
 — Nous risquons de perdre la réservation et de manquer les premières livraisons.
 
 — Et si tu prends les trois cents tonnes ?
 
-— Nous risquons de ne plus avoir assez d'argent pour régler les autres dépenses.
+— Nous risquons de ne plus pouvoir régler les autres dépenses.
 
-— Wouah ! Tu commandes, t'es dans la merde. Tu commandes pas, t'es dans la merde !
+— Wouah ! Tu commandes, t’es dans la merde. Tu commandes pas, t’es dans la merde !
 
-— Si nous achetons tout ou si nous n'achetons rien, oui.
+— Si nous achetons tout ou rien, oui.
 
 — Pourquoi tu précises ça ?
 
-— Parce que nous pouvions aussi acheter seulement une partie.
+— Nous pouvions aussi acheter une partie.
 
-— Attends... C'est pas con !
+— Attends… C’est pas con !
 
-— Nous avons commandé uniquement le métal nécessaire au premier lot de fabrication.
-
-— Le fournisseur était d'accord ?
-
-— Oui. Et la direction aussi.
-
-— Et t'as payé comment ?
-
-— Avec notre trésorerie. Nous avions de quoi financer ce premier lot.
+— Avec l’accord du fournisseur et de la direction, nous avons acheté uniquement le métal du premier lot, financé sur notre trésorerie.
 
 ## Tu peux payer un clip. Pas forcément cinquante.
 
-Laurent — Vous avez déjà financé un clip avec votre propre argent ?
+Laurent — Vous avez déjà financé un clip avec votre argent ?
 
 — Bien sûr !
 
 — Et pourriez-vous en financer cinquante le même jour ?
 
-— Cinquante clips ?! Mais ça va pas, Laurent !
+— Cinquante clips ?! Mais ça va pas, Laurent ! Faut cinquante réalisateurs, les studios, les figurants… Sans compter les morceaux !
 
-— Pourquoi ?
-
-— Déjà, faut cinquante réalisateurs. Cinquante équipes. Les studios, les locations, les figurants... Sans compter les morceaux ! Je vais pas sortir cinquante clips comme ça !
-
-— Vous auriez surtout besoin de beaucoup plus d'argent.
+— Vous auriez surtout besoin de beaucoup plus d’argent.
 
 — Bah évidemment !
 
-(Laurent attend. Winnie s'interrompt.)
+(Laurent attend. Winnie s’interrompt.)
 
-— Ah.
-
-(Silence.)
-
-— Bon, OK. T'avais de quoi commencer, pas de quoi tout payer.
+— Ah. Bon, OK. T’avais de quoi commencer, pas de quoi tout payer.
 
 — Exactement.
 
 — Fallait prendre un exemple avec les clips dès le début, aussi !
 
-— Vous m'avez dit que vous connaissiez le principe.
+— Vous m’avez dit que vous connaissiez le principe.
 
-— Bon. Et les quarante-huit heures, là ?
+— Et les quarante-huit heures ?
 
-— Elles concernaient les autres achats. Pour le premier lot, nous avons décidé avant l'expiration de la réservation. Les discussions continuaient avec la banque et le client.
+— Pour les autres achats. Le premier lot a été décidé avant la fin de la réservation. Les discussions avec la banque et le client continuaient.
 
-— Ah ouais, quand même ! Donc t'as commencé à fabriquer sans savoir exactement comment t'allais financer toute la suite ?
+— T’as commencé sans savoir comment financer toute la suite ?
 
-— Oui. En limitant notre engagement initial à ce que nous pouvions payer.
+— En limitant notre engagement initial à ce que nous pouvions payer.
 
-— Mais je croyais que ton métier, c'était d'empêcher les risques !
+— Je croyais que ton métier, c’était d’empêcher les risques !
 
-— Non. C'est d'aider l'entreprise à prendre des risques qu'elle peut supporter.
+— Non. C’est d’aider l’entreprise à prendre des risques qu’elle peut supporter.
 
-— C'est beau, ce que tu viens de dire. Tu peux le refaire face caméra ?
-
-— Pourquoi ?
-
-— Pour mes réseaux ! Ça fait très grand patron. Je peux mettre une petite instru derrière, des images de voitures, Dubaï...
+— C’est beau. Refais-le face caméra ! Pour mes réseaux ! Une petite instru, Dubaï… Ça fait grand patron.
 
 — Je ne suis pas le grand patron.
 
-— Mais c'est ça qui est fort ! L'humilité !
+— Mais c’est ça qui est fort ! L’humilité !
 
 ## Trois caisses. Laurent arrive avec son tableau.
 
-— Bon, pour garder ton argent, t'as repoussé d'autres achats ?
+— T’as repoussé d’autres achats ?
 
-— Oui. Notamment une machine de contrôle que nous devions acheter.
-
-— De combien ?
-
-— Six semaines.
+— Une machine de contrôle, de six semaines.
 
 — Six semaines sans contrôler les pièces ?
 
-— Non. L'ancien équipement restait utilisable, mais il demandait davantage de manipulations.
+— L’ancien équipement restait utilisable, mais demandait plus de manipulations.
 
-— Donc toi, tu gardes ta trésorerie et les autres se tapent plus de boulot.
+— Toi, tu gardes ta trésorerie et les autres se tapent plus de boulot.
 
 — Nous avions sous-estimé cet effet.
 
@@ -349,55 +233,39 @@ Laurent — Vous avez déjà financé un clip avec votre propre argent ?
 
 — Pas suffisamment.
 
-— Les gens, c'est la base. Moi, tu vois, mon équipe, c'est sacré. Les musiciens, les techniciens, les mecs qui sont avec moi depuis mes premiers showcases... Personne touche à ces gens-là.
+— Mon équipe, c’est sacré. Personne touche à ces gens-là. Et vous avez fait quoi ?
 
-— C'est une conviction importante.
+— Je suis allé voir notre responsable qualité, Véronique Patience.
 
-— Et vous avez fait quoi pour les ouvriers ?
+— Oh là là… Avec toi, elle va en avoir besoin !
 
-— La responsable qualité nous avait signalé les difficultés. Je suis allé la voir.
-
-— Elle s'appelle comment ?
-
-— Véronique Patience.
-
-— Véronique Patience ?! Oh là là... Avec toi, elle va en avoir besoin !
-
-— Elle m'a montré une caisse de pièces en attente de contrôle.
+— Elle m’a montré une caisse de pièces en attente de contrôle.
 
 — Et toi ?
 
 — Je lui ai expliqué pourquoi nous devions préserver notre trésorerie.
 
-(Winnie se lève brusquement.)
+(Winnie aligne trois gobelets.)
 
-— Attends ! Faut que je voie le truc.
+— Ça, c’est les caisses. Moi, je fais Véronique. Toi, tu fais toi. Vas-y !
 
-(Il prend trois gobelets et les aligne devant Laurent.)
+— Je lui ai présenté les difficultés de financement…
 
-— Ça, c'est les caisses. Moi, je fais Véronique. Toi, tu fais toi. Vas-y !
-
-— Je lui ai présenté les difficultés de financement...
-
-(Winnie pousse le premier gobelet vers lui.)
+(Winnie pousse un gobelet.)
 
 — Première caisse !
 
-— Puis j'ai expliqué pourquoi il fallait attendre pour acheter l'équipement.
+— Puis j’ai expliqué pourquoi il fallait attendre pour acheter l’équipement.
 
 (Winnie pousse le deuxième.)
 
 — Deuxième caisse !
 
-— J'ai poursuivi mes explications. Elle m'a montré une troisième caisse.
+— J’ai poursuivi mes explications. Elle m’a montré une troisième caisse.
 
-(Winnie pousse le dernier gobelet.)
+(Winnie pousse le dernier.)
 
-— TROIS CAISSES !
-
-(Il reste debout.)
-
-— Et toi, tu continues à parler ?
+— TROIS CAISSES ! Et toi, tu continues à parler ?
 
 — Oui.
 
@@ -405,95 +273,75 @@ Laurent — Vous avez déjà financé un clip avec votre propre argent ?
 
 — Trop tard.
 
-— Elle a dit quoi, Véronique ?
+— Elle a dit quoi ?
 
-— Elle m'a demandé si j'étais venu l'aider ou lui expliquer ce qu'elle savait déjà.
+— Elle m’a demandé si j’étais venu l’aider ou lui expliquer ce qu’elle savait déjà.
 
 (Winnie se rassoit.)
 
-— Wouah... Elle t'a terminé.
+— Wouah… Elle t’a terminé.
 
 — Elle avait surtout raison.
 
-— Et elle l'a eue, sa machine ?
+— Et sa machine ?
 
-— Pas encore. Nous avons réorganisé les contrôles pour limiter certaines manipulations. Mais il reste du travail supplémentaire.
-
-(Dylan regarde sa montre.)
+— Pas encore. Nous avons réorganisé les contrôles. Il reste du travail supplémentaire.
 
 Dylan — Winnie, on devait avoir terminé il y a vingt minutes.
 
 Winnie — Deux minutes.
 
-Dylan — J'ai une autre prestation après.
+Dylan — J’ai une autre prestation après.
 
 Winnie — Mais tu peux pas rester un peu ? Là, on parle des conditions de travail !
 
 Dylan — Ça fait vingt minutes que tu dis « deux minutes ».
 
-(Winnie regarde Laurent.)
-
-— Tu vois ? Les gens, aujourd'hui, ils veulent plus prendre le temps de parler.
+Winnie — Tu vois, Laurent ? Les gens veulent plus prendre le temps de parler.
 
 — Dylan vous avait indiqué ses horaires ?
 
-— Oui, mais...
+— Oui, mais…
 
 (Laurent attend.)
 
 — Oh là là. Bon. On avance.
 
-## Même quand tu trouves de l'argent, ça coûte de l'argent.
+## Même quand tu trouves de l’argent, ça coûte de l’argent.
 
 — La banque, finalement ?
 
-— Elle a accepté de financer une partie de nos besoins.
+— La banque finance une partie des besoins. Le client a accepté un acompte limité et des premières livraisons plus progressives.
 
-— Ah ! Enfin !
-
-— Le client a aussi accepté un acompte limité et un calendrier de premières livraisons plus progressif.
-
-— Et vous avez livré ?
+— Vous avez livré ?
 
 — Les premières pièces, oui.
 
-— Bah voilà ! C'est gagné !
+— Bah voilà ! C’est gagné !
 
 — Le contrat a démarré. Il reste à le terminer, à financer la suite et à percevoir les règlements prévus.
 
-— Et la marge ? Vous allez gagner combien ?
+— Et la marge ?
 
-— Nous prévoyons toujours un résultat positif, mais inférieur à la prévision initiale.
+— Nous prévoyons toujours un résultat positif, inférieur à la prévision initiale. Les financements et les aménagements négociés ont un coût.
 
-— Pourquoi ?
+— Attends… Même quand tu trouves de l’argent, ça te coûte de l’argent ?
 
-— Les financements et les aménagements négociés ont un coût.
-
-— Attends... Même quand tu trouves de l'argent, ça te coûte de l'argent ?
-
-— Parfois, oui.
-
-— Moi aussi, hein ! Sur mes cachets, faut payer le studio, les musiciens, le manager, les déplacements...
-
-— Vous faites vos comptes vous-même ?
-
-— Bah ouais ! Tu me prends pour qui ?
-
-— Vous les établissez avant de vous engager ?
+— Parfois, oui. Vous faites vos comptes avant de vous engager ?
 
 — Évidemment !
 
 — Comme pour votre showcase sur le rooftop ?
 
-— Alors. Le rooftop, c'était particulier.
+— Alors. Le rooftop, c’était particulier.
 
-— Vous aviez engagé les dépenses avant d'avoir un contrat signé.
+— Vous aviez engagé les dépenses avant de signer.
 
-— Mais Laurent ! C'est pas pareil ! Moi, j'avais même pas signé !
+— Mais Laurent ! C’est pas pareil ! Moi, j’avais même pas signé !
 
-— Justement. Vous avez engagé les dépenses avant d'obtenir le contrat. Nous avons signé sans recalculer correctement les besoins de financement.
+— Justement. Nous, nous avions signé sans recalculer les besoins de financement.
 
-— Ah ouais... Bon, on a tous les deux fait une connerie, quoi.
+— Ah ouais… Bon, on a tous les deux fait une connerie, quoi.
 
 — Pas exactement la même.
 
@@ -505,15 +353,11 @@ Dylan — Ça fait vingt minutes que tu dis « deux minutes ».
 
 ## Winnie veut lancer un business. Laurent veut lire le contrat.
 
-Dylan — Winnie, le remboursement du matériel n'est toujours pas arrivé.
+Dylan — Winnie, le remboursement du matériel n’est toujours pas arrivé.
 
-(Winnie sort son téléphone.)
+(Winnie effectue le virement.)
 
-Winnie — Vas-y, redonne-moi le montant.
-
-(Dylan le lui indique. Winnie effectue le virement.)
-
-Winnie — Voilà ! C'est bon ?
+Winnie — Voilà ! C’est bon ?
 
 Dylan — Oui. Merci.
 
@@ -521,52 +365,40 @@ Winnie — Tu vois, Laurent ? Chez moi, les gens sont payés.
 
 — Après plusieurs rappels.
 
-— Bon, franchement, Laurent, je vais te dire un truc. Au début, je te trouvais chiant.
+— Au début, je te trouvais chiant.
 
-— Je l'avais compris.
+— Je l’avais compris.
 
-— Ouais, mais maintenant, j'ai compris. T'es un vrai. Tu connais ton boulot, tu reconnais quand tu t'es planté, tu te défiles pas...
-
-— Merci.
-
-— Et moi, tu vois, j'aime les gens vrais. On devrait monter un truc ensemble.
+— Mais t’es un vrai. Tu reconnais quand tu t’es planté. On devrait monter un truc ensemble.
 
 — Quel genre de chose ?
 
-— Du lourd ! Une série de vidéos. Le rap, l'argent, les contrats, les maisons de disques, les arnaques... Tu sais combien de petits jeunes viennent me montrer leurs contrats parce qu'ils ont peur de se faire niquer ? Des fois, je comprends pas plus qu'eux ! Bon. Tu vois le projet ? Toi, tu expliques les contrats. Moi, je rends ça vivant. On fait des millions de vues !
+— Des vidéos. Le rap, l’argent, les contrats… Tu sais combien de petits viennent me montrer leurs contrats parce qu’ils ont peur de se faire niquer ? Des fois, je comprends pas plus qu’eux ! Toi, tu expliques. Moi, je rends ça vivant. Des millions de vues !
 
-— Vous avez déjà prévu un budget ?
+— Vous avez prévu un budget ?
 
-— Mais Laurent ! On n'a même pas commencé !
+— Mais Laurent ! On n’a même pas commencé !
 
 (Winnie se tourne vers Dylan.)
 
-Winnie — Eh ! Viens, on tourne une petite annonce. Laurent et Winnie, bientôt ensemble. Les secrets du business. Trente secondes, ça va être énorme !
+Winnie — Viens, on tourne une annonce. Laurent et Winnie, bientôt ensemble. Les secrets du business. Trente secondes !
 
-Dylan — On avait prévu de filmer seulement l'entretien.
+Dylan — On avait prévu de filmer seulement l’entretien. Cette vidéo, c’est une prestation supplémentaire.
 
-Winnie — Et alors ?
-
-Dylan — Cette vidéo, c'est une prestation supplémentaire.
-
-(Winnie écarte les bras.)
-
-— Wesh ! Tu vas pas me facturer trente secondes, frère !
+Winnie — Wesh ! Tu vas pas me facturer trente secondes, frère !
 
 (Laurent repose son verre.)
 
 — Vous êtes en train de modifier les conditions du contrat.
 
-(Winnie se tourne lentement vers lui.)
+— Laurent…
 
-— Laurent...
-
-— Et Dylan vous demande simplement d'en tenir compte.
+— Et Dylan vous demande simplement d’en tenir compte.
 
 — Laurent.
 
-— Il serait préférable de vous mettre d'accord avant de commencer.
+— Il serait préférable de vous mettre d’accord avant de commencer.
 
 (Winnie le regarde longuement.)
 
-— Oh Laurent... Ferme ta gueule, frère.
+— Oh Laurent… Ferme ta gueule, frère.

@@ -240,6 +240,42 @@
       "to": "V1.0",
       "authorization": "Direction 2026-12-18 — preproduction uniquement",
       "source": "https://docs.google.com/document/d/1prXSv1M3joGAjN-97rQOmSwnDuDrWtPz781TSRJi2dY/edit"
+    },
+    "immobilier/imm-c1-rc-06-alain.md": {
+      "previous": {
+        "body": "838373b03d9f690d7719653e49a6b5c7b48b7d46b38da69753a77e310233e35d",
+        "metadata": "ae72589c786bcd6a41710e0eaaa5618d3cb7092f04507063ae5e4faec424a779"
+      },
+      "body": "6edbb67e3281d7c95f1da04c1a75e7e3abea5203399e2b1502213b3cae99573d",
+      "metadata": "07a37eeae8525c3957fbd8be9b3211f9f71e88b411c6f6408dda54f85c9c210a",
+      "from": "V4.7",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1XFwq3ksAtBj0inSVyKkV666y5aA-qCoLyNtsFVHBLeI/edit"
+    },
+    "industrie/ind-c1-cst-05-brouillon.md": {
+      "previous": {
+        "body": "805ecadb03d1c39b75d5046c05e08679d5f0be5a36181a81ee7903c41fb551b3",
+        "metadata": "65668678d9731a1cb9b1eaeb942415b84ba45e5ae94b6c7b1cd1fc8ba89632c5"
+      },
+      "body": "2ce95fffc3cc2548c4f49a295305870e2c8e7480ceff10c6bbe906cbd1b44f98",
+      "metadata": "d0fdeac678ef04bd9494a9ba0079df0b35d1fe34b292205c6bc69fd33ed6b5a5",
+      "from": "V2.0",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1x0pwpSARBEpCO2mdu2ut921tYXcXLbYElzUWhAzNcQg/edit"
+    },
+    "industrie/ind-c1-cst-01-brouillon.md": {
+      "previous": {
+        "body": "770e51cb600a85c4906c00f13bb6914519f7e01110d65d6c376e0880611ff4fc",
+        "metadata": "7559586eabe386731f0ea0675a97c37e0d448d76adad958f85503ed2c147f622"
+      },
+      "body": "aa1a991904a1b5a3d3b2afd0eafdf2f0de6a078aceb179d8874ec7d6bc92fdc4",
+      "metadata": "56a4a8fea2ac4ffb8c6b791ec23b7fa1b96e4902a398ac5f307c0da589c4f208",
+      "from": "V7.1",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1UPkdSHET3DzPLE5Y2AL0plpXS8A5kYxbX6iIRiLW53o/edit"
     }
   }
 }
