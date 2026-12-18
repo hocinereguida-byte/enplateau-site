@@ -923,7 +923,9 @@ for(const [route,author] of [["industrie/ind-c1-cst-05-brouillon","Winnie Bouba"
   if(field('source_document_version')!==e.version||!field('validation_document_url')?.includes('/d/'+e.pv+'/')||field('validation_narrative')!=='figeage_definitif_sous_reserves'||field('validation_documentaire')!=='d1_d2_favorable_sous_reserves_fabrication'||field('autorisation_publication')!=='preproduction_uniquement'||field('statut_editorial')!=='prepublication'||! /name="robots"\s+content="noindex,nofollow"/.test(html))errors.push('Regard croisé '+e.version+' : statut ou non-indexation incorrect.');
   const hero=html.match(/<meta\b[^>]*name="sda-source-illustration"[^>]*>/)?.[0];
   if(e.hero?(!hero||!hero.includes('content="'+e.hero+'"')||! /data-image-alt="[^"]+"/.test(hero)):!!hero)errors.push('Regard croisé '+e.version+' : visuel incorrect.');
-  for(const page of ['media/index.html','media/publications/index.html','media/regards-croises/index.html','media/cycles/'+e.slug.split('/')[0]+'/index.html','media/cycles/'+e.slug.split('/')[0]+'/conversations/C1/index.html'])if(!read(page).includes(href))errors.push('Regard croisé '+e.version+' : navigation incorrecte '+page);
+  // MCED : l’accueil sélectionne les articles par rotation ; le lien permanent vers le catalogue garantit leur accessibilité.
+  if(!read('media/index.html').includes('href="/media/regards-croises/"'))errors.push('Regard croisé '+e.version+' : catalogue inaccessible depuis l’accueil');
+  for(const page of ['media/publications/index.html','media/regards-croises/index.html','media/cycles/'+e.slug.split('/')[0]+'/index.html','media/cycles/'+e.slug.split('/')[0]+'/conversations/C1/index.html'])if(!read(page).includes(href))errors.push('Regard croisé '+e.version+' : navigation incorrecte '+page);
  }
  if(!errors.length)console.log('Regards croisés E02 : 215 paragraphes, 46 références, 91 hyperliens et statuts vérifiés.');
  }
