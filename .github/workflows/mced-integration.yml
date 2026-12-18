@@ -23,6 +23,6 @@ jobs:
           test "${#tests[@]}" -gt 0
           node --test "${tests[@]}"
       - name: Install dependencies
-        run: npm ci
+        run: npm install --no-audit --no-fund
       - name: Build and existing checks
         run: npm run build
