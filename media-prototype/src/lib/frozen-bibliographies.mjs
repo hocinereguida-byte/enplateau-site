@@ -2900,3 +2900,407 @@ Object.assign(nativeBibliographyLinks, {
     ]
   ]
 });
+
+Object.assign(frozenBibliographies, {
+  "industrie/ind-c4-rss-ter-philippe-lardelaguere-perspective": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "CEA, « FAMES, une ligne pilote stratégique au service de la souveraineté technologique européenne », 2026 : accès industriel, conception, prototypage, qualification et transfert. https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx"
+    },
+    {
+      "kind": "p",
+      "text": "RTE, Schéma décennal de développement du réseau (SDDR), 2025, volet décarbonation industrielle : Dunkerque, Le Havre et Fos-sur-Mer. https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau"
+    },
+    {
+      "kind": "p",
+      "text": "OCDE, OECD Economic Surveys: Mexico 2024, chapitre 3, « Harnessing nearshoring opportunities by boosting productivity and fighting climate change » : automobile, électronique, infrastructures, compétences, électricité et eau. https://www.oecd.org/en/publications/oecd-economic-surveys-mexico-2024_b8d974db-en/full-report/component-6.html"
+    },
+    {
+      "kind": "p",
+      "text": "Commission européenne, Lignes directrices concernant les aides d'État à finalité régionale, 2021/C 153/01, JOUE C 153 du 29 avril 2021 : effet incitatif et garde-fous contre les relocalisations. Synthèse officielle : https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362 (le régime applicable à chaque projet reste à déterminer)."
+    },
+    {
+      "kind": "p",
+      "text": "Commission européenne, 2021/C 153/01, JOUE C 153, 29 avril 2021, section relative à l'effet incitatif : https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"
+    }
+  ],
+  "culture-medias/cul-c5-u2-fin-01-caroline-guicheton": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "PSG — Priorités d'achat et catégories d'abonnements — Confirme les priorités et les familles d'abonnements, pas la rentabilité. https://billetterie.psg.fr/fr/aide?question=puis-je-beneficier-d-une-priorite-d-achat-billets-paris-saint-germain"
+    },
+    {
+      "kind": "p",
+      "text": "PSG — Ticketplace — Plateforme officielle de revente ; aucun taux ni marge imputés. https://billetterie.psg.fr/fr/aide?question=sont-canaux-officiels-acheter-billets-un-match-parc-princes"
+    },
+    {
+      "kind": "p",
+      "text": "Roland-Garros — Tirage au sort édition 2026 — Accès à la vente, pas attribution garantie d'un billet. https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places"
+    },
+    {
+      "kind": "p",
+      "text": "Roland-Garros — Opening Week et courts annexes 2026 — Diversité des accès et programmation. https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places"
+    },
+    {
+      "kind": "p",
+      "text": "FFT — Incessibilité de Roland-Garros dans les statuts — Rôle fédéral et soutien à la pratique grâce au succès événementiel. https://www.fft.fr/actualites/federation-francaise-tennis-incessibilite-roland-garros"
+    },
+    {
+      "kind": "p",
+      "text": "MLB — St. Louis Cardinals, tarification dynamique — Exemple américain de prix ajustables selon les conditions de demande ; pas généralisation. https://www.mlb.com/cardinals/tickets/dynamic-pricing"
+    },
+    {
+      "kind": "p",
+      "text": "VRDR — Devenir partenaire — Hospitalité et relations publiques ; aucune inférence sur les finances internes. https://www.vrdr.fr/partenaires/les-offres-annuelles"
+    },
+    {
+      "kind": "p",
+      "text": "ANC — Plan comptable général, version 2026 ; rattachement des produits aux prestations réalisées et produits constatés d'avance : https://www.anc.gouv.fr/plan-comptable-general-0"
+    }
+  ],
+  "culture-medias/cul-c5-u2-fin-caroline-guicheton-benchmark": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "PSG — Priorités d'achat et catégories d'abonnements — Confirme les priorités et les familles d'abonnements, pas la rentabilité. https://billetterie.psg.fr/fr/aide?question=puis-je-beneficier-d-une-priorite-d-achat-billets-paris-saint-germain"
+    },
+    {
+      "kind": "p",
+      "text": "PSG — Ticketplace — Plateforme officielle de revente ; aucun taux ni marge imputés. https://billetterie.psg.fr/fr/aide?question=sont-canaux-officiels-acheter-billets-un-match-parc-princes"
+    },
+    {
+      "kind": "p",
+      "text": "Roland-Garros — Tirage au sort édition 2026 — Accès à la vente, pas attribution garantie d'un billet. https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places"
+    },
+    {
+      "kind": "p",
+      "text": "Roland-Garros — Opening Week et courts annexes 2026 — Diversité des accès et programmation. https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places"
+    },
+    {
+      "kind": "p",
+      "text": "FFT — Incessibilité de Roland-Garros dans les statuts — Rôle fédéral et soutien à la pratique grâce au succès événementiel. https://www.fft.fr/actualites/federation-francaise-tennis-incessibilite-roland-garros"
+    },
+    {
+      "kind": "p",
+      "text": "VRDR — Abonnements 2026-2027 — Avantages abonnés et relation avec les supporters. https://www.vrdr.fr/supporters/infos-pratiques/abonnements-saison-26-27"
+    },
+    {
+      "kind": "p",
+      "text": "VRDR — Club Damiers — Réseau d'entreprises partenaires. https://www.vrdr.fr/partenaires/le-club-des-partenaires"
+    },
+    {
+      "kind": "p",
+      "text": "VRDR — Devenir partenaire — Hospitalité et relations publiques ; aucune inférence sur les finances internes. https://www.vrdr.fr/partenaires/les-offres-annuelles"
+    },
+    {
+      "kind": "p",
+      "text": "Premier League — Décision du 19 mars 2026 — Prolongation de deux saisons du plafond de 30 livres pour supporters visiteurs. https://www.premierleague.com/en/news/4617247/premier-league-statement-on-30-pounds-cap-on-away-tickets"
+    },
+    {
+      "kind": "p",
+      "text": "Bundesliga — Bilan billetterie saison 2025-2026 — Écart de prix moyen entre tribunes assises et debout ; communication de ligue. https://www.bundesliga.com/en/bundesliga/news/german-football-ticket-sales-record-bayern-dortmund-38417"
+    },
+    {
+      "kind": "p",
+      "text": "MLB — St. Louis Cardinals, tarification dynamique — Exemple américain de prix ajustables selon les conditions de demande ; pas généralisation. https://www.mlb.com/cardinals/tickets/dynamic-pricing"
+    }
+  ],
+  "culture-medias/cul-c5-u2-fin-caroline-guicheton-perspective": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "Premier League — Décision du 19 mars 2026 — Prolongation de deux saisons du plafond de 30 livres pour supporters visiteurs. https://www.premierleague.com/en/news/4617247/premier-league-statement-on-30-pounds-cap-on-away-tickets"
+    },
+    {
+      "kind": "p",
+      "text": "MLB — St. Louis Cardinals, tarification dynamique — Exemple américain de prix ajustables selon les conditions de demande ; pas généralisation. https://www.mlb.com/cardinals/tickets/dynamic-pricing"
+    },
+    {
+      "kind": "p",
+      "text": "Code de la consommation, article L. 221-5 — information sur le prix personnalisé fondé sur une décision automatisée pour les contrats relevant de ce régime : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053310511/2026-09-15"
+    },
+    {
+      "kind": "p",
+      "text": "DGCCRF — information sur les prix : https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/linformation-sur-les-prix"
+    }
+  ]
+});
+Object.assign(nativeBibliographyLinks, {
+  "industrie/ind-c4-rss-ter-philippe-lardelaguere-perspective": [
+    [
+      {
+        "text": "CEA, « FAMES, une ligne pilote stratégique au service de la souveraineté technologique européenne », 2026 : accès industriel, conception, prototypage, qualification et transfert. "
+      },
+      {
+        "text": "https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx",
+        "url": "https://www.cea.fr/Pages/actualites/ntic/FAMES-ligne-pilote-europ%C3%A9enne-inauguration.aspx"
+      }
+    ],
+    [
+      {
+        "text": "RTE, Schéma décennal de développement du réseau (SDDR), 2025, volet décarbonation industrielle : Dunkerque, Le Havre et Fos-sur-Mer. "
+      },
+      {
+        "text": "https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau",
+        "url": "https://www.rte-france.com/donnees-publications/plans-strategiques/schema-developpement-reseau"
+      }
+    ],
+    [
+      {
+        "text": "OCDE, OECD Economic Surveys: Mexico 2024, chapitre 3, « Harnessing nearshoring opportunities by boosting productivity and fighting climate change » : automobile, électronique, infrastructures, compétences, électricité et eau. "
+      },
+      {
+        "text": "https://www.oecd.org/en/publications/oecd-economic-surveys-mexico-2024_b8d974db-en/full-report/component-6.html",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-mexico-2024_b8d974db-en/full-report/component-6.html"
+      }
+    ],
+    [
+      {
+        "text": "Commission européenne, Lignes directrices concernant les aides d'État à finalité régionale, 2021/C 153/01, JOUE C 153 du 29 avril 2021 : effet incitatif et garde-fous contre les relocalisations. Synthèse officielle : "
+      },
+      {
+        "text": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"
+      },
+      {
+        "text": " (le régime applicable à chaque projet reste à déterminer)."
+      }
+    ],
+    [
+      {
+        "text": "Commission européenne, 2021/C 153/01, JOUE C 153, 29 avril 2021, section relative à l'effet incitatif : "
+      },
+      {
+        "text": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4525362"
+      }
+    ]
+  ],
+  "culture-medias/cul-c5-u2-fin-01-caroline-guicheton": [
+    [
+      {
+        "text": "PSG — Priorités d'achat et catégories d'abonnements — Confirme les priorités et les familles d'abonnements, pas la rentabilité. "
+      },
+      {
+        "text": "https://billetterie.psg.fr/fr/aide?question=puis-je-beneficier-d-une-priorite-d-achat-billets-paris-saint-germain",
+        "url": "https://billetterie.psg.fr/fr/aide?question=puis-je-beneficier-d-une-priorite-d-achat-billets-paris-saint-germain"
+      }
+    ],
+    [
+      {
+        "text": "PSG — Ticketplace — Plateforme officielle de revente ; aucun taux ni marge imputés. "
+      },
+      {
+        "text": "https://billetterie.psg.fr/fr/aide?question=sont-canaux-officiels-acheter-billets-un-match-parc-princes",
+        "url": "https://billetterie.psg.fr/fr/aide?question=sont-canaux-officiels-acheter-billets-un-match-parc-princes"
+      }
+    ],
+    [
+      {
+        "text": "Roland-Garros — Tirage au sort édition 2026 — Accès à la vente, pas attribution garantie d'un billet. "
+      },
+      {
+        "text": "https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places",
+        "url": "https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places"
+      }
+    ],
+    [
+      {
+        "text": "Roland-Garros — Opening Week et courts annexes 2026 — Diversité des accès et programmation. "
+      },
+      {
+        "text": "https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places",
+        "url": "https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places"
+      }
+    ],
+    [
+      {
+        "text": "FFT — Incessibilité de Roland-Garros dans les statuts — Rôle fédéral et soutien à la pratique grâce au succès événementiel. "
+      },
+      {
+        "text": "https://www.fft.fr/actualites/federation-francaise-tennis-incessibilite-roland-garros",
+        "url": "https://www.fft.fr/actualites/federation-francaise-tennis-incessibilite-roland-garros"
+      }
+    ],
+    [
+      {
+        "text": "MLB — St. Louis Cardinals, tarification dynamique — Exemple américain de prix ajustables selon les conditions de demande ; pas généralisation. "
+      },
+      {
+        "text": "https://www.mlb.com/cardinals/tickets/dynamic-pricing",
+        "url": "https://www.mlb.com/cardinals/tickets/dynamic-pricing"
+      }
+    ],
+    [
+      {
+        "text": "VRDR — Devenir partenaire — Hospitalité et relations publiques ; aucune inférence sur les finances internes. "
+      },
+      {
+        "text": "https://www.vrdr.fr/partenaires/les-offres-annuelles",
+        "url": "https://www.vrdr.fr/partenaires/les-offres-annuelles"
+      }
+    ],
+    [
+      {
+        "text": "ANC — Plan comptable général, version 2026 ; rattachement des produits aux prestations réalisées et produits constatés d'avance : "
+      },
+      {
+        "text": "https://www.anc.gouv.fr/plan-comptable-general-0",
+        "url": "https://www.anc.gouv.fr/plan-comptable-general-0"
+      }
+    ]
+  ],
+  "culture-medias/cul-c5-u2-fin-caroline-guicheton-benchmark": [
+    [
+      {
+        "text": "PSG — Priorités d'achat et catégories d'abonnements — Confirme les priorités et les familles d'abonnements, pas la rentabilité. "
+      },
+      {
+        "text": "https://billetterie.psg.fr/fr/aide?question=puis-je-beneficier-d-une-priorite-d-achat-billets-paris-saint-germain",
+        "url": "https://billetterie.psg.fr/fr/aide?question=puis-je-beneficier-d-une-priorite-d-achat-billets-paris-saint-germain"
+      }
+    ],
+    [
+      {
+        "text": "PSG — Ticketplace — Plateforme officielle de revente ; aucun taux ni marge imputés. "
+      },
+      {
+        "text": "https://billetterie.psg.fr/fr/aide?question=sont-canaux-officiels-acheter-billets-un-match-parc-princes",
+        "url": "https://billetterie.psg.fr/fr/aide?question=sont-canaux-officiels-acheter-billets-un-match-parc-princes"
+      }
+    ],
+    [
+      {
+        "text": "Roland-Garros — Tirage au sort édition 2026 — Accès à la vente, pas attribution garantie d'un billet. "
+      },
+      {
+        "text": "https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places",
+        "url": "https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places"
+      }
+    ],
+    [
+      {
+        "text": "Roland-Garros — Opening Week et courts annexes 2026 — Diversité des accès et programmation. "
+      },
+      {
+        "text": "https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places",
+        "url": "https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places"
+      }
+    ],
+    [
+      {
+        "text": "FFT — Incessibilité de Roland-Garros dans les statuts — Rôle fédéral et soutien à la pratique grâce au succès événementiel. "
+      },
+      {
+        "text": "https://www.fft.fr/actualites/federation-francaise-tennis-incessibilite-roland-garros",
+        "url": "https://www.fft.fr/actualites/federation-francaise-tennis-incessibilite-roland-garros"
+      }
+    ],
+    [
+      {
+        "text": "VRDR — Abonnements 2026-2027 — Avantages abonnés et relation avec les supporters. "
+      },
+      {
+        "text": "https://www.vrdr.fr/supporters/infos-pratiques/abonnements-saison-26-27",
+        "url": "https://www.vrdr.fr/supporters/infos-pratiques/abonnements-saison-26-27"
+      }
+    ],
+    [
+      {
+        "text": "VRDR — Club Damiers — Réseau d'entreprises partenaires. "
+      },
+      {
+        "text": "https://www.vrdr.fr/partenaires/le-club-des-partenaires",
+        "url": "https://www.vrdr.fr/partenaires/le-club-des-partenaires"
+      }
+    ],
+    [
+      {
+        "text": "VRDR — Devenir partenaire — Hospitalité et relations publiques ; aucune inférence sur les finances internes. "
+      },
+      {
+        "text": "https://www.vrdr.fr/partenaires/les-offres-annuelles",
+        "url": "https://www.vrdr.fr/partenaires/les-offres-annuelles"
+      }
+    ],
+    [
+      {
+        "text": "Premier League — Décision du 19 mars 2026 — Prolongation de deux saisons du plafond de 30 livres pour supporters visiteurs. "
+      },
+      {
+        "text": "https://www.premierleague.com/en/news/4617247/premier-league-statement-on-30-pounds-cap-on-away-tickets",
+        "url": "https://www.premierleague.com/en/news/4617247/premier-league-statement-on-30-pounds-cap-on-away-tickets"
+      }
+    ],
+    [
+      {
+        "text": "Bundesliga — Bilan billetterie saison 2025-2026 — Écart de prix moyen entre tribunes assises et debout ; communication de ligue. "
+      },
+      {
+        "text": "https://www.bundesliga.com/en/bundesliga/news/german-football-ticket-sales-record-bayern-dortmund-38417",
+        "url": "https://www.bundesliga.com/en/bundesliga/news/german-football-ticket-sales-record-bayern-dortmund-38417"
+      }
+    ],
+    [
+      {
+        "text": "MLB — St. Louis Cardinals, tarification dynamique — Exemple américain de prix ajustables selon les conditions de demande ; pas généralisation. "
+      },
+      {
+        "text": "https://www.mlb.com/cardinals/tickets/dynamic-pricing",
+        "url": "https://www.mlb.com/cardinals/tickets/dynamic-pricing"
+      }
+    ]
+  ],
+  "culture-medias/cul-c5-u2-fin-caroline-guicheton-perspective": [
+    [
+      {
+        "text": "Premier League — Décision du 19 mars 2026 — Prolongation de deux saisons du plafond de 30 livres pour supporters visiteurs. "
+      },
+      {
+        "text": "https://www.premierleague.com/en/news/4617247/premier-league-statement-on-30-pounds-cap-on-away-tickets",
+        "url": "https://www.premierleague.com/en/news/4617247/premier-league-statement-on-30-pounds-cap-on-away-tickets"
+      }
+    ],
+    [
+      {
+        "text": "MLB — St. Louis Cardinals, tarification dynamique — Exemple américain de prix ajustables selon les conditions de demande ; pas généralisation. "
+      },
+      {
+        "text": "https://www.mlb.com/cardinals/tickets/dynamic-pricing",
+        "url": "https://www.mlb.com/cardinals/tickets/dynamic-pricing"
+      }
+    ],
+    [
+      {
+        "text": "Code de la consommation, article L. 221-5 — information sur le prix personnalisé fondé sur une décision automatisée pour les contrats relevant de ce régime : "
+      },
+      {
+        "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053310511/2026-09-15",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053310511/2026-09-15"
+      }
+    ],
+    [
+      {
+        "text": "DGCCRF — information sur les prix : "
+      },
+      {
+        "text": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/linformation-sur-les-prix",
+        "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/linformation-sur-les-prix"
+      }
+    ]
+  ]
+});

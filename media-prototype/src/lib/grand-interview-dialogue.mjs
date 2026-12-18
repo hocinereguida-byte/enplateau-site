@@ -1021,3 +1021,122 @@ Object.assign(reviewedGrandInterviewDialogues, {
     "mixedSourcePrefixes": true
   }
 });
+
+Object.assign(reviewedGrandInterviewDialogues, {
+  "industrie/ind-c4-rss-ter-philippe-lardelaguere-perspective": {
+    "version": "V1.1",
+    "fingerprint": "7f58c671",
+    "paragraphs": 68,
+    "turns": 56,
+    "continuations": 1,
+    "names": {
+      "L": "Lola Genzed",
+      "P": "Philippe Lardelaguère"
+    },
+    "journalist": "L",
+    "groups": {
+      "1": "PLP",
+      "6": "LPLPLPLP",
+      "15": "LPLP",
+      "20": "LPLPLPLPLPLP",
+      "33": "P",
+      "35": "LPLPLPLPLPLPL",
+      "50": "LPCLPLPLPLPLP",
+      "64": "LPL"
+    },
+    "continuationOwners": {
+      "52": 51
+    },
+    "nativeReviewed": true,
+    "mixedSourcePrefixes": true
+  },
+  "culture-medias/cul-c5-u2-fin-01-caroline-guicheton": {
+    "version": "V1.1",
+    "fingerprint": "d587a589",
+    "paragraphs": 237,
+    "turns": 202,
+    "continuations": 3,
+    "names": {
+      "L": "Lola Genzed",
+      "G": "Caroline Guicheton"
+    },
+    "journalist": "L",
+    "groups": {
+      "1": "LG",
+      "5": "G",
+      "8": "LGCCLGLGL",
+      "18": "LGLGLG",
+      "26": "LGCLGLGLGL",
+      "37": "GLGLGLGLGL",
+      "48": "LGLGLGLGLG",
+      "59": "LGLGLGL",
+      "67": "GLGLG",
+      "73": "LGLGLGLGLGLG",
+      "86": "LGLGLGL",
+      "94": "GGLGLGLG",
+      "103": "GLLGLGLGLGLG",
+      "116": "LGLGLGLG",
+      "125": "LGLGLGLGLGLGLGLGLG",
+      "145": "LGLGLGL",
+      "153": "LGLGLGLGLGLGLG",
+      "168": "LGL",
+      "172": "GLGLGLG",
+      "180": "LGLGLGLG",
+      "189": "LGLGLGLGLGGLGLGLGLG",
+      "209": "LGLGLGLGLGGLGLGLGLG",
+      "230": "GLG"
+    },
+    "continuationOwners": {
+      "10": 9,
+      "11": 9,
+      "28": 27
+    },
+    "nativeReviewed": true,
+    "mixedSourcePrefixes": true
+  },
+  "culture-medias/cul-c5-u2-fin-caroline-guicheton-benchmark": {
+    "version": "V1.1",
+    "fingerprint": "763adb2d",
+    "paragraphs": 70,
+    "turns": 64,
+    "continuations": 0,
+    "names": {
+      "L": "Lola Genzed",
+      "G": "Caroline Guicheton"
+    },
+    "journalist": "L",
+    "groups": {
+      "1": "LGL",
+      "5": "LGLGLGLGLGGGGLGLGLGLGLG",
+      "29": "LGLGLGLGLGLGLGGLG",
+      "47": "LGLGLGLGLGLGLGLG",
+      "64": "LGL",
+      "68": "GL"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  },
+  "culture-medias/cul-c5-u2-fin-caroline-guicheton-perspective": {
+    "version": "V1.1",
+    "fingerprint": "a0c0fa09",
+    "paragraphs": 62,
+    "turns": 53,
+    "continuations": 0,
+    "names": {
+      "L": "Lola Genzed",
+      "G": "Caroline Guicheton"
+    },
+    "journalist": "L",
+    "groups": {
+      "1": "GLG",
+      "5": "LGLGLGLGLGL",
+      "17": "LG",
+      "20": "LGLGLGLGLGLGL",
+      "35": "LGLGLG",
+      "42": "LG",
+      "45": "LGLGLGLGLGLGLGLG"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  }
+});

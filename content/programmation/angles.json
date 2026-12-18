@@ -27,6 +27,11 @@
           "article_id": "industrie/ind-c4-rss-ter-philippe-lardelaguere-benchmark",
           "format": "benchmark",
           "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+        },
+        {
+          "article_id": "industrie/ind-c4-rss-ter-philippe-lardelaguere-perspective",
+          "format": "perspective",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
         }
       ]
     },
@@ -49,7 +54,17 @@
         {
           "article_id": "culture-medias/cul-c5-u2-fin-01-caroline-guicheton",
           "format": "grand-entretien-approfondi",
-          "validation_ref": "https://docs.google.com/document/d/1NmYloODsUwzS80wNZaETkpaSt15iYx9BRTqfEmugt5g/edit"
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit ; rattachement historique https://docs.google.com/document/d/1NmYloODsUwzS80wNZaETkpaSt15iYx9BRTqfEmugt5g/edit"
+        },
+        {
+          "article_id": "culture-medias/cul-c5-u2-fin-caroline-guicheton-benchmark",
+          "format": "benchmark",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+        },
+        {
+          "article_id": "culture-medias/cul-c5-u2-fin-caroline-guicheton-perspective",
+          "format": "perspective",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
         }
       ]
     },

@@ -1,9 +1,9 @@
 ---
 title: "Un stade peut être complet et avoir raté sa politique tarifaire."
-summary: "Caroline Guicheton conseille les organisations sportives qui doivent financer leurs spectacles sans perdre le public qui contribue à leur valeur. Lola Genzed est allée lui demander comment on fixe le prix des places quand il faut à la fois payer les factures et remplir les tribunes. Elle avait également deux invitations à lui demander. Elle a préféré commencer par les invitations."
+summary: "Caroline Guicheton conseille les organisations sportives qui doivent financer leurs spectacles sans perdre le public qui contribue à leur valeur. Lola Genzed est allée lui demander comment on fixe le prix des places quand il faut à la fois payer les factures et remplir les tribunes. Elle espérait également repartir avec deux invitations."
 format: "entretien"
 traitement_editorial: "grand-entretien-approfondi"
-references_documentaires: [{"title":"PSG — Priorités d'achat — abonnements, hospitalités et priorités ; également Ticketplace dans la navigation.","url":"https://billetterie.psg.fr/fr/aide?question=puis-je-beneficier-d-une-priorite-d-achat-billets-paris-saint-germain"},{"title":"PSG — Achat sur Ticketplace — revente officielle ; l'ancienne URL canaux officiels renvoie 403 en accès direct, confirmation par résultat indexé et FAQ alternative.","url":"https://billetterie.psg.fr/fr/aide?question=qu-est-ce-que-ticketplace"},{"title":"Roland-Garros — Tirage au sort 2026, 6 novembre 2025 — accès à la vente sans garantie des billets souhaités, courts annexes et Opening Week.","url":"https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places"},{"title":"FFT — Incessibilité du tournoi, 23 juin 2025 — finalité fédérale, pas effet chiffré du tarif jeune.","url":"https://www.fft.fr/actualites/federation-francaise-tennis-incessibilite-roland-garros"},{"title":"VRDR — Abonnements 2026-2027 — avantages et fidélisation.","url":"https://www.vrdr.fr/supporters/infos-pratiques/abonnements-saison-26-27"},{"title":"VRDR — Club Damiers — réseau d'entreprises partenaires.","url":"https://www.vrdr.fr/partenaires/le-club-des-partenaires"},{"title":"VRDR — Offres annuelles — offres d'hospitalité.","url":"https://www.vrdr.fr/partenaires/les-offres-annuelles"},{"title":"Premier League — décision du 19 mars 2026 — prolongation deux saisons du plafond de 30 £ pour billets visiteurs.","url":"https://www.premierleague.com/en/news/4617247/premier-league-statement-on-30-pounds-cap-on-away-tickets"},{"title":"Bundesliga — bilan 2025/26, 30 juillet 2026 — places assises et debout en moyenne, par division.","url":"https://www.bundesliga.com/en/bundesliga/news/german-football-ticket-sales-record-bayern-dortmund-38417"},{"title":"MLB — St. Louis Cardinals — ajustements selon demande et autres facteurs.","url":"https://www.mlb.com/cardinals/tickets/dynamic-pricing"},{"title":"MLB — Seattle Mariners — tarifs selon adversaire et calendrier ; exemple complémentaire.","url":"https://www.mlb.com/mariners/tickets/dynamic-pricing-faq"},{"title":"MLB — San Francisco Giants — prix ajustés selon demande et facteurs d'événement.","url":"https://www.mlb.com/giants/ballpark/information/guide"},{"title":"ANC — Plan comptable général, version 2026 — cadre comptable de rattachement des produits ; principe de produits constatés d'avance, PV V2.2 ; pas de prescription uniforme.","url":"https://www.anc.gouv.fr/plan-comptable-general-0"},{"title":"Code de la consommation L.221-5 — information sur le prix personnalisé automatisé lorsque applicable ; accès direct cache miss, texte indexé confirmé.","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053310511/2026-09-15"},{"title":"DGCCRF — L'information sur les prix — information du consommateur.","url":"https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/linformation-sur-les-prix"}]
+references_documentaires: [{"title":"PSG — Priorités d'achat et catégories d'abonnements — Confirme les priorités et les familles d'abonnements, pas la rentabilité. https://billetterie.psg.fr/fr/aide?question=puis-je-beneficier-d-une-priorite-d-achat-billets-paris-saint-germain","url":"https://billetterie.psg.fr/fr/aide?question=puis-je-beneficier-d-une-priorite-d-achat-billets-paris-saint-germain"},{"title":"PSG — Ticketplace — Plateforme officielle de revente ; aucun taux ni marge imputés. https://billetterie.psg.fr/fr/aide?question=sont-canaux-officiels-acheter-billets-un-match-parc-princes","url":"https://billetterie.psg.fr/fr/aide?question=sont-canaux-officiels-acheter-billets-un-match-parc-princes"},{"title":"Roland-Garros — Tirage au sort édition 2026 — Accès à la vente, pas attribution garantie d'un billet. https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places","url":"https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places"},{"title":"Roland-Garros — Opening Week et courts annexes 2026 — Diversité des accès et programmation. https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places","url":"https://www.rolandgarros.com/fr-fr/article/billetterie-roland-garros-2026-inscription-tirage-au-sort-vente-places"},{"title":"FFT — Incessibilité de Roland-Garros dans les statuts — Rôle fédéral et soutien à la pratique grâce au succès événementiel. https://www.fft.fr/actualites/federation-francaise-tennis-incessibilite-roland-garros","url":"https://www.fft.fr/actualites/federation-francaise-tennis-incessibilite-roland-garros"},{"title":"MLB — St. Louis Cardinals, tarification dynamique — Exemple américain de prix ajustables selon les conditions de demande ; pas généralisation. https://www.mlb.com/cardinals/tickets/dynamic-pricing","url":"https://www.mlb.com/cardinals/tickets/dynamic-pricing"},{"title":"VRDR — Devenir partenaire — Hospitalité et relations publiques ; aucune inférence sur les finances internes. https://www.vrdr.fr/partenaires/les-offres-annuelles","url":"https://www.vrdr.fr/partenaires/les-offres-annuelles"},{"title":"ANC — Plan comptable général, version 2026 ; rattachement des produits aux prestations réalisées et produits constatés d'avance : https://www.anc.gouv.fr/plan-comptable-general-0","url":"https://www.anc.gouv.fr/plan-comptable-general-0"}]
 cycle: "culture-medias"
 conversation: "C5"
 contexte: "C5-U2"
@@ -15,11 +15,11 @@ unite_programmation: "CUL-C5-U2"
 angle: "Construire une grille tarifaire couvrant les coûts fixes"
 reference_angle: "CUL-C5-U2-FIN-01"
 signature_auteur: "Lola Genzed"
-source_document_version: "V2.5"
-source_document_url: "https://docs.google.com/document/d/1NJwA1xhwC9tgW05lL_YbFC8NkdYZlG_yUUE69wE7ryQ/edit"
-validation_document_url: "https://docs.google.com/document/d/1NmYloODsUwzS80wNZaETkpaSt15iYx9BRTqfEmugt5g/edit"
-validation_narrative: "Visa littéraire et professionnel favorable par contrôle différentiel ; comité V2.4 simulé 96,5/100 ; GO éditorial définitif V2.5"
-validation_documentaire: "D1 favorable sous hypothèses ; D2 favorable sous réserves ; singularité sur sept comparaisons ; 68 critères réexaminés, 76 hérités non retestés ; relevé E07.6 favorable"
+source_document_version: "V1.1"
+source_document_url: "https://docs.google.com/document/d/1B8mVuvIJQdNtkLUt1rKw8e_yLRAhrp_hoXUpt42tlho/edit"
+validation_document_url: "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant de la version courte non attesté."
+validation_documentaire: "Références reproduites de la source ; nouvelle vérification documentaire différée."
 autorisation_publication: "preproduction_uniquement"
 statut_editorial: "prepublication"
 published: true
@@ -27,6 +27,7 @@ mise_en_avant: "standard"
 affichage_accueil: "automatique"
 affichage_rubrique: "automatique"
 source_notice: "Entretien fictif : la journaliste, l'experte et les situations de mission sont imaginaires. Les exemples d'organisations réelles sont documentés et ne constituent pas des témoignages de leurs dirigeants."
+methodology_specific: "Succession V2.5 → V1.1 — GO direction 18/12/2026 préproduction uniquement. Annexe E07.6 d724dea4. Dossier de préparation, non visa : https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit. Contrôles approfondis différés."
 ---
 
 Caroline m'avait donné rendez-vous dans une salle de sport où elle avait l'habitude de travailler. Elle m'a fait monter dans les tribunes. J'ai repéré un espace avec des fauteuils, des petites tables et des gens qui, manifestement, ne risquaient pas de mourir de faim pendant un match.
@@ -389,25 +390,13 @@ Caroline m'a regardée avec un petit sourire. Elle n'a pas insisté.
 
 ## Quand le sandwich peut faire la différence.
 
-— Bon, on parle du PSG et de Roland-Garros depuis tout à l'heure. Mais si je dirige un club de rugby dans une ville moyenne, ça me sert à quoi, vos histoires de tirage au sort ?
+— Et dans un club qui a surtout besoin de remplir ses tribunes, vous commencez par quoi ?
 
-— Peut-être à rien.
+— Par regarder qui pourrait venir et à quelles conditions. Vous n'avez pas besoin de rationner une demande que vous n'avez pas.
 
-— Ah.
+— Et dans un club de rugby, même dans une ville moyenne, on peut proposer des places aux entreprises ?
 
-— Vous n'avez pas besoin de rationner une demande que vous n'avez pas. Votre priorité, c'est peut-être simplement de faire venir des gens, de leur donner envie de revenir et d'intéresser des partenaires locaux.
-
-— Mais si mon club de rugby reçoit son grand rival et que, pour une fois, tout le monde veut venir, je me mets à faire comme le PSG ?
-
-— Vous retrouvez un problème de rareté, oui. Pas forcément la même solution : tarifs stables pour les abonnés, valorisation de certaines catégories, limite de billets par acheteur. Un même club peut gérer la rareté un samedi et chercher à remplir ses tribunes le suivant.
-
-— Donc votre grille, c'est pas une fois pour toutes ?
-
-— Vous pouvez avoir des règles différentes selon les rencontres. Il faut simplement que les gens puissent s'y retrouver et que vous teniez les engagements que vous avez pris auprès d'eux.
-
-— Prenez le Valence Romans Drôme Rugby.
-
-— Le VRDR propose des abonnements avec des avantages, un réseau d'entreprises partenaires, le Club Damiers, et des offres d'hospitalité. On peut construire une relation avec le public et les entreprises au-delà d'un match.
+— Oui. Le Valence Romans Drôme Rugby, par exemple, propose des offres d'hospitalité.
 
 — Ah, donc même à Valence, je peux me retrouver dans une loge ?
 
@@ -479,28 +468,6 @@ Elle me regardait par-dessus ses lunettes, mais elle rigolait déjà.
 
 — Je déconseille d'en faire une religion. Ça peut valoriser les places rares ou aider à vendre les autres. Mais il vous faut assez de données, des règles prévisibles, des protections pour les abonnés et des prix que les gens jugent suffisamment justes.
 
-— Mais comment vous voulez empêcher les logiciels de faire de plus en plus ça ?
-
-— Les outils devraient devenir plus accessibles : prévoir les ventes, ajuster les catégories, repérer les invendus. Mais je ne leur laisserais pas décider quelle place accorder aux familles, aux jeunes ou aux supporters historiques.
-
-— Vous voulez qu'il calcule mais pas qu'il décide.
-
-— Oui. Et surtout, je veux qu'on lui donne autre chose à optimiser que la recette immédiate.
-
-— Et dans dix ans, il saura que je viens d'avoir une augmentation et me vendra ma place vingt euros plus cher ?
-
-— Si vous utilisez des données personnelles pour fixer un prix pour une personne en particulier, ça pose des questions de droit, de transparence et d'acceptation. Ce n'est pas la même chose qu'un prix public qui change selon la demande.
-
-— Moi, je vous préviens, je serai toujours étudiante.
-
-— Vous comptez vous réinscrire ?
-
-— Sur le plan tarifaire, oui.
-
-Caroline a secoué la tête en souriant.
-
-— Vous êtes incorrigible.
-
 — Moi, j'aimerais qu'on fasse des promesses simples au public. Par exemple : pendant la saison, telle proportion de places restera accessible, à telles conditions. Et ensuite, on vérifie qu'on peut tenir cet engagement financièrement.
 
 — Même si le match du siècle se présente ?
@@ -510,56 +477,6 @@ Caroline a secoué la tête en souriant.
 — Et si vous avez fait une mauvaise prévision ?
 
 — Revoir les dépenses, chercher d'autres recettes ou revoir les engagements pour la prochaine période. Le pire serait de compter sur l'argent du public pour tenir une promesse qu'on ne peut plus financer.
-
-## Une place ne joue pas dans le même championnat partout
-
-— Bon, y a un truc qui me chiffonne depuis le début. Vous avez bossé dans plusieurs sports. Y en a dans lesquels vous vous posez même pas toutes ces questions ?
-
-— Dans un tournoi de tennis, on vend des sessions sans toujours connaître les affiches. En football ou en rugby, les rencontres se répètent. En athlétisme ponctuel, il faut parfois attirer un public habitué à la télévision. Un club amateur peut ne pas avoir intérêt à faire payer l'entrée.
-
-— Même pour couvrir ses frais ?
-
-— Si les cotisations, partenaires, recettes annexes ou aides autorisées couvrent mieux les frais, pourquoi payer aussi pour vendre et contrôler des billets ? Ce n'est pas parce que l'entrée est gratuite que l'activité ne coûte rien à organiser.
-
-— Et dans le sport féminin, on fait quoi ? On met les places moins cher parce que les gens sont moins disposés à payer ?
-
-— Certaines rencontres attirent déjà énormément de monde. D'autres ont encore besoin de développer leur public. Un prix abordable peut accompagner les investissements dans la discipline. Mais je ne fixerais pas un prix plus bas simplement parce que ce sont des femmes qui jouent.
-
-— Oui, enfin, si on leur paie moins les équipements et les salaires, à un moment donné, on organise un peu leur rentabilité aussi, non ?
-
-— Il faut regarder les coûts, les recettes dont elles disposent, les conditions dans lesquelles elles jouent et ce qu'on veut développer. Si le budget ne permet pas de financer durablement le sport qu'on veut, ce n'est pas un modèle à reproduire.
-
-— Et les fédérations, elles interviennent de la même façon partout ?
-
-— Une fédération organisatrice, une ligue qui fixe des règles à ses clubs et un organisateur indépendant n'ont ni les mêmes responsabilités ni les mêmes recettes. Une règle commune peut défendre un intérêt collectif qu'aucun club n'aurait intérêt à financer seul.
-
-— Comme quoi ?
-
-— En mars 2026, les clubs de Premier League ont prolongé de deux saisons le plafond de trente livres pour les billets des supporters en déplacement. L'idée est de préserver leur accès et leur contribution au championnat. Ce n'est pas un plafond des places à domicile.
-
-— Si je vends un billet plus cher, j'ai plus d'argent. Mais si tout le monde fait ça, il y a moins de gens qui se déplacent pour soutenir leurs équipes ?
-
-— C'est le genre de risque auquel cette règle commune répond. Mais on ne peut pas expliquer toute la fréquentation par ce seul plafond.
-
-— Vous êtes un peu fan des Anglais, vous, non ?
-
-— J'apprécie qu'ils aient posé la question à l'échelle du championnat. En Allemagne, les chiffres de la Bundesliga montrent que les places debout restent en moyenne moins chères que les places assises. Pas que toutes les places allemandes sont bon marché.
-
-— Donc, pour avoir des places pas trop chères, il faut accepter de ne pas s'asseoir ?
-
-— La façon dont on aménage les tribunes, la sécurité, le nombre de personnes qu'on peut accueillir et le prix peuvent être liés. Et il ne faut pas oublier les gens qui ont besoin d'être assis ou d'un accès adapté.
-
-— Et les États-Unis ?
-
-— Au baseball, les rencontres n'ont pas la même fréquence qu'en rugby ou dans un tournoi annuel. Un outil adapté à ce marché peut être disproportionné pour une organisation qui a quelques dates et deux salariés au service commercial.
-
-— En fait, vous avez un problème avec les gens qui disent qu'il faut s'inspirer des meilleurs.
-
-— Non. J'ai un problème avec les gens qui disent qu'il faut leur ressembler. Vous pouvez vous inspirer du PSG pour les offres, de Roland-Garros pour répartir les places rares, du VRDR pour les relations avec les entreprises locales. Mais partez de votre public, de vos moyens et de vos objectifs.
-
-— Vous leur vendriez pas la même grille, à ces trois organisations ?
-
-— Je ne commencerais même pas par leur poser exactement les mêmes questions.
 
 — Et si vous deviez donner un conseil commun ?
 
