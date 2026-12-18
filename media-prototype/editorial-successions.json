@@ -144,6 +144,42 @@
       "to": "V1.0",
       "authorization": "Direction 2026-12-18 — preproduction uniquement",
       "source": "https://docs.google.com/document/d/17EuZJtESn81CmLb73C79w4KoQk7BiZCPALwd1a75NSw/edit"
+    },
+    "industrie/ind-c1-cst-04-brouillon.md": {
+      "previous": {
+        "body": "1fa9ebe76b87227090080de91f0147d83f86af2236916d431b64ec0bc84bf018",
+        "metadata": "21e95f2613ceec1d2d92770ff3d09978cd644d243955e18d4140ca5ead5c850f"
+      },
+      "body": "e8bcc6e12509eea32f9bf16c0f0138252eb9f2a59414713a8799093ce20f47d1",
+      "metadata": "08746f1ca0f0e90fb428f8426c6c2fe0dfa452c328405e4bed4357f1119f5e21",
+      "from": "V9.1",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1YyNsnZlv5ld7TIAGL9VuYGgZKz0nrGTVJnxzyWBX6hI/edit"
+    },
+    "industrie/ind-c1-cst-03-brouillon.md": {
+      "previous": {
+        "body": "bc1511583e8779a1b18eee47ed693f14eef030f861e3b3ca0bc71f9fd80eb6e0",
+        "metadata": "4cc1adf5e2fd434668740bba943ff0aa89328c9a3cbedf53510cae181ae69fd4"
+      },
+      "body": "4c4a83bd97993e3eb007fde92b6cef02e2b1cbac4b8c9fc4bc6d3a6f2e3b5c06",
+      "metadata": "0ce4dcc2bd032ed5975396289fb2a7928b57d38b1300d002b544f1ed4754f435",
+      "from": "V5.1",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1UW2-mXx-BO46e0yv4XwfyrgaOxGbLv_wy5vZPAahyQY/edit"
+    },
+    "industrie/ind-c1-cst-02-brouillon.md": {
+      "previous": {
+        "body": "9773e5eb98e37921f4ef19a70630312d60e6bbe19212ba788f3f27edb8d9bf5a",
+        "metadata": "10988a9d2be51b7017d622172673859a3bf3d2d2389bce31093e335a989d25e8"
+      },
+      "body": "a668fd6c5fb4b17e49e2f226a24a735338f726bd820d22905a93e87be90cc59d",
+      "metadata": "50a922f6be51ddeb7ed10d082bbfef36575b40b88f06f375b5f7ffe7fca063f1",
+      "from": "V10.0",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1-mMxTGAhWzlVU9FHyNB3GkZIpm6mjp_5q3PyX44R1eI/edit"
     }
   }
 }

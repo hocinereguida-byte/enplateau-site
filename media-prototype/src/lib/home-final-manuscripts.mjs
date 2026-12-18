@@ -197,10 +197,10 @@ export const finalManuscripts = [
   },
   {
     "id": "industrie/ind-c1-cst-03-brouillon",
-    "version": "V5.1",
-    "source": "1Q7eG4Jx0SRNl3sn3AeQQvsLPnnzy3BqcAVP8_rFwPhY",
-    "date": "2026-11-30",
-    "fingerprint": "7ef958dd",
+    "version": "V1.0",
+    "source": "1UW2-mXx-BO46e0yv4XwfyrgaOxGbLv_wy5vZPAahyQY",
+    "date": "2026-12-18",
+    "fingerprint": "4299c43a",
     "status": "integrated"
   },
   {
@@ -213,18 +213,18 @@ export const finalManuscripts = [
   },
   {
     "id": "industrie/ind-c1-cst-02-brouillon",
-    "version": "V10.0",
-    "source": "1dlXuJoIMA7mOc1UYIX-Tb-jicWK_M5tlAqI4WLbwSPs",
-    "date": "2026-11-30",
-    "fingerprint": "7b037ec8",
+    "version": "V1.0",
+    "source": "1-mMxTGAhWzlVU9FHyNB3GkZIpm6mjp_5q3PyX44R1eI",
+    "date": "2026-12-18",
+    "fingerprint": "3ff07aeb",
     "status": "integrated"
   },
   {
     "id": "industrie/ind-c1-cst-04-brouillon",
-    "version": "V9.1",
-    "source": "1GuXNHeOk68FVREqmqOSh627MQcdEfZJ0oi8-dckB7aM",
-    "date": "2026-11-30",
-    "fingerprint": "c9a40c00",
+    "version": "V1.0",
+    "source": "1YyNsnZlv5ld7TIAGL9VuYGgZKz0nrGTVJnxzyWBX6hI",
+    "date": "2026-12-18",
+    "fingerprint": "db2e2e05",
     "status": "integrated"
   },
   {

@@ -27,15 +27,15 @@ for(const a of admissions){
   if(a.collectionPolicy==='none'){
    const actualTurns=[...story.matchAll(/data-explicit-turn="(\d+)" data-explicit-speaker="([^"]+)"/g)].map(m=>[Number(m[1]),decode(m[2])]);
    assert.deepEqual(actualTurns,Object.entries(petimplonSpeakers).map(([i,n])=>[Number(i),n]),'Attributions E07.6');
-   assert.equal(actualTurns.length,67);
+   assert.equal(actualTurns.length,49);
    assert(html.includes('Repères documentaires')&&decode(html).includes(petimplonDocumentaryIntro));
    assert(!decode(html).includes('Note interne — hors publication'));
    assert(!html.includes('/media/punchlines/recueils/'+id+'/'),'Recueil non autorisé');
    assert(!html.includes('data-thought-source="'+id+'"'),'Pensée non autorisée');
   }else{
-   assert.equal([...story.matchAll(/data-explicit-turn="/g)].length,255,'Répliques');
-  assert.equal([...story.matchAll(/data-explicit-speaker="Emma"/g)].length,128,'Emma');
-  assert.equal([...story.matchAll(/data-explicit-speaker="Armand"/g)].length,127,'Armand');
+   assert.equal([...story.matchAll(/data-explicit-turn="/g)].length,75,'Répliques');
+  assert.equal([...story.matchAll(/data-explicit-speaker="Emma"/g)].length,38,'Emma');
+  assert.equal([...story.matchAll(/data-explicit-speaker="Armand"/g)].length,37,'Armand');
   }
   assert.equal([...story.matchAll(/<h2\b/g)].length,a.headings);
   assert(html.includes('name="robots" content="noindex,nofollow"'));
