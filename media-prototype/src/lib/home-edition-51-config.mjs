@@ -2,7 +2,7 @@
 // Présentation temporaire ; aucun visa de relation ni modification de matrice.
 export const homeEdition51=Object.freeze({
  revision:'v9-paquet5.1',
- featured:{id:'sante/cmd-naf-10',format:'sur-le-terrain',title:"L'hôpital avait trouvé comment faire sortir ses patients. Il ne lui restait plus qu'à trouver où les envoyer."},
+ featured:{id:'sante/cmd-naf-10',format:'sur-le-terrain',title:"L’hôpital avait trouvé comment faire sortir ses patients. Il ne lui restait plus qu’à trouver où les envoyer."},
  decryptage:{id:'industrie/ind-c4-rss-04-philippe-lardelaguere',format:'grand-entretien-approfondi',title:"Une usine peut avoir tout intérêt à rester là où elle n'a plus intérêt à produire."},
  headlineThought:'Emma Santhune|V1.2|P03',
  subjectId:'ess|C2|C2-U1',

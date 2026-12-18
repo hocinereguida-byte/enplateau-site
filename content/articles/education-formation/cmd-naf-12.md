@@ -1,8 +1,8 @@
 ---
-title: "Un organisme de formation veut automatiser ses documents. Une formatrice propose d'arrêter de les faire."
+title: "Un organisme de formation veut automatiser ses documents. Une formatrice propose d’arrêter de les faire."
 hero_image: "/images/edu-c5-cmd-naf-12-visuel-v1.webp"
 image_alt: "Ordinateur coiffé d’un bonnet d’âne dans une salle de formation vide, sans texte ni chiffres."
-summary: "Véronique Alachaine compte sur l'intelligence artificielle pour réduire le temps de préparation des cours. Sandrine Chill, formatrice depuis quinze ans, pense pouvoir lui faire économiser quelques heures sans même allumer son ordinateur. Lola Genzed a demandé à assister à la démonstration."
+summary: "Véronique Alachaine compte sur l’IA pour réduire le temps de préparation des cours. Sandrine Chill, formatrice depuis quinze ans, pense pouvoir lui faire économiser quelques heures sans même allumer son ordinateur. Lola Genzed a demandé à assister à la démonstration."
 cycle: "education-formation"
 conversation: "C5"
 contexte: "C5-U1"
@@ -15,149 +15,129 @@ genre_narratif: "chronique"
 statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-10T00:00:00+01:00"
-source_document_url: "https://docs.google.com/document/d/10zwyzZJngRCYAaaPK_FBV_nTeA86JAVKRuQvXpsnwJY/edit"
-source_document_version: "V2.2"
+source_document_url: "https://docs.google.com/document/d/1dOko5cbMyyf7q8YlASO9BMWOsnOaxjgj5K2qWUZqmvA/edit"
+source_document_version: "V1.0"
 autorisation_publication: "preproduction_uniquement"
-source_notice: "Les personnages, l'organisme, les dialogues et les données chiffrées sont fictifs."
-methodology_specific: "Sandrine Chill / Véronique Alachaine, Lola Genzed V2.1 définitive figée le 27 novembre 2026. Source historique https://docs.google.com/document/d/1WCeKO93VF3PmCLOofcxyL322Ls9yQV1YOK9sWYpUuxE/edit ; PV https://docs.google.com/document/d/1Qnx5ws4GqjW4QmEOUvntS_Yrc03wE0ij0JMKJmtJcD0/edit ; passation https://docs.google.com/document/d/1hN6GpCrZKqt4tr-vfaUveBn-yWi18TbwG77KZDA0Ijk/edit. Création A ; AR08 / SD07 / D10 internes. Avis littéraire simulé 92/100, conformité commande 5/5, D1 favorable, D2 favorable sous hypothèses, singularité favorable sur périmètre comparé. Matrice 144 : 118 C, 12 PC, 0 NC, 5 NV, 9 NA. 8 227 caractères (71 paragraphes complets joints par un saut simple hors retour final), 5 intertitres, 12 répliques, aucune dérogation. Gain conditionnel 96 h/an et valeur brute 3 840 euros, pas économie de trésorerie ni effet causal de l'IA seule. Visuel historique conservé sous réserve d'inspection visuelle ; description compatible avec la thématique. GO technique utilisateur pour préproduction exclusivement ; aucun bon à publier. Comparabilité, qualité pédagogique, coûts de déploiement, lecture externe et recette visuelle restent ouverts. Avenant 15 du 30 novembre 2026 : version active V2.2, 3 paragraphe(s) modifié(s), 7658 caractères du corps hors LF ; visas, note 92/100, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/10zwyzZJngRCYAaaPK_FBV_nTeA86JAVKRuQvXpsnwJY/edit."
+source_notice: "Les personnages, l’organisme, les dialogues et les données chiffrées sont fictifs."
+methodology_specific: "Succession courte V1.0 ; historique V2.2 conservé dans Git. Autorisation direction — préproduction uniquement ; contrôles éditoriaux approfondis différés. Annexe E07.6 2e762300. Le document de validation conservé concerne la version historique."
 tag_1: "Éducation et formation"
 tag_2: "Intelligence artificielle"
 tag_3: "Pédagogie"
 signature_auteur: "Lola Genzed"
 validation_document_url: "https://docs.google.com/document/d/1Qnx5ws4GqjW4QmEOUvntS_Yrc03wE0ij0JMKJmtJcD0/edit"
 updated_date: "2026-11-27"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant non attesté."
+validation_documentaire: "Dérogation direction — préproduction uniquement ; réserves historiques conservées."
 seo:
   image_alt: "Ordinateur coiffé d’un bonnet d’âne dans une salle de formation vide, sans texte ni chiffres."
 ---
 
-Véronique Alachaine, la directrice de l'organisme de formation, m'a expliqué qu'elle voulait dégager du temps pour ses formateurs.
+Véronique, la directrice, veut libérer du temps. Sandrine demande combien durera la réunion.
 
-Sandrine Chill, qui formait des adultes, a demandé combien de temps durerait la réunion.
-
-Véronique lui a répondu qu'elle avait réservé la salle pour la matinée.
+— La matinée.
 
 — Ah ouais, quand même.
 
-Sandrine avait apporté les exercices de ses stagiaires. Véronique lui a demandé de les ranger : elle avait libéré la matinée des formateurs pour leur apprendre à gagner du temps.
+Véronique demande à Sandrine de ranger ses exercices : elle a libéré la matinée des formateurs pour leur apprendre à gagner du temps.
 
-Sandrine a rangé ses exercices. Je me suis installée à côté d'elle. J'espérais qu'elle trouverait une solution pour la matinée.
-
-Julien Kili, le responsable pédagogique, avait invité Maxime Groguique, un consultant en intelligence artificielle, pour identifier les tâches à automatiser.
-
-Sandrine a posé trois documents devant lui.
+Julien Kili, responsable pédagogique, invite Maxime Groguique, consultant en IA. Sandrine pose trois documents devant lui.
 
 — Celui-là, celui-là et celui-là.
 
-Maxime a jeté un coup d'œil aux documents. Il s'est montré très enthousiaste à l'idée de les générer automatiquement.
+Maxime est enthousiaste : on peut les générer automatiquement.
 
 — Non, je voudrais arrêter de les faire.
 
-Maxime a regardé Véronique. Il était venu vendre de l'intelligence artificielle, pas supprimer du boulot. Il a quand même proposé de facturer une mission pour recenser les documents à supprimer.
+Il propose quand même de facturer une mission pour recenser les documents à supprimer.
 
 ## Sandrine avait un problème de motivation
 
-Lors de son dernier entretien annuel, Véronique avait reproché à Sandrine son manque d'investissement dans les projets transversaux. Sandrine lui avait demandé si ses stagiaires étaient satisfaits. Oui. S'ils réussissaient leurs évaluations. Oui. Si elle était en retard sur son programme. Non.
+À son entretien annuel, on lui a reproché son manque d’investissement dans les projets transversaux. Ses stagiaires sont satisfaits ? Oui. Ils réussissent ? Oui. Elle est en retard ? Non.
 
-Véronique lui avait conseillé de sortir de sa zone de confort.
+Véronique lui conseille de sortir de sa zone de confort. Sandrine demande ce qui ne va pas dans cette zone.
 
-Sandrine lui avait demandé ce qui n'allait pas dans cette zone.
+Ses trois documents racontent presque la même chose. Un exercice modifié, trois fichiers à reprendre. Le déroulé et les informations nécessaires au suivi doivent rester. Les deux autres fichiers viennent de Julien.
 
-Les trois documents racontaient à peu près la même chose : le déroulé du cours, une fiche destinée à Julien et un tableau des exercices. Un exercice modifié, c'était trois fichiers à reprendre. Le déroulé et les informations nécessaires au suivi devaient rester disponibles. Les deux autres fichiers venaient de Julien.
+— Tu fais quoi de ma fiche ?
 
-Sandrine lui a demandé ce qu'il faisait de sa fiche de préparation.
-
-— Je vérifie qu'elle correspond au déroulé.
+— Je vérifie qu’elle correspond au déroulé.
 
 — Et quand elle correspond ?
 
-— Ben, c'est bon.
+— Ben, c’est bon.
 
-Sandrine a proposé de lui envoyer directement le déroulé.
+Sandrine propose le déroulé. Julien tient à sa fiche : il peut montrer combien il en a vérifié.
 
-Julien tenait à sa fiche. Chaque mois, il pouvait montrer à Véronique combien il en avait vérifié. La dinguerie.
+La dinguerie.
 
-J'avoue, j'avais rarement rencontré quelqu'un d'aussi motivé à l'idée de moins travailler. Sandrine était prête à passer deux heures à chercher comment éviter d'en bosser dix. Je lui ai demandé si sa méthode pouvait s'appliquer à mon métier. Elle a proposé de regarder ce que je faisais de mes journées.
+Je demande à Sandrine si sa méthode marcherait pour moi. Elle propose de regarder ce que je fais de mes journées.
 
-J'ai préféré qu'on reste sur la formation.
+J’ai préféré qu’on reste sur la formation.
 
-## Sandrine m'a fait passer un test
+## Sandrine m’a fait passer un test
 
-L'organisme devait actualiser vingt-quatre modules dans l'année, à raison de douze heures de travail en moyenne par module.
+L’organisme doit actualiser vingt-quatre modules par an. Maxime fait générer un cours sur les réclamations clients à partir d’un support autorisé, sans données personnelles de stagiaires.
 
-À partir d'un support autorisé, sans données personnelles de stagiaires, Maxime a fait produire par l'IA un cours sur la gestion des réclamations clients. En quelques minutes, Julien avait un cours complet, avec des exercices.
+Sandrine me fait passer un exercice. Je coche une réponse. Faux. Julien relit les conditions de vente : ma réponse peut convenir. Celle du corrigé aussi.
 
-Véronique a trouvé ça génial. Sandrine m'a demandé de faire un exercice.
+J’ai demandé si j’avais quand même mon point.
 
-Je devais répondre à un client qui voulait se faire rembourser un achat. J'ai coché une réponse. Faux. Sandrine m'a demandé sur quoi je m'étais basée. Sur les conditions de vente fournies.
-
-Julien les a relues. Ma réponse pouvait convenir. Celle du corrigé aussi.
-
-J'ai demandé si j'avais quand même mon point.
-
-Maxime a proposé de revoir le corrigé. Sandrine voulait savoir pourquoi j'avais choisi cette réponse plutôt que l'autre.
+Sandrine veut savoir pourquoi j’ai choisi cette réponse.
 
 — Ah, faut aussi que je justifie ?
 
-Le but, m'a-t-elle expliqué, c'était de savoir traiter une réclamation, pas de trouver la case que l'ordinateur avait prévu de cocher.
+Le but, c’est de savoir traiter une réclamation, pas de trouver la case que l’ordinateur avait prévu de cocher.
 
-La formation de Maxime, j'avais adoré. Celle de Sandrine commençait à me demander de bosser. J'étais pas venue pour ça.
+La formation de Maxime, j’avais adoré. Celle de Sandrine me demandait de bosser.
 
-Julien a demandé à Sandrine pourquoi elle tenait absolument à conserver les deux heures consacrées à la préparation des exercices.
+Julien demande pourquoi elle tient à ses deux heures de préparation des exercices.
 
-— Parce que c'est là que je bosse.
+— Parce que c’est là que je bosse.
 
 — Et le reste ?
 
-— C'est là que je vous prouve que je bosse.
+— C’est là que je vous prouve que je bosse.
 
 ## On a chronométré des gens qui travaillaient déjà
 
-Véronique a fait comparer trois méthodes sur des modules de difficulté voisine, avec les mêmes exigences pédagogiques. Les temps de préparation, de correction et de contrôle ont été comptés, y compris ceux de Julien.
+Trois essais sur des modules comparables, à exigences pédagogiques identiques. Préparation, corrections et contrôles compris.
 
-Sandrine a accepté de noter ses heures. Pas ses pauses café. Elle n'avait aucune intention de les optimiser.
+Sandrine note ses heures. Pas ses pauses café. Elle n’a aucune intention de les optimiser.
 
-Avec la méthode habituelle, il a fallu douze heures. Avec l'IA utilisée pour presque tout, treize. Julien avait passé une bonne partie du temps gagné par le formateur à relire les contenus produits.
+Méthode habituelle : douze heures. IA utilisée pour presque tout : treize. Julien a passé une bonne partie du temps gagné à relire les contenus.
 
-Véronique lui a demandé s'il était devenu plus exigeant depuis l'arrivée de l'IA.
+— Tu es devenu plus exigeant ?
 
-— Non. Avant, j'avais juste moins de trucs à lire.
+— Non. Avant, j’avais juste moins de trucs à lire.
 
-Pour le troisième essai, Sandrine a réuni les informations utiles dans un document commun. Elle a gardé la main sur les exercices et les évaluations. L'IA lui a proposé des exemples et reformulé des consignes, qu'elle a vérifiés. Julien n'a eu qu'un déroulé à contrôler.
+Troisième essai : un document commun. Sandrine garde la main sur les exercices et les évaluations. L’IA propose des exemples et reformule des consignes qu’elle vérifie. Julien contrôle un seul déroulé.
 
 Huit heures.
 
-J'ai demandé à Sandrine si, avec quatre heures de gagnées, elle pouvait rentrer plus tôt. J'avais déjà sorti mon téléphone pour noter sa méthode.
+Je demande si elle pourra rentrer plus tôt. Elle va reprendre un exercice mal compris et recevoir les stagiaires qui galèrent.
 
-Elle allait reprendre un exercice que plusieurs stagiaires n'avaient pas compris. Et s'il lui restait du temps, recevoir ceux qui galéraient.
-
-J'ai rangé mon téléphone. La meuf était en train de ruiner l'image que j'avais d'elle.
+La meuf est en train de ruiner l’image que j’avais d’elle.
 
 ## Quatre heures gagnées. Julien savait déjà quoi en faire.
 
-À ce stade, Véronique pouvait continuer comme avant, généraliser l'IA en espérant que les équipes apprendraient à mieux s'en servir, ou supprimer les doublons et ne l'utiliser que sur des tâches précises.
+Si le gain se confirme sur vingt-quatre modules : 96 heures par an. À 40 euros de coût horaire, 3 840 euros avant les coûts de l’outil et de sa mise en place. Pas 3 840 euros de plus en banque : les salariés seront payés pareil.
 
-Si le résultat se confirmait sur les vingt-quatre modules, l'équipe récupérerait quatre-vingt-seize heures par an. À quarante euros de coût du travail par heure, l'équivalent de trois mille huit cent quarante euros, avant le coût de l'outil et de sa mise en place. Pas trois mille huit cent quarante euros de plus en banque : les salariés seraient payés pareil. Restait à vérifier les gains et les résultats des stagiaires.
+Maxime propose une formation complémentaire à l’IA. Véronique demande combien d’heures il compte leur reprendre.
 
-Maxime a proposé de consacrer une partie des heures gagnées à une formation complémentaire à l'IA. Véronique lui a demandé combien d'heures il comptait leur reprendre. Il a promis un devis.
+Elle retient la troisième méthode, avec suivi des gains et des résultats des stagiaires. Le temps libéré servira aux exercices et à l’accompagnement.
 
-Elle a retenu la troisième méthode pour les prochaines actualisations, avec les contrôles habituels et un suivi du temps gagné. Les heures libérées serviraient à améliorer les exercices et à accompagner les stagiaires en difficulté. Pas à produire des supports pour le plaisir d'en avoir davantage.
+Julien a déjà listé de nouveaux supports. Véronique lui rappelle qu’ils viennent de payer un consultant pour en faire moins.
 
-Julien avait déjà listé les nouveaux supports à demander aux formateurs. Véronique lui a rappelé qu'ils venaient de payer un consultant pour qu'ils en fassent moins.
+## Sandrine a enfin accepté un projet transversal
 
-## Sandrine a enfin accepté de participer à un projet transversal
+Julien devra obtenir son accord avant de créer une fiche interne. Les documents exigés par les financeurs ou nécessaires au suivi restent obligatoires.
 
-La directrice a chargé Sandrine de revoir les documents avec Julien. Il devrait désormais obtenir son accord avant de créer une fiche interne. Les pièces exigées par les financeurs ou nécessaires au suivi pédagogique restaient obligatoires.
+Quelques jours plus tard, Julien apporte une grille pour vérifier la suppression des documents inutiles.
 
-Avant de partir, j'ai demandé à Sandrine si sa méthode pouvait m'aider à finir cet article plus vite. Elle a proposé de relire mes notes pour voir ce que je pouvais virer.
+Et ceux qu’il a supprimés, lui ?
 
-J'avais passé deux jours à les prendre. J'ai dit que tout était important.
+Il n’a pas encore eu le temps.
 
-Quelques jours plus tard, Julien lui a présenté une nouvelle grille. Il voulait vérifier que chaque formateur avait bien supprimé les documents devenus inutiles.
-
-Sandrine a demandé à voir la liste des documents qu'il avait supprimés, lui.
-
-Il a reconnu qu'il n'avait pas encore eu le temps de s'en occuper.
-
-Elle lui a tendu la grille qu'il venait d'apporter.
+Elle lui tend la grille.
 
 — Tiens, commence par celle-là.

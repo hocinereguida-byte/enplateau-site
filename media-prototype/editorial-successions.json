@@ -48,6 +48,42 @@
       "to": "V1.0",
       "authorization": "Direction 2026-12-18 — preproduction uniquement",
       "source": "https://docs.google.com/document/d/1b80n-A3t-UDHyr_cbqV4etYMrScIlVYUT2rFT5GH7xY/edit"
+    },
+    "numerique-telecom/cmd-naf-16.md": {
+      "previous": {
+        "body": "20f494d87e2b0f6520cf2e7fd6c745d9b77b6e18888dd5f02da008732d293234",
+        "metadata": "750c72c393258db05872810dd8b25a76bacb0799c59896f6b9d45c07eba7a937"
+      },
+      "body": "892c9def493591d6a0c15c48ea07825d4097e6e881723bc647b8962bb73b396b",
+      "metadata": "80c1eeda4689a808d3a8abe2af34d80569eb9a9fbd0b38535b94bb978f4947c2",
+      "from": "V2.1",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1SMC2uBUZjPIa0smL9TS_FE1_z-KGBUVT1yGDj6J2dAA/edit"
+    },
+    "education-formation/cmd-naf-12.md": {
+      "previous": {
+        "body": "27309d8a01e5f6b2e637962ea44a7e89fd7f3847588846c77fb08851f8b4dd46",
+        "metadata": "7309bb474f7d97a3bd423d735bf65386474ee464b559d308ac3124b6382a2f0f"
+      },
+      "body": "d8e2cb4b5ea0aed1c5b6348685bfc4c717d751d6cc2df75f466e432197710fca",
+      "metadata": "0268f04aa8ab72390793b60862a81b9f8527dd2e1e98ae84545066d540c3dccd",
+      "from": "V2.2",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1dOko5cbMyyf7q8YlASO9BMWOsnOaxjgj5K2qWUZqmvA/edit"
+    },
+    "action-publique/cmd-naf-14.md": {
+      "previous": {
+        "body": "a27a643ef93d53962e0f57940e361101ef6b76ca5fb68aa39a09090a4783fc67",
+        "metadata": "e3905771c67143c1608129b32afa451ff7888deb547a38f56567c1b5c97f0c77"
+      },
+      "body": "84cc526a1636d3fbaddf1f0744c5fb7b8235d66cc1929f847d138b0b13090385",
+      "metadata": "4ab28936daa7e921c7f80380c6dca92cdb9ba1b740b38efd4967985d5f7910f5",
+      "from": "V2.1",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1zgBy-CDLfFtD5_HK4oEMY1HOuR0RmVLoGO_Zi1IzFgM/edit"
     }
   }
 }

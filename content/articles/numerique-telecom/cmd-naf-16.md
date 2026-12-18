@@ -1,8 +1,8 @@
 ---
-title: "Une entreprise économise douze postes grâce à l'IA. Son principal client aimerait parler à quelqu'un."
+title: "Une entreprise économise douze postes grâce à l’IA. Son principal client aimerait parler à quelqu’un."
 hero_image: "/images/num-ia-service-client-v3.webp"
 image_alt: "Centre d’appels presque désert, bureau avec téléphone, casque, tasse et veste sur une chaise."
-summary: "Sophie Touclic, directrice des opérations d'un prestataire de relation client, a invité deux cents dirigeants à découvrir les performances de son assistant virtuel. Philippe Narcisso, patron de son principal client, devait témoigner. Il avait aussi une facture de 46 000 euros à faire annuler."
+summary: "Sophie Touclic, directrice des opérations d’un prestataire de relation client, a invité deux cents dirigeants à découvrir les performances de son assistant virtuel. Philippe Narcisso, patron de son principal client, devait témoigner. Il avait aussi une facture de 46 000 euros à faire annuler."
 cycle: "numerique-telecom"
 conversation: "C4"
 contexte: "C4-U1"
@@ -15,153 +15,127 @@ genre_narratif: "chronique"
 statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-10T11:00:00+01:00"
-source_document_url: "https://docs.google.com/document/d/1CPOk-Pb9oSTzCAwEJRACHMOFZhWX6nQctBDHHbOb-sE/edit"
-source_document_version: "V2.1"
+source_document_url: "https://docs.google.com/document/d/1SMC2uBUZjPIa0smL9TS_FE1_z-KGBUVT1yGDj6J2dAA/edit"
+source_document_version: "V1.0"
 autorisation_publication: "preproduction_uniquement"
 source_notice: "Les entreprises, les personnages, les dialogues et les données chiffrées sont fictifs."
-methodology_specific: "Sophie Touclic / Nadia Burnoute, Lola Genzed V2.0 définitive figée le 27 novembre 2026. Source historique https://docs.google.com/document/d/15pWJlH0lKrJkEscSQS-aMVye2h3CiNFW6uL_UyYJ2jo/edit ; PV https://docs.google.com/document/d/1770eZbLu8vVoEN9IEoiVmFV-AAdEOti78uA7aAIBqR0/edit ; passation https://docs.google.com/document/d/1u7R06pJmMbUjwaNTdzIiOsuf7yJNvthC12y_bSsfMFQ/edit. Transformation B ; AR01 / SD17 / D12 internes. Avis littéraire simulé 94/100, conformité commande 5/5, D1 favorable sous réserves, D2 favorable sous hypothèses, singularité favorable sur périmètre comparé. Matrice 144 : 117 C, 13 PC, 0 NC, 5 NV, 9 NA. 8 795 caractères (73 paragraphes complets joints par un saut simple hors retour final), 5 intertitres, 11 répliques, aucune dérogation. 80 % conversations closes sans conseiller, abandons compris ; 90 % objectif ; 12 postes annoncés, pas nécessairement licenciements ; 46 000 euros facture erronée, pas marge. Rentabilité globale non établie, coûts complets et obligations à vérifier. Entreprises non nommées. Visuel historique conservé sous réserve d'inspection visuelle ; description compatible avec la thématique. GO technique utilisateur pour préproduction exclusivement ; aucun bon à publier. Lecture externe et rapport de visa historique non disponibles. Avenant 15 du 30 novembre 2026 : version active V2.1, 4 paragraphe(s) modifié(s), 8209 caractères du corps hors LF ; visas, note 94/100, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1CPOk-Pb9oSTzCAwEJRACHMOFZhWX6nQctBDHHbOb-sE/edit."
+methodology_specific: "Succession courte V1.0 ; historique V2.1 conservé dans Git. Autorisation direction — préproduction uniquement ; contrôles éditoriaux approfondis différés. Annexe E07.6 0b3c4b23. Le document de validation conservé concerne la version historique."
 tag_1: "Numérique et télécoms"
 tag_2: "Intelligence artificielle"
 tag_3: "Service client"
 signature_auteur: "Lola Genzed"
 validation_document_url: "https://docs.google.com/document/d/1770eZbLu8vVoEN9IEoiVmFV-AAdEOti78uA7aAIBqR0/edit"
 updated_date: "2026-11-27"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant non attesté."
+validation_documentaire: "Dérogation direction — préproduction uniquement ; réserves historiques conservées."
 seo:
   image_alt: "Centre d’appels presque désert, bureau avec téléphone, casque, tasse et veste sur une chaise."
 ---
 
-Sophie Touclic m'avait expliqué, quelques jours avant sa conférence, que son entreprise arrivait désormais à traiter 80 % des demandes de ses clients sans intervention humaine.
+Sophie m’annonce 80 % de demandes traitées sans intervention humaine.
 
-Stéphane Areac, son directeur informatique, lui avait préparé un graphique avec une grosse flèche verte. Jules Rapia, le directeur administratif et financier, avait préféré une photo du service client. Il y avait beaucoup de bureaux vides.
+Stéphane Areac, directeur informatique, a préparé une grosse flèche verte. Jules Rapia, directeur financier, préfère une photo des bureaux vides. Douze postes économisés.
 
-Douze postes économisés au service client, m'a-t-il précisé.
+Nadia Burnoute, responsable du service client, suggère de photographier les bureaux encore occupés.
 
-Nadia Burnoute, la responsable du service client, leur a demandé s'ils comptaient montrer des photos des bureaux où il restait du personnel.
+— Attendez au moins qu’ils aient fini de bouffer.
 
-Sophie lui a proposé d'en prendre.
-
-— Attendez au moins qu'ils aient fini de bouffer.
-
-Il était quinze heures.
+Il est quinze heures.
 
 ## Les conseillers regrettaient les gens qui avaient oublié leur mot de passe
 
-Avant l'arrivée de l'assistant virtuel, les conseillers de Nadia alternaient problèmes de connexion et litiges. La machine avait récupéré la plupart des demandes simples.
+L’assistant a récupéré les demandes simples. Dans un dossier anonymisé, un retraité cherche un compte que l’assistant a fermé en lui souhaitant une excellente continuation.
 
-— De temps en temps, on avait quelqu'un qui voulait juste changer son mot de passe. Ça nous faisait du bien.
+Un conseiller lit que son interlocuteur semble contrarié.
 
-Elle m'a montré des dossiers anonymisés. Une dame contestait un prélèvement alors qu'elle était déclarée morte par erreur. Un commerçant payait pour trois boutiques alors qu'il n'en avait qu'une. Un retraité cherchait un compte que l'assistant avait fermé en lui souhaitant une excellente continuation.
+Le client hurle dans son casque.
 
-L'IA joignait un résumé à chaque dossier transféré. Un conseiller venait de lire que son interlocuteur semblait contrarié.
+Les appels durent trois fois plus longtemps. Plusieurs services interviennent parfois. Sans nouvelles, les clients rappellent.
 
-Le client était en train de hurler dans son casque.
+L’assistant demande si leur problème est résolu. Et s’ils répondent non ?
 
-Les appels duraient trois fois plus longtemps. Il fallait parfois deux ou trois services pour régler un problème. Faute de nouvelles, les clients rappelaient.
+— Il leur demande s’ils en sont certains.
 
-Stéphane avait bien prévu de mesurer leur satisfaction. À la fin de l'échange, l'assistant leur demandait si leur demande avait été résolue.
+Lunaire.
 
-Nadia lui a demandé ce qui se passait quand ils répondaient non.
+Les 80 %, ce sont les conversations terminées sans conseiller, même quand les clients abandonnent. Pour compter les problèmes réglés, il faudrait rappeler les clients.
 
-— Il leur demande s'ils en sont certains.
-
-Lunaire. J'ai demandé comment ils comptaient les clients qui avaient abandonné. Les 80 % de Stéphane, c'étaient les conversations terminées sans conseiller. Même si le client avait quitté la discussion de lui-même.
-
-Pour savoir combien de problèmes avaient été réglés, il faudrait rappeler les gens. Jules n'avait pas économisé douze postes pour qu'on se remette à appeler les clients.
+Jules n’a pas économisé douze postes pour qu’on se remette à appeler les clients.
 
 ## Philippe avait un problème de quarante-six mille euros
 
-À quinze jours de la conférence, le prestataire négociait le renouvellement de son principal contrat. Philippe Narcisso, le dirigeant de l'entreprise cliente, avait accepté de témoigner sur scène.
+Le contrat de Philippe doit être renouvelé. Il a reçu une facture pour une prestation jamais commandée.
 
-C'est à cette période que son entreprise a reçu une facture de 46 000 euros pour une prestation qu'elle n'avait jamais commandée.
-
-Philippe avait demandé l'annulation de la facture. L'assistant lui avait proposé de la télécharger. Après six échanges, un conseiller avait reçu trois références contradictoires et la mention « Client potentiellement sensible ».
+Après six échanges, un conseiller reçoit trois références contradictoires et la mention « Client potentiellement sensible ».
 
 — Potentiellement ?
 
-Philippe était surtout vexé de devoir se présenter à chaque fois. Il avait donné son nom à un conseiller en lui précisant qu'il pouvait aller voir sur Internet.
+Au téléphone :
 
-Le conseiller lui avait demandé son numéro de client. Philippe lui a rappelé qu'il était leur plus gros client. Le conseiller lui a redemandé son numéro.
+— Votre numéro de client ?
 
-Il fallait vérifier la facture avec la comptabilité et l'absence de commande avec le service contrats. Aucun interlocuteur n'était chargé de coordonner le dossier.
+— Je suis votre plus gros client.
 
-Sophie a demandé de traiter le dossier en priorité. Nadia en avait déjà plusieurs. Ses conseillers ne savaient plus dans quel ordre traiter les urgences.
+— Votre numéro de client ?
 
-— Ben, celui de Philippe, d'abord.
+La comptabilité et le service contrats doivent vérifier le dossier. Personne ne coordonne.
 
-Nadia est retournée dans son service avec un nouveau classement des mêmes dossiers.
+Sophie veut le traiter en priorité. Nadia a déjà plusieurs urgences.
 
-## Sophie avait invité Philippe à venir parler de son expérience client
+— Ben, celui de Philippe, d’abord.
 
-Le jour de la conférence, Philippe était au premier rang. Sophie a présenté les douze postes économisés. Derrière elle, les 80 % occupaient presque tout l'écran.
+Nadia repart avec un nouveau classement des mêmes dossiers.
 
-Elle a assuré à la salle que son assistant ne laissait aucun client sans réponse.
+## Philippe était venu témoigner
 
-Philippe a levé la main.
+À la conférence, les 80 % occupent presque tout l’écran. Sophie assure que l’assistant ne laisse aucun client sans réponse.
 
-— Ça, c'est vrai. J'en ai eu quatorze. Y en a pas une qui répond à ma question.
+— Ça, c’est vrai, dit Philippe. J’en ai eu quatorze. Y en a pas une qui répond à ma question.
 
-Sophie l'a remercié pour son retour d'expérience. Elle lui a proposé de régler ça autour d'un café après la conférence.
+Sophie propose un café. Philippe compte profiter des deux cents dirigeants.
 
-Philippe lui a rappelé qu'elle l'avait invité à témoigner devant deux cents dirigeants. Il comptait bien profiter des deux cents.
+J’étais venue prendre trois notes et me casser avant le déjeuner. Je désactive le mode économie d’énergie de mon téléphone.
 
-J'étais venue prendre trois notes et me casser avant le déjeuner. J'ai désactivé le mode économie d'énergie de mon téléphone.
+Je propose de régler ça en direct. En vrai, j’espère surtout que ça ne marche pas.
 
-J'ai demandé à Sophie si elle ne préférait pas régler ça en direct. En vrai, j'espérais surtout que ça ne marche pas.
-
-Stéphane a lancé la démonstration. Comment annuler une facture erronée ? Après un message très chaleureux, l'assistant l'a renvoyé vers les questions fréquentes.
-
-Philippe s'est penché vers son micro.
+Comment annuler une facture erronée ? Après un message chaleureux, l’assistant renvoie vers les questions fréquentes.
 
 — Voilà. Ça fait onze jours.
 
-Les gens ont rigolé. Sophie aussi, avec un peu de retard. Elle a demandé à Stéphane de passer à la diapositive suivante. C'était celle où figuraient les avantages de l'outil en matière de fidélisation.
-
-J'ai envoyé un message à ma collègue Emma Santhune, à la rédaction, pour lui dire que j'avais probablement de quoi faire un très bon article. Philippe avait l'air furieux. J'étais ravie.
+Les gens rigolent. Sophie aussi, avec un peu de retard. Diapositive suivante : les avantages en matière de fidélisation.
 
 ## Il restait encore des demandes faciles à supprimer
 
-Le lendemain, le prestataire informatique a proposé une mise à jour qui permettrait, selon lui, de porter le taux d'automatisation à 90 %.
-
-Nadia lui a demandé quels seraient les dix pour cent de dossiers confiés à ses équipes.
-
-Les plus complexes, bien sûr.
+Une mise à jour porterait l’automatisation à 90 %. Quels dossiers resteraient aux équipes de Nadia ? Les plus complexes, bien sûr.
 
 — Ah super. On va enlever les derniers trucs faciles aux trois personnes qui ont pas encore démissionné.
 
-Jules avait construit son budget sur les économies promises. Pas question de retrouver les effectifs d'avant. Nadia lui a demandé combien leur coûtait le traitement de la facture de Philippe, tous services confondus.
+Jules refuse de retrouver les effectifs d’avant. Les heures des services qui se renvoient la facture ne figurent pas dans son bilan.
 
-Nadia avait apporté deux classeurs. Jules y a découvert des mails entre deux services qui s'étaient renvoyé le dossier pendant trois jours. Aucun ne pouvait annuler seul la facture. Leurs heures ne figuraient pas dans son bilan des économies du service client.
+Trois options : automatiser davantage et concentrer les dossiers difficiles ; revenir à l’ancienne organisation, plus coûteuse en personnel ; garder l’IA pour les cas simples et revoir les transferts.
 
-Sophie a demandé à Jules et Nadia de comparer trois possibilités.
+Les reprises absorberaient une bonne partie des économies. Il faut comparer le coût de la réorganisation au risque de perdre la marge du contrat de Philippe.
 
-Automatiser davantage réduirait le nombre de demandes humaines mais concentrerait les dossiers les plus lourds sur les conseillers. Revenir à l'ancienne organisation permettrait de mieux répartir les appels, mais augmenterait les coûts de personnel.
+Nadia propose un interlocuteur par dossier complexe, avec les pièces utiles et les moyens de solliciter les autres services jusqu’à résolution. Transférer plus tôt les clients en difficulté.
 
-Restait à garder l'assistant pour les cas simples et à revoir les transferts. Selon les premières estimations de Jules, les reprises absorbaient une bonne partie des économies. Il fallait comparer le coût de cette réorganisation au risque de perdre la marge sur le contrat de Philippe. Le bilan restait à établir.
+Sophie valide et ajustera les effectifs à la charge réelle, rappels et reprises compris. Elle veut compter les problèmes réglés, pas les conversations terminées.
 
-Nadia a proposé une équipe spécialisée : un interlocuteur par dossier complexe, habilité à solliciter directement les autres services jusqu'à la résolution. Dès le transfert, il disposerait des pièces utiles. Les clients en difficulté seraient orientés plus tôt vers les conseillers.
-
-Sophie a retenu cette solution. Elle ajusterait les effectifs à la charge réelle, reprises et rappels compris. Elle voulait compter les problèmes réglés, pas les conversations terminées.
-
-Stéphane l'a prévenue que sa grosse flèche risquait de changer de sens. Il lui a demandé s'il pouvait au moins garder le vert.
-
-— Tant pis.
+Stéphane demande s’il pourra garder sa flèche verte.
 
 ## Ils avaient réussi à me gâcher mon article
 
-Deux mois plus tard, les conseillers recevaient plus tôt les dossiers sensibles, avec davantage de pièces utiles. Les dossiers avançaient mieux. Le taux d'automatisation avait légèrement baissé. Je suis retournée voir Nadia.
+Deux mois plus tard, les dossiers avancent mieux. L’automatisation baisse. Le bilan financier reste à établir. Sophie suit les délais, les dossiers rouverts et les coûts de tous les services.
 
-Jules n'avait pas encore le bilan financier complet. Sophie suivait désormais les délais de résolution, les dossiers rouverts et les coûts de tous les services concernés.
-
-J'ai demandé à Nadia où ils en étaient avec Philippe.
+— Et Philippe ?
 
 — Il a renouvelé son contrat.
 
 — Ah merde.
 
-Elle m'a regardée. J'ai prétendu avoir mal compris.
+Nadia me regarde. Je prétends avoir mal compris.
 
-Sa facture avait été régularisée. Sophie avait même pu lui donner le nom de la personne à contacter en cas de nouveau litige.
+La facture est régularisée. Philippe a un interlocuteur en cas de litige.
 
-J'ai appelé Philippe pour lui demander comment ça se passait avec son prestataire. Il m'a répondu qu'il était satisfait.
+Je l’appelle. Il me dit qu’il est satisfait.
 
-Je lui ai demandé s'il en était bien certain.
+Je lui demande s’il en est bien certain.

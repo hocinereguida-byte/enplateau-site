@@ -61,10 +61,10 @@ export const finalManuscripts = [
   },
   {
     "id": "action-publique/cmd-naf-14",
-    "version": "V2.1",
-    "source": "1iGKTju5Ed3ilUIs4Ryjegl7tGgx69DvSAxoUxoqTAWQ",
+    "version": "V1.0",
+    "source": "1zgBy-CDLfFtD5_HK4oEMY1HOuR0RmVLoGO_Zi1IzFgM",
     "date": "2026-11-28",
-    "fingerprint": "25d77c8f",
+    "fingerprint": "62caa9d7",
     "status": "integrated"
   },
   {
@@ -141,18 +141,18 @@ export const finalManuscripts = [
   },
   {
     "id": "numerique-telecom/cmd-naf-16",
-    "version": "V2.1",
-    "source": "1CPOk-Pb9oSTzCAwEJRACHMOFZhWX6nQctBDHHbOb-sE",
+    "version": "V1.0",
+    "source": "1SMC2uBUZjPIa0smL9TS_FE1_z-KGBUVT1yGDj6J2dAA",
     "date": "2026-11-27",
-    "fingerprint": "4af4de3d",
+    "fingerprint": "519d103e",
     "status": "integrated"
   },
   {
     "id": "education-formation/cmd-naf-12",
-    "version": "V2.2",
-    "source": "10zwyzZJngRCYAaaPK_FBV_nTeA86JAVKRuQvXpsnwJY",
+    "version": "V1.0",
+    "source": "1dOko5cbMyyf7q8YlASO9BMWOsnOaxjgj5K2qWUZqmvA",
     "date": "2026-11-27",
-    "fingerprint": "e3093074",
+    "fingerprint": "f92c1f2f",
     "status": "integrated"
   },
   {
