@@ -13,22 +13,23 @@ const groupedCycles=cycleFamilies.map(f=>({label:publicFamilyLabel(f.id),technic
   <details class="press-dropdown"><summary>Découvrir <span aria-hidden="true">⌄</span></summary>
    <div class="press-dropdown-content v9-desktop-panel">
     <a href="/media/" aria-current={active==='accueil'?'page':undefined}><span class="press-editorial-cycle-name">À la une</span></a>
-    <a href="/media/punchlines/"><span class="press-editorial-cycle-name">Les pensées</span><small class="press-editorial-cycle-scope">Pensées signées</small></a>
+    <a href="/media/scenes/#sur-le-terrain"><span class="press-editorial-cycle-name">Reportages</span></a>
+    <a href="/media/scenes/#petit-entretien"><span class="press-editorial-cycle-name">Interviews</span></a>
+    <a href="/media/scenes/#grand-entretien-approfondi"><span class="press-editorial-cycle-name">Décryptages</span></a>
+    <a href="/media/scenes/#benchmark"><span class="press-editorial-cycle-name">Benchmarks</span></a>
+    <a href="/media/scenes/#perspective"><span class="press-editorial-cycle-name">Perspectives</span></a>
+    <a href="/media/regards-croises/"><span class="press-editorial-cycle-name">Le fond du problème</span></a>
+    <a href="/media/punchlines/"><span class="press-editorial-cycle-name">Les pensées</span></a>
     <a href="/media/punchlines/#recueils-title"><span class="press-editorial-cycle-name">Les recueils</span></a>
-    <strong class="v9-nav-group">Les histoires</strong>
-    <a href="/media/scenes/#sur-le-terrain"><span class="press-editorial-cycle-name">Reportages</span><small class="press-editorial-cycle-scope">Reportages fictifs et satiriques</small></a><a href="/media/scenes/#petit-entretien"><span class="press-editorial-cycle-name">Interviews</span><small class="press-editorial-cycle-scope">Entretiens fictifs avec des décideurs</small></a>
-    <a href="/media/scenes/#grand-entretien-approfondi"><span class="press-editorial-cycle-name">Décryptages</span><small class="press-editorial-cycle-scope">Grands entretiens fictifs d’expertise</small></a>
-    <a href="/media/scenes/#benchmark"><span class="press-editorial-cycle-name">Benchmarks</span><small class="press-editorial-cycle-scope">Comparaisons de pratiques et de modèles</small></a><a href="/media/scenes/#perspective"><span class="press-editorial-cycle-name">Perspectives</span><small class="press-editorial-cycle-scope">Évolutions possibles et incertitudes</small></a>
-    <a href="/media/regards-croises/"><span class="press-editorial-cycle-name">Le fond du problème</span><small class="press-editorial-cycle-scope">Regards croisés · Analyses journalistiques</small></a>
     <a class="press-dropdown-more" href="/media/publications/">Toutes les publications</a>
    </div>
   </details>
   <details class="press-dropdown"><summary>Explorer <span aria-hidden="true">⌄</span></summary>
    <div class="press-dropdown-content press-cycle-dropdown v9-desktop-panel">
-    <a href="/media/conversations/"><span class="press-editorial-cycle-name">Les sujets qui fâchent</span></a>
+    <a href="/media/conversations/"><span class="press-editorial-cycle-name">Les sujets qui fâchent</span><small class="press-editorial-cycle-scope">Conversations nouvelles, en cours et terminées</small></a>
     <strong class="v9-nav-group">Là où ça se joue — Six univers, vingt secteurs</strong>
-    <div class="press-cycle-groups">{groupedCycles.map(f=><details class="press-cycle-family"><summary><span class="press-family-title">{f.label}<small class="press-family-technical">{f.technical}</small></span><span aria-hidden="true">›</span></summary><div>{f.items.map(item=><a href={`/media/cycles/${item.code}/`}><span class="press-editorial-cycle-name">{publicCycleLabel(item.code)}</span><small class="press-editorial-cycle-scope">{publicCycleTechnicalLabel(item.code)}</small><small class="press-editorial-cycle-scope">{publicCycleScope(item.code)}</small></a>)}</div></details>)}</div><a class="press-dropdown-more" href="/media/cycles/">Explorer les vingt rubriques</a>
-    <strong class="v9-nav-group">Les angles morts — Huit perspectives</strong>
+    <div class="press-cycle-groups">{groupedCycles.map(f=><details class="press-cycle-family"><summary><span class="press-family-title">{f.label}<small class="press-family-technical">{f.technical}</small></span><span aria-hidden="true">›</span></summary><div>{f.items.map(item=><a href={`/media/cycles/${item.code}/`}><span class="press-editorial-cycle-name">{publicCycleLabel(item.code)}</span><small class="press-editorial-cycle-scope">{publicCycleTechnicalLabel(item.code)}</small><small class="press-editorial-cycle-scope">{publicCycleScope(item.code)}</small></a>)}</div></details>)}</div><a class="press-dropdown-more" href="/media/cycles/">Explorer les vingt secteurs</a>
+    <strong class="v9-nav-group">Les angles morts — Huit angles de lecture</strong>
     <div class="v9-perspectives">{Object.entries(publicPerspectives).map(([code,entry])=><a class="press-perspective-link" href={`/media/lectures/${code}/`}><span class="press-editorial-cycle-name">{entry.label}</span><small class="press-editorial-cycle-scope">{readings[code]}</small></a>)}<a class="press-dropdown-more" href="/media/lectures/">Tous les angles morts</a></div>
    </div>
   </details>

@@ -9,11 +9,26 @@ for(const p of ['', 'publications/', 'punchlines/', 'conversations/', 'lectures/
  const menu=html.match(/<dialog\b[^>]*id="ux82-menu"[^>]*>([\s\S]*?)<\/dialog>/)?.[1];
  assert(menu,'Panneau de navigation absent : '+p);
  const panels=[...menu.matchAll(/data-ux82-panel="([^"]+)"/g)].map(m=>m[1]);
- assert.equal(new Set(panels).size,11,'Panneaux manquants ou dupliqués');
- for(const name of ['main','formats','sectors','angles','authors'])assert(panels.includes(name),'Panneau absent : '+name);
+ assert.equal(panels.length,10,'Nombre de panneaux inattendu');
+ assert.equal(new Set(panels).size,10,'Panneaux manquants ou dupliqués');
+ for(const name of ['main','sectors','angles','authors'])assert(panels.includes(name),'Panneau absent : '+name);
  for(const m of menu.matchAll(/data-ux82-go="([^"]+)"/g))assert(panels.includes(m[1]),'Destination interne inconnue : '+m[1]);
  assert.equal([...menu.matchAll(/class="ux82-row ux82-author-row"/g)].length,6);
  assert(!/<img\b/i.test(menu),'Photographie dans le menu');
+ const main=menu.match(/<nav\b[^>]*data-ux82-panel="main"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+ assert(main,'Menu principal absent');
+ const directLinks=[["/media/scenes/#sur-le-terrain","Reportages"],["/media/scenes/#petit-entretien","Interviews"],["/media/scenes/#grand-entretien-approfondi","Décryptages"],["/media/scenes/#benchmark","Benchmarks"],["/media/scenes/#perspective","Perspectives"],["/media/regards-croises/","Le fond du problème"],["/media/punchlines/","Les pensées"],["/media/punchlines/#recueils-title","Les recueils"]];
+ for(const [url,label] of directLinks){
+  assert(main.includes('href="'+url+'">'+label+'</a>'),'Accès direct mobile absent : '+label);
+  assert(html.includes('href="'+url+'"><span class="press-editorial-cycle-name">'+label+'</span>'),'Accès direct ordinateur absent : '+label);
+  const [route,anchor]=url.split('#');
+  if(anchor)assert(fs.readFileSync('dist'+route+'index.html','utf8').includes('id="'+anchor+'"'),'Ancre absente : '+url);
+ }
+ assert(main.includes('href="/media/publications/"'),'Toutes les publications absentes');
+ assert(!/\b0[123]\s*[—–-]/.test(main),'Numérotation décorative');
+ assert(!/class="[^"]*ux82-(?:tile|monograms|initials)\b/.test(menu),'Tuiles ou monogrammes présents');
+ assert(main.includes('Conversations nouvelles, en cours et terminées'),'États éditoriaux invisibles');
+ assert(main.includes('Huit angles de lecture'),'Confusion entre angles et format Perspectives');
  for(const m of menu.matchAll(/href="(\/media\/[^"]*)"/g)){
   const route=m[1].split(/[?#]/)[0];
   assert(fs.existsSync('dist'+route+'index.html'),'Lien mobile rompu : '+route);
@@ -32,4 +47,4 @@ assert.equal(items.filter(x=>x.startsWith('punchline|')).length,corpus.length,'C
 assert.equal(items.filter(x=>x.startsWith('recueil|')).length,new Set(corpus.map(x=>x.articleId)).size,'Recueils incomplets');
 assert.equal(items.filter(x=>x.startsWith('auteur|')).length,6);
 assert(!read('conversations/').includes('id="conversation-search"'),'Filtre sectoriel historique altéré');
-console.log('V8.2 : menu mobile, routes, cinq catégories de recherche et garde-fous vérifiés.');
+console.log('Menu compact : cinq formats directs sur mobile et ordinateur, ancres, routes, recherche et garde-fous vérifiés.');
