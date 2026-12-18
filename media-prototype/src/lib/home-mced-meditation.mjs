@@ -1,0 +1,22 @@
+import {config} from './home-mced-config.mjs';
+import {rotationPlan,exposure} from './home-mced-rotation.mjs';
+const canonical=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+// Inputs must be independently admitted. Thought and collection identities are separate from articles.
+export function planMeditation({date,thoughts=[],collections=[],previous,history=[],collectionLimit=config.collectionLimit,includeMeditationThought=false}){
+ if(!Number.isInteger(collectionLimit)||collectionLimit<0)throw Error('Invalid collection limit');
+ const items=[...thoughts.map(t=>({...t,kind:'thought'})),...collections.map(t=>({...t,kind:'collection'}))];
+ const map=new Map();for(const t of items){if(typeof t.id!=='string'||!t.id.trim())throw Error('Invalid identity');const key=`${t.kind}:${t.id}`;if(map.has(key))throw Error('Duplicate identity');map.set(key,{...t,key});}
+ const rotation=rotationPlan(date,previous,[...map.keys()]);
+ const counts=exposure(history,date,'key',config.historyDays.key);const used=new Set(),texts=new Set(),near=new Set();
+ const sections={};const warnings=[];
+ for(const [section,kind,limit] of [['headlineThought','thought',1],...(includeMeditationThought?[['meditationThought','thought',1]]:[]),['meditation','collection',collectionLimit]]){
+  const old=rotation[section];const chosen=[];
+  const accept=t=>{if(!t||t.kind!==kind||used.has(t.key))return false;const text=kind==='thought'?canonical(t.text??''):'';if(kind==='thought'&&(!text||texts.has(text)||(t.nearKey&&near.has(t.nearKey))))return false;used.add(t.key);if(text)texts.add(text);if(t.nearKey&&kind==='thought')near.add(t.nearKey);chosen.push(t.key);return true;};
+  if(old.keep)for(const key of old.articleIds){if(chosen.length<limit)accept(map.get(key));}
+  const ranked=[...map.values()].filter(t=>t.kind===kind).sort((a,b)=>(counts.get(a.key)??0)-(counts.get(b.key)??0)||a.key.localeCompare(b.key));
+  for(const t of ranked){if(chosen.length>=limit)break;accept(t);}
+  const retained=old.keep&&JSON.stringify(chosen)===JSON.stringify(old.articleIds);
+  sections[section]={articleIds:chosen,since:retained?old.since:date};if(chosen.length<limit)warnings.push(`Stock insuffisant: ${section}`);
+ }
+ return {sections,items:[...used].map(k=>map.get(k)),warnings};
+}
