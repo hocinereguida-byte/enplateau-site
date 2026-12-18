@@ -66,6 +66,15 @@ if(process.argv.includes('--snapshot')){
   if(Object.hasOwn(entries,a.path))errors.push('Admission en collision avec un verrou historique : '+a.path);
   else entries[a.path]={body:a.bodySha256,metadata:a.metadataSha256};
  }
+ const successions=JSON.parse(fs.readFileSync(path.join(root,'media-prototype/editorial-successions.json'),'utf8'));
+ if(successions.schema!==1||!successions.articles||Array.isArray(successions.articles))throw Error('Registre de successions invalide');
+ for(const [name,s] of Object.entries(successions.articles)){
+  const prior=entries[name];
+  if(!prior||prior.body!==s.previous?.body||prior.metadata!==s.previous?.metadata||!s.from||!s.to||s.from===s.to||s.authorization!=='Direction 2026-12-18 — preproduction uniquement'||!/^https:\/\/docs\.google\.com\/document\/d\//.test(s.source)||!['body','metadata'].every(k=>/^[a-f0-9]{64}$/.test(s[k]))) {errors.push('Succession non autorisée ou incohérente : '+name);continue;}
+  const current=parse(fs.readFileSync(path.join(dir,name),'utf8').replace(/\r\n/g,'\n').match(/^---\n([\s\S]*?)\n---\n/)[1]);
+  if(current.source_document_version!==s.to||current.source_document_url!==s.source||current.autorisation_publication!=='preproduction_uniquement'){errors.push('Métadonnées de succession divergentes : '+name);continue;}
+  entries[name]={body:s.body,metadata:s.metadata};
+ }
  for(const name of new Set([...Object.keys(entries),...Object.keys(actual)])){
   if(!entries[name]||!actual[name])errors.push('Article ajouté, supprimé ou renommé : '+name);
   else for(const key of ['body','metadata'])if(actual[name][key]!==entries[name][key])errors.push((key==='body'?'Corps figé':'Métadonnées figées')+' modifié : '+name);
