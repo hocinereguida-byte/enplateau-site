@@ -5,18 +5,18 @@ export const finalManuscripts = [
   ...allEditorialAdmissions.map(a=>({id:a.path.slice(0,-3),version:a.version,source:a.driveId,date:a.date,fingerprint:a.homeFingerprint,status:'integrated'})),
   {
     "id": "sante/cmd-naf-10",
-    "version": "V2.0",
-    "source": "1UCAEnvl4hTOeKlw42nS8LSyGU42hPdBhuTvlA1SpCnk",
+    "version": "V1.0",
+    "source": "1b80n-A3t-UDHyr_cbqV4etYMrScIlVYUT2rFT5GH7xY",
     "date": "2026-11-30",
-    "fingerprint": "c641b002",
+    "fingerprint": "740d812d",
     "status": "integrated"
   },
   {
     "id": "ess/cmd-naf-08-ess-c2-u1-blanchisserie",
-    "version": "V2.0",
-    "source": "1ENQxUs4Ekox9mhJre_Y2IXeYIoeF31NbQav3jkAH4Ns",
+    "version": "V1.0",
+    "source": "1SSdmrrnkq4CBgbeVVbAqaBxgLa7TG16_leICkYlcUo4",
     "date": "2026-11-29",
-    "fingerprint": "ba11e373",
+    "fingerprint": "5d04c83a",
     "status": "integrated"
   },
   {
@@ -157,10 +157,10 @@ export const finalManuscripts = [
   },
   {
     "id": "commerce/com-c3-u2-fin-01-chronique",
-    "version": "V2.0",
-    "source": "1LLRhaXRMJkNlqslr4V-2tsWevWA4zyyukufG7izuyek",
+    "version": "V1.0",
+    "source": "1PkHqV95eIWpQVOiOwSuONFuxaTil0O_JLa5bgXhDfEs",
     "date": "2026-11-27",
-    "fingerprint": "06177025",
+    "fingerprint": "6324f6c4",
     "status": "integrated"
   },
   {

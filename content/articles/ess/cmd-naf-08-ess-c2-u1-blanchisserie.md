@@ -1,6 +1,6 @@
 ---
-title: "Une association veut fermer sa blanchisserie pour perdre moins d'argent. Elle risque d'en perdre davantage."
-summary: "La blanchisserie d'une association d'insertion perd 60 000 euros par an. Son trésorier propose de la fermer. Oscar Sansfroid a voulu vérifier combien coûterait une association débarrassée de ses problèmes."
+title: "Une association veut fermer sa blanchisserie pour perdre moins d’argent. Elle risque d’en perdre davantage."
+summary: "La blanchisserie d’une association d’insertion perd 60 000 euros par an. Son trésorier propose de la fermer. Oscar Sansfroid a voulu vérifier combien coûterait une association débarrassée de ses problèmes."
 cycle: "ess"
 conversation: "C2"
 contexte: "C2-U1"
@@ -14,11 +14,11 @@ statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-09T16:30:00+01:00"
 mise_en_avant: "standard"
-source_document_url: "https://docs.google.com/document/d/1ENQxUs4Ekox9mhJre_Y2IXeYIoeF31NbQav3jkAH4Ns/edit"
-source_document_version: "V2.0"
+source_document_url: "https://docs.google.com/document/d/1SSdmrrnkq4CBgbeVVbAqaBxgLa7TG16_leICkYlcUo4/edit"
+source_document_version: "V1.0"
 autorisation_publication: "preproduction_uniquement"
-source_notice: "Fiction satirique. L'association, les personnages, les propos, les situations et les chiffres sont fictifs."
-methodology_specific: "Blanchisserie d'insertion / Oscar Sansfroid V2.0 définitive B7. Passation https://docs.google.com/document/d/1KPH_WGMDtP2nycjOe1ruHgRzdfJ2fbLglfOPSblN6XE/edit ; PV https://docs.google.com/document/d/1uTtnUkd6X8o1198FQxp6SFzM3bosimvrieCjbFFpK-w/edit. 8873 caractères, 94 paragraphes, 20 répliques, 5 intertitres ; visa littéraire interne 95/100, comité simulé ; 114 C, 21 PC, 0 NC, 3 NV, 6 NA. SD01/D06. D1 sous réserves : barème EI 13 785 euros corroboré, date d'effet non confirmée indépendamment ; 248 130 euros annualisés pour 18 ETP et non encaissement réel 2026. D2 sous hypothèses fictives : recettes 1,08 M€, charges 1,14 M€, déficit 60 k€ ; fermeture détériore résultat global de 80 k€ après transition hors frais de sortie ; recentrage vise déficit 15 k€, amélioration 45 k€, seuil recettes récupérées 45 k€. Aucun résultat réalisé présumé. Singularité ciblée, rotation et tests externes incomplets. Réserves et dérogation de longueur acceptées. Dialogues implicites attribués d'après contexte, rôles anonymes sans patronymes inventés. Date, tags, route et mise en avant historiques conservés. Préproduction uniquement ; aucun bon à publier."
+source_notice: "L’association, les personnages, les propos, les situations et les chiffres sont fictifs."
+methodology_specific: "Succession courte V1.0 ; historique V2.0 conservé dans Git. Autorisation direction — préproduction uniquement ; contrôles éditoriaux approfondis différés. Annexe E07.6 08b69f08. Le document de validation conservé concerne la version historique."
 tag_1: "Économie sociale et solidaire"
 tag_2: "Entreprise d'insertion"
 tag_3: "Blanchisserie"
@@ -28,182 +28,128 @@ signature_auteur: "Oscar Sansfroid"
 updated_date: "2026-11-29"
 validation_document_url: "https://docs.google.com/document/d/1uTtnUkd6X8o1198FQxp6SFzM3bosimvrieCjbFFpK-w/edit"
 angle: "Maintenir le service ou recentrer l'organisation"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant non attesté."
+validation_documentaire: "Dérogation direction — préproduction uniquement ; réserves historiques conservées."
 ---
 
 ## La formation aura lieu après les draps
 
-Myriam Rattrape, responsable de l'insertion, avait réservé une salle pour préparer quatre salariés à des entretiens d'embauche. Quand elle est allée les chercher, Cédric Plidrap, responsable de la blanchisserie, lui a demandé de revenir plus tard.
+Myriam Rattrape, chargée de l’insertion, veut préparer quatre salariés à des entretiens. Cédric Plidrap, chef de la blanchisserie, la fait attendre. Un hôtel attend ses draps.
 
-Un hôtel attendait ses draps jeudi matin.
+— Tu m’avais déjà demandé de décaler la semaine dernière.
 
-— Tu m'avais déjà demandé de décaler la semaine dernière, Cédric.
+— Je sais. C’était le même hôtel.
 
-— Je sais. C'était le même hôtel.
+52 postes d’insertion : blanchisserie, recyclerie, conditionnement. L’idée : apprendre en bossant pour retrouver du boulot.
 
-Elle a repris son planning.
+Pour la partie boulot, les hôtels ont fait preuve d’une belle solidarité.
 
-Cette entreprise d'insertion proposait cinquante-deux postes dans trois activités : blanchisserie industrielle, recyclerie et conditionnement. L'idée était d'aider des gens à retrouver du boulot en leur apprenant des choses pendant qu'ils bossaient.
+— Vous avez essayé le vendredi ?
 
-Pour la partie boulot, les hôtels du coin avaient fait preuve d'une belle solidarité.
+Elle me montre le vendredi. Il y a déjà des gens qui devaient venir le mardi.
 
-Cédric recevait davantage de commandes, avec plus d'heures supplémentaires et de livraisons urgentes.
+J’ai cessé de l’aider.
 
-Myriam, elle, trouvait de plus en plus de solutions pour déplacer ses rendez-vous.
-
-L'association devenait excellente pour donner du travail à des gens qu'elle avait de moins en moins le temps d'aider à en trouver ailleurs.
-
-— Vous avez essayé le vendredi ? je lui ai demandé.
-
-Elle m'a montré le vendredi.
-
-Il y avait déjà des gens qui devaient venir le mardi.
-
-J'ai cessé de l'aider.
-
-Pascal Coupecourt, le trésorier, avait examiné les comptes. Malgré les commandes, la blanchisserie perdait soixante mille euros par an.
-
-Il avait proposé de fermer.
-
-J'ai trouvé la proposition assez économique. Elle ne nécessitait même plus de commander de lessive.
+Pascal Coupecourt, le trésorier, propose de fermer.
 
 ## Il reste les factures
 
-Élodie Ventile, la comptable, avait étalé les comptes des trois activités. Je me suis installé à côté de Pascal. Nous étions deux à vouloir économiser de l'argent. Lui connaissait les comptes.
+Élodie Ventile, comptable, sort les chiffres. Pascal et moi voulons économiser. Lui connaît les comptes.
 
-La blanchisserie faisait 780 000 euros de chiffre d'affaires. Dans le budget étudié, elle recevait aussi 248 130 euros d'aides aux postes occupés et 51 870 euros d'autres produits.
+780 000 euros de ventes, 248 130 d’aides aux postes, 51 870 d’autres produits : 1,08 million de recettes. 1,14 million de charges.
 
-Au total, un million quatre-vingt mille euros de recettes. En face, un million cent quarante mille euros de charges.
-
-J'ai emprunté un crayon à Élodie et barré la colonne de la blanchisserie.
+J’emprunte un crayon et barre la colonne.
 
 — Voilà. Soixante mille euros de déficit en moins.
 
-Elle m'a demandé de lui rendre son crayon.
+Élodie me demande de lui rendre son crayon.
 
-Sur les charges de la blanchisserie, 140 000 euros correspondaient à des frais communs : bureaux, administration, logiciel. Des dépenses qu'il faudrait continuer à payer même sans laver de linge.
-
-Élodie m'a montré le bureau voisin. Une salariée y préparait les factures de la blanchisserie et de la recyclerie.
+140 000 euros de frais communs subsisteraient : bureaux, administration, logiciel. Elle désigne une salariée qui facture aussi pour la recyclerie.
 
 — Et son salaire, vous le supprimez aussi ?
 
-J'ai regardé la salariée. Elle m'a dit bonjour.
+La salariée me dit bonjour.
 
 — Non, non. Continuez.
 
-Selon Élodie, après la période de fermeture, un million d'euros de dépenses pourraient disparaître. Mais en perdant toutes les recettes et sans redéployer de poste, l'association aggraverait son résultat annuel de quatre-vingt mille euros.
+Après fermeture, un million de charges disparaîtrait. Sans recettes ni redéploiement, le résultat annuel empirerait de 80 000 euros.
 
-Élodie avait réparti les 140 000 euros restants sur les deux autres activités.
+J’ai réussi à fermer la blanchisserie. Élodie n’a pas réussi à fermer les factures.
 
-J'avais réussi à fermer la blanchisserie. Elle n'avait pas réussi à fermer les factures.
+Il faudrait économiser 80 000 euros de frais communs pour ne pas aggraver le déficit, hors coûts de fermeture encore inconnus.
 
-Pascal lui a demandé quelles dépenses communes on pouvait économiser. Il faudrait en supprimer au moins quatre-vingt mille euros par an pour ne pas aggraver les comptes. Et les frais de fermeture n'étaient pas encore chiffrés.
-
-Pascal a demandé une nouvelle étude. Il tenait à fermer des dépenses, pas nécessairement des portes.
+Pascal tient à fermer des dépenses, pas nécessairement des portes.
 
 ## Vingt-deux personnes à déplacer
 
-Vingt-deux personnes travaillaient en insertion à la blanchisserie, soit dix-huit équivalents temps plein occupés en moyenne sur l'année.
+22 salariés en insertion, soit 18 équivalents temps plein en moyenne.
 
-Pascal a demandé aux autres ateliers combien de personnes ils pouvaient accueillir. À la recyclerie, on lui a répondu qu'on pouvait faire de la place.
+La recyclerie peut leur faire de la place.
 
 — Et leur donner du travail ?
 
 — Ah.
 
-Il a regardé ce qu'il avait à réparer.
+Au conditionnement, on demande à Pascal s’il a trouvé des clients.
 
-Le responsable du conditionnement a demandé à Pascal s'il avait trouvé de nouveaux clients. Pascal lui a répondu qu'il avait trouvé vingt-deux salariés.
+— J’ai trouvé vingt-deux salariés.
 
 — Il me manque les clients.
 
-Même avec du travail, le redéploiement des postes conventionnés devait être examiné avec les services de l'État. Les aides ne changeaient pas d'atelier sur un coup de fil.
+Le transfert des postes conventionnés reste à examiner avec l’État. Les aides ne changent pas d’atelier sur un coup de fil.
 
-Sylvie Tientbon, présidente bénévole, avait une autre inquiétude. Dans leur territoire, des financeurs encourageaient les rapprochements entre structures. Elle venait enfin d'obtenir une place à la table des négociations.
+Sylvie Tientbon, présidente bénévole, craint de peser moins dans les négociations de rapprochement.
 
-— Si on ferme la blanchisserie, on risque de perdre une partie de notre poids dans les négociations, a-t-elle expliqué.
+— On est trop déficitaires pour rester grands, mais trop petits pour se permettre de rétrécir ? demande Pascal.
 
-Pascal a essayé de résumer.
+C’est plus compliqué, lui dit Sylvie.
 
-— On est trop déficitaires pour rester grands, mais trop petits pour se permettre de rétrécir ?
+Il demande dans quel sens.
 
-Sylvie lui a dit que c'était plus compliqué.
+## La commande qu’on ne reprendra pas
 
-Il a demandé dans quel sens.
+Certains hôtels paient peu et appellent la veille pour le lendemain.
 
-La direction envisageait un rapprochement avec une autre structure. Pour rassurer les équipes, le dossier s'appelait « Réflexion sur les complémentarités territoriales ».
+Cédric chiffre les trajets, la lessive et les heures supplémentaires. Le client est très satisfait.
 
-Cédric a demandé si ça voulait dire qu'ils risquaient d'être repris.
+Pascal lui demande s’il a essayé de l’être aussi.
 
-— C'est une réflexion, a répondu Sylvie.
+Renoncer à 120 000 euros de marchés et en récupérer 90 000 par renégociation et sélection des commandes. Les ventes passeraient de 780 000 à 750 000 euros. Économies nettes : 75 000 euros.
 
-— Oui, mais vous réfléchissez à quoi ?
-
-Sylvie a refermé le dossier.
-
-## La commande qu'on ne reprendra pas
-
-Élodie et Cédric ont repris les contrats. Certains hôtels payaient correctement et acceptaient des délais raisonnables. D'autres payaient peu et appelaient la veille pour le lendemain.
-
-Un contrat arrivait à échéance. Cédric avait chiffré le coût des trajets, de la lessive et des heures supplémentaires.
-
-Il a reconnu que le client était très satisfait.
-
-Pascal lui a demandé s'il avait essayé de l'être aussi.
-
-Ils envisageaient de laisser partir 120 000 euros de marchés et d'en récupérer 90 000 en négociant les prix et en choisissant mieux les commandes. Le chiffre d'affaires passerait de 780 000 à 750 000 euros.
-
-Élodie prévoyait 75 000 euros d'économies nettes sur les consommations, les transports et les coûts de surcharge.
-
-— On vend moins et on perd moins ? a demandé Sylvie.
+— On vend moins et on perd moins ?
 
 — Si on arrive à renégocier, oui.
 
-Si les aides et les autres financements se maintenaient, le déficit pourrait descendre à quinze mille euros. Sans les nouveaux tarifs, il monterait au contraire à cent cinq mille.
+À financements maintenus, le déficit descendrait à 15 000 euros. Sans les 90 000 espérés, il monterait à 105 000. Il faut récupérer au moins 45 000 euros pour ne pas faire pire qu’aujourd’hui, à économies et financements constants.
 
-— Et si les clients refusent vos nouveaux tarifs ?
+Myriam veut réserver les heures d’accompagnement avant les heures supplémentaires, sans manquer de travail pour les salariés.
 
-— À économies et financements constants, il faut qu'on récupère au moins quarante-cinq mille euros pour pas faire pire qu'aujourd'hui.
+Le conseil vote un recentrage progressif : contrôle trimestriel des marges, postes occupés, financements et trésorerie. Fermeture possible si les autres activités sont menacées.
 
-Pascal a demandé à Cédric de commencer par téléphoner aux clients avant de leur envoyer les lettres de non-renouvellement.
+Après avoir sécurisé du travail ailleurs, Cédric négocie avec un client. Refus. L’association ne renouvelle pas son contrat.
 
-Myriam voulait prévoir les heures d'accompagnement avant les heures supplémentaires. Encore fallait-il conserver assez de travail pour les salariés.
-
-Le conseil d'administration a voté un recentrage par étapes : contrôler les marges, les postes occupés, les financements et la trésorerie chaque trimestre. Une fermeture restait possible si les pertes menaçaient les autres métiers.
-
-Cédric avait obtenu un meilleur prix sur un autre marché et vérifié qu'il resterait du travail. Il a proposé à son client de revoir le tarif et les délais. Le client a refusé.
-
-L'association n'a pas renouvelé le contrat à son échéance.
-
-Cédric avait perdu un client. Pascal l'a félicité. Ça faisait des années qu'ils lui demandaient d'en trouver.
+Cédric a perdu un client. Pascal le félicite. Ça fait des années qu’ils lui demandent d’en trouver.
 
 ## La croissance a baissé
 
-Quelques semaines plus tard, je suis revenu. Myriam avait réservé la salle pour les entretiens d'embauche. Cédric a passé la tête par la porte. Un hôtel voulait une livraison supplémentaire le lendemain.
+Myriam prépare enfin ses salariés aux entretiens. Cédric passe la tête par la porte. Un hôtel veut une livraison supplémentaire demain.
 
-Myriam a attendu qu'il lui demande de déplacer la séance.
+Il vient de lui dire qu’il faudra attendre.
 
-Il a dit qu'il venait d'annoncer au client qu'il faudrait attendre.
+Un salarié s’entraîne à expliquer comment il respecte les délais. Des exemples, il en a.
 
-Puis il est retourné dans son atelier.
+Bilan financier inconnu. La communication annonce « Une nouvelle phase de croissance qualitative ».
 
-Un salarié s'est entraîné à répondre aux questions d'un recruteur. Il avait l'habitude de respecter les délais. Myriam lui a demandé un exemple. Il en avait plusieurs.
+— Vous allez grandir ? je demande à Sylvie.
 
-Les résultats financiers restaient inconnus. La chargée de communication, elle, avait déjà trouvé comment présenter la stratégie.
-
-Elle avait intitulé son document « Une nouvelle phase de croissance qualitative ».
-
-J'ai demandé à Sylvie si ça voulait dire qu'ils allaient grandir.
-
-— Pas en chiffre d'affaires.
+— Pas en chiffre d’affaires.
 
 — En nombre de salariés ?
 
-— On espère surtout pouvoir garder les postes.
+— On espère surtout garder les postes.
 
-Sylvie voulait garder les moyens d'accompagner les salariés sans mettre en péril les autres ateliers.
+Un financeur lui demande les indicateurs de croissance.
 
-Un financeur lui a demandé quels seraient les indicateurs de croissance.
+Elle espère surtout pouvoir continuer à faire son boulot.
 
-Elle lui a répondu qu'elle espérait surtout pouvoir continuer à faire son boulot.
-
-On lui a répondu que cette ambition était intéressante, mais difficile à faire entrer dans un graphique.
+On lui répond que cette ambition est intéressante, mais difficile à faire entrer dans un graphique.

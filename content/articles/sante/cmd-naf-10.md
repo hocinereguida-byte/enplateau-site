@@ -1,8 +1,8 @@
 ---
-title: "L'hôpital avait trouvé comment faire sortir ses patients. Il ne lui restait plus qu'à trouver où les envoyer."
+title: "L’hôpital avait trouvé comment faire sortir ses patients. Il ne lui restait plus qu’à trouver où les envoyer."
 hero_image: "/images/san-c5-cmd-naf-10-visuel-v2.webp"
 image_alt: "Fauteuil roulant préparé pour les vacances, avec valise, chapeau et bouée."
-summary: "Dans un centre hospitalier, une nouvelle cellule doit libérer des lits plus rapidement. Pour qu'un monsieur de 81 ans rentre chez lui, il faut trois rendez-vous. Oscar Sansfroid est allé voir ce qui coinçait. Il avait apporté son agenda."
+summary: "Un hôpital crée une cellule pour libérer ses lits. Pour qu’un monsieur de 81 ans rentre chez lui, il faut trois rendez-vous. Oscar Sansfroid a apporté son agenda."
 cycle: "sante"
 conversation: "C5"
 contexte: "C5-U1"
@@ -15,241 +15,163 @@ genre_narratif: "chronique"
 statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-09T22:00:00+01:00"
-source_document_url: "https://docs.google.com/document/d/1UCAEnvl4hTOeKlw42nS8LSyGU42hPdBhuTvlA1SpCnk/edit"
-source_document_version: "V2.0"
+source_document_url: "https://docs.google.com/document/d/1b80n-A3t-UDHyr_cbqV4etYMrScIlVYUT2rFT5GH7xY/edit"
+source_document_version: "V1.0"
 autorisation_publication: "preproduction_uniquement"
-source_notice: "Fiction satirique. Les personnages, l'établissement et les situations décrites sont imaginaires."
-methodology_specific: "Sortie Plus / Oscar Sansfroid V2.0 définitive B7. Passation https://docs.google.com/document/d/1bd4rh3ahZad-l5JIUPqlO4oXqOUJofTWw8MoNOPKKb8/edit ; PV https://docs.google.com/document/d/1m-nPmM-_VCCzBIK1IWDzB6_hzOFJ-wKmPX5ceqdgFcE/edit. 8695 caractères, 118 paragraphes, 5 H2 ; visa littéraire 96/100 communiqué, comité simulé ; 103 C, 27 PC, 0 NC, 5 NV, 9 NA. SD08/D12, SD06 secondaire, AR non recodé. D1 favorable sous hypothèses, D2 favorable sous réserves, singularité ciblée. 17 patients recensés première semaine et 64 situations en un mois, pas sorties effectives ; transport prescrit adapté, soins et aide à domicile, retour mardi sous conditions. Créneau protégé, aucune capacité externe créée ; améliorations rapportées non chiffrées, aucun gain financier ni lits libérés inventés. Formalités/délégation non certifiées, inventaire C5, rotation et tests externes incomplets. Attribution des répliques implicites inférée du contexte, ponctuation intacte. Ancienne dérogation V3 remplacée ; route, date, trois tags, visuel et alt historiques conservés. Aucun angle ajouté sans validation de la matrice. Préproduction uniquement ; aucun bon à publier."
+source_notice: "Les personnages, l’établissement et les situations sont fictifs."
+methodology_specific: "Succession courte V1.0 ; historique V2.0 conservé dans Git. Autorisation direction — préproduction uniquement ; contrôles éditoriaux approfondis différés. Annexe E07.6 5cf21a1c. Le document de validation conservé concerne la version historique."
 tag_1: "Santé"
 tag_2: "Sortie d'hospitalisation"
 tag_3: "Coordination des parcours"
 signature_auteur: "Oscar Sansfroid"
 updated_date: "2026-11-30"
 validation_document_url: "https://docs.google.com/document/d/1m-nPmM-_VCCzBIK1IWDzB6_hzOFJ-wKmPX5ceqdgFcE/edit"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant non attesté."
+validation_documentaire: "Dérogation direction — préproduction uniquement ; réserves historiques conservées."
 ---
 
-Aux urgences, on attendait que des lits se libèrent. Dans les étages, on attendait que des gens puissent rentrer chez eux. Il y avait du monde qui attendait partout, sauf devant le bureau de Mathieu Losteau, où j'étais arrivé avec dix minutes d'avance.
+Aux urgences, on attendait des lits. Dans les étages, de pouvoir rentrer chez soi. Chez Mathieu Losteau, j’étais en avance.
 
-Le directeur adjoint, chargé de la transformation, m'avait invité à découvrir Sortie Plus, un dispositif destiné à faciliter les sorties d'hospitalisation.
+Le directeur adjoint me présente sa cellule, Sortie Plus. L’équipe avait proposé « Sortie ».
 
-Au départ, le personnel avait proposé « Sortie ».
+— Le Plus, c’est notre valeur ajoutée.
 
-Mathieu trouvait qu'il manquait quelque chose.
-
-« Le Plus, c'est notre valeur ajoutée. »
-
-L'idée n'était pas mauvaise. On peut ne plus avoir besoin de soins hospitaliers aigus sans être capable de se débrouiller seul chez soi.
-
-Pendant ce temps, un malade attend aux urgences le lit qu'on occupe.
-
-Mathieu avait réuni dans un bureau, avec deux ordinateurs, des gens qui passaient jusque-là leur journée à essayer de se joindre.
-
-J'étais assez séduit. En classant mes papiers chez moi, j'avais retrouvé trois factures que j'aurais préféré ne jamais retrouver.
+L’idée n’est pas mauvaise. On peut ne plus avoir besoin de soins aigus sans pouvoir se débrouiller seul chez soi. Et un malade attend le lit aux urgences.
 
 ## Dix-sept patients, dix-sept cases
 
-La première semaine, la cellule avait repéré dix-sept patients qui attendaient une solution pour la suite.
+Dix-sept patients attendent une solution.
 
-« Dix-sept sorties potentielles ! » avait annoncé Mathieu en réunion.
+— Dix-sept sorties potentielles !
 
-Inès Failtaf, infirmière dans un service de médecine, avait précisé qu'aucun de ces dix-sept patients n'était encore sorti.
+Inès Failtaf, infirmière, rappelle qu’aucun n’est sorti. Le lendemain, ils occupent toujours dix-sept lits.
 
-Mathieu lui avait expliqué qu'avant, l'hôpital n'y voyait pas aussi clair.
+— Oui, mais nous savons lesquels.
 
-Le lendemain, ils étaient toujours là.
+Nadia Ralbol, responsable de la cellule, sait qui attend une place, du matériel ou une aide à domicile.
 
-Inès avait observé qu'ils occupaient toujours dix-sept lits.
+Sorties envisagées, sorties envisageables : Nadia demande la différence. Mathieu prévoit une réunion.
 
-« Oui, mais nous savons lesquels. »
+En un mois, 64 situations recensées. Combien de patients sont partis plus tôt ?
 
-Nadia Ralbol, cadre de santé et responsable de la cellule, savait désormais qui attendait une place ailleurs, du matériel ou une aide à domicile. Avant, il fallait appeler chaque service.
+— Il est prématuré de réduire notre action à ses résultats.
 
-L'ennui, c'est que Mathieu avait pris goût aux colonnes.
-
-Il distinguait les sorties envisagées des sorties envisageables. Nadia avait demandé la différence. Il avait prévu une réunion.
-
-Au bout d'un mois, la cellule avait recensé 64 situations nécessitant une coordination.
-
-J'ai demandé à Mathieu combien de personnes étaient parties plus tôt grâce à Sortie Plus.
-
-« Il est prématuré de réduire notre action à ses résultats. »
-
-Je lui ai dit que j'allais laisser un blanc dans mon article, en attendant.
-
-Il m'a demandé de ne pas laisser un blanc trop grand.
+Je propose un blanc dans mon article. Pas trop grand, demande Mathieu.
 
 ## Trois rendez-vous, aucun départ
 
-Nadia m'a présenté Bernard, 81 ans, hospitalisé après une chute. Il avait accepté de me parler.
+Après une chute, Bernard peut rentrer si les soins et l’aide sont organisés. Il en a très envie.
 
-Son médecin estimait qu'il pouvait rentrer chez lui si les soins et l'aide nécessaires étaient organisés. Bernard en avait très envie.
+Il lui faut une infirmière libérale, une aide à domicile et le transport adapté prescrit par son médecin.
 
-Il fallait une infirmière libérale, une aide à domicile et le transport adapté prescrit par son médecin.
+J’ai apporté un agenda. Nadia en a trois. Je trouve qu’elle complique les choses.
 
-J'avais apporté un agenda. Nadia en avait apporté trois. Je trouvais qu'elle compliquait les choses.
+Le transporteur propose jeudi matin. L’infirmière, jeudi après-midi. L’aide à domicile, vendredi. Bernard a besoin d’aide jeudi soir. Nadia tente vendredi. Le transporteur n’est plus disponible.
 
-Le transporteur avait proposé jeudi matin. L'infirmière pouvait passer jeudi après-midi. L'aide à domicile n'avait personne avant vendredi.
+Je trace une flèche du jeudi au vendredi. Très propre. Le transporteur n’est plus libre.
 
-Bernard avait besoin d'aide le jeudi soir. Nadia avait donc tenté d'organiser sa sortie vendredi.
+Mathieu propose une réunion. Le transporteur travaille, l’infirmière est en tournée, le service d’aide manque de personnel.
 
-Le transporteur n'était plus disponible.
+— Nous avons un problème de mobilisation.
 
-Je lui ai demandé pourquoi elle ne décalait pas tout d'une journée.
+Je les trouve tous très mobilisés. C’est d’ailleurs ce qui nous empêche de les avoir.
 
-Sur mon agenda, j'ai reproduit les horaires. J'ai tracé une flèche du jeudi matin au vendredi.
+— Vous avez trouvé quand je rentre ? demande Bernard.
 
-C'était très propre. Le transporteur, lui, n'était plus libre.
+— Pas encore.
 
-Mathieu avait proposé une réunion. Le transporteur transportait des patients, l'infirmière était en tournée et le service d'aide à domicile cherchait à remplacer une salariée absente. Aucun ne pouvait y assister.
+— Alors pourquoi vous avez écrit vendredi ?
 
-« Nous avons un problème de mobilisation », avait conclu Mathieu.
+J’efface vendredi.
 
-Je les trouvais tous très mobilisés. C'était d'ailleurs ce qui nous empêchait de les avoir.
+Qui l’aidera à préparer son dîner ? On lui dit que son dossier progresse.
 
-Bernard a regardé mon agenda sur la tablette de son lit. Il m'a demandé si j'avais trouvé quand il rentrait.
+— C’est bien. Mais est-ce que je progresse avec ?
 
-« Pas encore.
-
-— Alors pourquoi vous avez écrit vendredi ? »
-
-J'ai effacé vendredi.
-
-Bernard voulait savoir si quelqu'un pourrait l'aider à préparer son dîner. On lui a expliqué que son dossier progressait.
-
-« C'est bien. Mais est-ce que je progresse avec ? »
-
-La question fut ajoutée au compte rendu.
+On note la question au compte rendu.
 
 ## Le manteau attend sa validation
 
-Bernard avait préparé ses affaires. Son manteau était accroché derrière la porte.
+Mathieu annonce une sortie « en préparation avancée ».
 
-Mathieu lui a annoncé que sa sortie était « en préparation avancée ».
-
-« Donc je rentre demain ?
+— Donc je rentre demain ?
 
 — Pas nécessairement.
 
-— Et qu'est-ce qui est avancé ?
+— Et qu’est-ce qui est avancé ?
 
-— La préparation. »
+— La préparation.
 
-Bernard a demandé son manteau. On lui a dit qu'il n'avait pas besoin de s'habiller tout de suite.
+Bernard demande son manteau. Pas besoin de s’habiller, lui dit-on.
 
-« Très bien. Prévenez-moi quand mon manteau sera en préparation avancée. »
+— Très bien. Prévenez-moi quand mon manteau sera en préparation avancée.
 
-Inès l'a décroché et l'a posé sur sa chaise, à portée de main.
-
-Inès est retournée dans son service. Elle avait un pansement à refaire.
-
-J'ai demandé à Nadia combien de temps lui prenaient ses coups de fil.
-
-Elle m'a montré les appels de la matinée sur son téléphone. Certains numéros revenaient trois fois. Entre deux appels, elle mettait à jour son tableau.
-
-Je lui ai demandé si elle pouvait réserver des créneaux à l'avance.
-
-« Bien sûr. Encore faut-il savoir à peu près quand les gens pourront sortir. »
-
-Je lui ai parlé de mes petites cases au crayon.
-
-Nadia a regardé mon agenda.
-
-« Vous êtes journaliste, c'est ça ? »
-
-J'ai confirmé.
-
-« Restez au crayon. »
+Inès le pose à portée de main. Elle repart refaire un pansement.
 
 ## Le planning des autres
 
-À la réunion suivante, Nadia a rappelé qu'un service d'aide à domicile ne pouvait pas envoyer quelqu'un s'il manquait déjà du monde chez ses bénéficiaires.
+Les intervenants ont déjà des patients. Les places d’accueil sont rares.
 
-Une infirmière libérale avait aussi des patients à voir.
-
-Les structures d'accueil n'avaient pas toujours de place.
-
-« Vous voulez dire que nos partenaires ne sont pas tenus de respecter notre planning ?
+— Nos partenaires ne sont pas tenus de respecter notre planning ?
 
 — Ils ont le leur.
 
 — Et qui le valide ?
 
-— Eux. »
+— Eux.
 
-J'ai regardé mon agenda. J'avais, moi aussi, prévu des choses pour des gens qui ne m'avaient rien demandé.
+Moi aussi, j’ai prévu des choses pour des gens qui ne m’ont rien demandé.
 
-Nadia voulait conserver le recensement, mais commencer plus tôt à préparer les sorties.
+Nadia veut garder le recensement et appeler les partenaires avant la confirmation médicale du départ, quitte à revoir la date. Inès essaie déjà de le faire.
 
-L'équipe pouvait prendre les premiers contacts avant la confirmation médicale du départ, quitte à revoir la date si l'état du patient évoluait.
+— Vous proposez donc d’organiser les sorties avant qu’elles deviennent urgentes ?
 
-Inès essayait déjà de le faire entre deux soins.
+— Oui.
 
-« Vous proposez donc d'organiser les sorties avant qu'elles deviennent urgentes ? » a demandé Mathieu.
+Mathieu trouve ça audacieux. Inès : c’est recommandé depuis longtemps.
 
-« Oui. »
+Mathieu avait déjà un nom pour la méthode.
 
-Il a trouvé ça audacieux. Inès lui a dit que c'était recommandé depuis longtemps.
+Continuer, recruter ou réorganiser la cellule ? Nadia doit rappeler des gens. Sa réunion de demain ? Une nouvelle catégorie dans le tableau.
 
-Mathieu avait l'air contrarié. Il avait déjà un nom pour la méthode.
+Mathieu la raye. Chaque matin, Nadia préparera les prochaines sorties.
 
-Restait à trouver du temps. Mathieu pouvait continuer comme avant, demander du personnel supplémentaire ou revoir la répartition du travail de la cellule.
+— Et les tableaux ?
 
-Nadia avait une réunion le lendemain et plusieurs personnes à rappeler.
+— Vous les mettrez à jour après.
 
-À l'ordre du jour figurait la création d'une nouvelle catégorie dans le tableau.
+Elle demande une confirmation écrite.
 
-Il l'a rayé.
-
-Mathieu a demandé à Nadia de réserver chaque matin un créneau pour préparer les prochaines sorties.
-
-« Et les tableaux ? a-t-elle demandé.
-
-— Vous les mettrez à jour après. »
-
-Nadia lui a demandé de lui envoyer ça par écrit.
-
-Appeler un service d'aide à domicile le lundi plutôt que le jeudi ne lui faisait pas embaucher une salariée entre-temps.
-
-Mais quand une solution existait, on avait plus de chances de la trouver à temps.
+Appeler lundi plutôt que jeudi ne crée pas de personnel. Mais quand une solution existe, on a plus de chances de la trouver à temps.
 
 ## Le service des sorties a enfin une sortie
 
-Bernard est finalement rentré chez lui un mardi.
+Bernard rentre un mardi. Transport, soins et aide confirmés. L’équipe médicale a donné son accord. Bernard aussi.
 
-Le transport, les soins et l'aide à domicile étaient confirmés. L'équipe médicale avait donné son accord. Bernard aussi.
+Il porte son manteau.
 
-Je suis passé le voir avant son départ. Il portait son manteau.
+— Vous repartez quand vous voulez, vous ? Vous avez de la chance.
 
-« Vous êtes venu en voiture ? »
+Je me plains depuis trois semaines de devoir poser mes congés à l’avance.
 
-J'ai dit oui.
+Selon Nadia, certains sont partis plus tôt. Pas de bilan chiffré. D’autres attendent toujours une place ou des intervenants.
 
-« Vous repartez quand vous voulez, vous ? Vous avez de la chance. »
+Mathieu propose « Sortie Plus 2.0 ».
 
-Je me plaignais depuis trois semaines de devoir poser mes congés à l'avance.
+— Pourquoi ?
 
-D'après Nadia, certains patients avaient pu rentrer plus tôt. Elle n'avait pas encore de bilan chiffré. Pour d'autres, la cellule attendait toujours une place ou des intervenants disponibles.
-
-Mathieu avait de quoi être content.
-
-Il a proposé de rebaptiser le dispositif « Sortie Plus 2.0 ».
-
-« Pourquoi ? » a demandé Nadia.
-
-« Pour marquer notre transformation.
+— Pour marquer notre transformation.
 
 — Mais maintenant, ça fonctionne.
 
-— Justement. Il faut capitaliser. »
+— Justement. Il faut capitaliser.
 
-Le directeur général a suggéré de reporter la décision.
+La décision est reportée. Mathieu propose un groupe de travail sur le nom.
 
-Mathieu a aussitôt proposé de créer un groupe de travail sur le nom.
+Nadia demande à être dispensée.
 
-Nadia a demandé si ce groupe pouvait se réunir sans elle.
+— Pourquoi ?
 
-« Pourquoi ?
+— J’ai des patients à faire sortir.
 
-— J'ai des patients à faire sortir. »
-
-Mathieu a noté que la mobilisation des équipes restait perfectible.
+Mathieu note que la mobilisation des équipes reste perfectible.

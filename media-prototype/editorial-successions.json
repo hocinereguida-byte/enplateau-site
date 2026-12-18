@@ -12,6 +12,42 @@
       "to": "V1.0",
       "authorization": "Direction 2026-12-18 — preproduction uniquement",
       "source": "https://docs.google.com/document/d/1bQZxMiu11N38Mp-bLUb94Cy1NZQD9WzfjRs553jZcwk/edit"
+    },
+    "commerce/com-c3-u2-fin-01-chronique.md": {
+      "previous": {
+        "body": "81ebb5dc85a9171e25a2e731b9d7f90022ff31fda7cdd0b97ab79d68bb33022d",
+        "metadata": "46e2ba11ba008740238dbbaf5d368bbfd6bd41a0abafb6f3e29f5ca3a018386c"
+      },
+      "body": "96ad2b0299ad938db960e3b76a5b996fd4f3af1936916c479d161027dcff5a72",
+      "metadata": "5570600e168ffabc375446dd4487017fa38e150ec7fd76ab4c2648ee53d703b0",
+      "from": "V2.0",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1PkHqV95eIWpQVOiOwSuONFuxaTil0O_JLa5bgXhDfEs/edit"
+    },
+    "ess/cmd-naf-08-ess-c2-u1-blanchisserie.md": {
+      "previous": {
+        "body": "1949d882a442913f10a74ee432f654763eca7c44f9ecbe75779907c6fa94d423",
+        "metadata": "fd89b560720d4ea1f4fc6dd632e73830cf9db0e67d91eb04e63325820d7dfe7a"
+      },
+      "body": "99184aaf92e57452ce6bdd21fd6e183e7448c2a7b3f08d9aee1f6d5807716d06",
+      "metadata": "e5be83d40d2b49b437e256420321873337e81daee8a0fb9a15f82d94dc47d5c0",
+      "from": "V2.0",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1SSdmrrnkq4CBgbeVVbAqaBxgLa7TG16_leICkYlcUo4/edit"
+    },
+    "sante/cmd-naf-10.md": {
+      "previous": {
+        "body": "0dcfadaec34c1d7e14eb1a2e3146d663ffc7aefc362c0f1a4c0b0f9e87741199",
+        "metadata": "1adf38fbdcf9e64c820fdd10b9a802b8f808921d8e6c27d9dc801ca3260d1d52"
+      },
+      "body": "05f251420a526110eda7d9ba570e71dbef97bb1331acb4c0c64b725c2a6c32b8",
+      "metadata": "10d974bde0791d9073f4d7195c4befb9be95c2eb5cdb0d908e49dd0f5e0db884",
+      "from": "V2.0",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1b80n-A3t-UDHyr_cbqV4etYMrScIlVYUT2rFT5GH7xY/edit"
     }
   }
 }
