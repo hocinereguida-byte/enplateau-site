@@ -5,14 +5,13 @@ import {siteMetadata} from '../../lib/seo';
 import {publicIdentity} from '../../lib/public-identity';
 import {getContextualPageModel} from '../../lib/contextual-page-model';
 import {homeEdition51 as edition} from '../../lib/home-edition-51-config.mjs';
-import {planHome51} from '../../lib/home-edition-51.mjs';
+import {formatOf} from '../../lib/editorial-formats.mjs';
 import {punchlineId} from '../../lib/punchline-identities';
 import {planAstroEdition,projectAstroSections} from '../../lib/home-mced-astro-adapter.mjs';
 import {authorGroups,authorUrl} from '../../lib/authors';
 import {cycleFamilies,publicFamilyLabel,publicCycleTechnicalLabel,publicCycleLabel} from '../../lib/editorial';
 import {articleStyle} from '../../lib/article-style';
 import {homeRevision} from '../../lib/home-selection.mjs';
-import {siteSettings} from '../../lib/site-settings';
 import MediaHeader from '../../components/MediaHeader.astro';
 import MediaFooter from '../../components/MediaFooter.astro';
 import PunchlineCard from '../../components/PunchlineCardV83.astro';
@@ -21,24 +20,22 @@ import ContextualCollectionCard from '../../components/ContextualCollectionCard.
 import HomeArticleCard from '../../components/HomeArticleCardV951.astro';
 const model=await getContextualPageModel(),articles=model.articles;
 const byId=new Map(articles.map(a=>[a.id,a])),byCollection=new Map(model.library.collections.map(c=>[c.id,c]));
-const legacyPlan=planHome51(articles,model.library.entries,model.subjects,[...model.exposure.values()]);
-const reserved=new Set([...legacyPlan.more.map(a=>a.id),].filter(Boolean));
+const approvedPair=edition.elsewhere.approved===true?edition.elsewhere.articles.map(spec=>articles.find(a=>a.id===spec.id&&formatOf(a.data)===spec.format&&a.data.title===spec.title)):[];
 // Existing approved home pairing only; no inferred matrix relations.
-const relations=legacyPlan.cross.length===2?[{approved:true,title:edition.elsewhere.title,rationale:'Une même contradiction, d’autres réalités : rapprochement éditorial d’accueil déjà approuvé.',ids:legacyPlan.cross.map(a=>a.id)}]:[];
-const mced=planAstroEdition({articles:articles.filter(a=>!reserved.has(a.id)&&a.data.format!=='regard-croise'&&a.data.format!=='fond-du-probleme'),policy:model.mcedPolicy,thoughts:model.library.entries.filter(p=>byId.has(p.articleId)).map(p=>({id:punchlineId(p),text:p.text,author:p.author})),collections:model.library.collections.filter(c=>byId.has(c.id)).map(c=>({id:c.id,author:c.author})),date:new Date().toISOString().slice(0,10),relations,slots:['headline','secondaryArticles','secondaryArticles','subject','elsewhere','elsewhere']});
+const relations=approvedPair.length===2&&approvedPair.every(Boolean)?[{approved:true,title:edition.elsewhere.title,rationale:'Une même contradiction, d’autres réalités : rapprochement éditorial d’accueil déjà approuvé.',ids:approvedPair.map(a=>a!.id)}]:[];
+const mced=planAstroEdition({articles,policy:model.mcedPolicy,thoughts:model.library.entries.filter(p=>byId.has(p.articleId)).map(p=>({id:punchlineId(p),text:p.text,author:p.author})),collections:model.library.collections.filter(c=>byId.has(c.id)).map(c=>({id:c.id,author:c.author})),date:new Date().toISOString().slice(0,10),relations,slots:['headline','secondaryArticles','secondaryArticles','subject','elsewhere','elsewhere','additionalReadings','additionalReadings','additionalReadings','additionalReadings']});
 const projected=projectAstroSections(mced);
 const themeArticle=projected.sections.subject?.[0];
 const mcedSubject=model.subjects.find(s=>s.items.some(a=>a.id===themeArticle?.id));
 const thoughtById=new Map(model.library.entries.map(p=>[punchlineId(p),p]));
 const meditation=projected.meditation;
 const thoughtFor=(section:string)=>{const key=meditation?.sections[section]?.articleIds[0];return key?thoughtById.get(key.slice('thought:'.length)):undefined;};
-const plan={...legacyPlan,featured:projected.sections.headline?.[0],headlineFiction:projected.sections.secondaryArticles??[],cross:projected.sections.elsewhere??[],subject:mcedSubject,themeArticle,themeId:undefined,headlineThought:thoughtFor('headlineThought'),thematicQuote:thoughtFor('meditationThought'),collectionIds:(meditation?.sections.meditation?.articleIds??[]).map((key:string)=>key.slice('collection:'.length))};
-const analyses=siteSettings.environment==='preview'&&!siteSettings.indexable?articles.filter(a=>a.data.format==='regard-croise'&&a.data.statut_editorial==='prepublication'&&a.data.autorisation_publication==='preproduction_uniquement'):[];
+const plan={more:projected.sections.additionalReadings??[],featured:projected.sections.headline?.[0],headlineFiction:projected.sections.secondaryArticles??[],cross:projected.sections.elsewhere??[],subject:mcedSubject,themeArticle,themeId:undefined,headlineThought:thoughtFor('headlineThought'),thematicQuote:thoughtFor('meditationThought'),collectionIds:(meditation?.sections.meditation?.articleIds??[]).map((key:string)=>key.slice('collection:'.length))};
 const profiles=authorGroups(articles).filter(g=>edition.profiles[g.slug]).map(g=>({...g,description:edition.profiles[g.slug]}));
 const subject=plan.subject,themeCollection=plan.themeId?byCollection.get(plan.themeId):null;
 const books=plan.collectionIds.map(id=>byCollection.get(id)).filter(Boolean);
 const p=plan.headlineThought,t=plan.thematicQuote;
-const more=[...plan.more.map(a=>({a,selected:true})),...analyses.slice(1).map(a=>({a,selected:false}))];
+const more=plan.more.map(a=>({a,selected:true}));
 ---
 <!doctype html><html lang="fr"><head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/>
@@ -56,7 +53,6 @@ const more=[...plan.more.map(a=>({a,selected:true})),...analyses.slice(1).map(a=
 {plan.featured&&<HomeArticleCard a={plan.featured} featured selected/>}
 {p&&<PunchlineCard compact p={p} article={byId.get(p.articleId)} collection={byCollection.get(p.articleId)} homePlacement="une" homeFeedId={p.key} homeAuthor={p.author} homeSector={byId.get(p.articleId)?.data.cycle} allowLegacyAnchor={false}/>}
 {plan.headlineFiction.filter(a=>a!==plan.featured).map(a=><HomeArticleCard a={a} selected/>)}
-{analyses[0]&&<HomeArticleCard a={analyses[0]}/>}
 </div><a class="v951-small-link" href="/media/regards-croises/">Le fond du problème · Toutes les analyses ↗</a>
 </section>
 {subject&&plan.themeArticle&&<section class="v951-section" id="home-theme" aria-labelledby="home-conversations" data-v9-home-section="subject">
