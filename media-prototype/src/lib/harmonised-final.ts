@@ -924,9 +924,22 @@ const specs:Record<string,Spec>={
   }
 };
 const esc=(s:string)=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+// Les successions ne sont activées qu'après admission explicite de la version.
+type VersionedSpec={version:string;spec:Spec};
+const versionedSpecs:Record<string,VersionedSpec[]>={};
+const historicalVersions:Record<string,string>={"immobilier/imm-c1-rc-05-caserne":"V6.6"};
 export const hasHarmonisedFinal=(id:string)=>Object.prototype.hasOwnProperty.call(specs,id);
-export function renderHarmonisedFinal(id:string,body:string):string{
- const spec=specs[id];if(!spec)throw new Error('Source finale non référencée '+id);
+function resolveSpec(id:string,version?:string):Spec|undefined{
+ const historical=specs[id];
+ if(!version)return historical;
+ const candidates=(versionedSpecs[id]??[]).filter(entry=>entry.version===version);
+ if(candidates.length>1)throw new Error('Version finale ambiguë '+id+' '+version);
+ if(candidates.length===1)return candidates[0].spec;
+ if(historicalVersions[id]&&historicalVersions[id]!==version)throw new Error('Version finale non admise '+id+' '+version);
+ return historical;
+}
+export function renderHarmonisedFinal(id:string,body:string,version?:string):string{
+ const spec=resolveSpec(id,version);if(!spec)throw new Error('Source finale non référencée '+id);
  const blocks=body.replace(/\r\n/g,'\n').trim().split(/\n[ \t]*\n+/).map(s=>s.trim()).filter(Boolean);
  const exact=blocks.join('\n\n');let h=2166136261>>>0;for(let i=0;i<exact.length;i++)h=Math.imul(h^exact.charCodeAt(i),16777619)>>>0;
  if(h.toString(16).padStart(8,'0')!==spec.fingerprint)throw new Error('Manuscrit final modifié '+id);
