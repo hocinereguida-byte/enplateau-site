@@ -34,7 +34,8 @@ const records = [
   "immobilier/imm-c1-rc-02-thomas.md|IMM-C1-RC-02|immobilier|V1.7|operations-organisation|IMM-C1-RC||territoire-reconversion|chronique|chronique|1nfw5jh7_47jsEcyuS2vCQ3kdK9e7WOeY6t65V07DdPY",
   "immobilier/imm-c1-rc-07-patrick.md|IMM-C1-RC-07|immobilier|V10.0|strategie-gouvernance|IMM-C1-RC||territoire-reconversion|chronique|chronique|1toSe9V4y2dygTKCILFs3K7DZWdmQ1os7-xmxZt73qNU",
   "immobilier/imm-c1-rc-04-karim.md|IMM-C1-RC-04|immobilier|V1.3|droit-regulation|IMM-C1-RC||territoire-reconversion|entretien|grand-entretien|1cqzdHlJtcaKzj7SiSgbsuDhKEmPGLr8iBdNOIcSdbiE",
-  "immobilier/imm-c1-rc-05-caserne.md|IMM-C1-RC-05|immobilier|V6.6|territoires-politiques-publiques|IMM-C1-RC||territoire-reconversion|chronique|chronique|1ATDiWeBE1l1PrfGfjYA-sP3qHGRYJCL-jYnSHLjulaI",
+  // Succession autorisée V6.6 → V1.0 courte ; historique conservé dans Git.
+  "immobilier/imm-c1-rc-05-caserne.md|IMM-C1-RC-05|immobilier|V1.0|territoires-politiques-publiques|IMM-C1-RC||territoire-reconversion|chronique|chronique|1bQZxMiu11N38Mp-bLUb94Cy1NZQD9WzfjRs553jZcwk",
   "immobilier/imm-c1-rc-regard-01.md|IMM-C1-RC-REGARD-01|immobilier|V2.5||IMM-C1-RC||territoire-reconversion|regard-croise||1ItF2l_2TeCC0A4r48MNMjimYpEbdhLBs0wW8gtZ-z7s",
   "agriculture/agr-c1-a02-chronique-vergers.md|AGR-C1-A02|agriculture|V2.4|strategie-gouvernance|AGR-C1-A|engagement-productif-longue-duree|arboriculture-sous-revue-strategique|chronique|chronique|1yIBM_R7K865X2UJ7R3JfiHYpkPZrnryo5O1q27bnki8",
   "agriculture/agr-c1-b01-maraichage.md|AGR-C1-B01|agriculture|V2.1|strategie-gouvernance|AGR-C1-B|debouches-variables|maraichage-debouches-concurrents|entretien|grand-entretien|1uNJRbq0DN20NxWjuHPYy-svkM61a1_w2dbOgR96wSBU",
@@ -43,7 +44,12 @@ const records = [
   const [path, code, cycle, version, perspective, unit, family, context, format, genre, driveId] = line.split('|');
   return { path, code, cycle, version, perspective, unit, family, context, format, genre, driveId };
 });
-for (const a of admissions) records.push({...a,formatEditorial:a.format,format:'entretien',genre:'grand-entretien',admission:true});
+for (const a of admissions) {
+  if(a.admissionSchema===2){
+    if(!['reportage','entretien','chronique'].includes(a.narrativeFormat)||typeof a.narrativeGenre!=='string'||!a.narrativeGenre.trim()) throw new Error('Classification narrative explicite requise : '+a.code);
+    records.push({...a,formatEditorial:a.format,format:a.narrativeFormat,genre:a.narrativeGenre,admission:true});
+  } else records.push({...a,formatEditorial:a.format,format:'entretien',genre:'grand-entretien',admission:true});
+}
 const angleRegistry=JSON.parse(readFileSync(resolve(root,'../programmation/angles.json'),'utf8'));
 const errors = [];
 const perspectives = new Set(['strategie-gouvernance','finance-investissement','droit-regulation','operations-organisation','technologie-innovation','ressources-humaines-competences','energie-ressources','territoires-politiques-publiques']);
@@ -96,7 +102,8 @@ for (const r of records) {
     if (previous) {
       const pair=r.admission&&!previous.admission&&angleRegistry.angles.some(a=>a.statut==='valide'&&a.id===r.angleId&&a.articles?.terrain===previous.path.slice(0,-3)&&a.articles?.approfondissement===r.path.slice(0,-3));
       const standalone=r.admission&&r.collectionPolicy==='none'&&r.historicalCompanion===previous.path.slice(0,-3)&&!previous.admission&&r.angleId===previous.code&&angleRegistry.angles.some(a=>a.statut==='valide'&&a.id===r.angleId&&a.historical_companion_pending===r.historicalCompanion&&a.articles?.terrain===null&&a.articles?.approfondissement===r.path.slice(0,-3))&&angleRegistry.rattachements_a_valider.some(a=>a.article_id===r.historicalCompanion&&a.code_editorial===previous.code&&a.statut==='a_valider');
-      if(!pair&&!standalone)errors.push('Perspective dupliquée sans binôme validé ou admission autonome documentée : '+key);
+      const multi=angleRegistry.schema===2&&angleRegistry.angles.some(a=>a.statut==='valide'&&a.id===d.reference_angle&&a.cycle===r.cycle&&a.conversation===d.conversation&&a.unite_programmation===r.unit&&a.perspective_principale===r.perspective&&a.contexte===r.context&&a.treatments?.some(t=>t.article_id===r.path.slice(0,-3)&&typeof t.validation_ref==='string'&&t.validation_ref.trim()));
+      if(!pair&&!standalone&&!multi)errors.push('Perspective dupliquée sans binôme validé ou admission autonome documentée : '+key);
     }
     usedPerspectives.set(key,r);
     if (d.lecture_principale && d.lecture_principale !== r.perspective) errors.push(r.code+' : lecture historique et perspective V6 divergent');
@@ -104,4 +111,4 @@ for (const r of records) {
   if (source.includes('FICHE DE CLASSEMENT CMS — HORS TEXTE PUBLIC') || source.includes('REGISTRE ÉDITORIAL INTERNE — HORS PUBLICATION') || source.includes('ANNEXE INTERNE — NON DESTINÉE AU TEXTE PUBLIC')) errors.push(r.code+' : note interne importée dans le texte');
 }
 if (errors.length) { process.stderr.write('Échec classement éditorial V6 :\n'+errors.map(e=>' - '+e).join('\n')+'\n'); process.exit(1); }
-console.log('Classement V6 vérifié : '+records.length+' contenus, versions Drive verrouillées, genres, perspectives et unités sans doublon.');
+console.log('Classement V6 vérifié : '+records.length+' contenus, versions Drive verrouillées, genres, perspectives et unités contrôlées selon le registre des angles.');

@@ -30,7 +30,7 @@ const articles = defineCollection({
     updated_date: z.coerce.date().optional().nullable(),
     interview_date: z.coerce.date().optional().nullable(),
     format: z.string().optional(),
-    traitement_editorial: z.enum(['sur-le-terrain','petit-entretien','grand-entretien-approfondi']).optional(),
+    traitement_editorial: z.enum(['sur-le-terrain','petit-entretien','grand-entretien-approfondi','benchmark','perspective']).optional(),
     references_documentaires: z.array(z.object({title:z.string().min(1),url:z.string().url().refine(v=>/^https?:\/\//i.test(v))})).optional(),
     hero_image: z.string().optional().nullable(),
     taille_image_liste: z.enum(['automatique','grande','moyenne','vignette','sans']).optional().default('automatique'),

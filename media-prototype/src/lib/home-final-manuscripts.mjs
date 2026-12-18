@@ -236,11 +236,11 @@ export const finalManuscripts = [
     "status": "integrated"
   },
   {
-    "id": "immobilier/imm-c1-rc-05-caserne",
-    "version": "V6.6",
-    "source": "1ATDiWeBE1l1PrfGfjYA-sP3qHGRYJCL-jYnSHLjulaI",
-    "date": "2026-11-26",
-    "fingerprint": "24fe9181",
-    "status": "integrated"
-  }
+  "id": "immobilier/imm-c1-rc-05-caserne",
+  "version": "V1.0",
+  "source": "1bQZxMiu11N38Mp-bLUb94Cy1NZQD9WzfjRs553jZcwk",
+  "date": "2026-11-26",
+  "fingerprint": "5d215d91",
+  "status": "integrated"
+}
 ];

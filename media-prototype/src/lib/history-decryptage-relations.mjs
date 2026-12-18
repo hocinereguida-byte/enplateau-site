@@ -37,10 +37,12 @@ export function createHistoryDecryptageIndex({registry,articles,decisions=[],isA
  }
  const pairs=new Map(),reports=[];
  for(const angle of a.angles){
-  const storyId=angle.articles.terrain,deepId=angle.articles.approfondissement;
+  const slots=a.schema===2?angle.legacy_pair:angle.articles;
+  const storyId=slots?.terrain,deepId=slots?.approfondissement;
   if(!storyId||!deepId){reports.push({angleId:angle.id,storyId:storyId??null,decryptageId:deepId??null,status:'incomplet'});continue;}
   const story=byId.get(storyId),deep=byId.get(deepId);
-  check(exactComplementaryPair(angle,story,deep),'paire matricielle divergente : '+angle.id);
+  const pairAngle=a.schema===2?{...angle,articles:slots,traitement_local:story?formatOf(story.data):null}:angle;
+  check(exactComplementaryPair(pairAngle,story,deep),'paire matricielle divergente : '+angle.id);
   check(key(story.data)===key(angle)&&key(deep.data)===key(angle),'triplet propriétaire divergent');
   check(story.data.reference_angle===angle.id&&deep.data.reference_angle===angle.id,'référence d’angle exacte requise : '+angle.id);
   check(https(angle.reference_validation)&&validDocument(document(story))&&validDocument(document(deep)),'références documentaires ou visas individuels manquants');

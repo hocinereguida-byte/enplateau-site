@@ -2,7 +2,9 @@ import assert from 'node:assert/strict';
 import {allEditorialAdmissions} from '../src/lib/editorial-admissions.mjs';
 
 export function validateAdmissions(entries, protectedPreview=false){
- assert(Array.isArray(entries)&&entries.length<=15,'Registre E07.2 invalide ou quota dépassé');
+ assert(Array.isArray(entries),'Registre d’admission invalide');
+ const historical=entries.filter(a=>a?.admissionSchema!==2);
+ assert(historical.length<=15,'Registre E07.2 invalide ou quota historique dépassé');
  for(const a of entries)assert(protectedPreview||(a?.previewExposure==='public_non_indexee'&&typeof a.previewExposureAuthorization==='string'&&a.previewExposureAuthorization.trim()),'Admission interdite : aperçu protégé ou autorisation explicite individuelle de préproduction publique requise.');
  const paths=new Set(),codes=new Set(),angles=new Set();
  for(const a of entries){
@@ -14,12 +16,12 @@ export function validateAdmissions(entries, protectedPreview=false){
   assert(/^[0-9a-f]{8}$/.test(a.publicFingerprint)&&/^[0-9a-f]{8}$/.test(a.homeFingerprint),'Empreinte de lecture invalide');
   assert(/^\d{4}-\d{2}-\d{2}$/.test(a.date)&&!Number.isNaN(Date.parse(a.date)),'Date d’admission invalide');
   assert(/^[A-Za-z0-9_-]+$/.test(a.driveId)&&/^https:\/\/docs\.google\.com\/document\/d\/[A-Za-z0-9_-]+\//.test(a.visaUrl),'Source ou visa invalide');
-  assert(a.format==='petit-entretien'?a.sourceSignature==='Par '+a.author&&typeof a.sourceFormat==='string'&&(a.sourceFormat.startsWith('INTERVIEW — ')||a.sourceFormat==='Interview | Santé | Droit & régulation'):a.sourceLayout==='signal-title-summary-signature-notice'?a.sourceSignature==='Par '+a.author&&typeof a.sourceFormat==='string'&&a.sourceFormat.startsWith('Décryptage · '):a.sourceLayout==='title-summary-signature-notice'?a.sourceSignature.startsWith(a.author+' — Décryptage — '):a.sourceSignaturePosition==='end'?a.sourceSignature===a.author:a.sourceSignature===a.author+' — Les Grands Entretiens','Signature source invalide');
-  assert(a.format===undefined||a.format==='petit-entretien','Format admission invalide');
+  assert(a.admissionSchema===2?(['Benchmark','Perspective','Décryptage','Interview','Reportage','Chronique'].some(f=>typeof a.sourceFormat==='string'&&a.sourceFormat.toLowerCase().startsWith(f.toLowerCase()))&&a.sourceSignature==='Par '+a.author):a.format==='petit-entretien'?a.sourceSignature==='Par '+a.author&&typeof a.sourceFormat==='string'&&(a.sourceFormat.startsWith('INTERVIEW — ')||a.sourceFormat==='Interview | Santé | Droit & régulation'):a.sourceLayout==='signal-title-summary-signature-notice'?a.sourceSignature==='Par '+a.author&&typeof a.sourceFormat==='string'&&a.sourceFormat.startsWith('Décryptage · '):a.sourceLayout==='title-summary-signature-notice'?a.sourceSignature.startsWith(a.author+' — Décryptage — '):a.sourceSignaturePosition==='end'?a.sourceSignature===a.author:a.sourceSignature===a.author+' — Les Grands Entretiens','Signature source invalide');
+  assert(a.admissionSchema===2?['petit-entretien','grand-entretien-approfondi','benchmark','perspective','sur-le-terrain'].includes(a.format):a.format===undefined||a.format==='petit-entretien','Format admission invalide');
   for(const k of ['paragraphs','headings','references'])assert(Number.isInteger(a[k])&&a[k]>0,'Structure admission invalide : '+k);
   assert(a.paragraphs>a.headings+4,'Structure du corps invalide');
-  assert(!paths.has(a.path)&&!codes.has(a.code)&&!angles.has(a.angleId),'Admission dupliquée');
-  paths.add(a.path);codes.add(a.code);angles.add(a.angleId);
+  assert(!paths.has(a.path)&&!codes.has(a.code)&&(a.admissionSchema===2||!angles.has(a.angleId)),'Admission dupliquée');
+  paths.add(a.path);codes.add(a.code);if(a.admissionSchema!==2)angles.add(a.angleId);
  }
  return entries;
 }

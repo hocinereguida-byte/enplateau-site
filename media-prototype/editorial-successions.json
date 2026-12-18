@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "articles": {
+    "immobilier/imm-c1-rc-05-caserne.md": {
+      "previous": {
+        "body": "6ab9059c5a8ad0f34a707d9200885d9799bd05074acbaf013375a593390d66c6",
+        "metadata": "d5aedf4d23be521d02866121c3d4232bfca6f72596a0bf409b063ffc4f8fbf38"
+      },
+      "body": "e2f1394395d975e309f0404f4439b58686b6070da0c42b8fb2101ac63ecec8fa",
+      "metadata": "7d515c0146b7444870f4965a4e5fb355244c93f3b78f0aa2f6b9aecf64c7e839",
+      "from": "V6.6",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1bQZxMiu11N38Mp-bLUb94Cy1NZQD9WzfjRs553jZcwk/edit"
+    }
+  }
+}
