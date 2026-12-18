@@ -172,15 +172,15 @@ const industrieTitres=[
   ],
   [
     "media/articles/industrie/ind-c1-cst-02-brouillon/index.html",
-    "Le directeur accepte qu'on répare la machine. À condition de ne pas l'arrêter."
+    "Le directeur accepte qu’on répare la machine. À condition de ne pas l’arrêter."
   ],
   [
     "media/articles/industrie/ind-c1-cst-03-brouillon/index.html",
-    "Elle veut réduire les « facteurs humains » grâce aux robots. Puis l'IA débarque dans son bureau."
+    "Elle veut réduire les « facteurs humains » grâce aux robots. Puis l’IA débarque dans son bureau."
   ],
   [
     "media/articles/industrie/ind-c1-cst-04-brouillon/index.html",
-    "Ils veulent embaucher trente ouvriers. Personne n'a le temps de les former."
+    "Ils veulent embaucher trente ouvriers. Personne n’a le temps de les former."
   ],
   [
     "media/articles/industrie/ind-c1-cst-05-brouillon/index.html",
