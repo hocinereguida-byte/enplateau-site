@@ -49,7 +49,7 @@ async function build(){
    contextUrl:historicalContext?.path??null,items,rec,quotes,analysis:v.regardCroise?byId.get(v.regardCroise.id):null}];
  });
  const selected=new Set(subjects.flatMap(s=>s.items.map(a=>a.id)));
- return {subjects,articles:articles.filter(a=>selected.has(a.id)),library,exposure:allocateContextualThoughts(subjects,punchlineId)};
+ return {subjects,articles:articles.filter(a=>selected.has(a.id)),library,exposure:allocateContextualThoughts(subjects,punchlineId),mcedPolicy:{...policy,registeredIds:known}};
 }
 let cached:ReturnType<typeof build>|undefined;
 export function getContextualPageModel(){return cached??=build();}

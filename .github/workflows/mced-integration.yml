@@ -1,0 +1,50 @@
+name: MCED integration validation
+on:
+  push:
+    branches: [mced-08-integration]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: media-prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: MCED tests
+        run: |
+          mapfile -t tests < <(find . -type f -name '*mced*.test.mjs')
+          test "${#tests[@]}" -gt 0
+          node --test "${tests[@]}"
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Build and existing checks
+        env:
+          MCED_CORPUS_PATH: ${{ runner.temp }}/mced-corpus.json
+          MCED_CANDIDATE_PATH: ${{ runner.temp }}/mced-candidate.json
+        run: npm run build
+      - name: Simulate real corpus
+        if: ${{ !cancelled() }}
+        run: |
+          test -s "$RUNNER_TEMP/mced-corpus.json"
+          node scripts/simulate-mced-corpus.mjs "$RUNNER_TEMP/mced-corpus.json" "$RUNNER_TEMP/mced-simulation.json" "$(TZ=Europe/Paris date +%F)"
+      - name: Preserve simulation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mced-simulation
+          path: ${{ runner.temp }}/mced-simulation.json
+          if-no-files-found: warn
+      - name: Preserve candidate for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mced-candidate
+          path: ${{ runner.temp }}/mced-candidate.json
+          if-no-files-found: warn

@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import {advanceState,readState} from '../src/lib/home-mced-state.mjs';
+const [statePath,candidatePath,approval]=process.argv.slice(2);
+if(!statePath||!candidatePath||approval!=='--validated')throw Error('Usage: promote-mced-state STATE CANDIDATE --validated');
+const state=readState(fs.existsSync(statePath)?JSON.parse(fs.readFileSync(statePath,'utf8')):null);
+const candidate=JSON.parse(fs.readFileSync(candidatePath,'utf8'));
+if(!candidate.edition?.date||!candidate.sections)throw Error('Invalid candidate');
+if(state.previous?.date>candidate.edition.date)throw Error('Cannot promote older edition');
+const next=advanceState(state,candidate,{validated:true});
+fs.writeFileSync(statePath+'.tmp',JSON.stringify(next,null,2)+'\n');
+fs.renameSync(statePath+'.tmp',statePath);
+console.log('Validated MCED state:',next.previous.date,next.history.length);
