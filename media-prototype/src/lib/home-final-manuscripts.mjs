@@ -69,10 +69,10 @@ export const finalManuscripts = [
   },
   {
     "id": "agriculture/agr-c1-b04-cereales",
-    "version": "V2.1",
-    "source": "1erRRTWdAG3qJ2cFD43XZOgAbC5EyzCLjT4JIx-46SSQ",
+    "version": "V1.0",
+    "source": "1vedbjou5qE3UgS73o9NvYnm15AcfRalA0Rh2hanpd7w",
     "date": "2026-11-28",
-    "fingerprint": "3e7db772",
+    "fingerprint": "ce17ff09",
     "status": "integrated"
   },
   {
@@ -109,10 +109,10 @@ export const finalManuscripts = [
   },
   {
     "id": "immobilier/imm-c1-rc-02-thomas",
-    "version": "V1.7",
-    "source": "1nfw5jh7_47jsEcyuS2vCQ3kdK9e7WOeY6t65V07DdPY",
+    "version": "V1.0",
+    "source": "17EuZJtESn81CmLb73C79w4KoQk7BiZCPALwd1a75NSw",
     "date": "2026-11-27",
-    "fingerprint": "948fab3f",
+    "fingerprint": "c7ace376",
     "status": "integrated"
   },
   {
@@ -165,18 +165,18 @@ export const finalManuscripts = [
   },
   {
     "id": "eau-ressources/eau-c1-u1-str-01-chronique",
-    "version": "V2.1",
-    "source": "1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y",
+    "version": "V1.0",
+    "source": "1Dc3rWoy4zN719SERa-pjywAMP5jqNidA1wHhkgtkhZ4",
     "date": "2026-11-27",
-    "fingerprint": "6634a586",
+    "fingerprint": "db73a7b1",
     "status": "integrated"
   },
   {
     "id": "agriculture/agr-c1-a02-chronique-vergers",
-    "version": "V2.4",
-    "source": "1yIBM_R7K865X2UJ7R3JfiHYpkPZrnryo5O1q27bnki8",
+    "version": "V1.0",
+    "source": "1U-L80fYKmaJLl74sTizD6mWQUxtipTY_7svLZ92TeII",
     "date": "2026-11-27",
-    "fingerprint": "f98592a2",
+    "fingerprint": "f01e20a3",
     "status": "integrated"
   },
   {
@@ -189,10 +189,10 @@ export const finalManuscripts = [
   },
   {
     "id": "immobilier/imm-c1-rc-07-patrick",
-    "version": "V10.0",
-    "source": "1toSe9V4y2dygTKCILFs3K7DZWdmQ1os7-xmxZt73qNU",
+    "version": "V1.0",
+    "source": "1Gzx2LVf-4LmufkgUTpaCC9HIuf4pZYAMu99Bg-XmuCU",
     "date": "2026-11-30",
-    "fingerprint": "8aeb196b",
+    "fingerprint": "de48106c",
     "status": "integrated"
   },
   {

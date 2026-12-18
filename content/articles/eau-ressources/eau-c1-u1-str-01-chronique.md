@@ -1,6 +1,6 @@
 ---
-title: "Un maire demande à tout le monde d'économiser l'eau. Chacun lui propose quelqu'un."
-summary: "Dans une vallée de la Drôme, les maraîchers et le service d'eau potable puisent dans la même nappe. Gérard Messie, le maire, a invité les habitants et les professionnels à trouver ensemble des économies. Thierry Chmonfils s'est découvert une vocation pour la solidarité."
+title: "Un maire demande à tout le monde d’économiser l’eau. Chacun lui propose quelqu’un."
+summary: "Dans la Drôme, maraîchers et service d’eau potable puisent dans la même nappe. Le maire Gérard Messie invite chacun à faire des économies. Thierry Chmonfils s’est découvert une vocation pour la solidarité."
 format: "chronique"
 genre_narratif: "chronique"
 cycle: "eau-ressources"
@@ -15,10 +15,10 @@ statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-09T13:00:00+01:00"
 mise_en_avant: "standard"
-source_document_version: "V2.1"
-source_document_url: "https://docs.google.com/document/d/1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y/edit"
+source_document_version: "V1.0"
+source_document_url: "https://docs.google.com/document/d/1Dc3rWoy4zN719SERa-pjywAMP5jqNidA1wHhkgtkhZ4/edit"
 source_notice: "Les personnages, la commune, les dialogues, les projections chiffrées et les situations sont fictifs."
-methodology_specific: "Gérard Messie, Thierry Chmonfils V2.0 définitive figée le 27 novembre 2026. Source historique https://docs.google.com/document/d/1Nbp0-kbA5oPlXvWh28LrMdtNCiHslo3FHjfskMUzYIc/edit ; PV https://docs.google.com/document/d/1v2gE90sbFP2E38Skelj188DJV9SniLwg_PcoivI_fmM/edit ; passation https://docs.google.com/document/d/1loD7aa85IBfk9Kw-Ox87FNQYmMGHycjjBcrKjryqYgM/edit. AR04 / SD17 / D12 internes. Avis littéraire simulé 94/100, D1 favorable, D2 favorable de plausibilité fictionnelle sous limites documentaires, singularité favorable sur périmètre ciblé. Matrice 144 : 121 C, 10 PC, 0 NC, 8 NV, 5 NA. 8 529 caractères (88 paragraphes complets joints par un saut simple hors retour final), 5 intertitres, 19 répliques, aucune dérogation. Aucun visuel. GO technique utilisateur pour préproduction exclusivement ; aucun bon à publier. Hydrologie opérationnelle non certifiée, tests lecteurs, oralité, comparaison non exhaustive, rendu restent ouverts. Avenant 18 du 30 novembre 2026 : version active V2.1, 2 paragraphe(s) modifié(s), 7926 caractères du corps hors LF ; visas, note 94/100, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y/edit."
+methodology_specific: "Succession courte V1.0 ; historique V2.1 conservé dans Git. Autorisation direction — préproduction uniquement ; contrôles éditoriaux approfondis différés. Annexe E07.6 3a62cd89. Le document de validation conservé concerne la version historique."
 autorisation_publication: "preproduction_uniquement"
 classification_reserve: "C1-U1 : pertes agricoles et alimentation potable centrales ; maire et camping secondaires. Ne pas dupliquer l'arbitrage agricole dans C1-U2."
 tag_1: "Sécheresse"
@@ -29,170 +29,128 @@ tag_5: "Arbitrage de ressource"
 signature_auteur: "Thierry Chmonfils"
 validation_document_url: "https://docs.google.com/document/d/1v2gE90sbFP2E38Skelj188DJV9SniLwg_PcoivI_fmM/edit"
 updated_date: "2026-11-27"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant non attesté."
+validation_documentaire: "Dérogation direction — préproduction uniquement ; réserves historiques conservées."
 ---
 
-Quand je suis arrivé à la mairie, Gérard Messie, le maire, déplaçait des chaises. En cercle, les gens se disputaient moins, paraît-il.
+À la mairie, Gérard dispose les chaises en cercle. Les gens se disputent moins, paraît-il.
 
-Moi, les réunions où tout le monde va dans le même sens, j'adore ça. J'ai aidé Gérard.
+Je l’aide. Il tient à sa chaise près de la fenêtre. Personne ne doit être mieux placé, mais il aime bien avoir de l’air.
 
-Il m'a demandé de ne pas prendre celle qui était près de la fenêtre. C'était la sienne. Il voulait que personne ne soit à une place plus importante que les autres, mais il aimait bien avoir un peu d'air.
+La sécheresse dure, la nappe baisse, le préfet a limité les usages. Gérard veut sauver récoltes, tourisme et tranquillité des habitants.
 
-Dans cette vallée de la Drôme, il n'avait pas plu depuis des semaines. La rivière baissait. La même nappe alimentait les captages d'eau potable et une partie des cultures. Le préfet avait déjà limité certains usages.
+Karine Cash, son adjointe à l’environnement, lui demande avec quelle eau.
 
-Gérard voulait sauver les récoltes, les vacances des touristes et la tranquillité des habitants.
-
-Karine Cash, son adjointe chargée de l'environnement, lui a demandé avec quelle eau.
-
-Ah, Karine ! Elle aurait pu attendre qu'on soit tous assis.
+Ah, Karine ! Elle aurait pu attendre qu’on soit tous assis.
 
 ## Patrick avait eu la mauvaise idée de faire des économies
 
-Patrick Lacourge, maraîcher, cultivait huit hectares de légumes. Il avait investi dans le goutte-à-goutte pour arroser directement au pied des plants.
+Patrick Lacourge cultive huit hectares de légumes. Il a investi dans le goutte-à-goutte.
 
-Gérard l'a félicité devant tout le monde. J'ai applaudi. Personne ne m'a suivi, mais bon, le mec avait quand même fait des efforts.
+— Vous allez pouvoir montrer l’exemple, Patrick !
 
-— Vous allez pouvoir montrer l'exemple, Patrick !
-
-— C'est déjà ce que je fais.
+— C’est déjà ce que je fais.
 
 — Alors, vous êtes mieux placé que les autres pour en faire davantage.
 
-Fallait voir la tête de Patrick.
+Fallait voir sa tête.
 
-Patrick avait déjà réduit ses prélèvements. Les plants étaient payés, une bonne partie du travail aussi. Arrêter d'arroser, c'était perdre des récoltes sans récupérer cet argent.
+Plants et travail sont déjà en partie payés. Sans eau, des récoltes perdues, des dépenses non récupérées.
 
-Gérard lui a expliqué qu'il fallait préserver les emplois.
+Gérard veut préserver les emplois.
 
 — Les miens, ça compte ?
 
-Gérard lui a assuré que oui.
+## Une piscine, c’est pas pour se laver
 
-Patrick aurait préféré qu'ils soient comptés avant la réunion.
+Bruno Spiaggia, directeur du camping, devrait dédommager les familles qui ont réservé avec la piscine s’il la ferme.
 
-## Une piscine, c'est pas pour se laver
+Éric Fovert, président d’une association d’habitants, s’indigne : les touristes se baignent pendant que les jardins crèvent ?
 
-Bruno Spiaggia, directeur du camping, recevait des appels de clients inquiets pour la piscine.
+Je lui demande s’il renoncerait à arroser sa pelouse.
 
-Les familles avaient réservé avec la piscine. Bruno devrait leur proposer un autre séjour ou des gestes commerciaux s'il devait modifier ses prestations.
+Il ne l’arrose pas pour elle, mais pour ses petits-enfants.
 
-Gérard a promis de défendre les professionnels du tourisme auprès de la préfecture.
+J’ai appris qu’il existait des pelouses de confort et des pelouses familiales.
 
-Éric Fovert, président de l'association des habitants, s'est indigné. Pourquoi les touristes pourraient-ils se baigner alors que les gens du village devaient regarder crever leurs jardins ?
+Alain Concret, responsable intercommunal de l’eau potable, rappelle les priorités : boire, cuisiner, se laver.
 
-Je lui ai demandé si les habitants seraient prêts à supprimer aussi l'arrosage de leurs pelouses.
+Je propose de supprimer les usages superflus.
 
-— Il ne faut pas mettre tous les jardins dans le même sac.
-
-Éric m'a expliqué que ses petits-enfants jouaient sur sa pelouse. Il ne l'arrosait pas pour elle, mais pour eux.
-
-J'ai appris ce jour-là qu'il existait des pelouses de confort et des pelouses familiales.
-
-Alain Concret, responsable du service intercommunal d'eau potable, nous a rappelé les priorités : boire, cuisiner, se laver.
-
-J'ai trouvé ça très juste. J'ai même proposé que chacun commence par supprimer les usages dont il n'avait pas vraiment besoin.
-
-Bruno m'a demandé si je comptais prendre une douche au camping après la réunion.
+— Vous comptez prendre une douche au camping après la réunion ? demande Bruno.
 
 — Bien sûr !
 
 — Et ce matin ?
 
-— J'en ai pris une avant de partir.
+— J’en ai pris une avant de partir.
 
-Karine m'a regardé.
+Karine me regarde.
 
 — Vous vous êtes sali en conduisant ?
 
-Aïe aïe aïe ! On pouvait même plus discuter de l'avenir de la planète sans raconter sa vie privée.
+Aïe aïe aïe ! On pouvait même plus discuter de la planète sans raconter sa vie privée.
 
-## On pouvait économiser beaucoup d'eau. Chez les autres.
+## On pouvait économiser beaucoup d’eau. Chez les autres.
 
-Alain a sorti un graphique. Si la nappe continuait de baisser, les captages risquaient de ne plus fournir assez d'eau aux heures de pointe.
+Les captages risquent de ne plus suffire aux heures de pointe.
 
-— Mais les robinets fonctionnent, là, non ? a demandé Gérard.
+— Mais les robinets fonctionnent, là, non ?
 
-— Oui. C'est pour ça que je vous en parle maintenant.
+— Oui. C’est pour ça que je vous en parle maintenant.
 
-D'après une estimation discutée avec les services de l'État, il faudrait réduire les prélèvements dans cette nappe d'une centaine de mètres cubes par jour pour retrouver un peu de marge. La commune pouvait en économiser dix. Avec les habitants et les hébergeurs, Alain espérait en gagner trente de plus.
+Selon l’estimation discutée avec l’État, il faudrait économiser 100 mètres cubes par jour. Dix pour la commune, trente espérés avec habitants et hébergeurs.
 
-— Très bien ! a dit Gérard. On est déjà à quarante.
+— Très bien ! On est déjà à quarante.
 
 — Non. On espère arriver à quarante. Et il en manque soixante.
 
-Gérard a demandé si on pouvait communiquer sur les quarante.
+Gérard demande si on peut communiquer sur les quarante.
 
-Si les économies hors agriculture suffisaient, les prélèvements agricoles encore autorisés pourraient être maintenus. Sinon, il faudrait envisager de les réduire davantage, au prix de récoltes perdues. Les restrictions relevaient du préfet, pas de Gérard.
+Si ces économies ne suffisent pas, le préfet pourrait renforcer les restrictions agricoles. Avec des récoltes perdues.
 
-Gérard a proposé une campagne de sensibilisation.
+Gérard propose une campagne. Je me porte volontaire : « L’eau, c’est l’affaire de tous ! »
 
-Je me suis porté volontaire : « L'eau, c'est l'affaire de tous ! »
-
-Patrick m'a demandé combien de litres je comptais économiser avec ça.
+— Combien de litres tu comptes économiser avec ça ? demande Patrick.
 
 — Patrick, mon ami, on parle de mobiliser les gens !
 
-— Moi, j'aimerais bien mobiliser de l'eau.
+— Moi, j’aimerais bien mobiliser de l’eau.
 
-Karine a demandé à Gérard s'il comptait arrêter d'arroser les massifs municipaux. Il lui a rappelé qu'elle lui avait demandé de fleurir la place pour la fête de la tomate.
+Karine veut supprimer l’arrosage des massifs. Gérard lui rappelle qu’elle voulait fleurir la place pour la fête de la tomate.
 
-— On peut les laisser crever, Karine, hein !
+— J’ai demandé ça en février, Gérard !
 
-— J'ai demandé qu'on fleurisse la place en février, Gérard !
+Gérard me confie la parole. Enfin, sa distribution ! Quand une question me déplaît, je rappelle à son auteur qu’il a déjà parlé.
 
-Elle lui a demandé de ne pas mettre son nom dans le communiqué. Franchement, j'ai trouvé ça élégant de sa part. Elle laissait toute la gloire à Gérard.
+## Il fallait arrêter d’attendre la pluie
 
-Bruno a proposé de réduire l'arrosage des espaces verts du camping. Éric a suggéré de fermer la piscine. Bruno lui a demandé combien de mètres carrés faisaient ses petits-enfants.
-
-Gérard m'a demandé de distribuer la parole.
-
-Franchement, j'ai adoré. J'étais devenu un mec important dans une réunion où j'avais pas le droit de décider quoi que ce soit. Quand quelqu'un me posait une question désagréable, je lui rappelais qu'il avait déjà parlé.
-
-## Il fallait arrêter d'attendre la pluie
-
-Quelques jours plus tard, au conseil municipal, Karine avait fait recenser les usages que la commune pouvait supprimer.
-
-Gérard voulait savoir si on pouvait trouver les soixante mètres cubes ailleurs.
-
-Alain a rappelé qu'il fallait déjà vérifier si les quarante annoncés étaient réellement économisés. Et que même cent ne garantissaient pas que la nappe cesserait de baisser.
-
-Gérard a regardé par la fenêtre.
+Au conseil, Alain rappelle que les économies restent à vérifier. Même cent mètres cubes pourraient ne pas suffire.
 
 — Et si on attendait les prochaines pluies ?
 
-Karine lui a demandé à quelle date il les avait prévues.
+— Tu les as prévues pour quand ? demande Karine.
 
-Ah, Gérard, mon ami ! Le pauvre voulait sauver des emplois et rester copain avec tout le village. Mais il promettait la même eau à plusieurs personnes.
+Ah, Gérard, mon ami ! Il promettait la même eau à plusieurs personnes.
 
-Le conseil a voté l'arrêt des arrosages municipaux non indispensables, le report des plantations décoratives, le suivi hebdomadaire des consommations et une aide aux hébergeurs pour réduire leurs usages évitables.
+Le conseil suspend les arrosages municipaux superflus, reporte les plantations, décide d’un suivi hebdomadaire et d’aides aux hébergeurs. Gérard soutiendra auprès du préfet des restrictions graduées selon l’état de la nappe, plutôt que des exceptions touristiques.
 
-Il a demandé à Gérard de soutenir auprès de l'État des restrictions graduées, selon les relevés de la nappe, plutôt que des exceptions pour le tourisme.
-
-Gérard a accepté. Il a demandé que le communiqué s'intitule « La commune prend les devants ». Karine lui a rappelé qu'il avait fallu deux réunions.
-
-La nappe a continué de baisser. Les conditions réglementaires étant réunies, le préfet a renforcé les restrictions. Patrick a dû réduire ses prélèvements, sacrifier certaines parcelles et annoncer à ses clients qu'il ne pourrait pas tout livrer.
-
-Bruno a adapté ses prestations, prévenu ses clients et prévu de quoi les dédommager.
-
-Éric a cessé d'arroser sa pelouse. Il nous a expliqué que ses petits-enfants adoraient le gravier.
+La nappe baisse encore. Le préfet renforce les restrictions. Patrick sacrifie des parcelles, Bruno adapte ses prestations et prévoit des dédommagements. Éric n’arrose plus : ses petits-enfants adorent le gravier.
 
 ## Gérard avait réussi à sauver la saison
 
-Gérard a invité la presse locale pour présenter le bilan.
+Devant la presse, Gérard nous remercie pour notre effort collectif. J’ai pris deux douches par jour, mais j’ai distribué la parole.
 
-Il nous a remerciés pour notre effort collectif. J'ai bien aimé qu'il dise « nous ». J'avais pris deux douches par jour, mais j'avais quand même distribué la parole.
+L’eau potable a été maintenue jusqu’alors. Patrick a ses chiffres de récolte, Bruno ses remboursements. Gérard propose une autre réunion.
 
-Alain a rappelé que l'eau potable avait été maintenue jusqu'alors. Il fallait continuer à surveiller la nappe.
+Bonne nouvelle : la fête de la tomate locale aura lieu !
 
-Patrick avait apporté ses chiffres de récolte, Bruno ses remboursements. Gérard leur a proposé de consacrer une autre réunion à ces questions.
-
-Il avait une bonne nouvelle : malgré la sécheresse, la fête de la tomate locale aurait lieu !
-
-J'étais ravi pour Patrick. Je lui ai demandé s'il allait tenir un stand.
+Je demande à Patrick s’il tiendra un stand.
 
 — Avec quelles tomates, Thierry ?
 
-Gérard a expliqué que des producteurs d'autres régions pourraient être sollicités.
+Gérard pense aux producteurs d’autres régions.
 
-Karine lui a demandé s'il comptait conserver le nom de la fête.
+Karine lui demande s’il compte conserver le nom de la fête.
 
-Bien sûr ! Gérard avait déjà fait imprimer les affiches.
+Bien sûr ! Gérard a déjà fait imprimer les affiches.

@@ -23,7 +23,7 @@ const records = [
   "banque-financement/ban-c2-u1-fin-01-etienne-valbrun.md|BAN-C2-U1-FIN-01|banque-financement|V2.1|finance-investissement|BAN-C2-U1||C2-U1|entretien|grand-entretien|18dogE-MrqUDgm_IFNqD_m-5Zd7qCpVVlNcw3ue-OL3U",
   "tourisme/tou-c2-u1-fin-01-marianne-delmas.md|TOU-C2-U1-FIN-01|tourisme|V1.1|finance-investissement|TOU-C2-U1||C2-U1|entretien|grand-entretien|1nuJFpKT6onviW08bmAv9B5lV8FzH4-3rFanZDe64it0",
   "commerce/com-c3-u2-fin-01-chronique.md|COM-C3-U2-FIN-01|commerce|V1.0|finance-investissement|COM-C3-U2||C3-U2|chronique|chronique|1PkHqV95eIWpQVOiOwSuONFuxaTil0O_JLa5bgXhDfEs",
-  "eau-ressources/eau-c1-u1-str-01-chronique.md|EAU-C1-U1-STR-01|eau-ressources|V2.1|strategie-gouvernance|EAU-C1-U1|partage-eau-agriculture-potable|C1-U1|chronique|chronique|1leFC17oOSeRBPsKudsFCwwNiG9L-D-b9npJSLYrPe0Y",
+  "eau-ressources/eau-c1-u1-str-01-chronique.md|EAU-C1-U1-STR-01|eau-ressources|V1.0|strategie-gouvernance|EAU-C1-U1|partage-eau-agriculture-potable|C1-U1|chronique|chronique|1Dc3rWoy4zN719SERa-pjywAMP5jqNidA1wHhkgtkhZ4",
   "industrie/ind-c1-cst-01-brouillon.md|IND-C1-CST-01|industrie|V7.1|strategie-gouvernance|IND-C1-CST||CST|entretien|grand-entretien|1J7l_G223uKkqx6C5tBlAFP__CsAeMsZMsP1BgZtZZmQ",
   "industrie/ind-c1-cst-02-brouillon.md|IND-C1-CST-02|industrie|V10.0|operations-organisation|IND-C1-CST||CST|chronique|chronique|1dlXuJoIMA7mOc1UYIX-Tb-jicWK_M5tlAqI4WLbwSPs",
   "industrie/ind-c1-cst-03-brouillon.md|IND-C1-CST-03|industrie|V5.1|technologie-innovation|IND-C1-CST||CST|chronique|chronique|1Q7eG4Jx0SRNl3sn3AeQQvsLPnnzy3BqcAVP8_rFwPhY",
@@ -31,15 +31,15 @@ const records = [
   "industrie/ind-c1-cst-05-brouillon.md|IND-C1-CST-05|industrie|V2.0|finance-investissement|IND-C1-CST||CST|entretien|grand-entretien|1_L0aJaSLkw_qGP1wEF3Q4wM2ymZi4W4mEjZDzfAW-RA",
   "industrie/ind-c1-cst-regard-croise-01-brouillon.md|IND-C1-CST-RC-01|industrie|V4.1||IND-C1-CST||CST|regard-croise||1K-_S-NSi6cIQF5BsbqyXBG5stOJl5NvfGa8M9Zy-7nE",
   "immobilier/imm-c1-rc-06-alain.md|IMM-C1-RC-06|immobilier|V4.7|finance-investissement|IMM-C1-RC||territoire-reconversion|entretien|grand-entretien|1pz8eR8tpFGw5Zw6tjow7QQ4Qq9jCOXulxWBS4zEMucU",
-  "immobilier/imm-c1-rc-02-thomas.md|IMM-C1-RC-02|immobilier|V1.7|operations-organisation|IMM-C1-RC||territoire-reconversion|chronique|chronique|1nfw5jh7_47jsEcyuS2vCQ3kdK9e7WOeY6t65V07DdPY",
-  "immobilier/imm-c1-rc-07-patrick.md|IMM-C1-RC-07|immobilier|V10.0|strategie-gouvernance|IMM-C1-RC||territoire-reconversion|chronique|chronique|1toSe9V4y2dygTKCILFs3K7DZWdmQ1os7-xmxZt73qNU",
+  "immobilier/imm-c1-rc-02-thomas.md|IMM-C1-RC-02|immobilier|V1.0|operations-organisation|IMM-C1-RC||territoire-reconversion|chronique|chronique|17EuZJtESn81CmLb73C79w4KoQk7BiZCPALwd1a75NSw",
+  "immobilier/imm-c1-rc-07-patrick.md|IMM-C1-RC-07|immobilier|V1.0|strategie-gouvernance|IMM-C1-RC||territoire-reconversion|chronique|chronique|1Gzx2LVf-4LmufkgUTpaCC9HIuf4pZYAMu99Bg-XmuCU",
   "immobilier/imm-c1-rc-04-karim.md|IMM-C1-RC-04|immobilier|V1.3|droit-regulation|IMM-C1-RC||territoire-reconversion|entretien|grand-entretien|1cqzdHlJtcaKzj7SiSgbsuDhKEmPGLr8iBdNOIcSdbiE",
   // Succession autorisée V6.6 → V1.0 courte ; historique conservé dans Git.
   "immobilier/imm-c1-rc-05-caserne.md|IMM-C1-RC-05|immobilier|V1.0|territoires-politiques-publiques|IMM-C1-RC||territoire-reconversion|chronique|chronique|1bQZxMiu11N38Mp-bLUb94Cy1NZQD9WzfjRs553jZcwk",
   "immobilier/imm-c1-rc-regard-01.md|IMM-C1-RC-REGARD-01|immobilier|V2.5||IMM-C1-RC||territoire-reconversion|regard-croise||1ItF2l_2TeCC0A4r48MNMjimYpEbdhLBs0wW8gtZ-z7s",
-  "agriculture/agr-c1-a02-chronique-vergers.md|AGR-C1-A02|agriculture|V2.4|strategie-gouvernance|AGR-C1-A|engagement-productif-longue-duree|arboriculture-sous-revue-strategique|chronique|chronique|1yIBM_R7K865X2UJ7R3JfiHYpkPZrnryo5O1q27bnki8",
+  "agriculture/agr-c1-a02-chronique-vergers.md|AGR-C1-A02|agriculture|V1.0|strategie-gouvernance|AGR-C1-A|engagement-productif-longue-duree|arboriculture-sous-revue-strategique|chronique|chronique|1U-L80fYKmaJLl74sTizD6mWQUxtipTY_7svLZ92TeII",
   "agriculture/agr-c1-b01-maraichage.md|AGR-C1-B01|agriculture|V2.1|strategie-gouvernance|AGR-C1-B|debouches-variables|maraichage-debouches-concurrents|entretien|grand-entretien|1uNJRbq0DN20NxWjuHPYy-svkM61a1_w2dbOgR96wSBU",
-  "agriculture/agr-c1-b04-cereales.md|AGR-C1-B04|agriculture|V2.1|operations-organisation|AGR-C1-B|debouches-variables|cereales-recolte-excedentaire|chronique|chronique|1erRRTWdAG3qJ2cFD43XZOgAbC5EyzCLjT4JIx-46SSQ"
+  "agriculture/agr-c1-b04-cereales.md|AGR-C1-B04|agriculture|V1.0|operations-organisation|AGR-C1-B|debouches-variables|cereales-recolte-excedentaire|chronique|chronique|1vedbjou5qE3UgS73o9NvYnm15AcfRalA0Rh2hanpd7w"
 ].map(line => {
   const [path, code, cycle, version, perspective, unit, family, context, format, genre, driveId] = line.split('|');
   return { path, code, cycle, version, perspective, unit, family, context, format, genre, driveId };

@@ -84,6 +84,66 @@
       "to": "V1.0",
       "authorization": "Direction 2026-12-18 — preproduction uniquement",
       "source": "https://docs.google.com/document/d/1zgBy-CDLfFtD5_HK4oEMY1HOuR0RmVLoGO_Zi1IzFgM/edit"
+    },
+    "eau-ressources/eau-c1-u1-str-01-chronique.md": {
+      "previous": {
+        "body": "5582348dad2e70f8dd132f815fe9c16a20d28f55eeaf8c0a60eb3d4201e00358",
+        "metadata": "1e709535de93ab199d68db2ec46f296a492518ea20d55d3b7c6e1d178503c615"
+      },
+      "body": "5fb5a89b1654e624f9d0b7fc7dc5cb5631a846a66c5abb96bb4291ab3ca90f98",
+      "metadata": "133d084779c7722e6c61c86429ec3f6ad4ccc93b5f84f3418b503f9b816e3cd2",
+      "from": "V2.1",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1Dc3rWoy4zN719SERa-pjywAMP5jqNidA1wHhkgtkhZ4/edit"
+    },
+    "agriculture/agr-c1-b04-cereales.md": {
+      "previous": {
+        "body": "e9b08b1673d7c367525a4f5a39665623a4369edad24e40a8d938d82d345acb20",
+        "metadata": "9fbf5833b1574fd5f9e5107ad90a58ae405d07c9450db2d562c67bd0025cb6f2"
+      },
+      "body": "47a7e342659c9f0d770670243e7f95b5a4f6963fbf23939597d5f0191b5fc1cc",
+      "metadata": "647213c71e694152c68ac91b31692c41c0f8af4bbfedf6cd84b08a6f43476257",
+      "from": "V2.1",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1vedbjou5qE3UgS73o9NvYnm15AcfRalA0Rh2hanpd7w/edit"
+    },
+    "agriculture/agr-c1-a02-chronique-vergers.md": {
+      "previous": {
+        "body": "7beefab6113f038ba4076b0962d92d81fb169f2dc811ab151342f124347be3f5",
+        "metadata": "02f6cdbbcaa99d38c2adebf2417bb57de0d04171b3772df4cfd50a31810a3548"
+      },
+      "body": "9c3c5346d50950f28da0a392e1868fc83113910f62625d3bc3f9a2994ad1d495",
+      "metadata": "c5316f8f0b4593d850889a60dde7de08438deb7dc147b4fdf64ddae4576a0013",
+      "from": "V2.4",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1U-L80fYKmaJLl74sTizD6mWQUxtipTY_7svLZ92TeII/edit"
+    },
+    "immobilier/imm-c1-rc-07-patrick.md": {
+      "previous": {
+        "body": "246f4f5e9b5d623ed9350efb6135829f4552844e6c479d13836887f08e17f1cd",
+        "metadata": "86b028c49556aa07ed22df95f6a8de142360b9a205b5dd2f6c29dda4603dd615"
+      },
+      "body": "151ea363e7ab7cd0e310b93480f4c5791a7453660f42a416a04c0ab76b9dcc05",
+      "metadata": "714ac6d84e5b43530ce7531b02c8899026ded95afc7b474bd795ad8e2ae073c9",
+      "from": "V10.0",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1Gzx2LVf-4LmufkgUTpaCC9HIuf4pZYAMu99Bg-XmuCU/edit"
+    },
+    "immobilier/imm-c1-rc-02-thomas.md": {
+      "previous": {
+        "body": "2c5d6b4e8b201dc88bbf596f4bfa5072bd65a87cf2bf99063ecb571a490c3171",
+        "metadata": "8e3f0935a58e189d00d6cbd46958c504e2070facd8c62654bf4677b3975e76ea"
+      },
+      "body": "8aa5846227ad364cea93fed5716c0ae205d1b417b3f87116c01f7f95fc1f7996",
+      "metadata": "65aebdbc00ffe87df13c2ba234b0ba704bd6e976d67d4ff0ab5376692d382a83",
+      "from": "V1.7",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/17EuZJtESn81CmLb73C79w4KoQk7BiZCPALwd1a75NSw/edit"
     }
   }
 }
