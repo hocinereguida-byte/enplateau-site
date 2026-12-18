@@ -1883,3 +1883,378 @@ Object.assign(nativeBibliographyLinks, {
     ]
   ]
 });
+
+Object.assign(frozenBibliographies, {
+  "industrie/ind-c1-cst-fin-mathieu-fondroulant-benchmark": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "Banque de France, Valentin Georges et Thomas Allen, « Évolution de la structure de financement du secteur industriel », Bloc-notes Éco, billet 456, 10 juillet 2026. Structure de la dette et concentration industrielle. https://www.banque-france.fr/fr/publications-et-statistiques/publications/evolution-de-la-structure-de-financement-du-secteur-industriel"
+    },
+    {
+      "kind": "p",
+      "text": "Banque centrale européenne, « The euro area bank lending survey – Third quarter of 2026 », enquête bancaire, section 2.4. https://www.ecb.europa.eu/stats/ecb_surveys/bank_lending_survey/html/ecb.blssurvey2026q3~c6a731e213.en.html"
+    },
+    {
+      "kind": "p",
+      "text": "Banque centrale européenne, « Stress in global private credit markets and its implications for euro area financial stability », mai 2026. Dette privée, interconnexions et comparaison des marchés. https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202605_04~3f2135af91.cs.html"
+    },
+    {
+      "kind": "p",
+      "text": "Banque de France, « Accès des entreprises au crédit – 2026-Q3 », 20 octobre 2026, enquête sur les demandes et l'obtention de crédits des PME et ETI. https://www.banque-france.fr/fr/statistiques/credit/acces-des-entreprises-au-credit-2026-q3"
+    },
+    {
+      "kind": "p",
+      "text": "Banque de France, Thomas Grjebine, Urszula Szczerbowicz et Fabien Tripier, « Structure de la dette des entreprises et reprises économiques : analyse d’un groupe de pays », Rue de la Banque n° 63, juin 2018. Comparaison historique des sociétés non financières. https://publications.banque-france.fr/structure-de-la-dette-des-entreprises-et-reprises-economiques-analyse-dun-groupe-de-pays"
+    },
+    {
+      "kind": "p",
+      "text": "Deutsche Bundesbank, « Regionaler Wettbewerb im Wandel: Was AnaCredit-Daten über die Kreditvergabe an Unternehmen zeigen », 18 septembre 2026. Implantation régionale des prêteurs et évolution des relations de crédit. https://www.bundesbank.de/de/aufgaben/finanzaufsicht/analysen-und-perspektiven/regionaler-wettbewerb-im-wandel-was-anacredit-daten-ueber-die-kreditvergabe-an-unternehmen-zeigen-948042"
+    },
+    {
+      "kind": "p",
+      "text": "IfM Bonn, « Volkswirtschaftliche Bedeutung der kleinen und mittleren Unternehmen bleibt hoch », 3 juillet 2026. Définition du Mittelstand, distinction entre taille et structure de propriété. https://www.ifm-bonn.org/meta/news/meldung/volkswirtschaftliche-bedeutung-der-kleinen-und-mittleren-unternehmen-bleibt-hoch"
+    },
+    {
+      "kind": "p",
+      "text": "Références reprises du manuscrit patrimonial A6 V1.3 du 6 décembre 2026 ; pas de nouvelle vérification externe. Les exemples d'entreprises sont fictifs. Les données de périodes et de périmètres différents ne permettent aucun classement national."
+    }
+  ],
+  "industrie/ind-c1-cst-fin-mathieu-fondroulant-perspective": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "Banque de France, Valentin Georges et Thomas Allen, « Évolution de la structure de financement du secteur industriel », Bloc-notes Éco, billet 456, 10 juillet 2026. Structure de la dette et concentration industrielle. https://www.banque-france.fr/fr/publications-et-statistiques/publications/evolution-de-la-structure-de-financement-du-secteur-industriel"
+    },
+    {
+      "kind": "p",
+      "text": "Banque de France, Mathias Lé et Frédéric Vinas, « Le financement de l’investissement : taille des entreprises, taille et nature de l’investissement », document de travail 777, 29 juillet 2020, présentation de l'étude. https://www.banque-france.fr/fr/publications-et-statistiques/publications/le-financement-de-linvestissement-taille-des-entreprises-taille-et-nature-de-linvestissement"
+    },
+    {
+      "kind": "p",
+      "text": "Banque centrale européenne, « Stress in global private credit markets and its implications for euro area financial stability », mai 2026. Dette privée, interconnexions et comparaison des marchés. https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202605_04~3f2135af91.cs.html"
+    },
+    {
+      "kind": "p",
+      "text": "Union européenne, règlement (UE) 2024/1623 du 31 mai 2024, modification du règlement relatif aux exigences prudentielles des établissements de crédit (CRR III). https://eur-lex.europa.eu/eli/reg/2024/1623/oj"
+    },
+    {
+      "kind": "p",
+      "text": "Références reprises du manuscrit patrimonial A6 V1.3 du 6 décembre 2026 ; pas de nouvelle vérification externe. Les scénarios, signaux précurseurs et décisions préparatoires constituent des hypothèses rédactionnelles, non des résultats constatés."
+    }
+  ],
+  "industrie/ind-c1-cst-tec-02-benoit-cadenciel": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "INRS, « Acquisition d'une machine. Ce qu'il faut retenir », définition du besoin, cahier des charges et réception : https://www.inrs.fr/risques/acquisition-machine/ce-qu-il-faut-retenir.html"
+    },
+    {
+      "kind": "p",
+      "text": "INRS, « Prévention des risques liés à l'utilisation des machines », réception, modification et sécurité : https://www.inrs.fr/risques/utilisation-machines/prevention-risques-utilisation-machines"
+    },
+    {
+      "kind": "p",
+      "text": "NIST, Denno et Alvian, « Multi-Job Production Systems: Definition, Problems, Analysis, and Product-Mix Performance Portrait of Serial Lines », notice et résumé, capacités et mix de production : https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance"
+    },
+    {
+      "kind": "p",
+      "text": "Yon-Chun Chou, Purdue University, « Automatic design of fixtures for machining processes », résumé de thèse, positionnement et répétabilité : https://docs.lib.purdue.edu/dissertations/AAI8900649/"
+    }
+  ],
+  "industrie/ind-c1-cst-tec-benoit-cadenciel-benchmark": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "Fraunhofer IWU, « Matrix production and SWAP-IT: as versatile as a Swiss Army knife », 25 juillet 2023. Terrain d'expérimentation de cellules reconfigurables, interfaces et coordination numérique : https://www.iwu.fraunhofer.de/en/press/PM-2023-Matrix-production-and-SWAP-IT-as-versatile-as-a-Swiss-Army-knife.html"
+    },
+    {
+      "kind": "p",
+      "text": "CEA-List, « Une robotique plus intelligente et plus interactive, fer de lance de l'industrie 5.0 », 20 mars 2023. Démonstrateur Robot Compagnon, assemblage, vision et reconfiguration de tâches : https://list.cea.fr/fr/20-mars-2023-une-robotique-plus-intelligente-et-plus-interactive-fer-de-lindustrie-5-0/"
+    },
+    {
+      "kind": "p",
+      "text": "Fraunhofer IML, « Matrix Production », page de présentation. Flexibilité des stations et parcours, complexité d'intégration, analyse de maturité : https://www.iml.fraunhofer.de/en/fields_of_activity/enterprise-logistics/supply_chain_engineering/productionlogistics/matrixproduktion.html"
+    },
+    {
+      "kind": "p",
+      "text": "NIST, Denno et Alvian, « Multi-Job Production Systems: Definition, Problems, Analysis, and Product-Mix Performance Portrait of Serial Lines », notice et résumé, capacités et mix de production : https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance"
+    }
+  ],
+  "industrie/ind-c1-cst-tec-benoit-cadenciel-perspective": [
+    {
+      "kind": "h2",
+      "text": "Références publiques"
+    },
+    {
+      "kind": "p",
+      "text": "Fraunhofer IML, « Matrix Production », page de présentation. Flexibilité des stations et parcours, complexité d'intégration, analyse de maturité : https://www.iml.fraunhofer.de/en/fields_of_activity/enterprise-logistics/supply_chain_engineering/productionlogistics/matrixproduktion.html"
+    },
+    {
+      "kind": "p",
+      "text": "NIST, Denno et Alvian, « Multi-Job Production Systems: Definition, Problems, Analysis, and Product-Mix Performance Portrait of Serial Lines », notice et résumé, capacités et mix de production : https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance"
+    },
+    {
+      "kind": "p",
+      "text": "Yon-Chun Chou, Purdue University, « Automatic design of fixtures for machining processes », résumé de thèse, positionnement et répétabilité : https://docs.lib.purdue.edu/dissertations/AAI8900649/"
+    },
+    {
+      "kind": "p",
+      "text": "ANSSI, « La cybersécurité des systèmes industriels – Méthode de classification », 11 avril 2025, présentation : https://messervices.cyber.gouv.fr/guides/la-cybersecurite-des-systemes-industriels"
+    },
+    {
+      "kind": "p",
+      "text": "NIST, « Digital Twins for Advanced Manufacturing », simulation, validation et interopérabilité : https://www.nist.gov/programs-projects/digital-twins-advanced-manufacturing"
+    }
+  ]
+});
+Object.assign(nativeBibliographyLinks, {
+  "industrie/ind-c1-cst-fin-mathieu-fondroulant-benchmark": [
+    [
+      {
+        "text": "Banque de France, Valentin Georges et Thomas Allen, « Évolution de la structure de financement du secteur industriel », Bloc-notes Éco, billet 456, 10 juillet 2026. Structure de la dette et concentration industrielle. "
+      },
+      {
+        "text": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/evolution-de-la-structure-de-financement-du-secteur-industriel",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/evolution-de-la-structure-de-financement-du-secteur-industriel"
+      }
+    ],
+    [
+      {
+        "text": "Banque centrale européenne, « The euro area bank lending survey – Third quarter of 2026 », enquête bancaire, section 2.4. "
+      },
+      {
+        "text": "https://www.ecb.europa.eu/stats/ecb_surveys/bank_lending_survey/html/ecb.blssurvey2026q3~c6a731e213.en.html",
+        "url": "https://www.ecb.europa.eu/stats/ecb_surveys/bank_lending_survey/html/ecb.blssurvey2026q3~c6a731e213.en.html"
+      }
+    ],
+    [
+      {
+        "text": "Banque centrale européenne, « Stress in global private credit markets and its implications for euro area financial stability », mai 2026. Dette privée, interconnexions et comparaison des marchés. "
+      },
+      {
+        "text": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202605_04~3f2135af91.cs.html",
+        "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202605_04~3f2135af91.cs.html"
+      }
+    ],
+    [
+      {
+        "text": "Banque de France, « Accès des entreprises au crédit – 2026-Q3 », 20 octobre 2026, enquête sur les demandes et l'obtention de crédits des PME et ETI. "
+      },
+      {
+        "text": "https://www.banque-france.fr/fr/statistiques/credit/acces-des-entreprises-au-credit-2026-q3",
+        "url": "https://www.banque-france.fr/fr/statistiques/credit/acces-des-entreprises-au-credit-2026-q3"
+      }
+    ],
+    [
+      {
+        "text": "Banque de France, Thomas Grjebine, Urszula Szczerbowicz et Fabien Tripier, « Structure de la dette des entreprises et reprises économiques : analyse d’un groupe de pays », Rue de la Banque n° 63, juin 2018. Comparaison historique des sociétés non financières. "
+      },
+      {
+        "text": "https://publications.banque-france.fr/structure-de-la-dette-des-entreprises-et-reprises-economiques-analyse-dun-groupe-de-pays",
+        "url": "https://publications.banque-france.fr/structure-de-la-dette-des-entreprises-et-reprises-economiques-analyse-dun-groupe-de-pays"
+      }
+    ],
+    [
+      {
+        "text": "Deutsche Bundesbank, « Regionaler Wettbewerb im Wandel: Was AnaCredit-Daten über die Kreditvergabe an Unternehmen zeigen », 18 septembre 2026. Implantation régionale des prêteurs et évolution des relations de crédit. "
+      },
+      {
+        "text": "https://www.bundesbank.de/de/aufgaben/finanzaufsicht/analysen-und-perspektiven/regionaler-wettbewerb-im-wandel-was-anacredit-daten-ueber-die-kreditvergabe-an-unternehmen-zeigen-948042",
+        "url": "https://www.bundesbank.de/de/aufgaben/finanzaufsicht/analysen-und-perspektiven/regionaler-wettbewerb-im-wandel-was-anacredit-daten-ueber-die-kreditvergabe-an-unternehmen-zeigen-948042"
+      }
+    ],
+    [
+      {
+        "text": "IfM Bonn, « Volkswirtschaftliche Bedeutung der kleinen und mittleren Unternehmen bleibt hoch », 3 juillet 2026. Définition du Mittelstand, distinction entre taille et structure de propriété. "
+      },
+      {
+        "text": "https://www.ifm-bonn.org/meta/news/meldung/volkswirtschaftliche-bedeutung-der-kleinen-und-mittleren-unternehmen-bleibt-hoch",
+        "url": "https://www.ifm-bonn.org/meta/news/meldung/volkswirtschaftliche-bedeutung-der-kleinen-und-mittleren-unternehmen-bleibt-hoch"
+      }
+    ],
+    [
+      {
+        "text": "Références reprises du manuscrit patrimonial A6 V1.3 du 6 décembre 2026 ; pas de nouvelle vérification externe. Les exemples d'entreprises sont fictifs. Les données de périodes et de périmètres différents ne permettent aucun classement national."
+      }
+    ]
+  ],
+  "industrie/ind-c1-cst-fin-mathieu-fondroulant-perspective": [
+    [
+      {
+        "text": "Banque de France, Valentin Georges et Thomas Allen, « Évolution de la structure de financement du secteur industriel », Bloc-notes Éco, billet 456, 10 juillet 2026. Structure de la dette et concentration industrielle. "
+      },
+      {
+        "text": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/evolution-de-la-structure-de-financement-du-secteur-industriel",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/evolution-de-la-structure-de-financement-du-secteur-industriel"
+      }
+    ],
+    [
+      {
+        "text": "Banque de France, Mathias Lé et Frédéric Vinas, « Le financement de l’investissement : taille des entreprises, taille et nature de l’investissement », document de travail 777, 29 juillet 2020, présentation de l'étude. "
+      },
+      {
+        "text": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/le-financement-de-linvestissement-taille-des-entreprises-taille-et-nature-de-linvestissement",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/le-financement-de-linvestissement-taille-des-entreprises-taille-et-nature-de-linvestissement"
+      }
+    ],
+    [
+      {
+        "text": "Banque centrale européenne, « Stress in global private credit markets and its implications for euro area financial stability », mai 2026. Dette privée, interconnexions et comparaison des marchés. "
+      },
+      {
+        "text": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202605_04~3f2135af91.cs.html",
+        "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202605_04~3f2135af91.cs.html"
+      }
+    ],
+    [
+      {
+        "text": "Union européenne, règlement (UE) 2024/1623 du 31 mai 2024, modification du règlement relatif aux exigences prudentielles des établissements de crédit (CRR III). "
+      },
+      {
+        "text": "https://eur-lex.europa.eu/eli/reg/2024/1623/oj",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1623/oj"
+      }
+    ],
+    [
+      {
+        "text": "Références reprises du manuscrit patrimonial A6 V1.3 du 6 décembre 2026 ; pas de nouvelle vérification externe. Les scénarios, signaux précurseurs et décisions préparatoires constituent des hypothèses rédactionnelles, non des résultats constatés."
+      }
+    ]
+  ],
+  "industrie/ind-c1-cst-tec-02-benoit-cadenciel": [
+    [
+      {
+        "text": "INRS, « Acquisition d'une machine. Ce qu'il faut retenir », définition du besoin, cahier des charges et réception : "
+      },
+      {
+        "text": "https://www.inrs.fr/risques/acquisition-machine/ce-qu-il-faut-retenir.html",
+        "url": "https://www.inrs.fr/risques/acquisition-machine/ce-qu-il-faut-retenir.html"
+      }
+    ],
+    [
+      {
+        "text": "INRS, « Prévention des risques liés à l'utilisation des machines », réception, modification et sécurité : "
+      },
+      {
+        "text": "https://www.inrs.fr/risques/utilisation-machines/prevention-risques-utilisation-machines",
+        "url": "https://www.inrs.fr/risques/utilisation-machines/prevention-risques-utilisation-machines"
+      }
+    ],
+    [
+      {
+        "text": "NIST, Denno et Alvian, « Multi-Job Production Systems: Definition, Problems, Analysis, and Product-Mix Performance Portrait of Serial Lines », notice et résumé, capacités et mix de production : "
+      },
+      {
+        "text": "https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance",
+        "url": "https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance"
+      }
+    ],
+    [
+      {
+        "text": "Yon-Chun Chou, Purdue University, « Automatic design of fixtures for machining processes », résumé de thèse, positionnement et répétabilité : "
+      },
+      {
+        "text": "https://docs.lib.purdue.edu/dissertations/AAI8900649/",
+        "url": "https://docs.lib.purdue.edu/dissertations/AAI8900649/"
+      }
+    ]
+  ],
+  "industrie/ind-c1-cst-tec-benoit-cadenciel-benchmark": [
+    [
+      {
+        "text": "Fraunhofer IWU, « Matrix production and SWAP-IT: as versatile as a Swiss Army knife », 25 juillet 2023. Terrain d'expérimentation de cellules reconfigurables, interfaces et coordination numérique : "
+      },
+      {
+        "text": "https://www.iwu.fraunhofer.de/en/press/PM-2023-Matrix-production-and-SWAP-IT-as-versatile-as-a-Swiss-Army-knife.html",
+        "url": "https://www.iwu.fraunhofer.de/en/press/PM-2023-Matrix-production-and-SWAP-IT-as-versatile-as-a-Swiss-Army-knife.html"
+      }
+    ],
+    [
+      {
+        "text": "CEA-List, « Une robotique plus intelligente et plus interactive, fer de lance de l'industrie 5.0 », 20 mars 2023. Démonstrateur Robot Compagnon, assemblage, vision et reconfiguration de tâches : "
+      },
+      {
+        "text": "https://list.cea.fr/fr/20-mars-2023-une-robotique-plus-intelligente-et-plus-interactive-fer-de-lindustrie-5-0/",
+        "url": "https://list.cea.fr/fr/20-mars-2023-une-robotique-plus-intelligente-et-plus-interactive-fer-de-lindustrie-5-0/"
+      }
+    ],
+    [
+      {
+        "text": "Fraunhofer IML, « Matrix Production », page de présentation. Flexibilité des stations et parcours, complexité d'intégration, analyse de maturité : "
+      },
+      {
+        "text": "https://www.iml.fraunhofer.de/en/fields_of_activity/enterprise-logistics/supply_chain_engineering/productionlogistics/matrixproduktion.html",
+        "url": "https://www.iml.fraunhofer.de/en/fields_of_activity/enterprise-logistics/supply_chain_engineering/productionlogistics/matrixproduktion.html"
+      }
+    ],
+    [
+      {
+        "text": "NIST, Denno et Alvian, « Multi-Job Production Systems: Definition, Problems, Analysis, and Product-Mix Performance Portrait of Serial Lines », notice et résumé, capacités et mix de production : "
+      },
+      {
+        "text": "https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance",
+        "url": "https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance"
+      }
+    ]
+  ],
+  "industrie/ind-c1-cst-tec-benoit-cadenciel-perspective": [
+    [
+      {
+        "text": "Fraunhofer IML, « Matrix Production », page de présentation. Flexibilité des stations et parcours, complexité d'intégration, analyse de maturité : "
+      },
+      {
+        "text": "https://www.iml.fraunhofer.de/en/fields_of_activity/enterprise-logistics/supply_chain_engineering/productionlogistics/matrixproduktion.html",
+        "url": "https://www.iml.fraunhofer.de/en/fields_of_activity/enterprise-logistics/supply_chain_engineering/productionlogistics/matrixproduktion.html"
+      }
+    ],
+    [
+      {
+        "text": "NIST, Denno et Alvian, « Multi-Job Production Systems: Definition, Problems, Analysis, and Product-Mix Performance Portrait of Serial Lines », notice et résumé, capacités et mix de production : "
+      },
+      {
+        "text": "https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance",
+        "url": "https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance"
+      }
+    ],
+    [
+      {
+        "text": "Yon-Chun Chou, Purdue University, « Automatic design of fixtures for machining processes », résumé de thèse, positionnement et répétabilité : "
+      },
+      {
+        "text": "https://docs.lib.purdue.edu/dissertations/AAI8900649/",
+        "url": "https://docs.lib.purdue.edu/dissertations/AAI8900649/"
+      }
+    ],
+    [
+      {
+        "text": "ANSSI, « La cybersécurité des systèmes industriels – Méthode de classification », 11 avril 2025, présentation : "
+      },
+      {
+        "text": "https://messervices.cyber.gouv.fr/guides/la-cybersecurite-des-systemes-industriels",
+        "url": "https://messervices.cyber.gouv.fr/guides/la-cybersecurite-des-systemes-industriels"
+      }
+    ],
+    [
+      {
+        "text": "NIST, « Digital Twins for Advanced Manufacturing », simulation, validation et interopérabilité : "
+      },
+      {
+        "text": "https://www.nist.gov/programs-projects/digital-twins-advanced-manufacturing",
+        "url": "https://www.nist.gov/programs-projects/digital-twins-advanced-manufacturing"
+      }
+    ]
+  ]
+});

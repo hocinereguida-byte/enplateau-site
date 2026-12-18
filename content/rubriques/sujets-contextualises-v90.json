@@ -934,10 +934,10 @@
           "source_admission": "https://docs.google.com/document/d/1VuG1EOxY3Bfy-OHDswmf8QNmCL45O8zTI8QBt1RIPrY/edit",
           "document": {
             "fichier": "content/articles/industrie/ind-c1-cst-tec-02-benoit-cadenciel.md",
-            "blob_git": "87350bd347257d46d3802fe5ed3f682edbe1cc99",
-            "source_document_url": "https://docs.google.com/document/d/1Og8cS33LTiUKpuQVKTwiLm1vT_1nf-Ie0bd8TCukph4/edit",
-            "source_document_version": "V1.2",
-            "validation_document_url": "https://docs.google.com/document/d/1VuG1EOxY3Bfy-OHDswmf8QNmCL45O8zTI8QBt1RIPrY/edit",
+            "blob_git": "3b14a79c47fec3e37a50e42d61bbdcdcd46e8766",
+            "source_document_url": "https://docs.google.com/document/d/18BuMFk2JQXo_muuR5idUrWTC74IsEhG16-3XkN_yIiE/edit",
+            "source_document_version": "V1.0",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
             "statut_editorial": "prepublication",
             "published": true,
             "autorisation_publication": "preproduction_uniquement"
@@ -958,6 +958,94 @@
             "fichier": "content/articles/industrie/ind-c1-cst-fin-02-mathieu-fondroulant.md",
             "blob_git": "5e412bfd6f94d55afceaa42a3c881d4541ef0afa",
             "source_document_url": "https://docs.google.com/document/d/1xPori3jFYv6QMzJ-1T5sFB8vvcAAYEJYJInZP42zhPM/edit",
+            "source_document_version": "V1.1",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-fin-mathieu-fondroulant-benchmark",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 8
+          },
+          "angle_id_valide": "IND-C1-CST-05",
+          "reference_validation_angle": "https://docs.google.com/document/d/1D9_zqo6vaUId_lg2K6tnVdK6J-f6-p7Guqv9EQIJ-Ow/edit",
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "document": {
+            "fichier": "content/articles/industrie/ind-c1-cst-fin-mathieu-fondroulant-benchmark.md",
+            "blob_git": "6371c9316a13610798ca3a0d243ee6f8da93f167",
+            "source_document_url": "https://docs.google.com/document/d/1CtIRGNZRVTxPYiWvt83-a_cJvr6R_5bcGj4nHapy9FU/edit",
+            "source_document_version": "V1.0",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-fin-mathieu-fondroulant-perspective",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 8
+          },
+          "angle_id_valide": "IND-C1-CST-05",
+          "reference_validation_angle": "https://docs.google.com/document/d/1D9_zqo6vaUId_lg2K6tnVdK6J-f6-p7Guqv9EQIJ-Ow/edit",
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "document": {
+            "fichier": "content/articles/industrie/ind-c1-cst-fin-mathieu-fondroulant-perspective.md",
+            "blob_git": "9d366446ba7ea4984dc66e4a36d68932a97048a5",
+            "source_document_url": "https://docs.google.com/document/d/12HoqsWTiFufBzfEAkZqzpRZefMXHHL6odhO69CsdpPg/edit",
+            "source_document_version": "V1.0",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-tec-benoit-cadenciel-benchmark",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 7
+          },
+          "angle_id_valide": "IND-C1-CST-03",
+          "reference_validation_angle": "https://docs.google.com/document/d/1VuG1EOxY3Bfy-OHDswmf8QNmCL45O8zTI8QBt1RIPrY/edit",
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "document": {
+            "fichier": "content/articles/industrie/ind-c1-cst-tec-benoit-cadenciel-benchmark.md",
+            "blob_git": "da319eba15c9f14b6e3416988bddacd00915b47b",
+            "source_document_url": "https://docs.google.com/document/d/11oifa3KX9EjlJ8bUx7qS92TG07sHQtc5CyfrIRgenlA/edit",
+            "source_document_version": "V1.1",
+            "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+            "statut_editorial": "prepublication",
+            "published": true,
+            "autorisation_publication": "preproduction_uniquement"
+          }
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-tec-benoit-cadenciel-perspective",
+          "statut_rattachement": "valide",
+          "source_contribution_v88": null,
+          "source_angle": {
+            "registre": "angles",
+            "index": 7
+          },
+          "angle_id_valide": "IND-C1-CST-03",
+          "reference_validation_angle": "https://docs.google.com/document/d/1VuG1EOxY3Bfy-OHDswmf8QNmCL45O8zTI8QBt1RIPrY/edit",
+          "source_admission": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
+          "document": {
+            "fichier": "content/articles/industrie/ind-c1-cst-tec-benoit-cadenciel-perspective.md",
+            "blob_git": "b01fe8a27eb25271937d5eeb5236bd948c9c662c",
+            "source_document_url": "https://docs.google.com/document/d/1wHaP0gUwI4flWVjq0Gq6iZVitStIposi1UVyZcuDhDo/edit",
             "source_document_version": "V1.1",
             "validation_document_url": "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit",
             "statut_editorial": "prepublication",

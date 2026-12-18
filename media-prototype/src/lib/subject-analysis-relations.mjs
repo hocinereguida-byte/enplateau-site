@@ -73,7 +73,13 @@ export function createSubjectAnalysisIndex({registry,angles,compatibility,dossie
   // la clôture restent dans le catalogue du sujet, sans visa rétroactif du Regard croisé.
   const historical=s.contributions.filter(c=>{
    if(c.source_contribution_v88!==null)return true;
-   const admission=allEditorialAdmissions.find(a=>a.path.slice(0,-3)===c.article_id&&a.collectionPolicy==='none'&&a.historicalCompanion);
+   const admission=allEditorialAdmissions.find(a=>a.path.slice(0,-3)===c.article_id&&a.collectionPolicy==='none');
+   // Les nouveaux B/P de préproduction relèvent du sujet, sans créer un visa rétroactif de clôture.
+   if(admission?.admissionSchema===2&&admission.derogationPreprod===true&&['benchmark','perspective'].includes(admission.format)){
+    check(c.source_admission===admission.dossierUrl&&c.angle_id_valide===admission.angleId&&c.statut_rattachement==='valide'&&formatOf(byId.get(c.article_id)?.data)===admission.format&&validDoc(c.document)&&c.document.validation_document_url===admission.dossierUrl,'Admission multi-traitement ultérieure sans provenance : '+c.article_id);
+    return false;
+   }
+   check(admission?.historicalCompanion,'Admission historique sans compagnonnage : '+c.article_id);
    check(admission&&c.source_admission===admission.visaUrl&&c.angle_id_valide===admission.angleId&&c.statut_rattachement==='valide'&&formatOf(byId.get(c.article_id)?.data)==='grand-entretien-approfondi'&&validDoc(c.document),'Admission ultérieure sans provenance : '+c.article_id);
    return false;
   });

@@ -3,23 +3,22 @@ title: "Une usine peut manquer de capacité sans manquer de machines."
 summary: "Un fabricant de carters livrait 720 pièces par semaine. Un client envisageait de lui en commander 240 de plus. Benoît Cadenciel, associé chez Accentune, aide les industriels à concevoir l'outil dont ils auront besoin demain. Il apprécie les projets qui lui donnent raison. Lola Genzed aimerait savoir à quel moment, exactement, il a commencé à avoir raison."
 format: "entretien"
 traitement_editorial: "grand-entretien-approfondi"
-references_documentaires: [{"title":"Fraunhofer IWU, « Matrix production and SWAP-IT: as versatile as a Swiss Army knife », 25 juillet 2023. Terrain d'expérimentation de cellules reconfigurables, interfaces et coordination numérique : https://www.iwu.fraunhofer.de/en/press/PM-2023-Matrix-production-and-SWAP-IT-as-versatile-as-a-Swiss-Army-knife.html","url":"https://www.iwu.fraunhofer.de/en/press/PM-2023-Matrix-production-and-SWAP-IT-as-versatile-as-a-Swiss-Army-knife.html"},{"title":"CEA-List, « Une robotique plus intelligente et plus interactive, fer de lance de l'industrie 5.0 », 20 mars 2023. Démonstrateur Robot Compagnon, assemblage, vision et reconfiguration de tâches : https://list.cea.fr/fr/20-mars-2023-une-robotique-plus-intelligente-et-plus-interactive-fer-de-lindustrie-5-0/","url":"https://list.cea.fr/fr/20-mars-2023-une-robotique-plus-intelligente-et-plus-interactive-fer-de-lindustrie-5-0/"},{"title":"Fraunhofer IML, « Matrix Production », page de présentation. Flexibilité des stations et parcours, complexité d'intégration, analyse de maturité : https://www.iml.fraunhofer.de/en/fields_of_activity/enterprise-logistics/supply_chain_engineering/productionlogistics/matrixproduktion.html","url":"https://www.iml.fraunhofer.de/en/fields_of_activity/enterprise-logistics/supply_chain_engineering/productionlogistics/matrixproduktion.html"},{"title":"INRS, « Acquisition d'une machine. Ce qu'il faut retenir », définition du besoin, cahier des charges et réception : https://www.inrs.fr/risques/acquisition-machine/ce-qu-il-faut-retenir.html","url":"https://www.inrs.fr/risques/acquisition-machine/ce-qu-il-faut-retenir.html"},{"title":"INRS, « Prévention des risques liés à l'utilisation des machines », réception, modification et sécurité : https://www.inrs.fr/risques/utilisation-machines/prevention-risques-utilisation-machines","url":"https://www.inrs.fr/risques/utilisation-machines/prevention-risques-utilisation-machines"},{"title":"NIST, Denno et Alvian, « Multi-Job Production Systems: Definition, Problems, Analysis, and Product-Mix Performance Portrait of Serial Lines », notice et résumé, capacités et mix de production : https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance","url":"https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance"},{"title":"Yon-Chun Chou, Purdue University, « Automatic design of fixtures for machining processes », résumé de thèse, positionnement et répétabilité : https://docs.lib.purdue.edu/dissertations/AAI8900649/","url":"https://docs.lib.purdue.edu/dissertations/AAI8900649/"},{"title":"ANSSI, « La cybersécurité des systèmes industriels – Méthode de classification », 11 avril 2025, présentation : https://messervices.cyber.gouv.fr/guides/la-cybersecurite-des-systemes-industriels","url":"https://messervices.cyber.gouv.fr/guides/la-cybersecurite-des-systemes-industriels"},{"title":"NIST, « Digital Twins for Advanced Manufacturing », simulation, validation et interopérabilité : https://www.nist.gov/programs-projects/digital-twins-advanced-manufacturing","url":"https://www.nist.gov/programs-projects/digital-twins-advanced-manufacturing"}]
+genre_narratif: "grand-entretien"
 cycle: "industrie"
 conversation: "C1"
 contexte: "CST"
 lecture_principale: "technologie-innovation"
 perspective_principale: "technologie-innovation"
-genre_narratif: "grand-entretien"
 code_editorial: "IND-C1-CST-TEC-02"
 unite_programmation: "IND-C1-CST"
 angle: "Quand faut-il repenser l'outil industriel pour franchir un nouveau cap de production ?"
 reference_angle: "IND-C1-CST-03"
 signature_auteur: "Lola Genzed"
-source_document_version: "V1.2"
-source_document_url: "https://docs.google.com/document/d/1Og8cS33LTiUKpuQVKTwiLm1vT_1nf-Ie0bd8TCukph4/edit"
-validation_document_url: "https://docs.google.com/document/d/1VuG1EOxY3Bfy-OHDswmf8QNmCL45O8zTI8QBt1RIPrY/edit"
-validation_narrative: "Version figée sur GO de direction du 7 décembre 2026 ; 109 C, 25 PC, 0 NC, 3 NV, 7 NA ; rotation historique non certifiée ; contrôles humains non réalisés."
-validation_documentaire: "Visas internes D1/D2 favorables dans leurs périmètres respectifs sous réserves ; aucune certification externe."
+source_document_version: "V1.0"
+source_document_url: "https://docs.google.com/document/d/18BuMFk2JQXo_muuR5idUrWTC74IsEhG16-3XkN_yIiE/edit"
+validation_document_url: "https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant de la version courte non attesté."
+validation_documentaire: "Références reproduites de la source ; nouvelle vérification documentaire différée."
 autorisation_publication: "preproduction_uniquement"
 statut_editorial: "prepublication"
 published: true
@@ -27,6 +26,8 @@ mise_en_avant: "standard"
 affichage_accueil: "automatique"
 affichage_rubrique: "automatique"
 source_notice: "Fiction : Lola Genzed, Benoît Cadenciel, le cabinet Accentune et les situations de mission racontées dans cet entretien sont imaginaires. Les simulations sont fictives ; les exemples réels de recherche et d'expérimentation sont documentés dans les références."
+references_documentaires: [{"title":"INRS, « Acquisition d'une machine. Ce qu'il faut retenir », définition du besoin, cahier des charges et réception","url":"https://www.inrs.fr/risques/acquisition-machine/ce-qu-il-faut-retenir.html"},{"title":"INRS, « Prévention des risques liés à l'utilisation des machines », réception, modification et sécurité","url":"https://www.inrs.fr/risques/utilisation-machines/prevention-risques-utilisation-machines"},{"title":"NIST, Denno et Alvian, « Multi-Job Production Systems: Definition, Problems, Analysis, and Product-Mix Performance Portrait of Serial Lines », notice et résumé, capacités et mix de production","url":"https://www.nist.gov/publications/multi-job-production-systems-definition-problems-analysis-and-product-mix-performance"},{"title":"Yon-Chun Chou, Purdue University, « Automatic design of fixtures for machining processes », résumé de thèse, positionnement et répétabilité","url":"https://docs.lib.purdue.edu/dissertations/AAI8900649/"}]
+methodology_specific: "Substitution du manuscrit historique V1.0 — GO direction 18/12/2026 préproduction uniquement. Identité et URL historiques préservées ; visa historique non reconduit automatiquement. Annexe E07.6 a8e6a8fb. Dossier de préparation, non visa : https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit. Contrôles approfondis différés."
 ---
 
 Dans la salle où Benoît Cadenciel me reçoit, nos prénoms sont affichés sur un écran immense. Ça fait cérémonie de remise de prix, sauf qu'il n'y a que nous deux.
@@ -436,95 +437,3 @@ Il conseillerait encore de préparer la transformation avant la confirmation du 
 Sur ma première page, à côté de « Benoît : anticiper », j'ajoute « quoi ? ». Je me demande si je ne lui ai pas demandé de prouver qu'il avait prévu l'avenir alors qu'il m'expliquait comment préparer une entreprise à plusieurs avenirs possibles.
 
 Ça ne m'empêche pas de penser qu'il doit aimer annoncer ses neuf cent soixante pièces devant des clients potentiels.
-
-## Les usines de 2040
-
-— Si vous conceviez aujourd'hui un outil qui doit encore pouvoir grandir en 2040, qu'est-ce que vous feriez différemment ?
-
-Il réfléchit un moment.
-
-— Je regarderais les endroits où les équipements devront communiquer, échanger des pièces et évoluer. Je décrirais plusieurs formes de croissance, pas seulement un volume plus grand.
-
-— Il y aurait des machines très différentes de celles qu'on a aujourd'hui ?
-
-— Certaines, probablement. Mais j'ai du mal à regarder une bonne machine en me demandant seulement par quoi on pourrait la remplacer. Si les séries sont longues et stables, une ligne spécialisée peut toujours être pertinente : débit élevé, peu de changements d'outillage, qualification sur un périmètre défini. Elle sera plus difficile à réaffecter si le produit change beaucoup.
-
-— Et si les clients se mettent à vouloir chacun leur version du produit ?
-
-— Là, vous me faites plaisir. J'aime beaucoup travailler sur les architectures modulaires et les stations polyvalentes. Chercher plusieurs parcours possibles, trouver comment ajouter une station sans devoir tout reprendre, voir quelles tâches on pourrait modifier. Ça, c'est le genre de problème sur lequel j'ai envie de bosser. Mais il faut maîtriser la circulation des pièces, leurs données et les ressources communes. Déplacer les rectangles sur un écran ne suffit pas pour déplacer les équipements dans l'usine.
-
-— Dommage.
-
-— Je comprends votre déception. Ça aurait probablement rendu ma première présentation plus intéressante.
-
-Il imagine un troisième avenir, avec une demande par à-coups, des ruptures chez certains fournisseurs et des difficultés de recrutement. Il préférerait parfois une architecture hybride : machines éprouvées, modules nouveaux, capacités de repli préparées. Il faudrait vérifier aussi la disponibilité des pièces de rechange, des logiciels et des compétences.
-
-— Comment vous faites pour qu'une machine achetée dans cinq ans fonctionne avec les autres ?
-
-— Impossible de le garantir pour n'importe quelle machine future. On peut spécifier des interfaces, documenter les échanges, décider ce qui devra rester modifiable et par qui. Un standard de communication ne rend pas une pièce compatible avec un montage et ne qualifie pas un procédé.
-
-— Donc il faudrait aussi pouvoir changer de fournisseur ?
-
-— Il faut éviter de découvrir que seule l'entreprise qui a installé la supervision sait la modifier. Mais un fournisseur spécialisé peut être précieux. On doit savoir quelle dépendance on accepte, ce qu'elle implique pour l'évolution et comment sécuriser les accès et la continuité.
-
-— Est-ce que l'intelligence artificielle pourra faire une partie de ce travail ?
-
-— Oui. Mais quand on me présente une usine « intelligente », j'aimerais qu'on me dise d'abord ce qu'elle saura faire que l'ancienne ne savait pas faire. L'IA peut aider à explorer des configurations, détecter des défauts ou adapter une opération. Un jumeau numérique peut simuler des parcours, volumes et changements de produits. Il faut vérifier données, hypothèses et comportement réel. Je ne voudrais pas remplacer l'essai omis sur les carters par un calcul non éprouvé.
-
-— Je pense que je serais très forte pour concevoir une usine dans laquelle personne ne me demanderait jamais de déplacer un carter.
-
-— Vous pourriez effectivement concevoir une usine qui ne produit pas de carters.
-
-Il poursuit sans me laisser le temps de négocier les conditions de mon recrutement.
-
-— J'aime les outils dont on peut faire évoluer la capacité sans transformation disproportionnée. Pas forcément les plus automatisés. Il faut des gens capables de préparer les changements de gamme, maintenir les interfaces, qualifier. Un robot qui facilite un geste pénible peut être utile sans augmenter le volume. Encore faut-il expliquer quel besoin il satisfait.
-
-— Vous préféreriez donc payer un peu plus pour pouvoir modifier votre usine plus tard ?
-
-— Sur un marché incertain, souvent oui. Sur une gamme stable et des volumes importants, je peux préférer une ligne spécialisée. Si le coût de la modularité prive l'entreprise des moyens de produire maintenant, elle n'est pas forcément pertinente. J'ai une préférence. Je ne demande pas à mes clients d'avoir la même.
-
-## Ce qui voyage d'une usine à l'autre
-
-— Vous auriez conçu la même usine en Allemagne ?
-
-— Il faudrait savoir de quelle usine allemande on parle.
-
-— D'accord, mais vous pouvez quand même avoir envie d'aller voir ce qui se fait là-bas.
-
-— Absolument. À Dresde, le Fraunhofer IWU a présenté en 2023 un terrain d'essai du projet SWAP-IT. Des cellules accessibles individuellement, des échanges d'informations et une coordination numérique permettent d'explorer plusieurs opérations, de l'impression 3D à l'assemblage.
-
-— Ça ressemble aux neuf rectangles que vous vouliez éviter de me dessiner.
-
-— Ils essaient surtout comment les rectangles fonctionnent ensemble. Ils étudient les interfaces et standards de communication. Ça ne veut pas dire que toutes les combinaisons ont été qualifiées en production.
-
-— Il existe des choses comparables en France ?
-
-— Le CEA-List a présenté en 2023 un démonstrateur Robot Compagnon, pour l'assemblage d'engrenages : robotique, vision 2D et 3D, commande, simulation. On cherche à repérer les pièces, réaliser et reconfigurer une tâche. Ce n'est pas la même échelle que la flexibilité des parcours entre plusieurs cellules.
-
-— Vous pourriez avoir le meilleur des deux ?
-
-— On peut essayer. Les interfaces doivent être compatibles et le système maîtrisable. Le Fraunhofer IML souligne que la production matricielle apporte de la flexibilité mais aussi de la complexité. Ces démonstrateurs ne donnent à eux seuls ni le débit ni la rentabilité d'une future usine.
-
-— Quand une entreprise n'a pas les moyens de faire tous ces essais, c'est forcément un handicap pour grandir ?
-
-— Un groupe peut mutualiser essais et intégration sur plusieurs sites. Une PME doit souvent engager une dépense importante pour un atelier, mais peut connaître très finement ses quelques familles de produits. Ne lui proposons pas une petite copie du système d'un grand groupe.
-
-— Par exemple ?
-
-— Une PME de petites séries peut préférer une cellule polyvalente à une ligne dédiée, sauf si qualifier chaque changement lui coûte trop cher. Un grand groupe qui fabrique beaucoup de variantes peut aussi avoir un fort besoin de flexibilité. Les propriétés dépendent des produits et des moyens disponibles, pas du pays.
-
-— Et le nombre de robots qu'un pays installe ?
-
-— Il faudrait connaître les filières, les tâches, les capacités déjà installées. Renouveler une ligne n'est pas la même chose que franchir un seuil de volume. Le nombre de robots installés ne suffit pas à conseiller un industriel.
-
-Je ferme mon carnet. Il regarde mon téléphone, sur lequel l'enregistrement continue.
-
-— Vous n'avez pas fini ?
-
-— Si, mais vous n'avez pas encore répondu à ma dernière question.
-
-Il attend.
-
-— Qu'est-ce que vous aimeriez qu'un industriel français aille chercher chez un industriel allemand qui a réussi à changer d'échelle ?
-
-— La façon dont il a rendu ses choix techniques vérifiables. Ce qu'il a pu essayer avant d'acheter, modifier pendant l'intégration, qualifier pour de nouveaux volumes ou références. J'aimerais qu'il parle aussi aux gens qui ont fait fonctionner l'outil après le départ de ceux qui l'ont conçu. Il pourrait revenir avec de très bonnes idées sans avoir envie de commander une seule des machines qu'il aura vues.

@@ -705,3 +705,164 @@ Object.assign(reviewedGrandInterviewDialogues, {
     "nativeReviewed": true
   }
 });
+
+Object.assign(reviewedGrandInterviewDialogues, {
+  "industrie/ind-c1-cst-fin-mathieu-fondroulant-benchmark": {
+    "version": "V1.0",
+    "fingerprint": "b339a2fc",
+    "paragraphs": 72,
+    "turns": 51,
+    "continuations": 0,
+    "names": {
+      "E": "Emma Santhune",
+      "M": "Mathieu Fondroulant"
+    },
+    "journalist": "E",
+    "groups": {
+      "1": "MEM",
+      "6": "EME",
+      "10": "EMEM",
+      "15": "EMEM",
+      "22": "EMEMEMEMEM",
+      "35": "EMEM",
+      "40": "MEMEM",
+      "46": "EM",
+      "50": "EMEMEM",
+      "57": "EM",
+      "60": "EMEMEM",
+      "67": "M",
+      "69": "M"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  },
+  "industrie/ind-c1-cst-fin-mathieu-fondroulant-perspective": {
+    "version": "V1.0",
+    "fingerprint": "bc36a85a",
+    "paragraphs": 63,
+    "turns": 45,
+    "continuations": 0,
+    "names": {
+      "E": "Emma Santhune",
+      "M": "Mathieu Fondroulant"
+    },
+    "journalist": "E",
+    "groups": {
+      "1": "M",
+      "3": "M",
+      "5": "EMEMEMEMEM",
+      "17": "EMEM",
+      "22": "EMEMEM",
+      "32": "EMEMEM",
+      "39": "EMEM",
+      "46": "EMEMEM",
+      "54": "EMEMEM",
+      "61": "M"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  },
+  "industrie/ind-c1-cst-tec-02-benoit-cadenciel": {
+    "version": "V1.0",
+    "fingerprint": "d2f1cb74",
+    "paragraphs": 204,
+    "turns": 156,
+    "continuations": 5,
+    "names": {
+      "L": "Lola Genzed",
+      "B": "Benoît Cadenciel"
+    },
+    "journalist": "L",
+    "groups": {
+      "2": "LBLB",
+      "7": "BLBL",
+      "12": "B",
+      "14": "L",
+      "17": "BLB",
+      "21": "CLBLB",
+      "27": "CLBLB",
+      "33": "BLBLBL",
+      "40": "B",
+      "44": "BLB",
+      "48": "LBLB",
+      "53": "LBLBLB",
+      "60": "BLBLBLBLBLBCC",
+      "74": "L",
+      "76": "B",
+      "78": "BLBLBLBL",
+      "87": "BLB",
+      "91": "BLBLBLB",
+      "99": "LBLBLB",
+      "106": "LB",
+      "109": "L",
+      "111": "BLBLB",
+      "117": "CLBLBLB",
+      "125": "BLBLB",
+      "131": "LBLBLB",
+      "138": "LBLBLB",
+      "145": "LBLBLB",
+      "153": "BLBLBLBLB",
+      "163": "LBLBLBLB",
+      "172": "LB",
+      "176": "LBLBLB",
+      "183": "BLBLBLB",
+      "191": "LBLBLB",
+      "199": "BLB"
+    },
+    "continuationOwners": {
+      "21": 19,
+      "27": 25,
+      "71": 70,
+      "72": 70,
+      "117": 115
+    },
+    "nativeReviewed": true
+  },
+  "industrie/ind-c1-cst-tec-benoit-cadenciel-benchmark": {
+    "version": "V1.1",
+    "fingerprint": "76f0b563",
+    "paragraphs": 41,
+    "turns": 32,
+    "continuations": 0,
+    "names": {
+      "L": "Lola Genzed",
+      "B": "Benoît Cadenciel"
+    },
+    "journalist": "L",
+    "groups": {
+      "1": "BLB",
+      "6": "LBLBLBLB",
+      "15": "BLBLBL",
+      "22": "LBLBLBLB",
+      "31": "BLB",
+      "35": "LB",
+      "38": "LB"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  },
+  "industrie/ind-c1-cst-tec-benoit-cadenciel-perspective": {
+    "version": "V1.1",
+    "fingerprint": "c4e9c0c7",
+    "paragraphs": 44,
+    "turns": 34,
+    "continuations": 0,
+    "names": {
+      "L": "Lola Genzed",
+      "B": "Benoît Cadenciel"
+    },
+    "journalist": "L",
+    "groups": {
+      "1": "BLL",
+      "5": "B",
+      "7": "LBLBLBLBLB",
+      "18": "LBLBLB",
+      "26": "LBLBLB",
+      "33": "B",
+      "35": "LBLB",
+      "40": "BLB"
+    },
+    "continuationOwners": {},
+    "nativeReviewed": true
+  }
+});

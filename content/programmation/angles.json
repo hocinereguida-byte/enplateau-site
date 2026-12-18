@@ -193,7 +193,17 @@
         {
           "article_id": "industrie/ind-c1-cst-tec-02-benoit-cadenciel",
           "format": "grand-entretien-approfondi",
-          "validation_ref": "https://docs.google.com/document/d/1VuG1EOxY3Bfy-OHDswmf8QNmCL45O8zTI8QBt1RIPrY/edit"
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit ; rattachement historique https://docs.google.com/document/d/1VuG1EOxY3Bfy-OHDswmf8QNmCL45O8zTI8QBt1RIPrY/edit"
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-tec-benoit-cadenciel-benchmark",
+          "format": "benchmark",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-tec-benoit-cadenciel-perspective",
+          "format": "perspective",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
         }
       ]
     },
@@ -218,6 +228,16 @@
           "article_id": "industrie/ind-c1-cst-fin-02-mathieu-fondroulant",
           "format": "grand-entretien-approfondi",
           "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit ; rattachement historique https://docs.google.com/document/d/1D9_zqo6vaUId_lg2K6tnVdK6J-f6-p7Guqv9EQIJ-Ow/edit"
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-fin-mathieu-fondroulant-benchmark",
+          "format": "benchmark",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
+        },
+        {
+          "article_id": "industrie/ind-c1-cst-fin-mathieu-fondroulant-perspective",
+          "format": "perspective",
+          "validation_ref": "Direction 2026-12-18 — préproduction uniquement ; dossier https://docs.google.com/document/d/1nYd6BeB5kDSrdnbHaiMHZMD_K0S1j7ZawbTt8SzrAgA/edit"
         }
       ]
     },
