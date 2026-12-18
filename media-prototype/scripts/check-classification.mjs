@@ -7,14 +7,14 @@ import { admissions } from './admissions.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../content/articles');
 const records = [
-  "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux.md|B2B-C1-U2-STR-01|services-entreprises|V2.0|strategie-gouvernance|B2B-C1-U2||C1-U2|entretien|grand-entretien|1UNIExmDb9t8e_lU0xwYFKVbU2Xadgcbfn1XjP_-Yuf8",
-  "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio.md|MOB-C2-U3-STR-01|mobilites|V2.1|strategie-gouvernance|MOB-C2-U3||C2-U3|entretien|grand-entretien|18xXyFZHY2AH712LMegS4QSTBeV3D6QT9fe7WXljiIAw",
+  "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux.md|B2B-C1-U2-STR-01|services-entreprises|V1.0|strategie-gouvernance|B2B-C1-U2||C1-U2|entretien|grand-entretien|1cd-6z0CO-JkypAbMiKCcrs8dDVigDP8jdfIjCEQHpNo",
+  "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio.md|MOB-C2-U3-STR-01|mobilites|V1.0|strategie-gouvernance|MOB-C2-U3||C2-U3|entretien|grand-entretien|1yS1SykpwVpUoGbEJhUU_54K3x6cMDhjLknVYHEWSEis",
   "energie/ene-c5-e02-alain-chossadouille.md|ENE-C5-E02|energie|V2.0|strategie-gouvernance|ENE-C5-E||C5-E|entretien|grand-entretien|1gZa-KFuwJMpdALj2LcQLTacfIc-g8OE_nVdBTiloG40",
   "recherche-innovation/cmd-naf-17.md|CMD-NAF-17|recherche-innovation|V1.1|strategie-gouvernance|REC-C2-U1||C2-U1|entretien|grand-entretien|1V4oP-WmjZF5DhhGP9j_9y0mn9g6tmZn4NmayAKjDgKc",
   "numerique-telecom/cmd-naf-16.md|CMD-NAF-16|numerique-telecom|V1.0|operations-organisation|NUM-C4-U1||C4-U1|chronique|chronique|1SMC2uBUZjPIa0smL9TS_FE1_z-KGBUVT1yGDj6J2dAA",
   "culture-medias/cmd-naf-15.md|CMD-NAF-15|culture-medias|V1.0|finance-investissement|CUL-C5-U1||C5-U1|entretien|grand-entretien|1v2s-obgiGP70_l44QP6w4gEXXGVdWd20kGIeik6nBV4",
   "action-publique/cmd-naf-14.md|CMD-NAF-14|action-publique|V1.0|droit-regulation|ACT-C7-U1||C7-U1|chronique|chronique|1zgBy-CDLfFtD5_HK4oEMY1HOuR0RmVLoGO_Zi1IzFgM",
-  "emploi-travail/cmd-naf-13.md|CMD-NAF-13|emploi-travail|V2.2|finance-investissement|EMP-C4-U1||C4-U1|entretien|grand-entretien|1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo",
+  "emploi-travail/cmd-naf-13.md|CMD-NAF-13|emploi-travail|V1.0|finance-investissement|EMP-C4-U1||C4-U1|entretien|grand-entretien|1niblpvW8wQUa9P_Knfl7sYytdj8tCtw_pEaQy5PKJ_c",
   "education-formation/cmd-naf-12.md|CMD-NAF-12|education-formation|V1.0|strategie-gouvernance|EDU-C5-U1||C5-U1|chronique|chronique|1dOko5cbMyyf7q8YlASO9BMWOsnOaxjgj5K2qWUZqmvA",
   "social-medicosocial/cmd-naf-11.md|CMD-NAF-11|social-medicosocial|V2.0|strategie-gouvernance|SOC-C2-U1||C2-U1|entretien|grand-entretien|1XjkBU8Znsj_wR8BQAPxvSwiOvc3TiK-7HXX9eizDJkw",
   "sante/cmd-naf-10.md|CMD-NAF-10|sante|V1.0|operations-organisation|SAN-C5-U1||C5-U1|chronique|chronique|1b80n-A3t-UDHyr_cbqV4etYMrScIlVYUT2rFT5GH7xY",
@@ -33,12 +33,12 @@ const records = [
   "immobilier/imm-c1-rc-06-alain.md|IMM-C1-RC-06|immobilier|V4.7|finance-investissement|IMM-C1-RC||territoire-reconversion|entretien|grand-entretien|1pz8eR8tpFGw5Zw6tjow7QQ4Qq9jCOXulxWBS4zEMucU",
   "immobilier/imm-c1-rc-02-thomas.md|IMM-C1-RC-02|immobilier|V1.0|operations-organisation|IMM-C1-RC||territoire-reconversion|chronique|chronique|17EuZJtESn81CmLb73C79w4KoQk7BiZCPALwd1a75NSw",
   "immobilier/imm-c1-rc-07-patrick.md|IMM-C1-RC-07|immobilier|V1.0|strategie-gouvernance|IMM-C1-RC||territoire-reconversion|chronique|chronique|1Gzx2LVf-4LmufkgUTpaCC9HIuf4pZYAMu99Bg-XmuCU",
-  "immobilier/imm-c1-rc-04-karim.md|IMM-C1-RC-04|immobilier|V1.3|droit-regulation|IMM-C1-RC||territoire-reconversion|entretien|grand-entretien|1cqzdHlJtcaKzj7SiSgbsuDhKEmPGLr8iBdNOIcSdbiE",
+  "immobilier/imm-c1-rc-04-karim.md|IMM-C1-RC-04|immobilier|V1.0|droit-regulation|IMM-C1-RC||territoire-reconversion|entretien|grand-entretien|1prXSv1M3joGAjN-97rQOmSwnDuDrWtPz781TSRJi2dY",
   // Succession autorisée V6.6 → V1.0 courte ; historique conservé dans Git.
   "immobilier/imm-c1-rc-05-caserne.md|IMM-C1-RC-05|immobilier|V1.0|territoires-politiques-publiques|IMM-C1-RC||territoire-reconversion|chronique|chronique|1bQZxMiu11N38Mp-bLUb94Cy1NZQD9WzfjRs553jZcwk",
   "immobilier/imm-c1-rc-regard-01.md|IMM-C1-RC-REGARD-01|immobilier|V2.5||IMM-C1-RC||territoire-reconversion|regard-croise||1ItF2l_2TeCC0A4r48MNMjimYpEbdhLBs0wW8gtZ-z7s",
   "agriculture/agr-c1-a02-chronique-vergers.md|AGR-C1-A02|agriculture|V1.0|strategie-gouvernance|AGR-C1-A|engagement-productif-longue-duree|arboriculture-sous-revue-strategique|chronique|chronique|1U-L80fYKmaJLl74sTizD6mWQUxtipTY_7svLZ92TeII",
-  "agriculture/agr-c1-b01-maraichage.md|AGR-C1-B01|agriculture|V2.1|strategie-gouvernance|AGR-C1-B|debouches-variables|maraichage-debouches-concurrents|entretien|grand-entretien|1uNJRbq0DN20NxWjuHPYy-svkM61a1_w2dbOgR96wSBU",
+  "agriculture/agr-c1-b01-maraichage.md|AGR-C1-B01|agriculture|V1.0|strategie-gouvernance|AGR-C1-B|debouches-variables|maraichage-debouches-concurrents|entretien|grand-entretien|1qz1s0EVEQizDcK0haAUzdMxykb-LvYZRGZfLYZIOElo",
   "agriculture/agr-c1-b04-cereales.md|AGR-C1-B04|agriculture|V1.0|operations-organisation|AGR-C1-B|debouches-variables|cereales-recolte-excedentaire|chronique|chronique|1vedbjou5qE3UgS73o9NvYnm15AcfRalA0Rh2hanpd7w"
 ].map(line => {
   const [path, code, cycle, version, perspective, unit, family, context, format, genre, driveId] = line.split('|');

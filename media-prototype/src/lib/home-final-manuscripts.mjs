@@ -21,18 +21,18 @@ export const finalManuscripts = [
   },
   {
     "id": "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux",
-    "version": "V2.0",
-    "source": "1UNIExmDb9t8e_lU0xwYFKVbU2Xadgcbfn1XjP_-Yuf8",
-    "date": "2026-11-29",
-    "fingerprint": "6606f7d1",
+    "version": "V1.0",
+    "source": "1cd-6z0CO-JkypAbMiKCcrs8dDVigDP8jdfIjCEQHpNo",
+    "date": "2026-12-18",
+    "fingerprint": "57985ea2",
     "status": "integrated"
   },
   {
     "id": "emploi-travail/cmd-naf-13",
-    "version": "V2.2",
-    "source": "1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo",
-    "date": "2026-11-29",
-    "fingerprint": "cb62e7fb",
+    "version": "V1.0",
+    "source": "1niblpvW8wQUa9P_Knfl7sYytdj8tCtw_pEaQy5PKJ_c",
+    "date": "2026-12-18",
+    "fingerprint": "4414a20d",
     "status": "integrated"
   },
   {
@@ -45,10 +45,10 @@ export const finalManuscripts = [
   },
   {
     "id": "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio",
-    "version": "V2.1",
-    "source": "18xXyFZHY2AH712LMegS4QSTBeV3D6QT9fe7WXljiIAw",
-    "date": "2026-11-29",
-    "fingerprint": "39b8f436",
+    "version": "V1.0",
+    "source": "1yS1SykpwVpUoGbEJhUU_54K3x6cMDhjLknVYHEWSEis",
+    "date": "2026-12-18",
+    "fingerprint": "6244dd3f",
     "status": "integrated"
   },
   {
@@ -77,10 +77,10 @@ export const finalManuscripts = [
   },
   {
     "id": "agriculture/agr-c1-b01-maraichage",
-    "version": "V2.1",
-    "source": "1uNJRbq0DN20NxWjuHPYy-svkM61a1_w2dbOgR96wSBU",
-    "date": "2026-11-27",
-    "fingerprint": "757877f7",
+    "version": "V1.0",
+    "source": "1qz1s0EVEQizDcK0haAUzdMxykb-LvYZRGZfLYZIOElo",
+    "date": "2026-12-18",
+    "fingerprint": "371e5355",
     "status": "integrated"
   },
   {
@@ -229,10 +229,10 @@ export const finalManuscripts = [
   },
   {
     "id": "immobilier/imm-c1-rc-04-karim",
-    "version": "V1.3",
-    "source": "1cqzdHlJtcaKzj7SiSgbsuDhKEmPGLr8iBdNOIcSdbiE",
-    "date": "2026-11-26",
-    "fingerprint": "2fd5c7d3",
+    "version": "V1.0",
+    "source": "1prXSv1M3joGAjN-97rQOmSwnDuDrWtPz781TSRJi2dY",
+    "date": "2026-12-18",
+    "fingerprint": "c6c400af",
     "status": "integrated"
   },
   {

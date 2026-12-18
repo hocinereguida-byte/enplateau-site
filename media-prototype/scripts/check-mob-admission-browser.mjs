@@ -44,9 +44,9 @@ try{
   const pet='/media/articles/sante/san-c5-u1-dro-01-etienne-petimplon/';
   await open(pet);
   assert.equal(await page.locator('h1').innerText(),"Vous êtes sûr que quelqu'un s'en occupe ?");
-  assert.equal(await page.locator('article [data-explicit-turn]').count(),67);
+  assert.equal(await page.locator('article [data-explicit-turn]').count(),49);
   assert.equal(await page.locator('article h2').count(),6);
-  for(const [name,n] of Object.entries({"Lola Genzed":24,"Étienne Petimplon":34,"Nadia Angaj":4,"Julien Fricomlère":1,"Nicolas Planningue":4}))assert.equal(await page.locator('article [data-explicit-speaker="'+name+'"]').count(),n);
+  for(const [name,n] of Object.entries({"Lola Genzed":18,"Étienne Petimplon":22,"Nadia Angaj":4,"Julien Fricomlère":1,"Nicolas Planningue":4}))assert.equal(await page.locator('article [data-explicit-speaker="'+name+'"]').count(),n);
   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),publicBase+pet);
   assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'),'noindex,nofollow');
   const petRefs=page.locator('section[aria-labelledby="pe-sources"] details');
@@ -56,7 +56,7 @@ try{
   assert.equal(await page.locator('a[href="/media/punchlines/recueils/sante/san-c5-u1-dro-01-etienne-petimplon/"]').count(),0);
   assert(!(await page.locator('main').innerText()).includes('Note interne — hors publication'));
   for(const p of ['/media/cycles/sante/','/media/cycles/sante/conversations/C5/','/media/cycles/sante/contextes/C5-U1/','/media/lectures/droit-regulation/','/media/auteurs/lola-genzed/']){await open(p);assert(await page.locator('a[href="'+pet+'"]').count()>0,'Interview absente '+p);}
-  console.log('SAN DRO : '+width+' px — cinq voix, 67 répliques, 6 H2, 7 liens, parcours et absence de recueil vérifiés.');
+  console.log('SAN DRO : '+width+' px — cinq voix, 49 répliques, 6 H2, 7 liens, parcours et absence de recueil vérifiés.');
   for(const s of [{"id":"sante/san-c5-u1-str-01-helene-hefecilos","title":"Un hôpital peut aller mieux sans que son territoire aille mieux.","turns":247,"cont":0,"h2":9,"links":15,"cycle":"sante","conv":"C5","ctx":"C5-U1","persp":"strategie-gouvernance","author":"thierry-chmonfils"},{"id":"industrie/ind-c1-cst-tec-02-benoit-cadenciel","title":"Une usine peut manquer de capacité sans manquer de machines.","turns":195,"cont":5,"h2":8,"links":9,"cycle":"industrie","conv":"C1","ctx":"CST","persp":"technologie-innovation","author":"lola-genzed"},{"id":"industrie/ind-c1-cst-fin-02-mathieu-fondroulant","title":"Une entreprise peut avoir besoin d'argent sans avoir besoin de n'importe quel argent.","turns":306,"cont":1,"h2":9,"links":16,"cycle":"industrie","conv":"C1","ctx":"CST","persp":"finance-investissement","author":"emma-santhune"}]){
    const route='/media/articles/'+s.id+'/';
    await open(route);

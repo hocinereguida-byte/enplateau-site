@@ -16,20 +16,22 @@ signature_auteur: "Jean Toksik"
 statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-10T01:00:00+01:00"
-source_document_url: "https://docs.google.com/document/d/1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo/edit"
-source_document_version: "V2.2"
+source_document_url: "https://docs.google.com/document/d/1niblpvW8wQUa9P_Knfl7sYytdj8tCtw_pEaQy5PKJ_c/edit"
+source_document_version: "V1.0"
 autorisation_publication: "preproduction_uniquement"
 source_notice: "Fiction satirique. Les personnages, les propos et les situations décrites sont imaginaires."
-methodology_specific: "Gérard Dembauche / Jean Toksik V2.1 définitive B7. Passation https://docs.google.com/document/d/1o8E8yvDV3kdxFJ8r5KfYBJoTe7T4Pz2fj0LSNgiaqsA/edit ; PV https://docs.google.com/document/d/1lCPFjBAE_dUyXSv3U7Ps2U8nnufvMJPo2ABX-bBlQrg/edit. 10358 caractères, 137 paragraphes, 5 intertitres ; visa littéraire simulé 95/100 ; dérogation +358 acceptée. D1 favorable sous réserves, D2 favorable sous hypothèses, singularité ciblée ; 104 C, 25 PC, 0 NC, 5 NV, 10 NA. SD14/D07 internes. Réserves : conventions, délégations, devis, enveloppe, cumul et conditions des financements, ressources propres, trésorerie, productivité, sécurité, justificatifs et rotation non certifiés. Deux répliques successives de Gérard conservées et attribuées explicitement au rendu ; aucun changement rédactionnel. Issue financière partielle, embauche Patrick non acquise. Route, visuel, alt, date et tags conservés. Préproduction uniquement, aucun bon à publier. Avenant 18 (Jean Toksik) du 30 novembre 2026 et clôture avenant 20 : version active V2.2, 2 paragraphe(s) modifié(s), 9692 caractères du corps hors LF ; visa littéraire 95/100, autres visas, matrice et réserves historiques reconduits par décision éditoriale, sans nouvel audit. Registre maître https://docs.google.com/document/d/1qTxGcRqelkK75R63sbOD8Q1bqXHUSdD7EaWhSCVuWuw/edit. Source active : https://docs.google.com/document/d/1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo/edit."
+methodology_specific: "Succession courte V1.0 ; historique V2.2 (https://docs.google.com/document/d/1NPEWTsFFQYcz9YpW4hkoRmgoijNcPh0qwYKB2M_VqXo/edit) conservé dans Git. Autorisation direction — préproduction uniquement ; contrôles éditoriaux approfondis différés. Annexe E07.6 8478a75f. Le document de validation conservé concerne la version historique."
 tag_1: "Emploi et insertion"
 tag_2: "Accompagnement intensif"
 tag_3: "Financement"
 updated_date: "2026-11-29"
 validation_document_url: "https://docs.google.com/document/d/1lCPFjBAE_dUyXSv3U7Ps2U8nnufvMJPo2ABX-bBlQrg/edit"
 angle: "Financer un accompagnement intensif malgré des sorties différées"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant non attesté."
+validation_documentaire: "Dérogation direction — préproduction uniquement ; réserves historiques conservées."
 ---
 
-Gérard Dembauche m'a fait visiter ses ateliers. Un encadrant montrait à un salarié comment repérer les défauts sur des pièces avant de les emballer. Le salarié comprenait encore mal le français. Il a pris les pièces suivantes et fait le tri.
+Dans l'atelier, un encadrant montrait à un salarié comment repérer les défauts avant d'emballer les pièces. Le salarié comprenait mal le français. Il a pris les pièces suivantes et fait le tri.
 
 — Mais ils arrivent à bosser ensemble ?
 
@@ -51,7 +53,7 @@ J'ai demandé à rencontrer quelqu'un qui avait retrouvé du travail grâce à l
 
 ## Le candidat idéal n'avait besoin de rien
 
-L'association est conventionnée comme atelier et chantier d'insertion. Elle emploie des personnes qui ont du mal à accéder à un emploi ordinaire et les accompagne dans leurs démarches.
+Conventionnée comme atelier et chantier d'insertion, l'association emploie et accompagne des personnes éloignées de l'emploi ordinaire.
 
 — Et ça fonctionne ?
 
@@ -127,7 +129,7 @@ Gérard m'a parlé de Patrick. Des années sans travailler, des dettes, pas de p
 
 — Son conseiller peut encore l'aider pour son logement alors qu'il est autonome à l'atelier. Et inversement. On prolonge pas un contrat parce que quelqu'un bosse bien.
 
-— Vous avez essayé de réduire les dépenses ?
+— Vous avez essayé d'économiser ?
 
 — J'ai demandé aux conseillers de consacrer moins de temps aux personnes qui avaient le plus de problèmes.
 
@@ -153,13 +155,13 @@ Gérard m'a parlé de Patrick. Des années sans travailler, des dettes, pas de p
 
 — Oui. Alain Coutet. Il est capable de vous annoncer une catastrophe avec le sourire de quelqu'un qui vient de retrouver un ticket de caisse.
 
-Alain nous a rejoints. Je lui ai demandé si les personnes qui avaient besoin du plus d'aide rapportaient le plus d'argent.
+Alain nous a rejoints. Ceux qui avaient besoin du plus d'aide rapportaient-ils le plus d'argent ?
 
 — Pas forcément. Prenez deux salariés qui ont le même problème de mobilité. Une aide du département réservée aux bénéficiaires du RSA peut financer le parcours de l'un et pas celui de l'autre.
 
 — Et s'il a une reconnaissance de la qualité de travailleur handicapé, une RQTH ?
 
-— On peut solliciter l'Agefiph pour certains besoins liés au handicap, sous conditions. C'est pas un chèque automatique.
+— Sous conditions, l'Agefiph peut financer certains besoins liés au handicap. C'est pas automatique.
 
 — Et s'il a moins de vingt-six ans ?
 
@@ -169,7 +171,7 @@ Alain nous a rejoints. Je lui ai demandé si les personnes qui avaient besoin du
 
 — On cherche des solutions à leurs problèmes, Jean. Pas des problèmes pour financer nos solutions.
 
-Alain avait recensé avec les conseillers les besoins, les aides confirmées et celles qu'il attendait encore.
+Avec les conseillers, Alain recensait besoins, aides confirmées et aides attendues.
 
 — Et vos conseillers, ils passent combien de temps à chercher de l'argent pour accompagner les gens ?
 
@@ -177,11 +179,11 @@ Alain avait recensé avec les conseillers les besoins, les aides confirmées et 
 
 ## Le cours était payé. Il restait le reste.
 
-Gérard m'a reparlé du salarié de l'atelier. Lui et d'autres devaient suivre des cours de français professionnel.
+Le salarié de l'atelier et plusieurs collègues devaient suivre des cours de français professionnel.
 
 — Les cours sont financés ?
 
-— On a obtenu une prise en charge du cours.
+— Oui, du cours.
 
 — Ben alors, il est où, le problème ?
 
@@ -191,7 +193,7 @@ Gérard m'a reparlé du salarié de l'atelier. Lui et d'autres devaient suivre d
 
 — Pour cette formation sur leur temps de travail, oui.
 
-Les salaires étaient déjà budgétés. Alain regardait les frais non couverts et les commandes réellement menacées.
+Les salaires étaient budgétés. Alain examinait les frais non couverts et les commandes réellement menacées.
 
 — Vous perdez donc de l'argent chaque fois qu'un salarié apprend un mot ?
 
@@ -201,9 +203,9 @@ Les salaires étaient déjà budgétés. Alain regardait les frais non couverts 
 
 — Si les horaires du formateur le permettent. On alterne les groupes. On va pas attendre de manquer de commandes pour leur apprendre le français.
 
-Gérard et Alain avaient comparé les devis. Un cours partagé avec une autre association coûtait moins cher et rentrait dans l'enveloppe de financement pédagogique disponible. Ils avaient vérifié qu'il convenait aux salariés et obtenu l'accord de prise en charge avant de s'engager.
+Après comparaison des devis, un cours partagé avec une autre association, moins cher, rentrait dans l'enveloppe pédagogique. Ils avaient vérifié qu'il convenait aux salariés et obtenu l'accord de prise en charge avant de s'engager.
 
-— Il restait notamment les déplacements à payer, m'a dit Alain. On les a financés sur nos ressources propres disponibles, après avoir vérifié ce qui était déjà pris en charge.
+— Restait notamment le transport, m'a dit Alain. On l'a financé sur nos ressources propres disponibles, après vérification des prises en charge.
 
 — Pourquoi vous avez pas pris cet argent sur l'accompagnement ?
 
@@ -211,11 +213,11 @@ Gérard et Alain avaient comparé les devis. Un cours partagé avec une autre as
 
 — Et pour les autres formations ?
 
-— On n'engage pas celles qu'on peut différer tant qu'on sait pas comment les payer. On continue à chercher des financements.
+— On diffère celles qui peuvent attendre tant qu'on sait pas comment les payer. On cherche des financements.
 
-Les cours avaient commencé, par groupes. Alain suivait les dépenses, les remboursements et les commandes. Les partenaires intervenaient sur le logement et la mobilité ; d'autres besoins restaient à financer.
+Les cours avaient commencé par groupes. Alain suivait dépenses, remboursements et commandes. Les partenaires intervenaient sur le logement et la mobilité ; d'autres besoins restaient à financer.
 
-Gérard m'a raconté les réunions pour expliquer qu'on pouvait pas accepter un emploi à quarante kilomètres à six heures du matin sans voiture.
+Gérard m'a raconté les réunions sur les emplois à quarante kilomètres, à six heures du matin, sans voiture.
 
 — Vous avez essayé de lui conseiller le vélo ?
 
@@ -239,7 +241,7 @@ Gérard m'a raconté les réunions pour expliquer qu'on pouvait pas accepter un 
 
 Gérard a hésité.
 
-À la fin de l'entretien, je suis retourné à l'atelier avec Gérard. J'ai retrouvé l'encadrant.
+De retour à l'atelier avec Gérard, j'ai retrouvé l'encadrant.
 
 — Vous êtes content que Patrick ait décroché un entretien ?
 
@@ -253,7 +255,7 @@ Gérard a hésité.
 
 — Ah ben, pas forcément. Va falloir que je lui apprenne.
 
-Il a regardé les pièces qui restaient à emballer.
+Il a regardé les pièces à emballer.
 
 — Mais si Patrick pouvait finir cette commande avant de partir, ça m'arrangerait.
 
@@ -263,7 +265,7 @@ Il a regardé les pièces qui restaient à emballer.
 
 — Vous considérez donc son parcours comme une réussite ?
 
-— Il a appris un métier, obtenu son permis et retrouvé un rythme. Il sera mieux préparé au prochain entretien s'il n'est pas embauché.
+— Il a appris un métier, obtenu son permis, retrouvé un rythme. S'il n'est pas embauché, il sera mieux préparé au prochain entretien.
 
 — Vous avez arrêté de compter les emplois ?
 

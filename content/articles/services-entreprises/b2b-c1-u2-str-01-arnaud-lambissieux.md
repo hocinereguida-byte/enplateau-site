@@ -13,20 +13,22 @@ published: true
 publication_date: "2026-11-29T00:00:00+01:00"
 updated_date: "2026-11-29"
 source_notice: "Fiction satirique. Les personnages, les propos et les situations décrits sont imaginaires."
-source_document_version: "V2.0"
-source_document_url: "https://docs.google.com/document/d/1UNIExmDb9t8e_lU0xwYFKVbU2Xadgcbfn1XjP_-Yuf8/edit"
+source_document_version: "V1.0"
+source_document_url: "https://docs.google.com/document/d/1cd-6z0CO-JkypAbMiKCcrs8dDVigDP8jdfIjCEQHpNo/edit"
 code_editorial: "B2B-C1-U2-STR-01"
 unite_programmation: "B2B-C1-U2"
 angle: "Accepter pour apprendre ou refuser pour protéger la réputation"
 autorisation_publication: "preproduction_uniquement"
 signature_auteur: "Jean Toksik"
 validation_document_url: "https://docs.google.com/document/d/1k7XU-i6ZBzHC9fhXDVHtIPQ1O_55ncILYQ51g8oS36E/edit"
-methodology_specific: "Arnaud Lambissieux / Jean Toksik V2.0 définitive A7, création originale méthode A. Passation https://docs.google.com/document/d/178GJzYdr0EwvTCtPBDOQk2OP41WfmoPh9DE0dkum_Bg/edit ; PV https://docs.google.com/document/d/1k7XU-i6ZBzHC9fhXDVHtIPQ1O_55ncILYQ51g8oS36E/edit. 11274 caractères, 121 paragraphes, 71 répliques, cinq intertitres ; visa littéraire simulé 95/100 ; dérogation +274 acceptée ; 111 C, 23 PC, 0 NC, 3 NV, 7 NA ; D1/D2 conditionnels, singularité ciblée, SD11/D06. Budget plafond 675 k€ HT dont 500 k€ média séparé, 175 k€ honoraires si exécution totale. Contributions prévisionnelles C 37/74/111 et D 25/70/115 k€ ; troisième mission hypothétique, aucun contrat supplémentaire ni résultat client acquis. Autonomie partielle seulement ; accès et conformité, anonymat, capacité et devis à vérifier. Code de travail B2B-C1-U2-STR-01 retenu au GO technique après contrôle des 31 contenus enregistrés, unité technique B2B-C1-U2. Attribution des réponses implicites inférée du contexte narratif, sans changer le texte. Aucun visuel ni tag supplémentaire. Date technique 29/11/2026, heure conventionnelle 00h00. Préproduction uniquement ; aucun bon à publier."
+methodology_specific: "Succession courte V1.0 ; historique V2.0 (https://docs.google.com/document/d/1UNIExmDb9t8e_lU0xwYFKVbU2Xadgcbfn1XjP_-Yuf8/edit) conservé dans Git. Autorisation direction — préproduction uniquement ; contrôles éditoriaux approfondis différés. Annexe E07.6 de65ff22. Le document de validation conservé concerne la version historique."
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant non attesté."
+validation_documentaire: "Dérogation direction — préproduction uniquement ; réserves historiques conservées."
 ---
 
 ## Les degrés manquants
 
-Sur la brochure d'Arnaud Lambissieux, il y avait un cercle avec des dessins de téléphones et de caméras. Au milieu, en gros : « 360° ». J'ai posé mon doigt dessus.
+Sur la brochure d'Arnaud Lambissieux, un cercle avec des téléphones et des caméras. Au milieu : « 360° ». J'ai posé mon doigt dessus.
 
 — La Chine, elle est à combien de degrés ?
 
@@ -34,9 +36,9 @@ Sur la brochure d'Arnaud Lambissieux, il y avait un cercle avec des dessins de t
 
 — Ah. Vous avez fait un cercle assez petit, du coup.
 
-Arnaud a récupéré sa brochure. Son agence réalisait 2,4 millions d'euros de chiffre d'affaires par an. Depuis quatre ans, elle pilotait les campagnes européennes d'une marque française de cosmétiques. La marque vendait déjà sa crème hydratante en Chine, via un distributeur. Elle voulait y trouver de nouveaux clients.
+Arnaud récupère sa brochure. Son agence réalise 2,4 millions d'euros de chiffre d'affaires annuel. Depuis quatre ans, elle pilote les campagnes européennes d'une marque de cosmétiques qui vend déjà sa crème en Chine via un distributeur. La marque veut y trouver de nouveaux clients.
 
-— Vous leur avez dit que vous saviez faire ?
+— Vous leur avez dit oui ?
 
 — Je leur ai dit qu'on allait regarder comment on pouvait le faire.
 
@@ -44,15 +46,13 @@ Arnaud a récupéré sa brochure. Son agence réalisait 2,4 millions d'euros de 
 
 — C'est assez différent de « non » aussi.
 
-Arnaud avait demandé à ses responsables de service qui avait déjà acheté de la publicité sur une plateforme chinoise. Personne. Puis qui connaissait bien les consommateurs visés. Personne non plus.
+Arnaud avait demandé à ses responsables qui avait déjà acheté de la publicité sur une plateforme chinoise. Personne. Qui connaissait les consommateurs visés ? Personne non plus.
 
-— Ils étaient combien autour de la table ?
+— Combien autour de la table ?
 
 — Sept.
 
 — Sept personnes qui pouvaient répondre non en même temps.
-
-Il m'a emmené voir son responsable média.
 
 ## L'agence qui savait acheter de la publicité
 
@@ -70,13 +70,11 @@ Julien Campagnol travaillait sur Google, Instagram et TikTok. Pour la Chine cont
 
 — C'est surtout qu'on voudrait pas lui faire dépenser avant de savoir où l'envoyer.
 
-J'ai voulu regarder son dossier. Julien a fermé une fenêtre.
-
-— Là, c'est les documents de notre client.
+Julien ferme une fenêtre de son dossier.
 
 — On a déjà des problèmes de liberté de la presse ?
 
-— Non. On a un journaliste qui essaie de lire un document confidentiel.
+— Non. Un journaliste essaie de lire un document confidentiel.
 
 Un annonceur étranger pouvait demander un compte publicitaire. Il fallait faire valider son dossier, vérifier les droits d'accès à la boutique du distributeur et les justificatifs du produit.
 
@@ -86,37 +84,31 @@ Un annonceur étranger pouvait demander un compte publicitaire. Il fallait faire
 
 J'ai barré « Pékin refuse la crème française » de mes titres possibles. Dommage, j'avais déjà presque l'article.
 
-Matthieu Chouyastress, le directeur financier, nous a rejoints. Le client avait prévu 675 000 euros hors taxes au maximum.
-
-Il a pris une feuille. Cinq cent mille euros d'achat publicitaire financés directement par le client. Soixante-quinze mille pour préparer et piloter la campagne. Cent mille pour la création.
+Matthieu Chouyastress, le directeur financier, détaille le budget maximal : 675 000 euros HT. Cinq cent mille d'achat publicitaire financés directement par le client, soixante-quinze mille pour le pilotage, cent mille pour la création.
 
 — Si on réalise toute la prestation, ça fait cent soixante-quinze mille euros de chiffre d'affaires pour nous.
 
 Sur ma feuille, j'avais déjà entouré 675 000. Matthieu m'a demandé de lui passer mon stylo.
 
-Le client avait accepté de payer quinze mille euros de diagnostic, compris dans les honoraires de pilotage. Pas de média ni de gros tournage avant validation du dispositif. Puis cinquante mille euros de publicité pour tester la campagne. Le client déciderait s'il engageait la suite.
+Le client a accepté un diagnostic de quinze mille euros, compris dans le pilotage. Pas de média ni de gros tournage avant validation. Puis cinquante mille euros de publicité pour un test, avant décision du client sur la suite.
 
 — Et vous récupérez les coordonnées des acheteurs ?
 
 — On prévoit que les données individuelles restent chez les opérateurs locaux habilités. Nous, on aurait des statistiques anonymes, si le montage est validé.
 
-Je lui ai demandé ce qu'ils allaient diffuser.
-
 ## La crème avait traversé la frontière. Pas la publicité.
 
-Claire Chaudevant, la directrice de création, avait dessiné une femme se mettant de la crème devant le miroir d'une salle de bains. Sur une autre proposition, on voyait le produit sur une main.
+Claire Chaudevant, directrice de création, montre deux idées : une femme devant son miroir, et le produit sur une main.
 
 — Vous avez traduit vos publicités en chinois ?
 
 — On a fait beaucoup plus que ça.
 
-— Vous avez changé les sous-titres ?
-
 — Jean, les Chinois ne sont pas des Français qui parlent mandarin.
 
-Sur l'écran, Lin Xiaoyu, qui dirigeait une agence spécialisée en Chine, attendait qu'on reprenne la discussion. Une interprète nous permettait d'échanger.
+Sur l'écran, Lin Xiaoyu, directrice d'une agence spécialisée en Chine, attend. Nous échangeons via une interprète.
 
-Claire lui a montré une ancienne publicité française. Une très jolie lumière dans une salle de bains et pratiquement pas de crème. Je trouvais la salle de bains très bien.
+Claire montre une ancienne publicité française. Une jolie salle de bains et pratiquement pas de crème. Je trouvais la salle de bains très bien.
 
 — À qui voulez-vous montrer cette vidéo ? a demandé Lin.
 
@@ -132,17 +124,15 @@ Claire a précisé la clientèle visée. Lin a demandé ce qui donnerait à ces 
 
 J'avais pas prévu de devoir en choisir une.
 
-Lin a proposé de soumettre les deux idées à des consommateurs de la cible avant de tourner, notamment pour savoir si montrer la texture les aiderait à choisir.
+Lin propose de tester les deux idées auprès de la cible avant tournage : montrer la texture aiderait-il à choisir ?
 
-Claire comptait produire vingt-quatre vidéos originales en six mois, avec des déclinaisons. Elle garderait la direction créative et travaillerait avec des rédacteurs et des équipes de tournage locaux. Sur son document, elle a barré « à traduire » et écrit « à tester ».
+Claire prévoit vingt-quatre vidéos originales en six mois, avec déclinaisons. Elle dirige la création avec des rédacteurs et des équipes de tournage locaux. Elle barre « à traduire » et écrit « à tester ».
 
 — Vous voulez qu'on vous livre des scripts ou que vos équipes apprennent à les construire avec nous ? a demandé Lin.
 
 Arnaud préférait la deuxième possibilité.
 
 — Dans ce cas, il faut prévoir du temps pour que vos équipes travaillent avec les miennes. Et ce temps-là, il faut le payer.
-
-Matthieu a ouvert son ordinateur.
 
 ## Les douze mille euros
 
@@ -158,7 +148,7 @@ Autre possibilité : confier le pilotage média à un spécialiste local, tout e
 
 Je lui ai fait remarquer que je l'aidais gratuitement.
 
-Dernière possibilité : partager le travail avec Lin et apprendre à en reprendre une partie. Préparation des campagnes, conception des vidéos, séances de travail et exercices de reprise. Il faudrait libérer du temps dans les plannings. Coût estimé : 150 000 euros.
+Dernière possibilité : travailler avec Lin et apprendre à reprendre certaines tâches. Campagnes, vidéos, séances de travail, exercices de reprise. Il faut libérer du temps. Coût estimé : 150 000 euros.
 
 — Vous avez choisi de gagner vingt-cinq mille euros alors que vous pouviez en gagner trente-sept ?
 
@@ -170,7 +160,7 @@ Matthieu a précisé que c'était ce que la mission laisserait après les coûts
 
 — Vous étiez parti avec six cent soixante-quinze mille euros tout à l'heure.
 
-Si l'équipe apprenait réellement, elle aurait moins besoin d'assistance sur les missions suivantes. Pour une commande comparable, au même prix, Matthieu estimait qu'il resterait alors quarante-cinq mille euros au lieu de trente-sept en sous-traitant.
+Si l'équipe apprenait réellement, elle aurait moins besoin d'assistance. À commande et prix comparables, il resterait quarante-cinq mille euros au lieu de trente-sept en sous-traitant.
 
 — Et il vous faut combien de contrats comme celui-là pour gagner plus qu'en sous-traitant ?
 
@@ -184,9 +174,9 @@ Si l'équipe apprenait réellement, elle aurait moins besoin d'assistance sur le
 
 — On va proposer cette offre à d'autres clients.
 
-— Ils sont au courant que c'est eux qui vont rentabiliser votre formation ?
+— Ils savent que c'est eux qui rentabiliseront votre formation ?
 
-Ils pouvaient aussi refuser la commande. L'agence avait d'autres missions. Elle ne jouait pas sa survie là-dessus.
+Ils pouvaient refuser : l'agence ne jouait pas sa survie sur cette commande.
 
 — Et il sait que c'est votre première fois ?
 
@@ -196,17 +186,15 @@ Ils pouvaient aussi refuser la commande. L'agence avait d'autres missions. Elle 
 
 — Il nous paye pour qu'on fasse sa campagne. Si on doit y passer plus de temps pour apprendre, c'est nous qui le prenons en charge.
 
-Arnaud voulait retenir la coopération, sous réserve des devis et des validations nécessaires. Matthieu lui a montré la liste des tâches que ses salariés devraient apprendre, avec du temps réservé dans leurs plannings. Il a demandé à Claire combien de journées elle pouvait libérer sans retarder les autres clients.
+Arnaud voulait retenir la coopération, sous réserve des devis et validations. Matthieu avait listé les tâches à apprendre et réservé du temps. Il demande à Claire combien de journées libérer sans retarder les autres clients.
 
 Claire lui a demandé d'arrêter de lui proposer le vendredi après-midi.
 
 ## L'astérisque
 
-Six mois de campagne plus tard, je suis retourné à l'agence. Le client avait validé le dispositif. Arnaud avait signé avec Lin, dégagé du temps pour ses équipes et renoncé à l'offre qui lui laissait davantage de contribution prévisionnelle.
+Six mois de campagne plus tard, je reviens. Le client a validé le dispositif. Arnaud a signé avec Lin, libéré du temps et renoncé à la contribution prévisionnelle supérieure.
 
-J'ai demandé ce que le client avait eu pour son argent.
-
-Arnaud m'a montré le récapitulatif des livraisons accepté par le client : les vingt-quatre vidéos et leurs déclinaisons, les bilans de campagne. Le compte avait été validé, le pilote réalisé et le client avait autorisé la poursuite.
+Arnaud montre les livraisons acceptées : vingt-quatre vidéos et leurs déclinaisons, bilans de campagne. Compte validé, pilote réalisé, poursuite autorisée par le client.
 
 — Et ça a rapporté combien ?
 
@@ -216,9 +204,9 @@ Arnaud m'a montré le récapitulatif des livraisons accepté par le client : les
 
 — Il a accepté les prestations. C'est pas parce qu'il a validé nos vidéos qu'il a gagné de l'argent.
 
-Sur un environnement de test, Julien m'a montré deux annonces. L'une coûtait moins cher au clic, mais l'autre amenait davantage de nouveaux acheteurs pour le même budget. Il a proposé de déplacer une partie du budget vers la seconde, après vérification des résultats avec Lin, sans engager de dépense. J'avais eu la bonne idée de lui demander de me montrer ce qu'il savait faire. Il l'a fait.
+En environnement de test, Julien montre deux annonces : l'une coûte moins cher au clic, l'autre attire plus de nouveaux acheteurs à budget égal. Il propose de réallouer le budget après vérification avec Lin, sans engager de dépense. Je lui avais demandé ce qu'il savait faire. Il me l'a montré.
 
-Claire m'a présenté un nouveau scénario conçu par son équipe. Les retours des tests les avaient conduits à montrer la texture plus tôt dans la vidéo pour la clientèle étudiée. Lin avait validé l'idée. Elle ferait encore revoir les textes en mandarin et les allégations avant diffusion.
+Claire présente un scénario de son équipe : les tests les ont conduits à montrer la texture plus tôt pour cette clientèle. Lin a validé l'idée. Les textes en mandarin et les allégations devront encore être revus avant diffusion.
 
 — Vous savez faire une campagne en Chine, maintenant ?
 
@@ -232,7 +220,7 @@ Claire m'a présenté un nouveau scénario conçu par son équipe. Les retours d
 
 — Pour savoir aussi ce qu'on achète quand on travaille avec elle.
 
-Lin a confirmé, à l'écran, qu'elle avait encore du travail à faire avec eux. Mais les demandes qu'elle recevait étaient beaucoup plus précises. Arnaud lui a demandé si elle leur ferait payer moins cher la prochaine fois.
+À l'écran, Lin confirme qu'elle a encore du travail avec eux, mais leurs demandes sont plus précises. Arnaud lui demande si elle facturera moins la prochaine fois.
 
 — Ça dépend de ce que vous allez nous demander.
 

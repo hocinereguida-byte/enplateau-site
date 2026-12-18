@@ -11,20 +11,22 @@ statut_editorial: "prepublication"
 published: true
 publication_date: "2026-11-06T12:00:00+01:00"
 source_notice: "Les personnages, l'entreprise, les dialogues et les données chiffrées sont fictifs."
-source_document_version: "V2.1"
-source_document_url: "https://docs.google.com/document/d/1uNJRbq0DN20NxWjuHPYy-svkM61a1_w2dbOgR96wSBU/edit"
+source_document_version: "V1.0"
+source_document_url: "https://docs.google.com/document/d/1qz1s0EVEQizDcK0haAUzdMxykb-LvYZRGZfLYZIOElo/edit"
 code_editorial: "AGR-C1-B01"
 perspective_principale: "strategie-gouvernance"
 unite_programmation: "AGR-C1-B"
 famille_decisionnelle: "debouches-variables"
 autorisation_publication: "preproduction_uniquement"
-methodology_specific: "Léa Chicon / Winnie Bouba V2.1 définitive. Source https://docs.google.com/document/d/1uNJRbq0DN20NxWjuHPYy-svkM61a1_w2dbOgR96wSBU/edit ; PV https://docs.google.com/document/d/1cSW1MsDt8Ejgy_PgR68cKeK_P7qN8Usj2jnk9zxArtY/edit ; passation https://docs.google.com/document/d/1sbWpmVWZy5vlbi8yGzbh05p9pWqhC0slSDK8hNurlEI/edit. Matrice 144 : 105 C, 12 PC, 0 NC, 3 NV, 24 NA. Transformation B, AR04 / SD17 / D06 internes ; visa littéraire simulé 95/100, D1 favorable sous réserves, D2 favorable sous hypothèses, singularité sur périmètre comparé. 600 ha, 125 h pour 100 h, allocation 45/30/15 h et réserve 10 h ; prévisions non toutes signées, résultat inconnu, aucun optimum démontré. Précision documentaire pénalités V2.1, seule réplique changée ; 10049 caractères, 144 paragraphes, 5 intertitres, dérogation +49. Aucun visuel déclaré. GO technique préproduction uniquement ; aucun bon à publier. Réserves du PV et recette visuelle restent applicables."
+methodology_specific: "Succession courte V1.0 ; historique V2.1 (https://docs.google.com/document/d/1uNJRbq0DN20NxWjuHPYy-svkM61a1_w2dbOgR96wSBU/edit) conservé dans Git. Autorisation direction — préproduction uniquement ; contrôles éditoriaux approfondis différés. Annexe E07.6 898b3207. Le document de validation conservé concerne la version historique."
 signature_auteur: "Winnie Bouba"
 validation_document_url: "https://docs.google.com/document/d/1cSW1MsDt8Ejgy_PgR68cKeK_P7qN8Usj2jnk9zxArtY/edit"
 updated_date: "2026-11-27"
+validation_narrative: "Dérogation direction — préproduction uniquement ; visa indépendant non attesté."
+validation_documentaire: "Dérogation direction — préproduction uniquement ; réserves historiques conservées."
 ---
 
-Léa Chicon m'attendait devant la station de préparation. Elle me propose de mettre des bottes pour visiter les installations.
+Devant la station de préparation, Léa Chicon me propose de mettre des bottes.
 
 Je lui dis que pour les photos, j'aurais préféré garder mes baskets.
 
@@ -34,7 +36,7 @@ Je lui dis que pour les photos, j'aurais préféré garder mes baskets.
 
 — Alors mettez les bottes.
 
-J'ai laissé mes baskets dans son bureau. J'avais quand même pris soin de les poser sur une chaise.
+J'ai laissé mes baskets dans son bureau. Sur une chaise, quand même.
 
 En traversant la station, j'ai reçu une troisième demande de prestation pour le 12 juin.
 
@@ -138,9 +140,9 @@ Léa me demande de lui montrer le message. Je lui fais remarquer qu'on était ve
 
 ## Romain avait trois semaines très chargées dans la même semaine
 
-Léa appelle Romain Skyzovitch, son responsable de production. Il arrive avec une photo du planning demandé par les commerciaux.
+Léa appelle Romain Skyzovitch, son responsable de production, qui apporte une photo du planning des commerciaux.
 
-Il me montre trois couleurs qui se chevauchent. Je lui dis que j'ai bossé avec des graphistes qui auraient pu lui arranger ça.
+Trois couleurs se chevauchent. Je lui dis que je connais des graphistes qui pourraient lui arranger ça.
 
 — C'est pas la présentation qui me pose problème.
 
@@ -270,7 +272,7 @@ Léa a gardé les trois débouchés, renoncé à certaines ventes possibles. Rom
 
 ## Winnie avait un problème de disponibilité
 
-J'ai récupéré mes baskets et rappelé le premier organisateur pour son showcase du 12 juin.
+J'ai récupéré mes baskets et rappelé le premier organisateur du 12 juin.
 
 — Ça dépend. Vous avez quel budget ?
 

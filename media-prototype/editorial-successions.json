@@ -180,6 +180,66 @@
       "to": "V1.0",
       "authorization": "Direction 2026-12-18 — preproduction uniquement",
       "source": "https://docs.google.com/document/d/1-mMxTGAhWzlVU9FHyNB3GkZIpm6mjp_5q3PyX44R1eI/edit"
+    },
+    "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux.md": {
+      "previous": {
+        "body": "611c639ca4ef932d8ed806eb0b4fa7247feef6bc56ff87d087c0423178e8b1d2",
+        "metadata": "f4064cd4af40d1163757b2f5c38fcc4b902741823c67314b9e0e630d020a5e97"
+      },
+      "body": "fb2e0a564527db1f9e61640a7b2a43fc51bb5f2e6ec60d967534c2135629bdd2",
+      "metadata": "85c2e48304479aa236da2d1b65dca7665e34742341892663d10c0288061daa22",
+      "from": "V2.0",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1cd-6z0CO-JkypAbMiKCcrs8dDVigDP8jdfIjCEQHpNo/edit"
+    },
+    "emploi-travail/cmd-naf-13.md": {
+      "previous": {
+        "body": "74e838053211bc8ebcccc55e35a31a9fb9303f96d3d9e0b9a57d81cd50f17585",
+        "metadata": "acdbadd32368368caf0ffc09157dcff2656bbaf8cd41ceb8fc7620f325ee27ee"
+      },
+      "body": "25f009d367047a53fbfda76260a05f0f167bb7a0c988f8035a1f627d4b2b9b71",
+      "metadata": "2a1f38e1bd315109a69dd4a686389806c30e8dd5e61ebff8b256b77e4901d7e0",
+      "from": "V2.2",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1niblpvW8wQUa9P_Knfl7sYytdj8tCtw_pEaQy5PKJ_c/edit"
+    },
+    "mobilites/mob-c2-u3-str-01-michel-geai-de-cabrio.md": {
+      "previous": {
+        "body": "62d2dd9bea73a116e52414c1b5df61cdf182fcf74ff227e7e715472d621a60bb",
+        "metadata": "6ff2e07f788590c9364e1756e786868e4f7e0e6ca54726350e88aa8baad766f2"
+      },
+      "body": "b2ae9419d695ebcb4549c6b1a38af17819f57ada02f09fc076cec2a1c5954671",
+      "metadata": "2ed2802bb906678d55638554b35ba7c8ee7ec189441308e00cd5aeb5b66b4ede",
+      "from": "V2.1",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1yS1SykpwVpUoGbEJhUU_54K3x6cMDhjLknVYHEWSEis/edit"
+    },
+    "agriculture/agr-c1-b01-maraichage.md": {
+      "previous": {
+        "body": "238de52dbf06fffc26f28ab8aff2c7e40404cc998efd17f6b9fd41ae048f233c",
+        "metadata": "fc04c426ec308ef86dbdeea3ddbfa9ad601c1f13aa2affbcfa3579ce5bd91118"
+      },
+      "body": "41e03b1cc4df8e9d0c0e245cdbdf39719ce1fba3ef781636feb12ff4b547d61e",
+      "metadata": "61b8322037d8438c1ab8141b50e6e51ba943efa57315985b3d21f90d80064105",
+      "from": "V2.1",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1qz1s0EVEQizDcK0haAUzdMxykb-LvYZRGZfLYZIOElo/edit"
+    },
+    "immobilier/imm-c1-rc-04-karim.md": {
+      "previous": {
+        "body": "e71f4b2ed07ac911aa0d82957d6c335151d98af50df75974764ec198a01846e6",
+        "metadata": "c2bb70d7fbef2de828f1f95b008304f94f4cf93fe22b0bc2e8ef7b51ae2f60ee"
+      },
+      "body": "f41db45593d383b3b7cb8ce01d1d2f83de0f0b877f4d5e29022c8822777ff5a8",
+      "metadata": "d2f1baae483d3bc25a77ec16a71fad747572bb410749797f2532f6ee793eca63",
+      "from": "V1.3",
+      "to": "V1.0",
+      "authorization": "Direction 2026-12-18 — preproduction uniquement",
+      "source": "https://docs.google.com/document/d/1prXSv1M3joGAjN-97rQOmSwnDuDrWtPz781TSRJi2dY/edit"
     }
   }
 }
