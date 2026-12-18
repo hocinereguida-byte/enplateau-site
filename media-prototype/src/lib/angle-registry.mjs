@@ -1,16 +1,29 @@
-import {formatOf} from './editorial-formats.mjs';
+import {formatOf,investigationFormats} from './editorial-formats.mjs';
 const local=new Set(['sur-le-terrain','petit-entretien']);
 const keys=['cycle','conversation','contexte','unite_programmation','perspective_principale'];
 export function validateAngleRegistry(registry,articles){
  const errors=[],ids=new Set(),used=new Set(),codes=new Set();
  const byId=new Map(articles.map(a=>[a.id,a]));
  const assert=(ok,msg)=>{if(!ok)errors.push(msg)};
- assert(registry.schema===1&&Array.isArray(registry.angles)&&Array.isArray(registry.rattachements_a_valider),'Schéma des angles invalide');
+ assert([1,2].includes(registry.schema)&&Array.isArray(registry.angles)&&Array.isArray(registry.rattachements_a_valider),'Schéma des angles invalide');
  if(errors.length)return errors;
  for(const angle of registry.angles){
   assert(typeof angle.id==='string'&&angle.id.trim()&&!ids.has(angle.id),'Angle absent ou dupliqué : '+angle.id);ids.add(angle.id);
   assert(angle.statut==='valide'&&typeof angle.question_editoriale==='string'&&angle.question_editoriale.trim(),'Question ou visa angle absent : '+angle.id);
   assert(keys.every(k=>typeof angle[k]==='string'&&angle[k].trim()),'Classification incomplète : '+angle.id);
+  if(registry.schema===2){
+   assert(Array.isArray(angle.treatments)&&angle.treatments.length>0,'Traitements absents : '+angle.id);
+   assert(typeof angle.reference_validation==='string'&&angle.reference_validation.trim(),'Référence de validation absente : '+angle.id);
+   for(const t of angle.treatments??[]){
+    const id=t.article_id,a=byId.get(id);
+    assert(a&&!used.has(id),'Article inexistant ou associé deux fois : '+id);used.add(id);
+    assert(typeof t.validation_ref==='string'&&t.validation_ref.trim(),'Visa relationnel absent : '+id);
+    assert(investigationFormats.includes(t.format),'Format de traitement invalide : '+id);
+    if(a){assert(keys.every(k=>a.data[k]===angle[k]),'Classification incompatible avec angle : '+id);assert(formatOf(a.data)===t.format,'Format incompatible : '+id);}
+   }
+   if(angle.legacy_pair){const p=angle.legacy_pair;const story=byId.get(p.terrain),deep=byId.get(p.approfondissement);assert((angle.treatments??[]).some(t=>t.article_id===p.terrain)&&(angle.treatments??[]).some(t=>t.article_id===p.approfondissement)&&exactComplementaryPair({...angle,articles:p,traitement_local:story?formatOf(story.data):null},story,deep),'Binôme historique invalide : '+angle.id);}
+   continue;
+  }
   assert(local.has(angle.traitement_local)||(angle.traitement_local===null&&!angle.articles?.terrain),'Traitement local invalide : '+angle.id);
   assert(typeof angle.reference_validation==='string'&&angle.reference_validation.trim(),'Référence de validation absente : '+angle.id);
   assert(angle.articles&&Object.keys(angle.articles).every(k=>['terrain','approfondissement'].includes(k)),'Deux emplacements exclusivement : '+angle.id);
@@ -54,11 +67,12 @@ export function exactComplementaryPair(angle,story,deep){
 }
 export function complementaryArticle(registry,article,visibleArticles){
  if(!article?.id||!Array.isArray(registry?.angles)||!Array.isArray(registry?.rattachements_a_valider)||!Array.isArray(visibleArticles))return null;
- const containing=id=>registry.angles.filter(a=>Object.values(a.articles??{}).includes(id));
+ const containing=id=>registry.angles.filter(a=>angleArticleIds(a).includes(id));
  const matches=containing(article.id);
  if(matches.length!==1)return null;
  const angle=matches[0];
- const storyId=angle.articles?.terrain,deepId=angle.articles?.approfondissement;
+ const pair=registry.schema===2?angle.legacy_pair:angle.articles;
+ const storyId=pair?.terrain,deepId=pair?.approfondissement;
  if(!storyId||!deepId||storyId===deepId)return null;
  if(registry.angles.filter(a=>a.id===angle.id).length!==1||
     containing(storyId).length!==1||containing(deepId).length!==1||
@@ -66,6 +80,18 @@ export function complementaryArticle(registry,article,visibleArticles){
  const stories=visibleArticles.filter(a=>a.id===storyId),deeps=visibleArticles.filter(a=>a.id===deepId);
  if(stories.length!==1||deeps.length!==1)return null;
  const story=article.id===storyId?article:stories[0],deep=article.id===deepId?article:deeps[0];
- if(!exactComplementaryPair(angle,story,deep)||!exactComplementaryPair(angle,stories[0],deeps[0]))return null;
+ const pairAngle=registry.schema===2?{...angle,articles:pair,traitement_local:formatOf(story.data)}:angle;
+ if(!exactComplementaryPair(pairAngle,story,deep)||!exactComplementaryPair(pairAngle,stories[0],deeps[0]))return null;
  return {angle,article:article.id===storyId?deeps[0]:stories[0]};
+}
+
+export function angleArticleIds(angle){return Array.isArray(angle?.treatments)?angle.treatments.map(t=>t.article_id):Object.values(angle?.articles??{}).filter(Boolean);}
+export function relatedAngleArticles(registry,article,visibleArticles){
+ if(!article?.id||!Array.isArray(registry?.angles)||!Array.isArray(visibleArticles))return null;
+ const matches=registry.angles.filter(a=>angleArticleIds(a).includes(article.id));
+ if(matches.length!==1)return null;
+ const angle=matches[0];if(angle.statut!=='valide')return null;
+ const ids=angleArticleIds(angle);if(new Set(ids).size!==ids.length)return null;
+ const entries=visibleArticles.filter(a=>a.id!==article.id&&ids.includes(a.id)&&keys.every(k=>a.data[k]===angle[k])&&investigationFormats.includes(formatOf(a.data))&&registry.angles.filter(x=>angleArticleIds(x).includes(a.id)).length===1&&!registry.rattachements_a_valider?.some(p=>p.article_id===a.id));
+ return entries.length?{angle,articles:entries}:null;
 }
