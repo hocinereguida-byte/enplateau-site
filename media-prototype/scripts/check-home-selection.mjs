@@ -68,3 +68,21 @@ for(const a of selected){
 }
 console.log('Diversité observée :',Object.fromEntries(authors),Object.fromEntries(cycles));
 console.log('Accueil vérifié : '+articles.length+' manuscrits définitifs admissibles, '+selected.length+' sélections. '+selected.map(a=>a.id).join(' | '));
+
+/* MCED — navigation au niveau des conversations, trois états distincts. */
+const laneCards=[...html.matchAll(/<article\b[^>]*data-home-conversation-state="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)];
+assert.deepEqual(laneCards.map(m=>m[1]),['nouvelle','en-cours','finalisee'],'Trois états de conversation requis');
+const conversationIds=laneCards.map(m=>m[0].match(/data-home-conversation-id="([^"]+)"/)?.[1]).filter(Boolean);
+assert.equal(new Set(conversationIds).size,conversationIds.length,'Conversation affichée plusieurs fois');
+const registry=JSON.parse(fs.readFileSync('../content/rubriques/sujets-contextualises-v90.json','utf8'));
+const knownClosures=new Set(registry.sujets.filter(s=>s.cloture.statut==='cloture_historique_confirmee').map(s=>s.conversation_id));
+for(const [card,state,body] of laneCards){
+ const id=card.match(/data-home-conversation-id="([^"]+)"/)?.[1];
+ if(!id){assert(body.includes('Aucune conversation à ce stade'));continue;}
+ const href=body.match(/href="(\/media\/cycles\/[^/]+\/conversations\/[^/]+\/)"/)?.[1];
+ assert(href,'Lien vers la conversation entière absent');
+ assert(fs.existsSync(path.resolve('dist',href.slice(1),'index.html')),'Page conversation absente : '+href);
+ if(state==='finalisee'){assert(knownClosures.has(id),'Clôture non attestée : '+id);assert(body.includes('Regard croisé de synthèse'),'Synthèse non signalée');}
+}
+assert.equal(conversationIds.length,3,'Le corpus actuel doit alimenter les trois états');
+console.log('MCED : trois états de conversation, unicité et routes de dossiers vérifiés.');

@@ -10,8 +10,9 @@ import {homeEdition51 as edition} from '../../lib/home-edition-51-config.mjs';
 import {formatOf} from '../../lib/editorial-formats.mjs';
 import {punchlineId} from '../../lib/punchline-identities';
 import {planAstroEdition,projectAstroSections} from '../../lib/home-mced-astro-adapter.mjs';
+import {selectConversationLanes} from '../../lib/home-mced-conversations.mjs';
 import {authorGroups,authorUrl} from '../../lib/authors';
-import {cycleFamilies,publicFamilyLabel,publicCycleTechnicalLabel,publicCycleLabel} from '../../lib/editorial';
+import {cycleFamilies,publicFamilyLabel,publicCycleTechnicalLabel,publicCycleLabel,publicPerspectiveLabel} from '../../lib/editorial';
 import {articleStyle} from '../../lib/article-style';
 import {homeRevision} from '../../lib/home-selection.mjs';
 import MediaHeader from '../../components/MediaHeader.astro';
@@ -27,18 +28,18 @@ const approvedPair=edition.elsewhere.approved===true?edition.elsewhere.articles.
 const relations=approvedPair.length===2&&approvedPair.every(Boolean)?[{approved:true,title:edition.elsewhere.title,rationale:'Une même contradiction, d’autres réalités : rapprochement éditorial d’accueil déjà approuvé.',ids:approvedPair.map(a=>a!.id)}]:[];
 const statePath=process.env.MCED_STATE_PATH;
 const state=readState(statePath?JSON.parse(fs.readFileSync(statePath,'utf8')):null);
-const mced=planAstroEdition({previous:state.previous,history:state.history,articles,policy:model.mcedPolicy,thoughts:model.library.entries.filter(p=>byId.has(p.articleId)).map(p=>({id:punchlineId(p),text:p.text,author:p.author,nearKeys:p.nearKeys})),collections:model.library.collections.filter(c=>byId.has(c.id)).map(c=>({id:c.id,author:c.author})),date:new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()),relations,slots:['headline','secondaryArticles','secondaryArticles','subject','elsewhere','elsewhere','additionalReadings','additionalReadings','additionalReadings','additionalReadings']});
+const civilDate=new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const lanes=selectConversationLanes(model.subjects,civilDate);
+const laneLabels={'nouvelle':{label:'Nouvelle conversation',action:'Découvrir la conversation'},'en-cours':{label:'Conversation en cours',action:'Explorer la conversation'},'finalisee':{label:'Conversation terminée',action:'Consulter le dossier complet'}};
+const mced=planAstroEdition({previous:state.previous,history:state.history,articles,policy:model.mcedPolicy,validatedSyntheses:model.subjects.flatMap(s=>s.analysis?[s.analysis]:[]),thoughts:model.library.entries.filter(p=>byId.has(p.articleId)).map(p=>({id:punchlineId(p),text:p.text,author:p.author,nearKeys:p.nearKeys})),collections:model.library.collections.filter(c=>byId.has(c.id)).map(c=>({id:c.id,author:c.author})),date:civilDate,relations,slots:['headline','secondaryArticles','secondaryArticles','elsewhere','elsewhere','additionalReadings','additionalReadings','additionalReadings','additionalReadings']});
 if(process.env.MCED_CANDIDATE_PATH)fs.writeFileSync(process.env.MCED_CANDIDATE_PATH,JSON.stringify({edition:mced.plan.edition,sections:mced.plan.sections,subjectState:mced.plan.subjectState,warnings:mced.plan.warnings},null,2));
 if(process.env.MCED_CORPUS_PATH)fs.writeFileSync(process.env.MCED_CORPUS_PATH,JSON.stringify({eligible:[...mced.byId.values()].map(a=>({id:a.id,data:a.data})),relations,thoughts:model.library.entries.filter(p=>byId.has(p.articleId)).map(p=>({id:punchlineId(p),text:p.text,author:p.author,nearKeys:p.nearKeys})),collections:model.library.collections.filter(c=>byId.has(c.id)).map(c=>({id:c.id,author:c.author}))},null,2));
 const projected=projectAstroSections(mced);
-const themeArticle=projected.sections.subject?.[0];
-const mcedSubject=model.subjects.find(s=>s.items.some(a=>a.id===themeArticle?.id));
 const thoughtById=new Map(model.library.entries.map(p=>[punchlineId(p),p]));
 const meditation=projected.meditation;
 const thoughtFor=(section:string)=>{const key=meditation?.sections[section]?.articleIds[0];return key?thoughtById.get(key.slice('thought:'.length)):undefined;};
-const plan={more:projected.sections.additionalReadings??[],featured:projected.sections.headline?.[0],headlineFiction:projected.sections.secondaryArticles??[],cross:projected.sections.elsewhere??[],subject:mcedSubject,themeArticle,themeId:undefined,headlineThought:thoughtFor('headlineThought'),thematicQuote:thoughtFor('meditationThought'),collectionIds:(meditation?.sections.meditation?.articleIds??[]).map((key:string)=>key.slice('collection:'.length))};
+const plan={more:projected.sections.additionalReadings??[],featured:projected.sections.headline?.[0],headlineFiction:projected.sections.secondaryArticles??[],cross:projected.sections.elsewhere??[],headlineThought:thoughtFor('headlineThought'),thematicQuote:thoughtFor('meditationThought'),collectionIds:(meditation?.sections.meditation?.articleIds??[]).map((key:string)=>key.slice('collection:'.length))};
 const profiles=authorGroups(articles).filter(g=>edition.profiles[g.slug]).map(g=>({...g,description:edition.profiles[g.slug]}));
-const subject=plan.subject,themeCollection=plan.themeId?byCollection.get(plan.themeId):null;
 const books=plan.collectionIds.map(id=>byCollection.get(id)).filter(Boolean);
 const p=plan.headlineThought,t=plan.thematicQuote;
 const more=plan.more.map(a=>({a,selected:true}));
@@ -61,13 +62,21 @@ const more=plan.more.map(a=>({a,selected:true}));
 {plan.headlineFiction.filter(a=>a!==plan.featured).map(a=><HomeArticleCard a={a} selected/>)}
 </div><a class="v951-small-link" href="/media/regards-croises/">Le fond du problème · Toutes les analyses ↗</a>
 </section>
-{subject&&plan.themeArticle&&<section class="v951-section" id="home-theme" aria-labelledby="home-conversations" data-v9-home-section="subject">
-<div class="v951-heading"><h2 id="home-conversations">Un sujet qui fâche</h2><a href="/media/conversations/">Tous les sujets ↗</a></div>
-<div class="v951-subject" data-home-subject={subject.id}><div class="v951-subject-copy"><p class="v951-kicker">{subject.cycle==='ess'?'ÉCONOMIE SOCIALE ET SOLIDAIRE':publicCycleTechnicalLabel(subject.cycle)}</p><h3>{subject.contextLabel}</h3><p class="v951-question">{subject.title}</p>{subject.description&&<p>{subject.description}</p>}<a href={subject.url}>Découvrir le sujet ↗</a></div><div class="v951-subject-story"><p class="v951-kicker">À LIRE SUR CE SUJET</p><HomeArticleCard a={plan.themeArticle} placement="theme" compact/></div></div>
-</section>}
-{(t||themeCollection||books.length>0)&&<section class="v951-section" aria-labelledby="home-collections" data-v9-home-section="meditate"><div class="v951-heading"><h2 id="home-collections">À méditer</h2><a href="/media/punchlines/#recueils-title">Tous les recueils ↗</a></div>
+<section class="v951-section" id="home-theme" aria-labelledby="home-conversations" data-v9-home-section="subject">
+<div class="v951-heading"><h2 id="home-conversations">Un sujet qui fâche</h2><a href="/media/conversations/">Toutes les conversations ↗</a></div>
+<div class="mced-conversation-grid">
+{lanes.map(({state,conversation:c})=><article class="mced-conversation" data-home-conversation-state={state} data-home-conversation-id={c?.id}>
+<p class="mced-conversation-status">{laneLabels[state].label}</p>
+{c?<><p class="v951-kicker">{publicCycleTechnicalLabel(c.cycle)}</p><h3><a href={c.url}>{c.title}</a></h3>
+{c.contexts.length===1&&c.contexts[0]&&<p class="mced-conversation-context">{c.contexts[0]}</p>}
+<p class="mced-conversation-count">{c.articleCount} {c.articleCount===1?'article':'articles'} · {c.perspectives.length} {c.perspectives.length===1?'perspective':'perspectives'}{c.analysisCount>0&&' · Regard croisé de synthèse'}</p>
+{state==='finalisee'&&c.perspectives.length>0&&<p class="mced-conversation-perspectives">{c.perspectives.map(p=>publicPerspectiveLabel(p)).join(' · ')}</p>}
+<a class="mced-conversation-link" href={c.url}>{laneLabels[state].action} ↗</a></>:<p class="mced-conversation-empty">Aucune conversation à ce stade pour le moment.</p>}
+</article>)}
+</div></section>
+{(t||books.length>0)&&<section class="v951-section" aria-labelledby="home-collections" data-v9-home-section="meditate"><div class="v951-heading"><h2 id="home-collections">À méditer</h2><a href="/media/punchlines/#recueils-title">Tous les recueils ↗</a></div>
 {t&&<PunchlineCard compact p={t} article={byId.get(t.articleId)} collection={byCollection.get(t.articleId)} homePlacement="theme" homeAuthor={t.author} homeSector={byId.get(t.articleId)?.data.cycle} allowLegacyAnchor={false}/>}
-<div class="v951-books">{themeCollection&&<ContextualCollectionCard c={themeCollection} placement="home" homePlacement="theme" literary/>}{books.map(c=><ContextualCollectionCard c={c} placement="home" homePlacement="mediter" literary/>)}</div>
+<div class="v951-books">{books.map(c=><ContextualCollectionCard c={c} placement="home" homePlacement="mediter" literary/>)}</div>
 </section>}
 {plan.cross.length===2&&<section class="v951-section" aria-labelledby="home-elsewhere" data-v9-home-section="elsewhere"><h2 id="home-elsewhere">Et ailleurs ?</h2><div class="v951-cross"><p class="v951-kicker">UNE MÊME CONTRADICTION, D’AUTRES RÉALITÉS</p><h3>{projected.elsewhere?.title}</h3><div class="v951-cross-grid">{plan.cross.map(a=><HomeArticleCard a={a} placement="elsewhere" compact/>)}</div><p class="v951-note">Deux lectures choisies par la rédaction pour explorer cette contradiction.</p></div></section>}
 {more.length>0&&<section class="v951-section" aria-labelledby="home-more" data-v9-home-section="more"><div class="v951-heading"><h2 id="home-more">D’autres lectures</h2><a href="/media/publications/">Toutes les publications ↗</a></div><div class="v951-more-list">{more.map(({a,selected})=><HomeArticleCard a={a} placement="more" compact selected={selected}/>)}</div></section>}
@@ -78,6 +87,21 @@ const more=plan.more.map(a=>({a,selected:true}));
 <section class="v951-section v951-news" aria-labelledby="home-news" data-v9-home-section="news"><div class="v952-news-panel"><h2 id="home-news">Ne rien manquer</h2><h3>Le monde ne manque pas de contradictions. Votre boîte mail non plus.</h3><p>Retrouvez nos histoires, nos analyses et quelques pensées qui méritent qu’on s’y arrête.</p><a href="/media/newsletter/">Recevoir nos publications ↗</a></div></section>
 </main><MediaFooter compact/><PunchlineActions/></body></html>
 <style is:global>
+/* MCED : trois portes d’entrée vers les conversations, sans carte d’article supplémentaire. */
+.mced-conversation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:stretch}
+html body main.v951-main .mced-conversation{display:flex;flex-direction:column;gap:7px;min-width:0;margin:0;padding:14px;border:1px solid #deded9;border-top:4px solid #527d70;background:#f8f8f5;color:#20211f}
+html body main.v951-main .mced-conversation[data-home-conversation-state="en-cours"]{border-top-color:#b67d35}
+html body main.v951-main .mced-conversation[data-home-conversation-state="finalisee"]{border-top-color:#283e58}
+html body main.v951-main .mced-conversation .mced-conversation-status{font:650 13px/1.3 'IBM Plex Sans',Arial,sans-serif!important;margin:0 0 5px!important;color:#374139!important}
+html body main.v951-main .mced-conversation h3{font:700 clamp(20px,2.1vw,28px)/1.14 'Space Grotesk',Arial,sans-serif!important;letter-spacing:-.03em;margin:0!important}
+html body main.v951-main .mced-conversation h3 a{color:inherit;text-decoration:none}
+html body main.v951-main .mced-conversation h3 a:hover{text-decoration:underline}
+html body main.v951-main .mced-conversation :is(.mced-conversation-context,.mced-conversation-count,.mced-conversation-perspectives,.mced-conversation-empty){font:400 14px/1.42 'IBM Plex Sans',Arial,sans-serif!important;margin:0!important}
+html body main.v951-main .mced-conversation .mced-conversation-count{font-weight:600!important;color:#45574f!important}
+html body main.v951-main .mced-conversation .mced-conversation-perspectives{font-size:13px!important;color:#514e49!important}
+html body main.v951-main .mced-conversation-link{font:600 14px/1.4 'IBM Plex Sans',Arial,sans-serif!important;color:#20211f!important;text-decoration:underline;text-underline-offset:3px;align-self:flex-start;margin-top:auto;padding-top:6px}
+@media(max-width:850px){.mced-conversation-grid{grid-template-columns:1fr}}
+
 html body.v951-home{background:#fff!important;color:#20211f!important}
 html body.v951-home main.v951-main{box-sizing:border-box;width:min(100%,1200px)!important;margin:0 auto!important;padding:clamp(14px,3vw,34px)!important;color:#20211f!important;background:#fff!important}
 html body main.v951-main :is(section,article,div){min-width:0}
