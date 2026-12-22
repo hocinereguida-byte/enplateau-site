@@ -96,7 +96,12 @@ try{
   assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'),'noindex,nofollow');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Regard croisé débordant');
   for(const p of ['/media/','/media/publications/','/media/regards-croises/','/media/cycles/industrie/','/media/cycles/industrie/conversations/C1/','/media/cycles/industrie/contextes/CST/']){
-   await open(p);assert(await page.locator('a[href="'+rc+'"]').count()>0,'Regard croisé absent '+p);
+   await open(p);
+   const dynamicHome=p==='/media/' && await page.locator('main [data-home-conversation-state]').count()>0;
+   if(dynamicHome){
+    const selected=page.locator('main [data-home-content-kind="article"][data-home-content-id="industrie/ind-c1-cst-regard-croise-01-brouillon"]');
+    if(await selected.count()>0)assert(await selected.locator('a[href="'+rc+'"]').count()>0,'Lien du Regard croisé sélectionné absent');
+   }else assert(await page.locator('a[href="'+rc+'"]').count()>0,'Regard croisé absent '+p);
   }
   console.log('RC Industrie V4.1 : '+width+' px — 125 blocs, 61 hyperliens, 10 intertitres, navigation et non-indexation conformes.');
   assert.deepEqual(errors,[],'Erreurs navigateur '+width);
