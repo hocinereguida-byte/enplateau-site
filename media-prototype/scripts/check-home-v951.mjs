@@ -51,7 +51,7 @@ if(stable){
  const counts=m=>Object.fromEntries([...m.entries()].sort());
  assert(signatures.size>=4,'Diversité des signatures insuffisante');assert(sectors.size>=5,'Diversité des secteurs insuffisante');
  const headlineSources=headline.map(c=>data.find(x=>x.id===c.source));assert(headlineSources.every(Boolean));const headSectors=new Set(headlineSources.map(a=>a.data.cycle));assert(headSectors.size>=3);
- for(const label of ['SITUATIONS RÉELLES','D’autres lectures','Toutes les publications','Rencontrer les six signatures','Recevoir nos publications','Le monde ne manque pas de contradictions. Votre boîte mail non plus.','Retrouvez nos histoires, nos analyses et quelques pensées qui méritent qu’on s’y arrête.'])assert(decode(main).includes(label),label);
+ for(const label of [...(!mced||articles.some(([tag])=>attr(tag,'data-home-fiction')==='false')?['SITUATIONS RÉELLES']:[]),'D’autres lectures','Toutes les publications','Rencontrer les six signatures','Recevoir nos publications','Le monde ne manque pas de contradictions. Votre boîte mail non plus.','Retrouvez nos histoires, nos analyses et quelques pensées qui méritent qu’on s’y arrête.'])assert(decode(main).includes(label),label);
  assert(!/ANALYSE NON FICTIONNELLE|Encore quelques histoires|Toutes les lectures|Tous les auteurs|Découvrir la newsletter/.test(main));
  assert(main.includes('v952-news-panel'));assert.equal([...main.matchAll(/class="v952-sector-links"/g)].length,6);
  console.log('5.2 diversité '+JSON.stringify({fictionSignatures:counts(signatures),fictionSectors:counts(sectors),headlineSectors:[...headSectors]}));
