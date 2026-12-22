@@ -174,12 +174,22 @@
         "body": "9773e5eb98e37921f4ef19a70630312d60e6bbe19212ba788f3f27edb8d9bf5a",
         "metadata": "10988a9d2be51b7017d622172673859a3bf3d2d2389bce31093e335a989d25e8"
       },
-      "body": "a668fd6c5fb4b17e49e2f226a24a735338f726bd820d22905a93e87be90cc59d",
-      "metadata": "50a922f6be51ddeb7ed10d082bbfef36575b40b88f06f375b5f7ffe7fca063f1",
+      "body": "e9a66243dff941dfc5f634da10c369c0d8830d6410ac4d5c6ee29f7c7aaa51c6",
+      "metadata": "c152bef60196c7c23e125f4dcdd81780ebd537236fb5755bcfe1e2efcaab79d8",
       "from": "V10.0",
-      "to": "V1.0",
+      "to": "V1.2",
       "authorization": "Direction 2026-12-18 — preproduction uniquement",
-      "source": "https://docs.google.com/document/d/1-mMxTGAhWzlVU9FHyNB3GkZIpm6mjp_5q3PyX44R1eI/edit"
+      "source": "https://docs.google.com/document/d/16TwE6M9sxNw1jltaaYkvhnwRMkjxOW1vFpgzNmKLJl8/edit",
+      "history": [
+        {
+          "from": "V10.0",
+          "to": "V1.0",
+          "body": "a668fd6c5fb4b17e49e2f226a24a735338f726bd820d22905a93e87be90cc59d",
+          "metadata": "50a922f6be51ddeb7ed10d082bbfef36575b40b88f06f375b5f7ffe7fca063f1",
+          "source": "https://docs.google.com/document/d/1-mMxTGAhWzlVU9FHyNB3GkZIpm6mjp_5q3PyX44R1eI/edit",
+          "authorization": "Direction 2026-12-18 — preproduction uniquement"
+        }
+      ]
     },
     "services-entreprises/b2b-c1-u2-str-01-arnaud-lambissieux.md": {
       "previous": {
