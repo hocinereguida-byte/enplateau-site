@@ -55,7 +55,7 @@ export function planEdition({eligible,validatedSyntheses=[],date,previous,histor
  registry.validate(result.cards);
  const byId=new Map(eligible.map(a=>[a.id,a]));
  const items=result.cards.map(c=>normalize(byId.get(c.id)));
- const meditation=thoughts!==undefined||collections!==undefined?planMeditation({date,thoughts,collections,previous,history,includeMeditationThought:true}):null;
+ const meditation=thoughts!==undefined||collections!==undefined?planMeditation({date,thoughts,collections,previous,history,includeMeditationThought:true,reservedSources:result.cards.map(c=>c.id)}):null;
  const edition={date,items:[...items,...(meditation?.items??[]).map(t=>({id:`meditative:${t.key}`,key:t.key,kind:t.kind,author:t.author}))]};
  if(meditation){Object.assign(sections,meditation.sections);result.warnings.push(...meditation.warnings);}
 
