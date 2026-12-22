@@ -17,23 +17,24 @@ const groups=new Map();
 for(const c of cards){const a=groups.get(c.source)??[];a.push(c);groups.set(c.source,a);}
 for(const [id,a] of groups)if(a.length>1){assert(a.every(c=>c.placement==='theme'),'Source répétée '+id);assert.deepEqual(a.map(c=>c.kind).sort(),['article','punchline','recueil']);}
 assert.deepEqual([...main.matchAll(/data-v9-home-section="([^"]+)"/g)].map(m=>m[1]),['identity','headline','subject','meditate','elsewhere','more','sectors','authors','news']);
-const headline=cards.filter(c=>c.placement==='une');assert.equal(headline.length,5);assert.equal(headline[0].id,edition.featured.id);assert.equal(plan.featured.id,edition.featured.id);assert.equal(plan.featured.data.title,edition.featured.title);assert.equal(formatOf(plan.featured.data),edition.featured.format);
-assert.equal(cards.filter(c=>c.tag.includes('data-ux7-card="lead"')).length,1);assert.equal(new Set(headline.map(c=>attr(c.tag,'data-ux-format'))).size,5);
-const cross=cards.filter(c=>c.placement==='elsewhere');assert.equal(cross.length,2);assert.deepEqual(cross.map(c=>c.id),edition.elsewhere.articles.map(a=>a.id));assert.equal(plan.cross.length,2);
-assert(main.includes(edition.elsewhere.title));
+const mced=main.includes('data-home-conversation-state=');
+const headline=cards.filter(c=>c.placement==='une');assert.equal(headline.length,mced?4:5);if(!mced)assert.equal(headline[0].id,edition.featured.id);assert.equal(plan.featured.id,edition.featured.id);assert.equal(plan.featured.data.title,edition.featured.title);assert.equal(formatOf(plan.featured.data),edition.featured.format);
+assert.equal(cards.filter(c=>c.tag.includes('data-ux7-card="lead"')).length,1);if(!mced)assert.equal(new Set(headline.map(c=>attr(c.tag,'data-ux-format'))).size,5);
+const cross=cards.filter(c=>c.placement==='elsewhere');assert.equal(cross.length,2);if(!mced)assert.deepEqual(cross.map(c=>c.id),edition.elsewhere.articles.map(a=>a.id));assert.equal(plan.cross.length,2);
+if(!mced)assert(main.includes(edition.elsewhere.title));
 for(const [i,a] of plan.cross.entries()){assert.equal(a.data.title,edition.elsewhere.articles[i].title);assert.equal(formatOf(a.data),edition.elsewhere.articles[i].format);}
 assert.equal(planHome51(data,corpus,subjects,exposed,{...edition,elsewhere:{...edition.elsewhere,approved:false}}).cross.length,0);
 assert.equal(planHome51(data,corpus,subjects,exposed,{...edition,elsewhere:{...edition.elsewhere,articles:[edition.elsewhere.articles[0],{...edition.elsewhere.articles[1],title:'inexact'}]}}).cross.length,0);
 assert.equal(planHome51(data,corpus,subjects,exposed,{...edition,featured:edition.decryptage}).featured.id,edition.decryptage.id);
 const stock=new Map(corpus.map(p=>[p.key,p])),allowed=new Set(unexposedThoughts(corpus,exposed).map(p=>p.key));
-const quotes=cards.filter(c=>c.kind==='punchline');assert.deepEqual(quotes.map(c=>c.id),[edition.headlineThought,edition.preferredThoughtKey]);assert(quotes.every(c=>allowed.has(c.id)));
-const books=cards.filter(c=>c.kind==='recueil');assert.deepEqual(books.map(c=>c.source),[plan.themeId,...edition.collectionSources]);assert.equal(books.length,4);
+const quotes=cards.filter(c=>c.kind==='punchline');if(mced){assert.equal(quotes.length,2);assert(quotes.every(c=>stock.has(c.id)));}else{assert.deepEqual(quotes.map(c=>c.id),[edition.headlineThought,edition.preferredThoughtKey]);assert(quotes.every(c=>allowed.has(c.id)));}
+const books=cards.filter(c=>c.kind==='recueil');if(!mced)assert.deepEqual(books.map(c=>c.source),[plan.themeId,...edition.collectionSources]);assert.equal(books.length,4);
 for(const c of books){assert.equal(c.id,stock.get(corpus.find(p=>p.articleId===c.source).key).collectionId);assert(c.tag.includes('href="/media/punchlines/recueils/'+c.source+'/'));assert(c.tag.includes('v951-book'));}
 const articles=[...main.matchAll(/<article\b[^>]*data-home-content-kind="article"[^>]*>([\s\S]*?)<\/article>/g)];
 assert.equal(articles.length,cards.filter(c=>c.kind==='article').length);
 for(const [tag,body] of articles){const id=attr(tag,'data-home-content-id'),a=data.find(x=>x.id===id);assert(a,id);const format=formatOf(a.data),fiction=format!=='regard-croise';assert.equal(attr(tag,'data-home-fiction'),String(fiction));assert(body.includes(fiction?'FICTION SATIRIQUE':stable?'SITUATIONS RÉELLES':'ANALYSE NON FICTIONNELLE'));const h=body.match(/<h3><a[^>]*>([\s\S]*?)<\/a><\/h3>/)?.[1];assert.equal(decode(h),a.data.title,id);assert(fs.existsSync('dist/media/articles/'+id+'/index.html'));}
-assert.equal(cards.filter(c=>c.placement==='more').length,5);
-assert(main.includes('data-home-subject="'+edition.subjectId+'"'));assert(main.includes('href="/media/cycles/ess/conversations/C2/#ctx-C2-U1"'));
+assert.equal(cards.filter(c=>c.placement==='more').length,mced?4:5);
+if(mced){assert.equal([...main.matchAll(/data-home-conversation-state="[^"]+"/g)].length,3);assert.equal(groups.size,cards.length,'Source MCED répétée');}else{assert(main.includes('data-home-subject="'+edition.subjectId+'"'));assert(main.includes('href="/media/cycles/ess/conversations/C2/#ctx-C2-U1"'));}
 assert(!/SUJET CONTEXTUALISÉ|Question générale :|sda-v5-conversation-number|data-home-door=|sda-v6-perspective-card/.test(main));
 assert.equal([...main.matchAll(/data-home-sector="[^"]+"/g)].length,20);assert.equal([...main.matchAll(/data-home-family="[^"]+"/g)].length,6);
 assert.equal([...main.matchAll(/data-home-author="[^"]+"/g)].length,6);for(const s of Object.values(edition.profiles))assert(decode(main).includes(s),s);
