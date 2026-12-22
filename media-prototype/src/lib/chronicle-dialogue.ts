@@ -1580,3 +1580,29 @@ export function renderNathalieNov25Dialogue(markdownBody:string):string {
   throw new Error('Nathalie 25-11 : structure non conforme ('+seen.size+' groupes, '+turns+' répliques, '+narrative+' narratifs, '+headings+' intertitres, '+breaks+' séparateurs)');
  return result.join('\n');
 }
+
+
+/** Sophie Bornée V1.2 — E07.6, 22 décembre 2026. */
+const sophieV12Speakers: Record<number,string> = {"0":"Philippe Lâche","2":"Malik Agasse","3":"Philippe Lâche","4":"Malik Agasse","9":"Sophie Bornée","10":"Malik Agasse","11":"Sophie Bornée","17":"Philippe Lâche","18":"Sophie Bornée","19":"Philippe Lâche","30":"Sophie Bornée","31":"Malik Agasse","32":"Sophie Bornée","33":"Malik Agasse","39":"Sophie Bornée","40":"Philippe Lâche","41":"Sophie Bornée","43":"Philippe Lâche","44":"Sophie Bornée","45":"Philippe Lâche","47":"Philippe Lâche","49":"Sophie Bornée","54":"Le client","55":"Le commercial","56":"Le client","58":"Le client","64":"Philippe Lâche"};
+export function renderSophieV12Dialogue(markdownBody:string):string {
+ const blocks=markdownBody.replace(/\r\n/g,'\n').trim().split(/\n[ \t]*\n+/).map(s=>s.trim()).filter(Boolean);
+ const out:string[]=[];
+ if(blocks[0]==='Par Oscar Sansfroid') out.push('<p class="interview-byline">Par Oscar Sansfroid</p>'),blocks.shift();
+ if(blocks.length!==70) throw new Error('Sophie V1.2 : structure inattendue');
+ let previous='',open=false,turns=0;
+ blocks.forEach((p,i)=>{
+ const speaker=sophieV12Speakers[i];
+ if(speaker){
+ if(!/^—[ \t]+/.test(p))throw new Error('Sophie V1.2 : réplique manquante');
+ if(!open){out.push('<div class="fiction-dialogue" role="group" aria-label="Dialogue" data-dialogue-verified="sophie-v1-2">');open=true;}
+ out.push('<div class="fiction-dialogue-turn">'+(previous===speaker?'':'<span class="fiction-dialogue-speaker">'+escapeHtml(speaker)+'</span>')+'<p class="fiction-dialogue-line">'+escapeHtml(p.replace(/^—[ \t]*/,''))+'</p></div>');previous=speaker;turns++;
+ }else{
+ if(open){out.push('</div>');open=false;previous='';}
+ if(/^—[ \t]+/.test(p))throw new Error('Sophie V1.2 : réplique non attribuée');
+ out.push(p.startsWith('## ')?'<h2>'+escapeHtml(p.slice(3))+'</h2>':'<p>'+escapeHtml(p)+'</p>');
+ }
+ });
+ if(open)out.push('</div>');
+ if(turns!==27)throw new Error('Sophie V1.2 : nombre de répliques incorrect');
+ return out.join('\n');
+}
