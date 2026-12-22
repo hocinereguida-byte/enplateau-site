@@ -25,7 +25,7 @@ const records = [
   "commerce/com-c3-u2-fin-01-chronique.md|COM-C3-U2-FIN-01|commerce|V1.0|finance-investissement|COM-C3-U2||C3-U2|chronique|chronique|1PkHqV95eIWpQVOiOwSuONFuxaTil0O_JLa5bgXhDfEs",
   "eau-ressources/eau-c1-u1-str-01-chronique.md|EAU-C1-U1-STR-01|eau-ressources|V1.0|strategie-gouvernance|EAU-C1-U1|partage-eau-agriculture-potable|C1-U1|chronique|chronique|1Dc3rWoy4zN719SERa-pjywAMP5jqNidA1wHhkgtkhZ4",
   "industrie/ind-c1-cst-01-brouillon.md|IND-C1-CST-01|industrie|V1.0|strategie-gouvernance|IND-C1-CST||CST|entretien|grand-entretien|1UPkdSHET3DzPLE5Y2AL0plpXS8A5kYxbX6iIRiLW53o",
-  "industrie/ind-c1-cst-02-brouillon.md|IND-C1-CST-02|industrie|V1.0|operations-organisation|IND-C1-CST||CST|chronique|chronique|1-mMxTGAhWzlVU9FHyNB3GkZIpm6mjp_5q3PyX44R1eI",
+  "industrie/ind-c1-cst-02-brouillon.md|IND-C1-CST-02|industrie|V1.2|operations-organisation|IND-C1-CST||CST|chronique|chronique|16TwE6M9sxNw1jltaaYkvhnwRMkjxOW1vFpgzNmKLJl8",
   "industrie/ind-c1-cst-03-brouillon.md|IND-C1-CST-03|industrie|V1.0|technologie-innovation|IND-C1-CST||CST|chronique|chronique|1UW2-mXx-BO46e0yv4XwfyrgaOxGbLv_wy5vZPAahyQY",
   "industrie/ind-c1-cst-04-brouillon.md|IND-C1-CST-04|industrie|V1.0|ressources-humaines-competences|IND-C1-CST||CST|chronique|chronique|1YyNsnZlv5ld7TIAGL9VuYGgZKz0nrGTVJnxzyWBX6hI",
   "industrie/ind-c1-cst-05-brouillon.md|IND-C1-CST-05|industrie|V1.0|finance-investissement|IND-C1-CST||CST|entretien|grand-entretien|1x0pwpSARBEpCO2mdu2ut921tYXcXLbYElzUWhAzNcQg",
